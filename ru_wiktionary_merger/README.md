@@ -740,3 +740,19 @@ clear imperative contexts count. Applied with `fix_imperatives.py --report resul
   `перепояшься`, `волокись` and `волочись`, `хлестайся` and `хлещись`, `переполощи` as `полощи`).
 Wiktionary gives `сахари` / `сахарьте`, the plural is `сахарите`. `реорганизуй` of РЕОРГАНИЗОВЫВАТЬ is an error of
 Wiktionary (the imperative of реорганизовать). The others stay with aot. Equal verb pairs 26517 -> 26522.
+
+## Aspect of verbs, rechecked
+The 451 verbs of `verb_aspects.tsv` without evidence in the small corpus were rechecked with the full corpus (the
+frame and gerund tests of `set_verb_aspects.py`): 181 have at least two hits of a test, 88 of them agree with
+Wiktionary against aot or give a third aspect; their contexts were read. The absence of the gerund counts for the
+imperfective only with >= 100 uses of the infinitive (the biaspectual verbs have the gerund in about 3% of them).
+Changed 24 (`set_verb_aspects.py --report result/verb_aspects_changed2.tsv`):
+- imperf (7): `некуда будет деваться` (no gerund of 105206), `буду довозить`, `начал реплицироваться`, `стал
+  тампонировать`, `продолжала корреспондировать`, `стал пастушить`, `не стал досниматься`;
+- imperf,perf (17): verbs in -ировать with both tests (`начал легитимировать` and `легитимировав собственную
+  династию`, `стали политизировать` and `полностью его политизировав`, `будут этапировать` and `тайно этапировав`,
+  `будет капитализировать рост`, `стал проповедать`), the perfectives in -ся that are also passives of aot
+  (`нарубавшись пиццы`, `перезанимавшись магией`, `едва не прирезавшись`, `прободавшись взглядами`).
+Kept: the modal frames of perfectives (`надо будет походатайствовать`, `легко будет исходатайствовать`, `обмишурить`),
+the impersonal `будет несдобровать`, the imperfective gerund `задорясь`, the broken `счас-тлив` for ТЛИТЬ, and 270
+verbs with no evidence. Equal verb pairs 26522 -> 26537.

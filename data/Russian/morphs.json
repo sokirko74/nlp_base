@@ -918676,6 +918676,2558 @@
      "gramcode": "Fw"
     }
    ]
+  },
+  {
+   "endings": [
+    {
+     "flexia": "ТЬСЯ",
+     "gramcode": "FE"
+    },
+    {
+     "flexia": "ТЬСЯ",
+     "gramcode": "FE"
+    },
+    {
+     "flexia": "ЮСЬ",
+     "gramcode": "FF"
+    },
+    {
+     "flexia": "ЕМСЯ",
+     "gramcode": "FG"
+    },
+    {
+     "flexia": "ЕШЬСЯ",
+     "gramcode": "FH"
+    },
+    {
+     "flexia": "ЕТЕСЬ",
+     "gramcode": "FI"
+    },
+    {
+     "flexia": "ЕТСЯ",
+     "gramcode": "FJ"
+    },
+    {
+     "flexia": "ЮТСЯ",
+     "gramcode": "FK"
+    },
+    {
+     "flexia": "ЛСЯ",
+     "gramcode": "FL"
+    },
+    {
+     "flexia": "ЛСЯ",
+     "gramcode": "FL"
+    },
+    {
+     "flexia": "ЛАСЬ",
+     "gramcode": "FM"
+    },
+    {
+     "flexia": "ЛАСЬ",
+     "gramcode": "FM"
+    },
+    {
+     "flexia": "ЛОСЬ",
+     "gramcode": "FN"
+    },
+    {
+     "flexia": "ЛОСЬ",
+     "gramcode": "FN"
+    },
+    {
+     "flexia": "ЛИСЬ",
+     "gramcode": "FO"
+    },
+    {
+     "flexia": "ЛИСЬ",
+     "gramcode": "FO"
+    },
+    {
+     "flexia": "ЯСЬ",
+     "gramcode": "Fq"
+    },
+    {
+     "flexia": "ВШИСЬ",
+     "gramcode": "Fr"
+    },
+    {
+     "flexia": "ВШИСЬ",
+     "gramcode": "Fr"
+    },
+    {
+     "flexia": "ЙСЯ",
+     "gramcode": "Fv"
+    },
+    {
+     "flexia": "ЙСЯ",
+     "gramcode": "Fv"
+    },
+    {
+     "flexia": "ЙТЕСЬ",
+     "gramcode": "Fw"
+    },
+    {
+     "flexia": "ЙТЕСЬ",
+     "gramcode": "Fw"
+    },
+    {
+     "flexia": "ЮЩИЙСЯ",
+     "gramcode": "GC"
+    },
+    {
+     "flexia": "ЮЩЕГОСЯ",
+     "gramcode": "GD"
+    },
+    {
+     "flexia": "ЮЩЕМУСЯ",
+     "gramcode": "GE"
+    },
+    {
+     "flexia": "ЮЩЕГОСЯ",
+     "gramcode": "GF"
+    },
+    {
+     "flexia": "ЮЩИЙСЯ",
+     "gramcode": "GG"
+    },
+    {
+     "flexia": "ЮЩИМСЯ",
+     "gramcode": "GH"
+    },
+    {
+     "flexia": "ЮЩЕМСЯ",
+     "gramcode": "GI"
+    },
+    {
+     "flexia": "ЮЩАЯСЯ",
+     "gramcode": "GJ"
+    },
+    {
+     "flexia": "ЮЩЕЙСЯ",
+     "gramcode": "GK"
+    },
+    {
+     "flexia": "ЮЩЕЙСЯ",
+     "gramcode": "GL"
+    },
+    {
+     "flexia": "ЮЩУЮСЯ",
+     "gramcode": "GM"
+    },
+    {
+     "flexia": "ЮЩЕЙСЯ",
+     "gramcode": "GN"
+    },
+    {
+     "flexia": "ЮЩЕЮСЯ",
+     "gramcode": "GN"
+    },
+    {
+     "flexia": "ЮЩЕЙСЯ",
+     "gramcode": "GO"
+    },
+    {
+     "flexia": "ЮЩЕЕСЯ",
+     "gramcode": "GP"
+    },
+    {
+     "flexia": "ЮЩЕГОСЯ",
+     "gramcode": "GQ"
+    },
+    {
+     "flexia": "ЮЩЕМУСЯ",
+     "gramcode": "GR"
+    },
+    {
+     "flexia": "ЮЩЕЕСЯ",
+     "gramcode": "GS"
+    },
+    {
+     "flexia": "ЮЩИМСЯ",
+     "gramcode": "GT"
+    },
+    {
+     "flexia": "ЮЩЕМСЯ",
+     "gramcode": "GU"
+    },
+    {
+     "flexia": "ЮЩИЕСЯ",
+     "gramcode": "GV"
+    },
+    {
+     "flexia": "ЮЩИХСЯ",
+     "gramcode": "GW"
+    },
+    {
+     "flexia": "ЮЩИМСЯ",
+     "gramcode": "GX"
+    },
+    {
+     "flexia": "ЮЩИХСЯ",
+     "gramcode": "GY"
+    },
+    {
+     "flexia": "ЮЩИЕСЯ",
+     "gramcode": "GZ"
+    },
+    {
+     "flexia": "ЮЩИМИСЯ",
+     "gramcode": "Ga"
+    },
+    {
+     "flexia": "ЮЩИХСЯ",
+     "gramcode": "Gb"
+    },
+    {
+     "flexia": "ВШИЙСЯ",
+     "gramcode": "Gc"
+    },
+    {
+     "flexia": "ВШИЙСЯ",
+     "gramcode": "Gc"
+    },
+    {
+     "flexia": "ВШЕГОСЯ",
+     "gramcode": "Gd"
+    },
+    {
+     "flexia": "ВШЕГОСЯ",
+     "gramcode": "Gd"
+    },
+    {
+     "flexia": "ВШЕМУСЯ",
+     "gramcode": "Ge"
+    },
+    {
+     "flexia": "ВШЕМУСЯ",
+     "gramcode": "Ge"
+    },
+    {
+     "flexia": "ВШЕГОСЯ",
+     "gramcode": "Gf"
+    },
+    {
+     "flexia": "ВШЕГОСЯ",
+     "gramcode": "Gf"
+    },
+    {
+     "flexia": "ВШИЙСЯ",
+     "gramcode": "Gg"
+    },
+    {
+     "flexia": "ВШИЙСЯ",
+     "gramcode": "Gg"
+    },
+    {
+     "flexia": "ВШИМСЯ",
+     "gramcode": "Gh"
+    },
+    {
+     "flexia": "ВШИМСЯ",
+     "gramcode": "Gh"
+    },
+    {
+     "flexia": "ВШЕМСЯ",
+     "gramcode": "Gi"
+    },
+    {
+     "flexia": "ВШЕМСЯ",
+     "gramcode": "Gi"
+    },
+    {
+     "flexia": "ВШАЯСЯ",
+     "gramcode": "Gj"
+    },
+    {
+     "flexia": "ВШАЯСЯ",
+     "gramcode": "Gj"
+    },
+    {
+     "flexia": "ВШЕЙСЯ",
+     "gramcode": "Gk"
+    },
+    {
+     "flexia": "ВШЕЙСЯ",
+     "gramcode": "Gk"
+    },
+    {
+     "flexia": "ВШЕЙСЯ",
+     "gramcode": "Gl"
+    },
+    {
+     "flexia": "ВШЕЙСЯ",
+     "gramcode": "Gl"
+    },
+    {
+     "flexia": "ВШУЮСЯ",
+     "gramcode": "Gm"
+    },
+    {
+     "flexia": "ВШУЮСЯ",
+     "gramcode": "Gm"
+    },
+    {
+     "flexia": "ВШЕЙСЯ",
+     "gramcode": "Gn"
+    },
+    {
+     "flexia": "ВШЕЙСЯ",
+     "gramcode": "Gn"
+    },
+    {
+     "flexia": "ВШЕЮСЯ",
+     "gramcode": "Gn"
+    },
+    {
+     "flexia": "ВШЕЮСЯ",
+     "gramcode": "Gn"
+    },
+    {
+     "flexia": "ВШЕЙСЯ",
+     "gramcode": "Go"
+    },
+    {
+     "flexia": "ВШЕЙСЯ",
+     "gramcode": "Go"
+    },
+    {
+     "flexia": "ВШЕЕСЯ",
+     "gramcode": "Gp"
+    },
+    {
+     "flexia": "ВШЕЕСЯ",
+     "gramcode": "Gp"
+    },
+    {
+     "flexia": "ВШЕГОСЯ",
+     "gramcode": "Gq"
+    },
+    {
+     "flexia": "ВШЕГОСЯ",
+     "gramcode": "Gq"
+    },
+    {
+     "flexia": "ВШЕМУСЯ",
+     "gramcode": "Gr"
+    },
+    {
+     "flexia": "ВШЕМУСЯ",
+     "gramcode": "Gr"
+    },
+    {
+     "flexia": "ВШЕЕСЯ",
+     "gramcode": "Gs"
+    },
+    {
+     "flexia": "ВШЕЕСЯ",
+     "gramcode": "Gs"
+    },
+    {
+     "flexia": "ВШИМСЯ",
+     "gramcode": "Gt"
+    },
+    {
+     "flexia": "ВШИМСЯ",
+     "gramcode": "Gt"
+    },
+    {
+     "flexia": "ВШЕМСЯ",
+     "gramcode": "Gu"
+    },
+    {
+     "flexia": "ВШЕМСЯ",
+     "gramcode": "Gu"
+    },
+    {
+     "flexia": "ВШИЕСЯ",
+     "gramcode": "Gv"
+    },
+    {
+     "flexia": "ВШИЕСЯ",
+     "gramcode": "Gv"
+    },
+    {
+     "flexia": "ВШИХСЯ",
+     "gramcode": "Gw"
+    },
+    {
+     "flexia": "ВШИХСЯ",
+     "gramcode": "Gw"
+    },
+    {
+     "flexia": "ВШИМСЯ",
+     "gramcode": "Gx"
+    },
+    {
+     "flexia": "ВШИМСЯ",
+     "gramcode": "Gx"
+    },
+    {
+     "flexia": "ВШИХСЯ",
+     "gramcode": "Gy"
+    },
+    {
+     "flexia": "ВШИХСЯ",
+     "gramcode": "Gy"
+    },
+    {
+     "flexia": "ВШИЕСЯ",
+     "gramcode": "Gz"
+    },
+    {
+     "flexia": "ВШИЕСЯ",
+     "gramcode": "Gz"
+    },
+    {
+     "flexia": "ВШИМИСЯ",
+     "gramcode": "HA"
+    },
+    {
+     "flexia": "ВШИМИСЯ",
+     "gramcode": "HA"
+    },
+    {
+     "flexia": "ВШИХСЯ",
+     "gramcode": "HB"
+    },
+    {
+     "flexia": "ВШИХСЯ",
+     "gramcode": "HB"
+    }
+   ]
+  },
+  {
+   "endings": [
+    {
+     "flexia": "ОВАТЬ",
+     "gramcode": "FE"
+    },
+    {
+     "flexia": "УЮ",
+     "gramcode": "FF"
+    },
+    {
+     "flexia": "УЕМ",
+     "gramcode": "FG"
+    },
+    {
+     "flexia": "УЕШЬ",
+     "gramcode": "FH"
+    },
+    {
+     "flexia": "УЕТЕ",
+     "gramcode": "FI"
+    },
+    {
+     "flexia": "УЕТ",
+     "gramcode": "FJ"
+    },
+    {
+     "flexia": "УЮТ",
+     "gramcode": "FK"
+    },
+    {
+     "flexia": "ОВАЛ",
+     "gramcode": "FL"
+    },
+    {
+     "flexia": "ОВАЛА",
+     "gramcode": "FM"
+    },
+    {
+     "flexia": "ОВАЛО",
+     "gramcode": "FN"
+    },
+    {
+     "flexia": "ОВАЛИ",
+     "gramcode": "FO"
+    },
+    {
+     "flexia": "УЯ",
+     "gramcode": "Fq"
+    },
+    {
+     "flexia": "ОВАВШИ",
+     "gramcode": "Fr"
+    },
+    {
+     "flexia": "УЙ",
+     "gramcode": "Fv"
+    },
+    {
+     "flexia": "УЙТЕ",
+     "gramcode": "Fw"
+    },
+    {
+     "flexia": "УЮЩИЙ",
+     "gramcode": "GC"
+    },
+    {
+     "flexia": "УЮЩЕГО",
+     "gramcode": "GD"
+    },
+    {
+     "flexia": "УЮЩЕМУ",
+     "gramcode": "GE"
+    },
+    {
+     "flexia": "УЮЩЕГО",
+     "gramcode": "GF"
+    },
+    {
+     "flexia": "УЮЩИЙ",
+     "gramcode": "GG"
+    },
+    {
+     "flexia": "УЮЩИМ",
+     "gramcode": "GH"
+    },
+    {
+     "flexia": "УЮЩЕМ",
+     "gramcode": "GI"
+    },
+    {
+     "flexia": "УЮЩАЯ",
+     "gramcode": "GJ"
+    },
+    {
+     "flexia": "УЮЩЕЙ",
+     "gramcode": "GK"
+    },
+    {
+     "flexia": "УЮЩЕЙ",
+     "gramcode": "GL"
+    },
+    {
+     "flexia": "УЮЩУЮ",
+     "gramcode": "GM"
+    },
+    {
+     "flexia": "УЮЩЕЙ",
+     "gramcode": "GN"
+    },
+    {
+     "flexia": "УЮЩЕЮ",
+     "gramcode": "GN"
+    },
+    {
+     "flexia": "УЮЩЕЙ",
+     "gramcode": "GO"
+    },
+    {
+     "flexia": "УЮЩЕЕ",
+     "gramcode": "GP"
+    },
+    {
+     "flexia": "УЮЩЕГО",
+     "gramcode": "GQ"
+    },
+    {
+     "flexia": "УЮЩЕМУ",
+     "gramcode": "GR"
+    },
+    {
+     "flexia": "УЮЩЕЕ",
+     "gramcode": "GS"
+    },
+    {
+     "flexia": "УЮЩИМ",
+     "gramcode": "GT"
+    },
+    {
+     "flexia": "УЮЩЕМ",
+     "gramcode": "GU"
+    },
+    {
+     "flexia": "УЮЩИЕ",
+     "gramcode": "GV"
+    },
+    {
+     "flexia": "УЮЩИХ",
+     "gramcode": "GW"
+    },
+    {
+     "flexia": "УЮЩИМ",
+     "gramcode": "GX"
+    },
+    {
+     "flexia": "УЮЩИХ",
+     "gramcode": "GY"
+    },
+    {
+     "flexia": "УЮЩИЕ",
+     "gramcode": "GZ"
+    },
+    {
+     "flexia": "УЮЩИМИ",
+     "gramcode": "Ga"
+    },
+    {
+     "flexia": "УЮЩИХ",
+     "gramcode": "Gb"
+    },
+    {
+     "flexia": "ОВАВШИЙ",
+     "gramcode": "Gc"
+    },
+    {
+     "flexia": "ОВАВШЕГО",
+     "gramcode": "Gd"
+    },
+    {
+     "flexia": "ОВАВШЕМУ",
+     "gramcode": "Ge"
+    },
+    {
+     "flexia": "ОВАВШЕГО",
+     "gramcode": "Gf"
+    },
+    {
+     "flexia": "ОВАВШИЙ",
+     "gramcode": "Gg"
+    },
+    {
+     "flexia": "ОВАВШИМ",
+     "gramcode": "Gh"
+    },
+    {
+     "flexia": "ОВАВШЕМ",
+     "gramcode": "Gi"
+    },
+    {
+     "flexia": "ОВАВШАЯ",
+     "gramcode": "Gj"
+    },
+    {
+     "flexia": "ОВАВШЕЙ",
+     "gramcode": "Gk"
+    },
+    {
+     "flexia": "ОВАВШЕЙ",
+     "gramcode": "Gl"
+    },
+    {
+     "flexia": "ОВАВШУЮ",
+     "gramcode": "Gm"
+    },
+    {
+     "flexia": "ОВАВШЕЙ",
+     "gramcode": "Gn"
+    },
+    {
+     "flexia": "ОВАВШЕЮ",
+     "gramcode": "Gn"
+    },
+    {
+     "flexia": "ОВАВШЕЙ",
+     "gramcode": "Go"
+    },
+    {
+     "flexia": "ОВАВШЕЕ",
+     "gramcode": "Gp"
+    },
+    {
+     "flexia": "ОВАВШЕГО",
+     "gramcode": "Gq"
+    },
+    {
+     "flexia": "ОВАВШЕМУ",
+     "gramcode": "Gr"
+    },
+    {
+     "flexia": "ОВАВШЕЕ",
+     "gramcode": "Gs"
+    },
+    {
+     "flexia": "ОВАВШИМ",
+     "gramcode": "Gt"
+    },
+    {
+     "flexia": "ОВАВШЕМ",
+     "gramcode": "Gu"
+    },
+    {
+     "flexia": "ОВАВШИЕ",
+     "gramcode": "Gv"
+    },
+    {
+     "flexia": "ОВАВШИХ",
+     "gramcode": "Gw"
+    },
+    {
+     "flexia": "ОВАВШИМ",
+     "gramcode": "Gx"
+    },
+    {
+     "flexia": "ОВАВШИХ",
+     "gramcode": "Gy"
+    },
+    {
+     "flexia": "ОВАВШИЕ",
+     "gramcode": "Gz"
+    },
+    {
+     "flexia": "ОВАВШИМИ",
+     "gramcode": "HA"
+    },
+    {
+     "flexia": "ОВАВШИХ",
+     "gramcode": "HB"
+    },
+    {
+     "flexia": "УЕМЫЙ",
+     "gramcode": "HC"
+    },
+    {
+     "flexia": "УЕМОГО",
+     "gramcode": "HD"
+    },
+    {
+     "flexia": "УЕМОМУ",
+     "gramcode": "HE"
+    },
+    {
+     "flexia": "УЕМОГО",
+     "gramcode": "HF"
+    },
+    {
+     "flexia": "УЕМЫЙ",
+     "gramcode": "HG"
+    },
+    {
+     "flexia": "УЕМЫМ",
+     "gramcode": "HH"
+    },
+    {
+     "flexia": "УЕМОМ",
+     "gramcode": "HI"
+    },
+    {
+     "flexia": "УЕМ",
+     "gramcode": "HJ"
+    },
+    {
+     "flexia": "УЕМАЯ",
+     "gramcode": "HK"
+    },
+    {
+     "flexia": "УЕМОЙ",
+     "gramcode": "HL"
+    },
+    {
+     "flexia": "УЕМОЙ",
+     "gramcode": "HM"
+    },
+    {
+     "flexia": "УЕМУЮ",
+     "gramcode": "HN"
+    },
+    {
+     "flexia": "УЕМОЙ",
+     "gramcode": "HO"
+    },
+    {
+     "flexia": "УЕМОЮ",
+     "gramcode": "HO"
+    },
+    {
+     "flexia": "УЕМОЙ",
+     "gramcode": "HP"
+    },
+    {
+     "flexia": "УЕМА",
+     "gramcode": "HQ"
+    },
+    {
+     "flexia": "УЕМОЕ",
+     "gramcode": "HR"
+    },
+    {
+     "flexia": "УЕМОГО",
+     "gramcode": "HS"
+    },
+    {
+     "flexia": "УЕМОМУ",
+     "gramcode": "HT"
+    },
+    {
+     "flexia": "УЕМОЕ",
+     "gramcode": "HU"
+    },
+    {
+     "flexia": "УЕМЫМ",
+     "gramcode": "HV"
+    },
+    {
+     "flexia": "УЕМОМ",
+     "gramcode": "HW"
+    },
+    {
+     "flexia": "УЕМО",
+     "gramcode": "HX"
+    },
+    {
+     "flexia": "УЕМЫЕ",
+     "gramcode": "HY"
+    },
+    {
+     "flexia": "УЕМЫХ",
+     "gramcode": "HZ"
+    },
+    {
+     "flexia": "УЕМЫМ",
+     "gramcode": "Ha"
+    },
+    {
+     "flexia": "УЕМЫХ",
+     "gramcode": "Hb"
+    },
+    {
+     "flexia": "УЕМЫЕ",
+     "gramcode": "Hc"
+    },
+    {
+     "flexia": "УЕМЫМИ",
+     "gramcode": "Hd"
+    },
+    {
+     "flexia": "УЕМЫХ",
+     "gramcode": "He"
+    },
+    {
+     "flexia": "УЕМЫ",
+     "gramcode": "Hf"
+    },
+    {
+     "flexia": "ОВАННЫЙ",
+     "gramcode": "Hg"
+    },
+    {
+     "flexia": "ОВАННОГО",
+     "gramcode": "Hh"
+    },
+    {
+     "flexia": "ОВАННОМУ",
+     "gramcode": "Hi"
+    },
+    {
+     "flexia": "ОВАННОГО",
+     "gramcode": "Hj"
+    },
+    {
+     "flexia": "ОВАННЫЙ",
+     "gramcode": "Hk"
+    },
+    {
+     "flexia": "ОВАННЫМ",
+     "gramcode": "Hl"
+    },
+    {
+     "flexia": "ОВАННОМ",
+     "gramcode": "Hm"
+    },
+    {
+     "flexia": "ОВАН",
+     "gramcode": "Hn"
+    },
+    {
+     "flexia": "ОВАННАЯ",
+     "gramcode": "Ho"
+    },
+    {
+     "flexia": "ОВАННОЙ",
+     "gramcode": "Hp"
+    },
+    {
+     "flexia": "ОВАННОЙ",
+     "gramcode": "Hq"
+    },
+    {
+     "flexia": "ОВАННУЮ",
+     "gramcode": "Hr"
+    },
+    {
+     "flexia": "ОВАННОЙ",
+     "gramcode": "Hs"
+    },
+    {
+     "flexia": "ОВАННОЮ",
+     "gramcode": "Hs"
+    },
+    {
+     "flexia": "ОВАННОЙ",
+     "gramcode": "Ht"
+    },
+    {
+     "flexia": "ОВАНА",
+     "gramcode": "Hu"
+    },
+    {
+     "flexia": "ОВАННОЕ",
+     "gramcode": "Hv"
+    },
+    {
+     "flexia": "ОВАННОГО",
+     "gramcode": "Hw"
+    },
+    {
+     "flexia": "ОВАННОМУ",
+     "gramcode": "Hx"
+    },
+    {
+     "flexia": "ОВАННОЕ",
+     "gramcode": "Hy"
+    },
+    {
+     "flexia": "ОВАННЫМ",
+     "gramcode": "Hz"
+    },
+    {
+     "flexia": "ОВАННОМ",
+     "gramcode": "IA"
+    },
+    {
+     "flexia": "ОВАНО",
+     "gramcode": "IB"
+    },
+    {
+     "flexia": "ОВАННЫЕ",
+     "gramcode": "IC"
+    },
+    {
+     "flexia": "ОВАННЫХ",
+     "gramcode": "ID"
+    },
+    {
+     "flexia": "ОВАННЫМ",
+     "gramcode": "IE"
+    },
+    {
+     "flexia": "ОВАННЫХ",
+     "gramcode": "IF"
+    },
+    {
+     "flexia": "ОВАННЫЕ",
+     "gramcode": "IG"
+    },
+    {
+     "flexia": "ОВАННЫМИ",
+     "gramcode": "IH"
+    },
+    {
+     "flexia": "ОВАННЫХ",
+     "gramcode": "II"
+    },
+    {
+     "flexia": "ОВАНЫ",
+     "gramcode": "IJ"
+    },
+    {
+     "flexia": "УЮ",
+     "gramcode": "FP"
+    },
+    {
+     "flexia": "УЕМ",
+     "gramcode": "FQ"
+    },
+    {
+     "flexia": "УЕШЬ",
+     "gramcode": "FR"
+    },
+    {
+     "flexia": "УЕТЕ",
+     "gramcode": "FS"
+    },
+    {
+     "flexia": "УЕТ",
+     "gramcode": "FT"
+    },
+    {
+     "flexia": "УЮТ",
+     "gramcode": "FU"
+    }
+   ]
+  },
+  {
+   "endings": [
+    {
+     "flexia": "ОВАТЬ",
+     "gramcode": "FE"
+    },
+    {
+     "flexia": "ОВАЛ",
+     "gramcode": "FL"
+    },
+    {
+     "flexia": "ОВАЛА",
+     "gramcode": "FM"
+    },
+    {
+     "flexia": "ОВАЛО",
+     "gramcode": "FN"
+    },
+    {
+     "flexia": "ОВАЛИ",
+     "gramcode": "FO"
+    },
+    {
+     "flexia": "ОВАВ",
+     "gramcode": "Fr"
+    },
+    {
+     "flexia": "ОВАВШИ",
+     "gramcode": "Fr"
+    },
+    {
+     "flexia": "УЙ",
+     "gramcode": "Fv"
+    },
+    {
+     "flexia": "УЙТЕ",
+     "gramcode": "Fw"
+    },
+    {
+     "flexia": "ОВАВШИЙ",
+     "gramcode": "Gc"
+    },
+    {
+     "flexia": "ОВАВШЕГО",
+     "gramcode": "Gd"
+    },
+    {
+     "flexia": "ОВАВШЕМУ",
+     "gramcode": "Ge"
+    },
+    {
+     "flexia": "ОВАВШЕГО",
+     "gramcode": "Gf"
+    },
+    {
+     "flexia": "ОВАВШИЙ",
+     "gramcode": "Gg"
+    },
+    {
+     "flexia": "ОВАВШИМ",
+     "gramcode": "Gh"
+    },
+    {
+     "flexia": "ОВАВШЕМ",
+     "gramcode": "Gi"
+    },
+    {
+     "flexia": "ОВАВШАЯ",
+     "gramcode": "Gj"
+    },
+    {
+     "flexia": "ОВАВШЕЙ",
+     "gramcode": "Gk"
+    },
+    {
+     "flexia": "ОВАВШЕЙ",
+     "gramcode": "Gl"
+    },
+    {
+     "flexia": "ОВАВШУЮ",
+     "gramcode": "Gm"
+    },
+    {
+     "flexia": "ОВАВШЕЙ",
+     "gramcode": "Gn"
+    },
+    {
+     "flexia": "ОВАВШЕЮ",
+     "gramcode": "Gn"
+    },
+    {
+     "flexia": "ОВАВШЕЙ",
+     "gramcode": "Go"
+    },
+    {
+     "flexia": "ОВАВШЕЕ",
+     "gramcode": "Gp"
+    },
+    {
+     "flexia": "ОВАВШЕГО",
+     "gramcode": "Gq"
+    },
+    {
+     "flexia": "ОВАВШЕМУ",
+     "gramcode": "Gr"
+    },
+    {
+     "flexia": "ОВАВШЕЕ",
+     "gramcode": "Gs"
+    },
+    {
+     "flexia": "ОВАВШИМ",
+     "gramcode": "Gt"
+    },
+    {
+     "flexia": "ОВАВШЕМ",
+     "gramcode": "Gu"
+    },
+    {
+     "flexia": "ОВАВШИЕ",
+     "gramcode": "Gv"
+    },
+    {
+     "flexia": "ОВАВШИХ",
+     "gramcode": "Gw"
+    },
+    {
+     "flexia": "ОВАВШИМ",
+     "gramcode": "Gx"
+    },
+    {
+     "flexia": "ОВАВШИХ",
+     "gramcode": "Gy"
+    },
+    {
+     "flexia": "ОВАВШИЕ",
+     "gramcode": "Gz"
+    },
+    {
+     "flexia": "ОВАВШИМИ",
+     "gramcode": "HA"
+    },
+    {
+     "flexia": "ОВАВШИХ",
+     "gramcode": "HB"
+    },
+    {
+     "flexia": "ОВАННЫЙ",
+     "gramcode": "Hg"
+    },
+    {
+     "flexia": "ОВАННОГО",
+     "gramcode": "Hh"
+    },
+    {
+     "flexia": "ОВАННОМУ",
+     "gramcode": "Hi"
+    },
+    {
+     "flexia": "ОВАННОГО",
+     "gramcode": "Hj"
+    },
+    {
+     "flexia": "ОВАННЫЙ",
+     "gramcode": "Hk"
+    },
+    {
+     "flexia": "ОВАННЫМ",
+     "gramcode": "Hl"
+    },
+    {
+     "flexia": "ОВАННОМ",
+     "gramcode": "Hm"
+    },
+    {
+     "flexia": "ОВАН",
+     "gramcode": "Hn"
+    },
+    {
+     "flexia": "ОВАННАЯ",
+     "gramcode": "Ho"
+    },
+    {
+     "flexia": "ОВАННОЙ",
+     "gramcode": "Hp"
+    },
+    {
+     "flexia": "ОВАННОЙ",
+     "gramcode": "Hq"
+    },
+    {
+     "flexia": "ОВАННУЮ",
+     "gramcode": "Hr"
+    },
+    {
+     "flexia": "ОВАННОЙ",
+     "gramcode": "Hs"
+    },
+    {
+     "flexia": "ОВАННОЮ",
+     "gramcode": "Hs"
+    },
+    {
+     "flexia": "ОВАННОЙ",
+     "gramcode": "Ht"
+    },
+    {
+     "flexia": "ОВАНА",
+     "gramcode": "Hu"
+    },
+    {
+     "flexia": "ОВАННОЕ",
+     "gramcode": "Hv"
+    },
+    {
+     "flexia": "ОВАННОГО",
+     "gramcode": "Hw"
+    },
+    {
+     "flexia": "ОВАННОМУ",
+     "gramcode": "Hx"
+    },
+    {
+     "flexia": "ОВАННОЕ",
+     "gramcode": "Hy"
+    },
+    {
+     "flexia": "ОВАННЫМ",
+     "gramcode": "Hz"
+    },
+    {
+     "flexia": "ОВАННОМ",
+     "gramcode": "IA"
+    },
+    {
+     "flexia": "ОВАНО",
+     "gramcode": "IB"
+    },
+    {
+     "flexia": "ОВАННЫЕ",
+     "gramcode": "IC"
+    },
+    {
+     "flexia": "ОВАННЫХ",
+     "gramcode": "ID"
+    },
+    {
+     "flexia": "ОВАННЫМ",
+     "gramcode": "IE"
+    },
+    {
+     "flexia": "ОВАННЫХ",
+     "gramcode": "IF"
+    },
+    {
+     "flexia": "ОВАННЫЕ",
+     "gramcode": "IG"
+    },
+    {
+     "flexia": "ОВАННЫМИ",
+     "gramcode": "IH"
+    },
+    {
+     "flexia": "ОВАННЫХ",
+     "gramcode": "II"
+    },
+    {
+     "flexia": "ОВАНЫ",
+     "gramcode": "IJ"
+    },
+    {
+     "flexia": "УЮ",
+     "gramcode": "FF"
+    },
+    {
+     "flexia": "УЕМ",
+     "gramcode": "FG"
+    },
+    {
+     "flexia": "УЕШЬ",
+     "gramcode": "FH"
+    },
+    {
+     "flexia": "УЕТЕ",
+     "gramcode": "FI"
+    },
+    {
+     "flexia": "УЕТ",
+     "gramcode": "FJ"
+    },
+    {
+     "flexia": "УЮТ",
+     "gramcode": "FK"
+    },
+    {
+     "flexia": "УЮЩИЙ",
+     "gramcode": "GC"
+    },
+    {
+     "flexia": "УЮЩЕГО",
+     "gramcode": "GD"
+    },
+    {
+     "flexia": "УЮЩЕМУ",
+     "gramcode": "GE"
+    },
+    {
+     "flexia": "УЮЩЕГО",
+     "gramcode": "GF"
+    },
+    {
+     "flexia": "УЮЩИЙ",
+     "gramcode": "GG"
+    },
+    {
+     "flexia": "УЮЩИМ",
+     "gramcode": "GH"
+    },
+    {
+     "flexia": "УЮЩЕМ",
+     "gramcode": "GI"
+    },
+    {
+     "flexia": "УЮЩАЯ",
+     "gramcode": "GJ"
+    },
+    {
+     "flexia": "УЮЩЕЙ",
+     "gramcode": "GK"
+    },
+    {
+     "flexia": "УЮЩЕЙ",
+     "gramcode": "GL"
+    },
+    {
+     "flexia": "УЮЩУЮ",
+     "gramcode": "GM"
+    },
+    {
+     "flexia": "УЮЩЕЙ",
+     "gramcode": "GN"
+    },
+    {
+     "flexia": "УЮЩЕЮ",
+     "gramcode": "GN"
+    },
+    {
+     "flexia": "УЮЩЕЙ",
+     "gramcode": "GO"
+    },
+    {
+     "flexia": "УЮЩЕЕ",
+     "gramcode": "GP"
+    },
+    {
+     "flexia": "УЮЩЕГО",
+     "gramcode": "GQ"
+    },
+    {
+     "flexia": "УЮЩЕМУ",
+     "gramcode": "GR"
+    },
+    {
+     "flexia": "УЮЩЕЕ",
+     "gramcode": "GS"
+    },
+    {
+     "flexia": "УЮЩИМ",
+     "gramcode": "GT"
+    },
+    {
+     "flexia": "УЮЩЕМ",
+     "gramcode": "GU"
+    },
+    {
+     "flexia": "УЮЩИЕ",
+     "gramcode": "GV"
+    },
+    {
+     "flexia": "УЮЩИХ",
+     "gramcode": "GW"
+    },
+    {
+     "flexia": "УЮЩИМ",
+     "gramcode": "GX"
+    },
+    {
+     "flexia": "УЮЩИХ",
+     "gramcode": "GY"
+    },
+    {
+     "flexia": "УЮЩИЕ",
+     "gramcode": "GZ"
+    },
+    {
+     "flexia": "УЮЩИМИ",
+     "gramcode": "Ga"
+    },
+    {
+     "flexia": "УЮЩИХ",
+     "gramcode": "Gb"
+    },
+    {
+     "flexia": "УЯ",
+     "gramcode": "Fq"
+    }
+   ]
+  },
+  {
+   "endings": [
+    {
+     "flexia": "ИТЬ",
+     "gramcode": "FE"
+    },
+    {
+     "flexia": "ИЛ",
+     "gramcode": "FL"
+    },
+    {
+     "flexia": "ИЛА",
+     "gramcode": "FM"
+    },
+    {
+     "flexia": "ИЛО",
+     "gramcode": "FN"
+    },
+    {
+     "flexia": "ИЛИ",
+     "gramcode": "FO"
+    },
+    {
+     "flexia": "ИВ",
+     "gramcode": "Fr"
+    },
+    {
+     "flexia": "ИВШИ",
+     "gramcode": "Fr"
+    },
+    {
+     "flexia": "Ь",
+     "gramcode": "Fv"
+    },
+    {
+     "flexia": "ЬТЕ",
+     "gramcode": "Fw"
+    },
+    {
+     "flexia": "ИВШИЙ",
+     "gramcode": "Gc"
+    },
+    {
+     "flexia": "ИВШЕГО",
+     "gramcode": "Gd"
+    },
+    {
+     "flexia": "ИВШЕМУ",
+     "gramcode": "Ge"
+    },
+    {
+     "flexia": "ИВШЕГО",
+     "gramcode": "Gf"
+    },
+    {
+     "flexia": "ИВШИЙ",
+     "gramcode": "Gg"
+    },
+    {
+     "flexia": "ИВШИМ",
+     "gramcode": "Gh"
+    },
+    {
+     "flexia": "ИВШЕМ",
+     "gramcode": "Gi"
+    },
+    {
+     "flexia": "ИВШАЯ",
+     "gramcode": "Gj"
+    },
+    {
+     "flexia": "ИВШЕЙ",
+     "gramcode": "Gk"
+    },
+    {
+     "flexia": "ИВШЕЙ",
+     "gramcode": "Gl"
+    },
+    {
+     "flexia": "ИВШУЮ",
+     "gramcode": "Gm"
+    },
+    {
+     "flexia": "ИВШЕЙ",
+     "gramcode": "Gn"
+    },
+    {
+     "flexia": "ИВШЕЮ",
+     "gramcode": "Gn"
+    },
+    {
+     "flexia": "ИВШЕЙ",
+     "gramcode": "Go"
+    },
+    {
+     "flexia": "ИВШЕЕ",
+     "gramcode": "Gp"
+    },
+    {
+     "flexia": "ИВШЕГО",
+     "gramcode": "Gq"
+    },
+    {
+     "flexia": "ИВШЕМУ",
+     "gramcode": "Gr"
+    },
+    {
+     "flexia": "ИВШЕЕ",
+     "gramcode": "Gs"
+    },
+    {
+     "flexia": "ИВШИМ",
+     "gramcode": "Gt"
+    },
+    {
+     "flexia": "ИВШЕМ",
+     "gramcode": "Gu"
+    },
+    {
+     "flexia": "ИВШИЕ",
+     "gramcode": "Gv"
+    },
+    {
+     "flexia": "ИВШИХ",
+     "gramcode": "Gw"
+    },
+    {
+     "flexia": "ИВШИМ",
+     "gramcode": "Gx"
+    },
+    {
+     "flexia": "ИВШИХ",
+     "gramcode": "Gy"
+    },
+    {
+     "flexia": "ИВШИЕ",
+     "gramcode": "Gz"
+    },
+    {
+     "flexia": "ИВШИМИ",
+     "gramcode": "HA"
+    },
+    {
+     "flexia": "ИВШИХ",
+     "gramcode": "HB"
+    },
+    {
+     "flexia": "У",
+     "gramcode": "FF"
+    },
+    {
+     "flexia": "ИМ",
+     "gramcode": "FG"
+    },
+    {
+     "flexia": "ИШЬ",
+     "gramcode": "FH"
+    },
+    {
+     "flexia": "ИТЕ",
+     "gramcode": "FI"
+    },
+    {
+     "flexia": "ИТ",
+     "gramcode": "FJ"
+    },
+    {
+     "flexia": "АТ",
+     "gramcode": "FK"
+    },
+    {
+     "flexia": "АЩИЙ",
+     "gramcode": "GC"
+    },
+    {
+     "flexia": "АЩЕГО",
+     "gramcode": "GD"
+    },
+    {
+     "flexia": "АЩЕМУ",
+     "gramcode": "GE"
+    },
+    {
+     "flexia": "АЩЕГО",
+     "gramcode": "GF"
+    },
+    {
+     "flexia": "АЩИЙ",
+     "gramcode": "GG"
+    },
+    {
+     "flexia": "АЩИМ",
+     "gramcode": "GH"
+    },
+    {
+     "flexia": "АЩЕМ",
+     "gramcode": "GI"
+    },
+    {
+     "flexia": "АЩАЯ",
+     "gramcode": "GJ"
+    },
+    {
+     "flexia": "АЩЕЙ",
+     "gramcode": "GK"
+    },
+    {
+     "flexia": "АЩЕЙ",
+     "gramcode": "GL"
+    },
+    {
+     "flexia": "АЩУЮ",
+     "gramcode": "GM"
+    },
+    {
+     "flexia": "АЩЕЙ",
+     "gramcode": "GN"
+    },
+    {
+     "flexia": "АЩЕЮ",
+     "gramcode": "GN"
+    },
+    {
+     "flexia": "АЩЕЙ",
+     "gramcode": "GO"
+    },
+    {
+     "flexia": "АЩЕЕ",
+     "gramcode": "GP"
+    },
+    {
+     "flexia": "АЩЕГО",
+     "gramcode": "GQ"
+    },
+    {
+     "flexia": "АЩЕМУ",
+     "gramcode": "GR"
+    },
+    {
+     "flexia": "АЩЕЕ",
+     "gramcode": "GS"
+    },
+    {
+     "flexia": "АЩИМ",
+     "gramcode": "GT"
+    },
+    {
+     "flexia": "АЩЕМ",
+     "gramcode": "GU"
+    },
+    {
+     "flexia": "АЩИЕ",
+     "gramcode": "GV"
+    },
+    {
+     "flexia": "АЩИХ",
+     "gramcode": "GW"
+    },
+    {
+     "flexia": "АЩИМ",
+     "gramcode": "GX"
+    },
+    {
+     "flexia": "АЩИХ",
+     "gramcode": "GY"
+    },
+    {
+     "flexia": "АЩИЕ",
+     "gramcode": "GZ"
+    },
+    {
+     "flexia": "АЩИМИ",
+     "gramcode": "Ga"
+    },
+    {
+     "flexia": "АЩИХ",
+     "gramcode": "Gb"
+    },
+    {
+     "flexia": "А",
+     "gramcode": "Fq"
+    }
+   ]
+  },
+  {
+   "endings": [
+    {
+     "flexia": "ОВАТЬ",
+     "gramcode": "FE"
+    },
+    {
+     "flexia": "ОВАЛ",
+     "gramcode": "FL"
+    },
+    {
+     "flexia": "ОВАЛА",
+     "gramcode": "FM"
+    },
+    {
+     "flexia": "ОВАЛО",
+     "gramcode": "FN"
+    },
+    {
+     "flexia": "ОВАЛИ",
+     "gramcode": "FO"
+    },
+    {
+     "flexia": "УЮ",
+     "gramcode": "FP"
+    },
+    {
+     "flexia": "УЕМ",
+     "gramcode": "FQ"
+    },
+    {
+     "flexia": "УЕШЬ",
+     "gramcode": "FR"
+    },
+    {
+     "flexia": "УЕТЕ",
+     "gramcode": "FS"
+    },
+    {
+     "flexia": "УЕТ",
+     "gramcode": "FT"
+    },
+    {
+     "flexia": "УЮТ",
+     "gramcode": "FU"
+    },
+    {
+     "flexia": "ОВАВ",
+     "gramcode": "Fr"
+    },
+    {
+     "flexia": "ОВАВШИ",
+     "gramcode": "Fr"
+    },
+    {
+     "flexia": "УЙ",
+     "gramcode": "Fv"
+    },
+    {
+     "flexia": "УЙТЕ",
+     "gramcode": "Fw"
+    },
+    {
+     "flexia": "ОВАВШИЙ",
+     "gramcode": "Gc"
+    },
+    {
+     "flexia": "ОВАВШЕГО",
+     "gramcode": "Gd"
+    },
+    {
+     "flexia": "ОВАВШЕМУ",
+     "gramcode": "Ge"
+    },
+    {
+     "flexia": "ОВАВШЕГО",
+     "gramcode": "Gf"
+    },
+    {
+     "flexia": "ОВАВШИЙ",
+     "gramcode": "Gg"
+    },
+    {
+     "flexia": "ОВАВШИМ",
+     "gramcode": "Gh"
+    },
+    {
+     "flexia": "ОВАВШЕМ",
+     "gramcode": "Gi"
+    },
+    {
+     "flexia": "ОВАВШАЯ",
+     "gramcode": "Gj"
+    },
+    {
+     "flexia": "ОВАВШЕЙ",
+     "gramcode": "Gk"
+    },
+    {
+     "flexia": "ОВАВШЕЙ",
+     "gramcode": "Gl"
+    },
+    {
+     "flexia": "ОВАВШУЮ",
+     "gramcode": "Gm"
+    },
+    {
+     "flexia": "ОВАВШЕЙ",
+     "gramcode": "Gn"
+    },
+    {
+     "flexia": "ОВАВШЕЮ",
+     "gramcode": "Gn"
+    },
+    {
+     "flexia": "ОВАВШЕЙ",
+     "gramcode": "Go"
+    },
+    {
+     "flexia": "ОВАВШЕЕ",
+     "gramcode": "Gp"
+    },
+    {
+     "flexia": "ОВАВШЕГО",
+     "gramcode": "Gq"
+    },
+    {
+     "flexia": "ОВАВШЕМУ",
+     "gramcode": "Gr"
+    },
+    {
+     "flexia": "ОВАВШЕЕ",
+     "gramcode": "Gs"
+    },
+    {
+     "flexia": "ОВАВШИМ",
+     "gramcode": "Gt"
+    },
+    {
+     "flexia": "ОВАВШЕМ",
+     "gramcode": "Gu"
+    },
+    {
+     "flexia": "ОВАВШИЕ",
+     "gramcode": "Gv"
+    },
+    {
+     "flexia": "ОВАВШИХ",
+     "gramcode": "Gw"
+    },
+    {
+     "flexia": "ОВАВШИМ",
+     "gramcode": "Gx"
+    },
+    {
+     "flexia": "ОВАВШИХ",
+     "gramcode": "Gy"
+    },
+    {
+     "flexia": "ОВАВШИЕ",
+     "gramcode": "Gz"
+    },
+    {
+     "flexia": "ОВАВШИМИ",
+     "gramcode": "HA"
+    },
+    {
+     "flexia": "ОВАВШИХ",
+     "gramcode": "HB"
+    },
+    {
+     "flexia": "ОВАННЫЙ",
+     "gramcode": "Hg"
+    },
+    {
+     "flexia": "ОВАННОГО",
+     "gramcode": "Hh"
+    },
+    {
+     "flexia": "ОВАННОМУ",
+     "gramcode": "Hi"
+    },
+    {
+     "flexia": "ОВАННОГО",
+     "gramcode": "Hj"
+    },
+    {
+     "flexia": "ОВАННЫЙ",
+     "gramcode": "Hk"
+    },
+    {
+     "flexia": "ОВАННЫМ",
+     "gramcode": "Hl"
+    },
+    {
+     "flexia": "ОВАННОМ",
+     "gramcode": "Hm"
+    },
+    {
+     "flexia": "ОВАН",
+     "gramcode": "Hn"
+    },
+    {
+     "flexia": "ОВАННАЯ",
+     "gramcode": "Ho"
+    },
+    {
+     "flexia": "ОВАННОЙ",
+     "gramcode": "Hp"
+    },
+    {
+     "flexia": "ОВАННОЙ",
+     "gramcode": "Hq"
+    },
+    {
+     "flexia": "ОВАННУЮ",
+     "gramcode": "Hr"
+    },
+    {
+     "flexia": "ОВАННОЙ",
+     "gramcode": "Hs"
+    },
+    {
+     "flexia": "ОВАННОЮ",
+     "gramcode": "Hs"
+    },
+    {
+     "flexia": "ОВАННОЙ",
+     "gramcode": "Ht"
+    },
+    {
+     "flexia": "ОВАНА",
+     "gramcode": "Hu"
+    },
+    {
+     "flexia": "ОВАННОЕ",
+     "gramcode": "Hv"
+    },
+    {
+     "flexia": "ОВАННОГО",
+     "gramcode": "Hw"
+    },
+    {
+     "flexia": "ОВАННОМУ",
+     "gramcode": "Hx"
+    },
+    {
+     "flexia": "ОВАННОЕ",
+     "gramcode": "Hy"
+    },
+    {
+     "flexia": "ОВАННЫМ",
+     "gramcode": "Hz"
+    },
+    {
+     "flexia": "ОВАННОМ",
+     "gramcode": "IA"
+    },
+    {
+     "flexia": "ОВАНО",
+     "gramcode": "IB"
+    },
+    {
+     "flexia": "ОВАННЫЕ",
+     "gramcode": "IC"
+    },
+    {
+     "flexia": "ОВАННЫХ",
+     "gramcode": "ID"
+    },
+    {
+     "flexia": "ОВАННЫМ",
+     "gramcode": "IE"
+    },
+    {
+     "flexia": "ОВАННЫХ",
+     "gramcode": "IF"
+    },
+    {
+     "flexia": "ОВАННЫЕ",
+     "gramcode": "IG"
+    },
+    {
+     "flexia": "ОВАННЫМИ",
+     "gramcode": "IH"
+    },
+    {
+     "flexia": "ОВАННЫХ",
+     "gramcode": "II"
+    },
+    {
+     "flexia": "ОВАНЫ",
+     "gramcode": "IJ"
+    },
+    {
+     "flexia": "УЕМЫЙ",
+     "gramcode": "HC"
+    },
+    {
+     "flexia": "УЕМОГО",
+     "gramcode": "HD"
+    },
+    {
+     "flexia": "УЕМОМУ",
+     "gramcode": "HE"
+    },
+    {
+     "flexia": "УЕМОГО",
+     "gramcode": "HF"
+    },
+    {
+     "flexia": "УЕМЫЙ",
+     "gramcode": "HG"
+    },
+    {
+     "flexia": "УЕМЫМ",
+     "gramcode": "HH"
+    },
+    {
+     "flexia": "УЕМОМ",
+     "gramcode": "HI"
+    },
+    {
+     "flexia": "УЕМ",
+     "gramcode": "HJ"
+    },
+    {
+     "flexia": "УЕМАЯ",
+     "gramcode": "HK"
+    },
+    {
+     "flexia": "УЕМОЙ",
+     "gramcode": "HL"
+    },
+    {
+     "flexia": "УЕМОЙ",
+     "gramcode": "HM"
+    },
+    {
+     "flexia": "УЕМУЮ",
+     "gramcode": "HN"
+    },
+    {
+     "flexia": "УЕМОЙ",
+     "gramcode": "HO"
+    },
+    {
+     "flexia": "УЕМОЮ",
+     "gramcode": "HO"
+    },
+    {
+     "flexia": "УЕМОЙ",
+     "gramcode": "HP"
+    },
+    {
+     "flexia": "УЕМА",
+     "gramcode": "HQ"
+    },
+    {
+     "flexia": "УЕМОЕ",
+     "gramcode": "HR"
+    },
+    {
+     "flexia": "УЕМОГО",
+     "gramcode": "HS"
+    },
+    {
+     "flexia": "УЕМОМУ",
+     "gramcode": "HT"
+    },
+    {
+     "flexia": "УЕМОЕ",
+     "gramcode": "HU"
+    },
+    {
+     "flexia": "УЕМЫМ",
+     "gramcode": "HV"
+    },
+    {
+     "flexia": "УЕМОМ",
+     "gramcode": "HW"
+    },
+    {
+     "flexia": "УЕМО",
+     "gramcode": "HX"
+    },
+    {
+     "flexia": "УЕМЫЕ",
+     "gramcode": "HY"
+    },
+    {
+     "flexia": "УЕМЫХ",
+     "gramcode": "HZ"
+    },
+    {
+     "flexia": "УЕМЫМ",
+     "gramcode": "Ha"
+    },
+    {
+     "flexia": "УЕМЫХ",
+     "gramcode": "Hb"
+    },
+    {
+     "flexia": "УЕМЫЕ",
+     "gramcode": "Hc"
+    },
+    {
+     "flexia": "УЕМЫМИ",
+     "gramcode": "Hd"
+    },
+    {
+     "flexia": "УЕМЫХ",
+     "gramcode": "He"
+    },
+    {
+     "flexia": "УЕМЫ",
+     "gramcode": "Hf"
+    },
+    {
+     "flexia": "УЮ",
+     "gramcode": "FF"
+    },
+    {
+     "flexia": "УЕМ",
+     "gramcode": "FG"
+    },
+    {
+     "flexia": "УЕШЬ",
+     "gramcode": "FH"
+    },
+    {
+     "flexia": "УЕТЕ",
+     "gramcode": "FI"
+    },
+    {
+     "flexia": "УЕТ",
+     "gramcode": "FJ"
+    },
+    {
+     "flexia": "УЮТ",
+     "gramcode": "FK"
+    }
+   ]
+  },
+  {
+   "endings": [
+    {
+     "flexia": "ТЬ",
+     "gramcode": "FE"
+    },
+    {
+     "flexia": "Л",
+     "gramcode": "FL"
+    },
+    {
+     "flexia": "ЛА",
+     "gramcode": "FM"
+    },
+    {
+     "flexia": "ЛО",
+     "gramcode": "FN"
+    },
+    {
+     "flexia": "ЛИ",
+     "gramcode": "FO"
+    },
+    {
+     "flexia": "Ю",
+     "gramcode": "FP"
+    },
+    {
+     "flexia": "ЕМ",
+     "gramcode": "FQ"
+    },
+    {
+     "flexia": "ЕШЬ",
+     "gramcode": "FR"
+    },
+    {
+     "flexia": "ЕТЕ",
+     "gramcode": "FS"
+    },
+    {
+     "flexia": "ЕТ",
+     "gramcode": "FT"
+    },
+    {
+     "flexia": "ЮТ",
+     "gramcode": "FU"
+    },
+    {
+     "flexia": "В",
+     "gramcode": "Fr"
+    },
+    {
+     "flexia": "ВШИ",
+     "gramcode": "Fr"
+    },
+    {
+     "flexia": "Й",
+     "gramcode": "Fv"
+    },
+    {
+     "flexia": "ЙТЕ",
+     "gramcode": "Fw"
+    },
+    {
+     "flexia": "ВШИЙ",
+     "gramcode": "Gc"
+    },
+    {
+     "flexia": "ВШЕГО",
+     "gramcode": "Gd"
+    },
+    {
+     "flexia": "ВШЕМУ",
+     "gramcode": "Ge"
+    },
+    {
+     "flexia": "ВШЕГО",
+     "gramcode": "Gf"
+    },
+    {
+     "flexia": "ВШИЙ",
+     "gramcode": "Gg"
+    },
+    {
+     "flexia": "ВШИМ",
+     "gramcode": "Gh"
+    },
+    {
+     "flexia": "ВШЕМ",
+     "gramcode": "Gi"
+    },
+    {
+     "flexia": "ВШАЯ",
+     "gramcode": "Gj"
+    },
+    {
+     "flexia": "ВШЕЙ",
+     "gramcode": "Gk"
+    },
+    {
+     "flexia": "ВШЕЙ",
+     "gramcode": "Gl"
+    },
+    {
+     "flexia": "ВШУЮ",
+     "gramcode": "Gm"
+    },
+    {
+     "flexia": "ВШЕЙ",
+     "gramcode": "Gn"
+    },
+    {
+     "flexia": "ВШЕЮ",
+     "gramcode": "Gn"
+    },
+    {
+     "flexia": "ВШЕЙ",
+     "gramcode": "Go"
+    },
+    {
+     "flexia": "ВШЕЕ",
+     "gramcode": "Gp"
+    },
+    {
+     "flexia": "ВШЕГО",
+     "gramcode": "Gq"
+    },
+    {
+     "flexia": "ВШЕМУ",
+     "gramcode": "Gr"
+    },
+    {
+     "flexia": "ВШЕЕ",
+     "gramcode": "Gs"
+    },
+    {
+     "flexia": "ВШИМ",
+     "gramcode": "Gt"
+    },
+    {
+     "flexia": "ВШЕМ",
+     "gramcode": "Gu"
+    },
+    {
+     "flexia": "ВШИЕ",
+     "gramcode": "Gv"
+    },
+    {
+     "flexia": "ВШИХ",
+     "gramcode": "Gw"
+    },
+    {
+     "flexia": "ВШИМ",
+     "gramcode": "Gx"
+    },
+    {
+     "flexia": "ВШИХ",
+     "gramcode": "Gy"
+    },
+    {
+     "flexia": "ВШИЕ",
+     "gramcode": "Gz"
+    },
+    {
+     "flexia": "ВШИМИ",
+     "gramcode": "HA"
+    },
+    {
+     "flexia": "ВШИХ",
+     "gramcode": "HB"
+    },
+    {
+     "flexia": "ННЫЙ",
+     "gramcode": "Hg"
+    },
+    {
+     "flexia": "ННОГО",
+     "gramcode": "Hh"
+    },
+    {
+     "flexia": "ННОМУ",
+     "gramcode": "Hi"
+    },
+    {
+     "flexia": "ННОГО",
+     "gramcode": "Hj"
+    },
+    {
+     "flexia": "ННЫЙ",
+     "gramcode": "Hk"
+    },
+    {
+     "flexia": "ННЫМ",
+     "gramcode": "Hl"
+    },
+    {
+     "flexia": "ННОМ",
+     "gramcode": "Hm"
+    },
+    {
+     "flexia": "Н",
+     "gramcode": "Hn"
+    },
+    {
+     "flexia": "ННАЯ",
+     "gramcode": "Ho"
+    },
+    {
+     "flexia": "ННОЙ",
+     "gramcode": "Hp"
+    },
+    {
+     "flexia": "ННОЙ",
+     "gramcode": "Hq"
+    },
+    {
+     "flexia": "ННУЮ",
+     "gramcode": "Hr"
+    },
+    {
+     "flexia": "ННОЙ",
+     "gramcode": "Hs"
+    },
+    {
+     "flexia": "ННОЮ",
+     "gramcode": "Hs"
+    },
+    {
+     "flexia": "ННОЙ",
+     "gramcode": "Ht"
+    },
+    {
+     "flexia": "НА",
+     "gramcode": "Hu"
+    },
+    {
+     "flexia": "ННОЕ",
+     "gramcode": "Hv"
+    },
+    {
+     "flexia": "ННОГО",
+     "gramcode": "Hw"
+    },
+    {
+     "flexia": "ННОМУ",
+     "gramcode": "Hx"
+    },
+    {
+     "flexia": "ННОЕ",
+     "gramcode": "Hy"
+    },
+    {
+     "flexia": "ННЫМ",
+     "gramcode": "Hz"
+    },
+    {
+     "flexia": "ННОМ",
+     "gramcode": "IA"
+    },
+    {
+     "flexia": "НО",
+     "gramcode": "IB"
+    },
+    {
+     "flexia": "ННЫЕ",
+     "gramcode": "IC"
+    },
+    {
+     "flexia": "ННЫХ",
+     "gramcode": "ID"
+    },
+    {
+     "flexia": "ННЫМ",
+     "gramcode": "IE"
+    },
+    {
+     "flexia": "ННЫХ",
+     "gramcode": "IF"
+    },
+    {
+     "flexia": "ННЫЕ",
+     "gramcode": "IG"
+    },
+    {
+     "flexia": "ННЫМИ",
+     "gramcode": "IH"
+    },
+    {
+     "flexia": "ННЫХ",
+     "gramcode": "II"
+    },
+    {
+     "flexia": "НЫ",
+     "gramcode": "IJ"
+    },
+    {
+     "flexia": "ЕМЫЙ",
+     "gramcode": "HC"
+    },
+    {
+     "flexia": "ЕМОГО",
+     "gramcode": "HD"
+    },
+    {
+     "flexia": "ЕМОМУ",
+     "gramcode": "HE"
+    },
+    {
+     "flexia": "ЕМОГО",
+     "gramcode": "HF"
+    },
+    {
+     "flexia": "ЕМЫЙ",
+     "gramcode": "HG"
+    },
+    {
+     "flexia": "ЕМЫМ",
+     "gramcode": "HH"
+    },
+    {
+     "flexia": "ЕМОМ",
+     "gramcode": "HI"
+    },
+    {
+     "flexia": "ЕМ",
+     "gramcode": "HJ"
+    },
+    {
+     "flexia": "ЕМАЯ",
+     "gramcode": "HK"
+    },
+    {
+     "flexia": "ЕМОЙ",
+     "gramcode": "HL"
+    },
+    {
+     "flexia": "ЕМОЙ",
+     "gramcode": "HM"
+    },
+    {
+     "flexia": "ЕМУЮ",
+     "gramcode": "HN"
+    },
+    {
+     "flexia": "ЕМОЙ",
+     "gramcode": "HO"
+    },
+    {
+     "flexia": "ЕМОЮ",
+     "gramcode": "HO"
+    },
+    {
+     "flexia": "ЕМОЙ",
+     "gramcode": "HP"
+    },
+    {
+     "flexia": "ЕМА",
+     "gramcode": "HQ"
+    },
+    {
+     "flexia": "ЕМОЕ",
+     "gramcode": "HR"
+    },
+    {
+     "flexia": "ЕМОГО",
+     "gramcode": "HS"
+    },
+    {
+     "flexia": "ЕМОМУ",
+     "gramcode": "HT"
+    },
+    {
+     "flexia": "ЕМОЕ",
+     "gramcode": "HU"
+    },
+    {
+     "flexia": "ЕМЫМ",
+     "gramcode": "HV"
+    },
+    {
+     "flexia": "ЕМОМ",
+     "gramcode": "HW"
+    },
+    {
+     "flexia": "ЕМО",
+     "gramcode": "HX"
+    },
+    {
+     "flexia": "ЕМЫЕ",
+     "gramcode": "HY"
+    },
+    {
+     "flexia": "ЕМЫХ",
+     "gramcode": "HZ"
+    },
+    {
+     "flexia": "ЕМЫМ",
+     "gramcode": "Ha"
+    },
+    {
+     "flexia": "ЕМЫХ",
+     "gramcode": "Hb"
+    },
+    {
+     "flexia": "ЕМЫЕ",
+     "gramcode": "Hc"
+    },
+    {
+     "flexia": "ЕМЫМИ",
+     "gramcode": "Hd"
+    },
+    {
+     "flexia": "ЕМЫХ",
+     "gramcode": "He"
+    },
+    {
+     "flexia": "ЕМЫ",
+     "gramcode": "Hf"
+    },
+    {
+     "flexia": "Ю",
+     "gramcode": "FF"
+    },
+    {
+     "flexia": "ЕМ",
+     "gramcode": "FG"
+    },
+    {
+     "flexia": "ЕШЬ",
+     "gramcode": "FH"
+    },
+    {
+     "flexia": "ЕТЕ",
+     "gramcode": "FI"
+    },
+    {
+     "flexia": "ЕТ",
+     "gramcode": "FJ"
+    },
+    {
+     "flexia": "ЮТ",
+     "gramcode": "FK"
+    }
+   ]
   }
  ],
  "accent_models": [
@@ -1059746,6 +1062298,798 @@
    2,
    0,
    1
+  ],
+  [
+   1,
+   255,
+   1,
+   2,
+   2,
+   2,
+   2,
+   2,
+   1,
+   255,
+   1,
+   255,
+   1,
+   255,
+   1,
+   255,
+   1,
+   1,
+   255,
+   1,
+   255,
+   1,
+   255,
+   3,
+   4,
+   4,
+   4,
+   3,
+   3,
+   3,
+   4,
+   3,
+   3,
+   4,
+   3,
+   4,
+   3,
+   4,
+   4,
+   4,
+   4,
+   3,
+   3,
+   4,
+   3,
+   3,
+   3,
+   4,
+   4,
+   3,
+   2,
+   255,
+   3,
+   255,
+   3,
+   255,
+   3,
+   255,
+   2,
+   255,
+   2,
+   255,
+   2,
+   255,
+   3,
+   255,
+   2,
+   255,
+   2,
+   255,
+   3,
+   255,
+   2,
+   255,
+   3,
+   255,
+   2,
+   255,
+   3,
+   255,
+   3,
+   255,
+   3,
+   255,
+   3,
+   255,
+   2,
+   255,
+   2,
+   255,
+   3,
+   255,
+   2,
+   255,
+   2,
+   255,
+   2,
+   255,
+   3,
+   255,
+   3,
+   255,
+   2,
+   255
+  ],
+  [
+   3,
+   255,
+   255,
+   255,
+   255,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   2,
+   255,
+   255,
+   255,
+   4,
+   5,
+   5,
+   5,
+   4,
+   4,
+   4,
+   5,
+   4,
+   4,
+   5,
+   4,
+   5,
+   4,
+   5,
+   5,
+   5,
+   5,
+   4,
+   4,
+   5,
+   4,
+   4,
+   4,
+   5,
+   5,
+   4,
+   4,
+   5,
+   5,
+   5,
+   4,
+   4,
+   4,
+   5,
+   4,
+   4,
+   5,
+   4,
+   5,
+   4,
+   5,
+   5,
+   5,
+   5,
+   4,
+   4,
+   5,
+   4,
+   4,
+   4,
+   5,
+   5,
+   4,
+   255,
+   255,
+   255,
+   255,
+   3,
+   3
+  ],
+  [
+   2,
+   2,
+   2,
+   2,
+   3,
+   2,
+   2,
+   2,
+   3,
+   3,
+   3,
+   2,
+   3,
+   1,
+   2,
+   3,
+   4,
+   4,
+   4,
+   3,
+   3,
+   3,
+   4,
+   3,
+   3,
+   4,
+   3,
+   4,
+   3,
+   4,
+   4,
+   4,
+   4,
+   3,
+   3,
+   4,
+   3,
+   3,
+   3,
+   4,
+   4,
+   3,
+   3,
+   4,
+   4,
+   4,
+   3,
+   3,
+   3,
+   4,
+   3,
+   3,
+   4,
+   3,
+   4,
+   3,
+   4,
+   4,
+   4,
+   4,
+   3,
+   3,
+   4,
+   3,
+   3,
+   3,
+   4,
+   4,
+   3,
+   3,
+   4,
+   4,
+   4,
+   3,
+   3,
+   3,
+   2,
+   4,
+   3,
+   3,
+   4,
+   3,
+   4,
+   3,
+   3,
+   4,
+   4,
+   4,
+   4,
+   3,
+   3,
+   3,
+   4,
+   3,
+   3,
+   3,
+   4,
+   4,
+   3,
+   3,
+   3,
+   4,
+   4,
+   4,
+   3,
+   3,
+   3,
+   2,
+   4,
+   3,
+   3,
+   4,
+   3,
+   4,
+   3,
+   3,
+   4,
+   4,
+   4,
+   4,
+   3,
+   3,
+   3,
+   4,
+   3,
+   3,
+   3,
+   4,
+   4,
+   3,
+   3,
+   2,
+   2,
+   2,
+   3,
+   2,
+   2
+  ],
+  [
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   3,
+   4,
+   4,
+   4,
+   3,
+   3,
+   3,
+   4,
+   3,
+   3,
+   4,
+   3,
+   4,
+   3,
+   4,
+   4,
+   4,
+   4,
+   3,
+   3,
+   4,
+   3,
+   3,
+   3,
+   4,
+   4,
+   3,
+   1
+  ],
+  [
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   3,
+   4,
+   4,
+   4,
+   3,
+   3,
+   3,
+   4,
+   3,
+   3,
+   4,
+   3,
+   4,
+   3,
+   4,
+   4,
+   4,
+   4,
+   3,
+   3,
+   4,
+   3,
+   3,
+   3,
+   4,
+   4,
+   3,
+   2
+  ],
+  [
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   2,
+   3,
+   3,
+   3,
+   2,
+   2,
+   2,
+   3,
+   2,
+   2,
+   3,
+   2,
+   3,
+   2,
+   3,
+   3,
+   3,
+   3,
+   2,
+   2,
+   3,
+   2,
+   2,
+   2,
+   3,
+   3,
+   2,
+   1
+  ],
+  [
+   2,
+   2,
+   3,
+   3,
+   3,
+   2,
+   2,
+   2,
+   3,
+   2,
+   2,
+   2,
+   3,
+   1,
+   2,
+   3,
+   4,
+   4,
+   4,
+   3,
+   3,
+   3,
+   4,
+   3,
+   3,
+   4,
+   3,
+   4,
+   3,
+   4,
+   4,
+   4,
+   4,
+   3,
+   3,
+   4,
+   3,
+   3,
+   3,
+   4,
+   4,
+   3,
+   3,
+   4,
+   4,
+   4,
+   3,
+   3,
+   3,
+   2,
+   4,
+   3,
+   3,
+   4,
+   3,
+   4,
+   3,
+   3,
+   4,
+   4,
+   4,
+   4,
+   3,
+   3,
+   3,
+   4,
+   3,
+   3,
+   3,
+   4,
+   4,
+   3,
+   3,
+   3,
+   4,
+   4,
+   4,
+   3,
+   3,
+   3,
+   2,
+   4,
+   3,
+   3,
+   4,
+   3,
+   4,
+   3,
+   3,
+   4,
+   4,
+   4,
+   4,
+   3,
+   3,
+   3,
+   4,
+   3,
+   3,
+   3,
+   4,
+   4,
+   3,
+   3,
+   2,
+   2,
+   2,
+   3,
+   2,
+   2
+  ],
+  [
+   1,
+   1,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   3,
+   2,
+   2,
+   1,
+   2,
+   1,
+   2,
+   2,
+   3,
+   3,
+   3,
+   2,
+   2,
+   2,
+   3,
+   2,
+   2,
+   3,
+   2,
+   3,
+   2,
+   3,
+   3,
+   3,
+   3,
+   2,
+   2,
+   3,
+   2,
+   2,
+   2,
+   3,
+   3,
+   2,
+   2,
+   3,
+   3,
+   3,
+   2,
+   2,
+   2,
+   1,
+   3,
+   2,
+   2,
+   3,
+   2,
+   3,
+   2,
+   2,
+   3,
+   3,
+   3,
+   3,
+   2,
+   2,
+   2,
+   3,
+   2,
+   2,
+   2,
+   3,
+   3,
+   2,
+   2,
+   3,
+   4,
+   4,
+   4,
+   3,
+   3,
+   3,
+   2,
+   4,
+   3,
+   3,
+   4,
+   3,
+   4,
+   3,
+   3,
+   4,
+   4,
+   4,
+   4,
+   3,
+   3,
+   3,
+   4,
+   3,
+   3,
+   3,
+   4,
+   4,
+   3,
+   3,
+   2,
+   2,
+   2,
+   3,
+   2,
+   2
   ]
  ],
  "sessions": [
@@ -1061808,6 +1065152,11 @@
    "user": "guest",
    "start": "22:00, 29 November 2026",
    "last_save": "22:00, 29 November 2026"
+  },
+  {
+   "user": "guest",
+   "start": "22:11, 29 November 2026",
+   "last_save": "22:11, 29 November 2026"
   }
  ],
  "prefix_sets": [
@@ -1103667,10 +1107016,10 @@
   },
   {
    "l": "АККРЕДИТОВАТЬСЯ",
-   "f": 98,
-   "a": 96,
+   "f": 4329,
+   "a": 2345,
    "s": 1,
-   "t": "Lv"
+   "t": "Lx"
   },
   {
    "l": "АККРЕДИТОВЫВАТЬ",
@@ -1486367,10 +1489716,10 @@
   },
   {
    "l": "ГРАДУИРОВАТЬ",
-   "f": 4326,
-   "a": 2341,
+   "f": 4330,
+   "a": 2349,
    "s": 118,
-   "t": "Lu"
+   "t": "Lw"
   },
   {
    "l": "ГРАДУИРОВКА",
@@ -1522246,10 +1525595,10 @@
   },
   {
    "l": "ДЕВАТЬСЯ",
-   "f": 3558,
-   "a": 1922,
+   "f": 4481,
+   "a": 2511,
    "s": 1,
-   "t": "Lx"
+   "t": "Lv"
   },
   {
    "l": "ДЕВАХА",
@@ -1554595,10 +1557944,10 @@
   },
   {
    "l": "ДИФФЕРЕНЦИРОВАТЬСЯ",
-   "f": 98,
-   "a": 88,
+   "f": 4329,
+   "a": 2346,
    "s": 1,
-   "t": "Lv"
+   "t": "Lx"
   },
   {
    "l": "ДИФФЕРЕНЦИРОВКА",
@@ -1559738,10 +1563087,10 @@
   },
   {
    "l": "ДОВОЗИТЬ",
-   "f": 3561,
-   "a": 1927,
+   "f": 624,
+   "a": 308,
    "s": 1,
-   "t": "Lw"
+   "t": "Lu"
   },
   {
    "l": "ДОВОЗИТЬСЯ",
@@ -1573884,10 +1577233,10 @@
   },
   {
    "l": "ДОСНИМАТЬСЯ",
-   "f": 3540,
-   "a": 774,
+   "f": 4333,
+   "a": 2514,
    "s": 4,
-   "t": "Lt"
+   "t": "Lv"
   },
   {
    "l": "ДОСНЯТЬ",
@@ -1597111,10 +1600460,10 @@
   },
   {
    "l": "ЕВРОПЕИЗИРОВАТЬ",
-   "f": 4326,
-   "a": 2339,
+   "f": 4330,
+   "a": 2348,
    "s": 1,
-   "t": "Lu"
+   "t": "Lw"
   },
   {
    "l": "ЕВРОПЕИЗМ",
@@ -1769286,10 +1772635,10 @@
   },
   {
    "l": "КАПИТАЛИЗИРОВАТЬ",
-   "f": 4385,
-   "a": 2404,
+   "f": 4485,
+   "a": 2517,
    "s": 121,
-   "t": "Ls"
+   "t": "Lw"
   },
   {
    "l": "КАПИТАЛИЗМ",
@@ -1862350,10 +1865699,10 @@
   },
   {
    "l": "КОРРЕСПОНДИРОВАТЬ",
-   "f": 3545,
-   "a": 397,
+   "f": 4483,
+   "a": 2515,
    "s": 4,
-   "t": "Ls"
+   "t": "Lu"
   },
   {
    "l": "КОРРЕХИДОР",
@@ -1938530,10 +1941879,10 @@
   },
   {
    "l": "ЛЕГИТИМИРОВАТЬ",
-   "f": 4326,
-   "a": 2339,
+   "f": 4330,
+   "a": 2348,
    "s": 1,
-   "t": "Lu"
+   "t": "Lw"
   },
   {
    "l": "ЛЕГИТИМИСТ",
@@ -1951594,10 +1954943,10 @@
   },
   {
    "l": "ЛИКВИДИРОВАТЬСЯ",
-   "f": 98,
-   "a": 123,
+   "f": 4329,
+   "a": 2512,
    "s": 26,
-   "t": "Lv"
+   "t": "Lx"
   },
   {
    "l": "ЛИКВИДИТЕТ",
@@ -2127939,10 +2131288,10 @@
   },
   {
    "l": "НАРУБАТЬСЯ",
-   "f": 149,
-   "a": 172,
+   "f": 4332,
+   "a": 62,
    "s": 1,
-   "t": "Lv"
+   "t": "Lx"
   },
   {
    "l": "НАРУБИН",
@@ -2261662,10 +2265011,10 @@
   },
   {
    "l": "ОПОСРЕДОВАТЬ",
-   "f": 4326,
-   "a": 2339,
+   "f": 4330,
+   "a": 2348,
    "s": 121,
-   "t": "Lu"
+   "t": "Lw"
   },
   {
    "l": "ОПОСРЕДСТВОВАНИЕ",
@@ -2320356,10 +2323705,10 @@
   },
   {
    "l": "ПАСТУШИТЬ",
-   "f": 3573,
-   "a": 467,
+   "f": 4484,
+   "a": 2516,
    "s": 76,
-   "t": "Ls"
+   "t": "Lu"
   },
   {
    "l": "ПАСТУШИХИН",
@@ -2336380,10 +2339729,10 @@
   },
   {
    "l": "ПЕРЕЗАНИМАТЬСЯ",
-   "f": 149,
-   "a": 172,
+   "f": 4332,
+   "a": 62,
    "s": 1,
-   "t": "Lv"
+   "t": "Lx"
   },
   {
    "l": "ПЕРЕЗАНЯТЬ",
@@ -2429111,10 +2432460,10 @@
   },
   {
    "l": "ПОЛИТИЗИРОВАТЬ",
-   "f": 4326,
-   "a": 2339,
+   "f": 4330,
+   "a": 2348,
    "s": 121,
-   "t": "Lu"
+   "t": "Lw"
   },
   {
    "l": "ПОЛИТИЗИРОВАТЬСЯ",
@@ -2487492,10 +2490841,10 @@
   },
   {
    "l": "ПРИРЕЗАТЬСЯ",
-   "f": 149,
-   "a": 172,
+   "f": 4332,
+   "a": 62,
    "s": 1,
-   "t": "Lv"
+   "t": "Lx"
   },
   {
    "l": "ПРИРЕЗКА",
@@ -2495314,10 +2498663,10 @@
   },
   {
    "l": "ПРОБОДАТЬСЯ",
-   "f": 149,
-   "a": 172,
+   "f": 4332,
+   "a": 62,
    "s": 1,
-   "t": "Lv"
+   "t": "Lx"
   },
   {
    "l": "ПРОБОДЕНИЕ",
@@ -2509299,10 +2512648,10 @@
   },
   {
    "l": "ПРОПОВЕДАТЬ",
-   "f": 4394,
-   "a": 2417,
+   "f": 4486,
+   "a": 2518,
    "s": 4,
-   "t": "Ls"
+   "t": "Lw"
   },
   {
    "l": "ПРОПОВЕДНИК",
@@ -2515128,10 +2518477,10 @@
   },
   {
    "l": "ПРОТЕЗИРОВАТЬ",
-   "f": 120,
-   "a": 104,
+   "f": 4482,
+   "a": 2513,
    "s": 1,
-   "t": "Lu"
+   "t": "Lw"
   },
   {
    "l": "ПРОТЕЗИСТ",
@@ -2589865,10 +2593214,10 @@
   },
   {
    "l": "РЕПЛИЦИРОВАТЬСЯ",
-   "f": 3537,
-   "a": 1895,
+   "f": 98,
+   "a": 88,
    "s": 1,
-   "t": "Lx"
+   "t": "Lv"
   },
   {
    "l": "РЕПМАН",
@@ -2781848,10 +2785197,10 @@
   },
   {
    "l": "СУБЛИМИРОВАТЬСЯ",
-   "f": 98,
-   "a": 995,
+   "f": 4329,
+   "a": 2353,
    "s": 26,
-   "t": "Lv"
+   "t": "Lx"
   },
   {
    "l": "СУБЛИТОРАЛЬ",
@@ -2811202,10 +2814551,10 @@
   },
   {
    "l": "ТАМПОНИРОВАТЬ",
-   "f": 3536,
-   "a": 1894,
+   "f": 2410,
+   "a": 1236,
    "s": 18,
-   "t": "Lw"
+   "t": "Lu"
   },
   {
    "l": "ТАМРАЗОВ",
@@ -3138387,10 +3141736,10 @@
   },
   {
    "l": "ЭТАПИРОВАТЬ",
-   "f": 4326,
-   "a": 2339,
+   "f": 4330,
+   "a": 2348,
    "s": 24,
-   "t": "Lu"
+   "t": "Lw"
   },
   {
    "l": "ЭТАПНИК",
