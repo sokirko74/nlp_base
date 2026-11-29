@@ -1,43 +1,43 @@
 # the gerunds in -в of imperfective verbs in -овать that have only -вши in aot; decision add = Wiktionary and >= 2 gerund contexts in Flibusta
 lemma	wiktionary	aspect in wiktionary	flibusta -в	decision	reason
-АГИТИРОВАТЬ	-овав	impf	0	skip	flibusta 0
+АГИТИРОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 АГОНИЗИРОВАТЬ	-овав	impf	0	skip	flibusta 0
 АДВОКАТСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 АДМИНИСТРИРОВАТЬ	-овав	impf	0	skip	flibusta 0
-АККОМПАНИРОВАТЬ	-овав	impf	0	skip	flibusta 0
+АККОМПАНИРОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 АКРОБАТСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 АКТЁРСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 АКУШЕРСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-АКЦИОНИРОВАТЬ	-овав	both	0	skip	flibusta 0
+АКЦИОНИРОВАТЬ	-овав	both	0	add	rechecked with the full corpus 2026-11-30: contexts: gerund (4 distinct contexts)
 АМИКОШОНСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-АНАЛИЗИРОВАТЬ	-овав	impf	1	skip	contexts: fewer than two gerund uses
+АНАЛИЗИРОВАТЬ	-овав	impf	1	add	rechecked with the full corpus 2026-11-30: contexts: gerund (8 distinct contexts)
 АНАЛЬГИЗИРОВАТЬ	no article	-	0	skip	flibusta 0
 АНОНСИРОВАТЬ	-овав	both	13	add	contexts: gerund
 АНТРЕПРЕНЁРСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-АПЛОДИРОВАТЬ	-овав	impf	0	skip	flibusta 0
+АПЛОДИРОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 АРТИКУЛИРОВАТЬ	-овав	impf	2	add	contexts: gerund
-АРХИВИРОВАТЬ	-овав	both	0	skip	flibusta 0
+АРХИВИРОВАТЬ	-овав	both	0	add	rechecked with the full corpus 2026-11-30: contexts: gerund (2 distinct contexts)
 АРХИПАСТЫРСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 АССИСТЕНТСТВОВАТЬ	no article	-	0	skip	flibusta 0
-АССИСТИРОВАТЬ	-овав	both	0	skip	flibusta 0
+АССИСТИРОВАТЬ	-овав	both	0	add	rechecked with the full corpus 2026-11-30: contexts: gerund (8 distinct contexts)
 АСТРОВИЗИРОВАТЬ	no article	-	0	skip	flibusta 0
 АСФАЛЬТИРОВАТЬ	-овав	both	0	skip	flibusta 0
 АТАМАНСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-АУТЕНТИФИЦИРОВАТЬ	-овав	both	0	skip	flibusta 0
+АУТЕНТИФИЦИРОВАТЬ	-овав	both	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 АЭРИРОВАТЬ	-овав	both	0	skip	flibusta 0
-БАЗИРОВАТЬ	-овав	impf	0	skip	flibusta 0
-БАЛАНСИРОВАТЬ	-овав	impf	0	skip	flibusta 0
+БАЗИРОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
+БАЛАНСИРОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 БАЛЛОТИРОВАТЬ	-овав	impf	0	skip	flibusta 0
 БАЛОВАТЬ	-овав	impf	1	skip	contexts: other words (a typo: иногда баловав нас)
 БАНДИТСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 БАРРАЖИРОВАТЬ	-овав	impf	0	skip	flibusta 0
-БАРРИКАДИРОВАТЬ	-овав	impf	0	skip	flibusta 0
+БАРРИКАДИРОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 БАРСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-БАСТОВАТЬ	-овав	impf	0	skip	flibusta 0
+БАСТОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 БЕДОВАТЬ	-овав	impf	0	skip	flibusta 0
-БЕДСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-БЕЗДЕЙСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-БЕЗМОЛВСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
+БЕДСТВОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
+БЕЗДЕЙСТВОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
+БЕЗМОЛВСТВОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 БЕЗУМСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 БЕСЕДОВАТЬ	-овав	impf	3	add	contexts: gerund
 БЕСПУТСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
@@ -46,73 +46,73 @@ lemma	wiktionary	aspect in wiktionary	flibusta -в	decision	reason
 БЕТОНИРОВАТЬ	-овав	both	0	skip	flibusta 0
 БЕШЕНСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 БИНТОВАТЬ	-овав	impf	0	skip	flibusta 0
-БЛАГОДАРСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
+БЛАГОДАРСТВОВАТЬ	-овав	impf	0	add	rechecked with the full corpus 2026-11-30: contexts: gerund (3 distinct contexts)
 БЛАГОДЕНСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 БЛАГОДЕТЕЛЬСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 БЛАГОДУШЕСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 БЛАГОЖЕЛАТЕЛЬСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-БЛАГОПРИЯТСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
+БЛАГОПРИЯТСТВОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 БЛАГОТВОРИТЕЛЬСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-БЛАЖЕНСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-БЛЕФОВАТЬ	-овав	impf	1	skip	contexts: fewer than two gerund uses
+БЛАЖЕНСТВОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
+БЛЕФОВАТЬ	-овав	impf	1	add	rechecked with the full corpus 2026-11-30: contexts: gerund (3 distinct contexts)
 БЛИНТОВАТЬ	-овав	impf	0	skip	flibusta 0
 БОГОСЛОВСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 БОГОХУЛЬСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 БОДРСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 БОКСИРОВАТЬ	-овав	impf	0	skip	flibusta 0
-БОМБАРДИРОВАТЬ	-овав	impf	0	skip	flibusta 0
+БОМБАРДИРОВАТЬ	-овав	impf	0	add	rechecked with the full corpus 2026-11-30: contexts: gerund (8 distinct contexts)
 БОРОНОВАТЬ	-овав	impf	0	skip	flibusta 0
 БОТАНИЗИРОВАТЬ	-овав	impf	0	skip	flibusta 0
 БРАВИРОВАТЬ	-овав	impf	0	skip	flibusta 0
 БРАКОВАТЬ	-овав	impf	1	skip	contexts: other words (a broken perfective: за браковав)
-БРЕЗГОВАТЬ	-овав	impf	0	skip	flibusta 0
+БРЕЗГОВАТЬ	-овав	impf	0	add	rechecked with the full corpus 2026-11-30: contexts: gerund (2 distinct contexts)
 БРИГАДИРСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 БРОШЮРОВАТЬ	-овав	impf	0	skip	flibusta 0
 БРУСОВАТЬ	-овав	impf	0	skip	flibusta 0
 БУДИРОВАТЬ	-овав	impf	0	skip	flibusta 0
 БУЖИРОВАТЬ	-овав	impf	0	skip	flibusta 0
 БУЗОВАТЬ	-овав	impf	0	skip	flibusta 0
-БУЙСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
+БУЙСТВОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 БУКСИРОВАТЬ	-овав	impf	0	skip	flibusta 0
-БУКСОВАТЬ	-овав	impf	0	skip	flibusta 0
+БУКСОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 БУНКЕРОВАТЬ	-овав	impf	0	skip	flibusta 0
-БУНТОВАТЬ	-овав	impf	0	skip	flibusta 0
+БУНТОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 БУРТОВАТЬ	-овав	impf	0	skip	flibusta 0
-БУФЕРИЗИРОВАТЬ	-овав	both	0	skip	flibusta 0
-БЫТОВАТЬ	-овав	impf	0	skip	flibusta 0
+БУФЕРИЗИРОВАТЬ	-овав	both	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
+БЫТОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 ВАЛИДИРОВАТЬ	-овав	both	0	skip	flibusta 0
 ВАЛЬСИРОВАТЬ	-овав	impf	0	skip	flibusta 0
-ВАРЬИРОВАТЬ	-овав	impf	1	skip	contexts: fewer than two gerund uses
+ВАРЬИРОВАТЬ	-овав	impf	1	add	rechecked with the full corpus 2026-11-30: contexts: gerund (2 distinct contexts)
 ВДОВСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 ВЕГЕТАРИАНСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 ВЕКОВАТЬ	-овав	impf	0	skip	flibusta 0
 ВЕЛИКОДУШЕСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 ВЕНТИЛИРОВАТЬ	-овав	impf	0	skip	flibusta 0
-ВЕРБОВАТЬ	-овав	impf	1	skip	contexts: fewer than two gerund uses
-ВЕРОВАТЬ	-овав	impf	0	skip	flibusta 0
+ВЕРБОВАТЬ	-овав	impf	1	add	rechecked with the full corpus 2026-11-30: contexts: gerund (2 distinct contexts)
+ВЕРОВАТЬ	-овав	impf	0	add	rechecked with the full corpus 2026-11-30: contexts: gerund (6 distinct contexts)
 ВЕРОЛОМСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 ВЕРХОВЕНСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-ВЗАИМОДЕЙСТВОВАТЬ	-овав	impf	1	skip	contexts: fewer than two gerund uses
-ВИБРИРОВАТЬ	-овав	impf	0	skip	flibusta 0
+ВЗАИМОДЕЙСТВОВАТЬ	-овав	impf	1	add	rechecked with the full corpus 2026-11-30: contexts: gerund (4 distinct contexts)
+ВИБРИРОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 ВИЗИТИРОВАТЬ	-овав	impf	0	skip	flibusta 0
 ВИНТОВАТЬ	-овав	impf	0	skip	flibusta 0
 ВИРАЖИРОВАТЬ	-овав	impf	0	skip	flibusta 0
 ВИСТОВАТЬ	-овав	impf	0	skip	flibusta 0
 ВИТАМИНИЗИРОВАТЬ	-овав	both	0	skip	flibusta 0
 ВИТИЙСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-ВЛАДЫЧЕСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-ВЛАСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
+ВЛАДЫЧЕСТВОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
+ВЛАСТВОВАТЬ	-овав	impf	0	add	rechecked with the full corpus 2026-11-30: contexts: gerund (7 distinct contexts)
 ВОЕНИЗИРОВАТЬ	-овав	impf	0	skip	flibusta 0
 ВОИНСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-ВОЛНОВАТЬ	-овав	impf	0	skip	flibusta 0
+ВОЛНОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 ВОЛХВОВАТЬ	-овав	impf	0	skip	flibusta 0
 ВОЛЬНОДУМСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 ВОЛЬТИЖИРОВАТЬ	-овав	impf	0	skip	flibusta 0
-ВОРКОВАТЬ	-овав	impf	0	skip	flibusta 0
-ВОРОВАТЬ	-овав	impf	0	skip	flibusta 0
+ВОРКОВАТЬ	-овав	impf	0	add	rechecked with the full corpus 2026-11-30: contexts: gerund (3 distinct contexts)
+ВОРОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 ВОРСОВАТЬ	-овав	impf	0	skip	flibusta 0
 ВОЯЖИРОВАТЬ	-овав	impf	0	skip	flibusta 0
-ВРАЖДОВАТЬ	-овав	impf	0	skip	flibusta 0
+ВРАЖДОВАТЬ	-овав	impf	0	add	rechecked with the full corpus 2026-11-30: contexts: gerund (7 distinct contexts)
 ВРЕДИТЕЛЬСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 ВСПОМОЩЕСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 ВУАЛИРОВАТЬ	-овав	impf	0	skip	flibusta 0
@@ -121,31 +121,31 @@ lemma	wiktionary	aspect in wiktionary	flibusta -в	decision	reason
 ГАЗОВАТЬ	-овав	impf	1	skip	contexts: other words (a broken perfective: по газовав)
 ГАЛЛЮЦИНИРОВАТЬ	-овав	impf	0	skip	flibusta 0
 ГАЛОПИРОВАТЬ	-овав	impf	0	skip	flibusta 0
-ГАРМОНИРОВАТЬ	-овав	impf	0	skip	flibusta 0
+ГАРМОНИРОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 ГАСТРОЛИРОВАТЬ	-овав	impf	0	skip	flibusta 0
 ГЕНЕРАЛЬСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 ГЕНЕРИРОВАТЬ	-овав	impf	2	skip	contexts: other words (typos: начав генерировав)
 ГЕРОЙСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-ГИПНОТИЗИРОВАТЬ	-овав	impf	1	skip	contexts: fewer than two gerund uses
+ГИПНОТИЗИРОВАТЬ	-овав	impf	1	add	rechecked with the full corpus 2026-11-30: contexts: gerund (8 distinct contexts)
 ГИПСОВАТЬ	-овав	impf	0	skip	flibusta 0
 ГЛАВЕНСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 ГЛАЗУРОВАТЬ	-овав	impf	0	skip	flibusta 0
-ГОЛОСОВАТЬ	-овав	impf	1	skip	contexts: fewer than two gerund uses
-ГОСПОДСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-ГОСУДАРСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-ГРАВИРОВАТЬ	-овав	both	1	skip	contexts: fewer than two gerund uses
-ГРАДУИРОВАТЬ	-овав	both	0	skip	flibusta 0
-ГРАССИРОВАТЬ	-овав	impf	0	skip	flibusta 0
+ГОЛОСОВАТЬ	-овав	impf	1	add	rechecked with the full corpus 2026-11-30: contexts: gerund (7 distinct contexts)
+ГОСПОДСТВОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
+ГОСУДАРСТВОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
+ГРАВИРОВАТЬ	-овав	both	1	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
+ГРАДУИРОВАТЬ	-овав	both	0	add	rechecked with the full corpus 2026-11-30: contexts: gerund (2 distinct contexts)
+ГРАССИРОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 ГРИМИРОВАТЬ	-овав	impf	0	skip	flibusta 0
 ГРИППОВАТЬ	-овав	impf	0	skip	flibusta 0
 ГРУНТОВАТЬ	-овав	impf	0	skip	flibusta 0
-ГРУППИРОВАТЬ	-овав	impf	0	skip	flibusta 0
+ГРУППИРОВАТЬ	-овав	impf	0	add	rechecked with the full corpus 2026-11-30: contexts: gerund (4 distinct contexts)
 ГУБЕРНАТОРСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 ДЕБАТИРОВАТЬ	-овав	impf	0	skip	flibusta 0
 ДЕВСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 ДЕЗИНФИЦИРОВАТЬ	-овав	both	7	add	contexts: gerund
 ДЕЙСТВОВАТЬ	-овав	impf	2	add	contexts: gerund
-ДЕКЛАМИРОВАТЬ	-овав	impf	0	skip	flibusta 0
+ДЕКЛАМИРОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 ДЕЛЕГИРОВАТЬ	-овав	both	48	add	contexts: gerund
 ДЕМАРКИРОВАТЬ	-овав	both	0	skip	flibusta 0
 ДЕМОНСТРИРОВАТЬ	-овав	impf	1	skip	contexts: other words (a typo: из кустов демонстрировав)
@@ -156,43 +156,43 @@ lemma	wiktionary	aspect in wiktionary	flibusta -в	decision	reason
 ДЕФИЛИРОВАТЬ	-овав	impf	0	skip	flibusta 0
 ДЖИГИТОВАТЬ	-овав	impf	0	skip	flibusta 0
 ДИКТАТОРСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-ДИКТОВАТЬ	-овав	impf	0	skip	flibusta 0
+ДИКТОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 ДИРЕКТОРСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-ДИРИЖИРОВАТЬ	-овав	impf	0	skip	flibusta 0
+ДИРИЖИРОВАТЬ	-овав	impf	0	add	rechecked with the full corpus 2026-11-30: contexts: gerund (2 distinct contexts)
 ДИСГАРМОНИРОВАТЬ	-овав	impf	0	skip	flibusta 0
 ДИСКОВАТЬ	-овав	impf	0	skip	flibusta 0
 ДИСКУССИРОВАТЬ	-овав	impf	0	skip	flibusta 0
 ДИСКУТИРОВАТЬ	-овав	impf	0	skip	flibusta 0
 ДИСПУТИРОВАТЬ	-овав	impf	0	skip	flibusta 0
 ДИССОНИРОВАТЬ	-овав	impf	0	skip	flibusta 0
-ДИФФУНДИРОВАТЬ	-овав	both	2	skip	contexts: fewer than two gerund uses
+ДИФФУНДИРОВАТЬ	-овав	both	2	add	rechecked with the full corpus 2026-11-30: contexts: gerund (3 distinct contexts)
 ДОБРОЖЕЛАТЕЛЬСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 ДОБРОХОТСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-ДОВОЛЬСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-ДОЛЖЕНСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-ДОМИНИРОВАТЬ	-овав	impf pf	0	skip	flibusta 0
+ДОВОЛЬСТВОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
+ДОЛЖЕНСТВОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
+ДОМИНИРОВАТЬ	-овав	impf pf	0	add	rechecked with the full corpus 2026-11-30: contexts: gerund (8 distinct contexts)
 ДОНЖУАНСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 ДОНКИХОТСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 ДОСАДОВАТЬ	-овав	impf	0	skip	flibusta 0
 ДОЦЕНТСТВОВАТЬ	no article	-	0	skip	flibusta 0
-ДРАМАТИЗИРОВАТЬ	-овав	both	0	skip	flibusta 0
-ДРЕЙФОВАТЬ	-овав	impf	0	skip	flibusta 0
+ДРАМАТИЗИРОВАТЬ	-овав	both	0	add	rechecked with the full corpus 2026-11-30: contexts: gerund (8 distinct contexts)
+ДРЕЙФОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 ДРЕССИРОВАТЬ	-овав	impf	0	skip	flibusta 0
 ДЬЯКОНСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-ЕВРОПЕИЗИРОВАТЬ	-овав	both	0	skip	flibusta 0
-ЕДИНОБОРСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
+ЕВРОПЕИЗИРОВАТЬ	-овав	both	0	add	rechecked with the full corpus 2026-11-30: contexts: gerund (3 distinct contexts)
+ЕДИНОБОРСТВОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 ЕДИНОВЛАСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 ЕХИДСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 ЖАЛОВАТЬ	-овав	impf	2	add	contexts: gerund
-ЖЕРТВОВАТЬ	-овав	impf	0	skip	flibusta 0
+ЖЕРТВОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 ЖЕСТИКУЛИРОВАТЬ	-овав	impf	0	skip	flibusta 0
 ЖИВОДЁРСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 ЖИРОВАТЬ	-овав	impf	0	skip	flibusta 0
 ЖИРОВАТЬ	-овав	impf	0	skip	flibusta 0
-ЖИТЕЛЬСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
+ЖИТЕЛЬСТВОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 ЖОНГЛИРОВАТЬ	-овав	impf	0	skip	flibusta 0
 ЖУИРОВАТЬ	-овав	impf	0	skip	flibusta 0
-ЗАВЕДОВАТЬ	-овав	impf	0	skip	flibusta 0
+ЗАВЕДОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 ЗАВИДОВАТЬ	-овав	impf	1	skip	contexts: other words (a typo: начав завидовав)
 ЗАКОНОДАТЕЛЬСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 ЗАПОВЕДОВАТЬ	-овав	impf	2	add	contexts: gerund
@@ -201,14 +201,14 @@ lemma	wiktionary	aspect in wiktionary	flibusta -в	decision	reason
 ЗЕЙГЕРОВАТЬ	-овав	impf	0	skip	flibusta 0
 ЗЕНКЕРОВАТЬ	-овав	impf	0	skip	flibusta 0
 ЗЕНКОВАТЬ	-овав	impf	0	skip	flibusta 0
-ЗИМОВАТЬ	-овав	impf	0	skip	flibusta 0
+ЗИМОВАТЬ	-овав	impf	0	add	rechecked with the full corpus 2026-11-30: contexts: gerund (4 distinct contexts)
 ЗЛОБСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 ЗЛОДЕЙСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 ЗЛОЖЕЛАТЕЛЬСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 ЗЛОПЫХАТЕЛЬСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 ЗЛОРАДСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 ЗНАМЕНОВАТЬ	-овав	impf	2	add	contexts: gerund
-ЗОНДИРОВАТЬ	-овав	impf	0	skip	flibusta 0
+ЗОНДИРОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 ИГНОРИРОВАТЬ	-овав	impf	57	add	contexts: gerund
 ИГУМЕНСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 ИДЕАЛИЗИРОВАТЬ	-овав	both	2	add	contexts: gerund
@@ -218,24 +218,24 @@ lemma	wiktionary	aspect in wiktionary	flibusta -в	decision	reason
 ИЗБЫТОЧЕСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 ИЗВЕСТКОВАТЬ	-овав	impf	0	skip	flibusta 0
 ИЗЛИШЕСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-ИЗОБИЛОВАТЬ	-овав	impf	0	skip	flibusta 0
+ИЗОБИЛОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 ИЗУВЕРСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 ИМЕНОВАТЬ	-овав	impf	5	add	contexts: gerund
 ИМИТИРОВАТЬ	-овав	impf	133	add	contexts: gerund
-ИМПОНИРОВАТЬ	-овав	impf	0	skip	flibusta 0
-ИМПРОВИЗИРОВАТЬ	-овав	impf	0	skip	flibusta 0
+ИМПОНИРОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
+ИМПРОВИЗИРОВАТЬ	-овав	impf	0	add	rechecked with the full corpus 2026-11-30: contexts: gerund (3 distinct contexts)
 ИНДОССИРОВАТЬ	-овав	both	0	skip	flibusta 0
-ИНОЧЕСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
+ИНОЧЕСТВОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 ИНСПЕКТИРОВАТЬ	-овав	impf	0	skip	flibusta 0
 ИНСПЕКТОРСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 ИНСТРУКТИРОВАТЬ	-овав	impf	1	skip	contexts: other words (a broken perfective: за инструктировав)
-ИНТЕРЕСОВАТЬ	-овав	impf	0	skip	flibusta 0
-ИНТЕРЕСОВАТЬ	-овав	impf	0	skip	flibusta 0
+ИНТЕРЕСОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
+ИНТЕРЕСОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 ИНТЕРПЕЛЛИРОВАТЬ	-овав	both	0	skip	flibusta 0
-ИНТЕРФЕРИРОВАТЬ	-овав	both	0	skip	flibusta 0
-ИНТРИГОВАТЬ	-овав	impf	0	skip	flibusta 0
+ИНТЕРФЕРИРОВАТЬ	-овав	both	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
+ИНТРИГОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 ИНФОРМИРОВАТЬ	-овав	both	21	add	contexts: gerund
-ИРОНИЗИРОВАТЬ	-овав	impf	0	skip	flibusta 0
+ИРОНИЗИРОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 ИУДЕЙСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 КАЗАКОВАТЬ	-овав	impf	0	skip	flibusta 0
 КАЙФОВАТЬ	-овав	impf	0	skip	flibusta 0
@@ -246,7 +246,7 @@ lemma	wiktionary	aspect in wiktionary	flibusta -в	decision	reason
 КАНТОВАТЬ	-овав	impf	0	skip	flibusta 0
 КАПЕРСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 КАРДОВАТЬ	-овав	impf	0	skip	flibusta 0
-КАРТОГРАФИРОВАТЬ	-овав	both	1	skip	contexts: fewer than two gerund uses
+КАРТОГРАФИРОВАТЬ	-овав	both	1	add	rechecked with the full corpus 2026-11-30: contexts: gerund (7 distinct contexts)
 КАСКАДИРОВАТЬ	-овав	both	0	skip	flibusta 0
 КВАРТИРОВАТЬ	-овав	impf	0	skip	flibusta 0
 КЕЙФОВАТЬ	-овав	impf	0	skip	flibusta 0
@@ -256,7 +256,7 @@ lemma	wiktionary	aspect in wiktionary	flibusta -в	decision	reason
 КЛИКУШЕСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 КЛИНКЕРОВАТЬ	-овав	both	0	skip	flibusta 0
 КОКСОВАТЬ	-овав	impf	0	skip	flibusta 0
-КОЛДОВАТЬ	-овав	impf	0	skip	flibusta 0
+КОЛДОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 КОЛЕРОВАТЬ	-овав	both	0	skip	flibusta 0
 КОЛИРОВАТЬ	-овав	impf	0	skip	flibusta 0
 КОЛЛЕКЦИОНИРОВАТЬ	-овав	impf	0	skip	flibusta 0
@@ -265,59 +265,59 @@ lemma	wiktionary	aspect in wiktionary	flibusta -в	decision	reason
 КОМБИНИРОВАТЬ	-овав	impf	0	skip	flibusta 0
 КОМИКОВАТЬ	-овав	impf	0	skip	flibusta 0
 КОМИССИОНЕРСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-КОММЕНТИРОВАТЬ	-овав	impf	1	skip	contexts: fewer than two gerund uses
+КОММЕНТИРОВАТЬ	-овав	impf	1	add	rechecked with the full corpus 2026-11-30: contexts: gerund (4 distinct contexts)
 КОММУТИРОВАТЬ	-овав	impf	0	skip	flibusta 0
 КОММУТИРОВАТЬ	-овав	impf	0	skip	flibusta 0
-КОМПИЛИРОВАТЬ	-овав	impf	0	skip	flibusta 0
-КОМПЛЕКТОВАТЬ	-овав	impf	0	skip	flibusta 0
+КОМПИЛИРОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
+КОМПЛЕКТОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 КОМПОНОВАТЬ	-овав	impf	0	skip	flibusta 0
 КОМПРЕССИРОВАТЬ	no article	-	0	skip	flibusta 0
-КОМПРОМЕТИРОВАТЬ	-овав	impf	0	skip	flibusta 0
+КОМПРОМЕТИРОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 КОНВЕРТИРОВАТЬ	-овав	both	22	add	contexts: gerund
 КОНВОИРОВАТЬ	-овав	impf	1	skip	contexts: other words (a typo: ауры конвоировав)
-КОНКУРИРОВАТЬ	-овав	impf	0	skip	flibusta 0
+КОНКУРИРОВАТЬ	-овав	impf	0	add	rechecked with the full corpus 2026-11-30: contexts: gerund (3 distinct contexts)
 КОНСЕРВИРОВАТЬ	-овав	impf	0	skip	flibusta 0
 КОНСПЕКТИРОВАТЬ	-овав	impf	0	skip	flibusta 0
-КОНСПИРИРОВАТЬ	-овав	impf	0	skip	flibusta 0
-КОНСТРУИРОВАТЬ	-овав	impf	0	skip	flibusta 0
+КОНСПИРИРОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
+КОНСТРУИРОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 КОНСУЛЬСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-КОНСУЛЬТИРОВАТЬ	-овав	impf	0	skip	flibusta 0
-КОНТАКТИРОВАТЬ	-овав	impf	1	skip	contexts: fewer than two gerund uses
-КОНТРАКТОВАТЬ	-овав	impf	0	skip	flibusta 0
+КОНСУЛЬТИРОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
+КОНТАКТИРОВАТЬ	-овав	impf	1	add	rechecked with the full corpus 2026-11-30: contexts: gerund (7 distinct contexts)
+КОНТРАКТОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 КОНТРАСТИРОВАТЬ	-овав	impf	0	skip	flibusta 0
-КОНТРОЛИРОВАТЬ	-овав	impf	0	skip	flibusta 0
+КОНТРОЛИРОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 КОНФЕРИРОВАТЬ	-овав	impf	0	skip	flibusta 0
 КОНФИГУРИРОВАТЬ	-овав	both	0	skip	flibusta 0
-КОНФЛИКТОВАТЬ	-овав	impf	0	skip	flibusta 0
-КОНЦЕНТРИРОВАТЬ	-овав	impf	1	skip	contexts: fewer than two gerund uses
+КОНФЛИКТОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
+КОНЦЕНТРИРОВАТЬ	-овав	impf	1	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 КОНЦЕРТИРОВАТЬ	-овав	impf	1	skip	contexts: other words (a typo for концентрировав)
-КООРДИНИРОВАТЬ	-овав	both	1	skip	contexts: fewer than two gerund uses
-КОПИРОВАТЬ	-овав	impf	1	skip	contexts: fewer than two gerund uses
+КООРДИНИРОВАТЬ	-овав	both	1	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
+КОПИРОВАТЬ	-овав	impf	1	add	rechecked with the full corpus 2026-11-30: contexts: gerund (7 distinct contexts)
 КОРОЛЕВСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 КОРРЕКТИРОВАТЬ	-овав	impf	0	skip	flibusta 0
 КОРРЕЛИРОВАТЬ	-овав	both	0	skip	flibusta 0
 КОРРИГИРОВАТЬ	-овав	impf	0	skip	flibusta 0
 КОЩУНСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 КРАСНОБАЙСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-КРЕДИТОВАТЬ	-овав	impf	1	skip	contexts: fewer than two gerund uses
+КРЕДИТОВАТЬ	-овав	impf	1	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 КРЕЙСИРОВАТЬ	-овав	impf	0	skip	flibusta 0
 КРЕСТЬЯНСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 КРИТИКАНСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-КРИТИКОВАТЬ	-овав	impf	0	skip	flibusta 0
+КРИТИКОВАТЬ	-овав	impf	0	add	rechecked with the full corpus 2026-11-30: contexts: gerund (8 distinct contexts)
 КРОХОБОРСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 КРЮЧКОТВОРСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-КУКОВАТЬ	-овав	impf	0	skip	flibusta 0
-КУЛЬТИВИРОВАТЬ	-овав	impf	0	skip	flibusta 0
+КУКОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
+КУЛЬТИВИРОВАТЬ	-овав	impf	0	add	rechecked with the full corpus 2026-11-30: contexts: gerund (7 distinct contexts)
 КУПЕЧЕСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-КУРИРОВАТЬ	-овав	impf	0	skip	flibusta 0
-КУРСИРОВАТЬ	-овав	impf	0	skip	flibusta 0
-ЛАВИРОВАТЬ	-овав	impf	0	skip	flibusta 0
+КУРИРОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
+КУРСИРОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
+ЛАВИРОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 ЛАКЕЙСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 ЛАКИРОВАТЬ	-овав	impf	0	skip	flibusta 0
 ЛЕГИТИМИРОВАТЬ	-овав	both	2	add	contexts: gerund
-ЛЖЕСВИДЕТЕЛЬСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-ЛИДИРОВАТЬ	-овав	impf	0	skip	flibusta 0
-ЛИЗИРОВАТЬ	-овав	both	0	skip	flibusta 0
+ЛЖЕСВИДЕТЕЛЬСТВОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
+ЛИДИРОВАТЬ	-овав	impf	0	add	rechecked with the full corpus 2026-11-30: contexts: gerund (8 distinct contexts)
+ЛИЗИРОВАТЬ	-овав	both	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 ЛИКОВАТЬ	-овав	impf	1	skip	contexts: other words (a typo: я ликовав внутри)
 ЛИНОВАТЬ	-овав	impf	0	skip	flibusta 0
 ЛИСТОВАТЬ	-овав	impf	0	skip	flibusta 0
@@ -325,52 +325,52 @@ lemma	wiktionary	aspect in wiktionary	flibusta -в	decision	reason
 ЛИЦЕДЕЙСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 ЛИЦЕПРИЯТСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 ЛУКАВСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-ЛЮБОПЫТСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
+ЛЮБОПЫТСТВОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 ЛЮМИНЕСЦИРОВАТЬ	-овав	impf	0	skip	flibusta 0
-ЛЮТОВАТЬ	-овав	impf	0	skip	flibusta 0
+ЛЮТОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 МАГНЕТИЗИРОВАТЬ	-овав	impf	0	skip	flibusta 0
 МАКЛЕРСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 МАЛОДУШЕСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-МАНЕВРИРОВАТЬ	-овав	impf	0	skip	flibusta 0
-МАНИПУЛИРОВАТЬ	-овав	impf	1	skip	contexts: fewer than two gerund uses
+МАНЕВРИРОВАТЬ	-овав	impf	0	add	rechecked with the full corpus 2026-11-30: contexts: gerund (3 distinct contexts)
+МАНИПУЛИРОВАТЬ	-овав	impf	1	add	rechecked with the full corpus 2026-11-30: contexts: gerund (4 distinct contexts)
 МАНКИРОВАТЬ	-овав	both	2	add	contexts: gerund
 МАРАКОВАТЬ	-овав	impf	0	skip	flibusta 0
-МАРИНОВАТЬ	-овав	impf	0	skip	flibusta 0
-МАРКИРОВАТЬ	-овав	impf	1	skip	contexts: fewer than two gerund uses
+МАРИНОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
+МАРКИРОВАТЬ	-овав	impf	1	add	rechecked with the full corpus 2026-11-30: contexts: gerund (8 distinct contexts)
 МАРОДЁРСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 МАРШИРОВАТЬ	-овав	impf	0	skip	flibusta 0
 МАСКИРОВАТЬ	-овав	impf	4	add	contexts: gerund
-МАССАЖИРОВАТЬ	-овав	impf	0	skip	flibusta 0
-МАСТУРБИРОВАТЬ	-овав	impf	0	skip	flibusta 0
+МАССАЖИРОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
+МАСТУРБИРОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 МАТИРОВАТЬ	-овав	both	0	skip	flibusta 0
 МАТОВАТЬ	-овав	impf	0	skip	flibusta 0
-МЕДИТИРОВАТЬ	-овав	impf	0	skip	flibusta 0
-МЕЛИОРИРОВАТЬ	-овав	both	0	skip	flibusta 0
+МЕДИТИРОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
+МЕЛИОРИРОВАТЬ	-овав	both	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 МЕЛОДЕКЛАМИРОВАТЬ	-овав	impf	0	skip	flibusta 0
 МЕНАЖИРОВАТЬ	-овав	impf	0	skip	flibusta 0
 МЕНСТРУИРОВАТЬ	-овав	impf	0	skip	flibusta 0
 МЕЦЕНАТСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 МИЛОСЕРДСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-МИНУСОВАТЬ	-овав	impf	0	skip	flibusta 0
+МИНУСОВАТЬ	-овав	impf	0	add	rechecked with the full corpus 2026-11-30: contexts: gerund (3 distinct contexts)
 МИТИНГОВАТЬ	-овав	impf	0	skip	flibusta 0
-МОДЕЛИРОВАТЬ	-овав	impf	0	skip	flibusta 0
+МОДЕЛИРОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 МОДЕРИРОВАТЬ	-овав	impf	0	skip	flibusta 0
-МОДУЛИРОВАТЬ	-овав	both	1	skip	contexts: fewer than two gerund uses
+МОДУЛИРОВАТЬ	-овав	both	1	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 МОЗГОВАТЬ	-овав	impf	0	skip	flibusta 0
-МОЛЕБСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
+МОЛЕБСТВОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 МОЛОДЕЧЕСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 МОНАШЕСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 МОНТИРОВАТЬ	-овав	impf	0	skip	flibusta 0
 МОРАЛИЗИРОВАТЬ	-овав	impf	0	skip	flibusta 0
 МОРДОВАТЬ	-овав	impf	0	skip	flibusta 0
 МОТИВИРОВАТЬ	-овав	both	442	add	contexts: gerund
-МУДРОВАТЬ	-овав	impf	0	skip	flibusta 0
+МУДРОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 МУДРСТВОВАТЬ	-овав	impf	2	add	contexts: gerund
-МУЖЕСТВОВАТЬ	-овав	impf	2	skip	contexts: fewer than two gerund uses
+МУЖЕСТВОВАТЬ	-овав	impf	2	add	rechecked with the full corpus 2026-11-30: contexts: gerund (6 distinct contexts)
 МУЗИЦИРОВАТЬ	-овав	impf	0	skip	flibusta 0
 МУЛЬЧИРОВАТЬ	-овав	both	0	skip	flibusta 0
 МУНИЦИПАЛИЗИРОВАТЬ	-овав	both	0	skip	flibusta 0
-МУРОВАТЬ	-овав	impf	0	skip	flibusta 0
+МУРОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 МУССИРОВАТЬ	-овав	impf	0	skip	flibusta 0
 МУШТРОВАТЬ	-овав	impf	0	skip	flibusta 0
 МЫТАРСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
@@ -378,12 +378,12 @@ lemma	wiktionary	aspect in wiktionary	flibusta -в	decision	reason
 НАЛИЧЕСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 НАСИЛОВАТЬ	-овав	impf	2	add	contexts: gerund
 НАСЛЕДОВАТЬ	-овав	both	19	add	contexts: gerund
-НАЧАЛЬСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
+НАЧАЛЬСТВОВАТЬ	-овав	impf	0	add	rechecked with the full corpus 2026-11-30: contexts: gerund (3 distinct contexts)
 НЕГЛИЖИРОВАТЬ	-овав	both	0	skip	flibusta 0
 НЕГОДОВАТЬ	-овав	impf	1	skip	contexts: other words (a broken perfective: по негодовав)
-НЕИСТОВСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
+НЕИСТОВСТВОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 НЕМОТСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-НЕРВИРОВАТЬ	-овав	impf	1	skip	contexts: fewer than two gerund uses
+НЕРВИРОВАТЬ	-овав	impf	1	add	rechecked with the full corpus 2026-11-30: contexts: gerund (2 distinct contexts)
 НЕРЕСТОВАТЬ	-овав	impf	0	skip	flibusta 0
 НЕСООТВЕТСТВОВАТЬ	no article	-	0	skip	flibusta 0
 НИЗКОПОКЛОНСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
@@ -394,29 +394,29 @@ lemma	wiktionary	aspect in wiktionary	flibusta -в	decision	reason
 ОБИЛОВАТЬ	-овав	impf	0	skip	flibusta 0
 ОЗОРОВАТЬ	-овав	impf	0	skip	flibusta 0
 ОКСИДИРОВАТЬ	-овав	impf	0	skip	flibusta 0
-ОНАНИРОВАТЬ	-овав	impf	0	skip	flibusta 0
+ОНАНИРОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 ОПЕКУНСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-ОПОСРЕДОВАТЬ	-овав	both	0	skip	flibusta 0
-ОППОНИРОВАТЬ	-овав	impf	0	skip	flibusta 0
+ОПОСРЕДОВАТЬ	-овав	both	0	add	rechecked with the full corpus 2026-11-30: contexts: gerund (6 distinct contexts)
+ОППОНИРОВАТЬ	-овав	impf	0	add	rechecked with the full corpus 2026-11-30: contexts: gerund (2 distinct contexts)
 ОРАТОРСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-ОРУДОВАТЬ	-овав	impf	0	skip	flibusta 0
-ОТВЕТСТВОВАТЬ	-овав	both	1	skip	contexts: fewer than two gerund uses
+ОРУДОВАТЬ	-овав	impf	0	add	rechecked with the full corpus 2026-11-30: contexts: gerund (4 distinct contexts)
+ОТВЕТСТВОВАТЬ	-овав	both	1	add	rechecked with the full corpus 2026-11-30: contexts: gerund (7 distinct contexts)
 ОТСУТСТВОВАТЬ	-овав	impf	4	add	contexts: gerund
 ОЧКОВАТЬ	-овав	impf	0	skip	flibusta 0
-ПАКЕТИРОВАТЬ	-овав	both	0	skip	flibusta 0
-ПАКОВАТЬ	-овав	impf	0	skip	flibusta 0
+ПАКЕТИРОВАТЬ	-овав	both	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
+ПАКОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 ПАЛАЧЕСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 ПАМЯТОВАТЬ	-овав	impf	0	skip	flibusta 0
 ПАНИКЁРСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 ПАНИКОВАТЬ	-овав	impf	0	skip	flibusta 0
 ПАНОВАТЬ	-овав	impf	0	skip	flibusta 0
 ПАНСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-ПАРАДИРОВАТЬ	-овав	impf	0	skip	flibusta 0
-ПАРАЗИТИРОВАТЬ	-овав	impf	0	skip	flibusta 0
+ПАРАДИРОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
+ПАРАЗИТИРОВАТЬ	-овав	impf	0	add	rechecked with the full corpus 2026-11-30: contexts: gerund (2 distinct contexts)
 ПАРОВАТЬ	-овав	impf	0	skip	flibusta 0
 ПАРТИЗАНСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-ПАСОВАТЬ	-овав	impf	1	skip	contexts: fewer than two gerund uses
-ПАСОВАТЬ	-овав	impf	1	skip	contexts: fewer than two gerund uses
+ПАСОВАТЬ	-овав	impf	1	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
+ПАСОВАТЬ	-овав	impf	1	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 ПАТЕНТОВАТЬ	-овав	both	0	skip	flibusta 0
 ПАТОВАТЬ	-овав	impf	0	skip	flibusta 0
 ПАТРИАРШЕСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
@@ -424,100 +424,100 @@ lemma	wiktionary	aspect in wiktionary	flibusta -в	decision	reason
 ПАТРУЛИРОВАТЬ	-овав	impf	0	skip	flibusta 0
 ПЕДАНТСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 ПЕМЗОВАТЬ	-овав	impf	0	skip	flibusta 0
-ПЕРВЕНСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
+ПЕРВЕНСТВОВАТЬ	-овав	impf	0	add	rechecked with the full corpus 2026-11-30: contexts: gerund (8 distinct contexts)
 ПЕРЕИЗБЫТОЧЕСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-ПЕРСОНАЛИЗИРОВАТЬ	-овав	impf	1	skip	contexts: fewer than two gerund uses
+ПЕРСОНАЛИЗИРОВАТЬ	-овав	impf	1	add	rechecked with the full corpus 2026-11-30: contexts: gerund (4 distinct contexts)
 ПЕСТОВАТЬ	-овав	impf	0	skip	flibusta 0
 ПИКЕТИРОВАТЬ	-овав	impf	0	skip	flibusta 0
-ПИКИРОВАТЬ	-овав	both	0	skip	flibusta 0
-ПИКИРОВАТЬ	-овав	both	0	skip	flibusta 0
-ПИЛОТИРОВАТЬ	-овав	impf	0	skip	flibusta 0
+ПИКИРОВАТЬ	-овав	both	0	add	rechecked with the full corpus 2026-11-30: contexts: gerund (7 distinct contexts)
+ПИКИРОВАТЬ	-овав	both	0	add	rechecked with the full corpus 2026-11-30: contexts: gerund (7 distinct contexts)
+ПИЛОТИРОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 ПИРАТСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-ПИРОВАТЬ	-овав	impf	0	skip	flibusta 0
+ПИРОВАТЬ	-овав	impf	0	add	rechecked with the full corpus 2026-11-30: contexts: gerund (5 distinct contexts)
 ПИРШЕСТВОВАТЬ	-овав	impf	1	skip	contexts: other words (a typo: в сторону пиршествовав Няшки)
 ПЛАСТОВАТЬ	-овав	impf	0	skip	flibusta 0
 ПЛАТИНИРОВАТЬ	-овав	impf	0	skip	flibusta 0
 ПЛИНТОВАТЬ	-овав	impf	0	skip	flibusta 0
 ПЛИССИРОВАТЬ	-овав	impf	0	skip	flibusta 0
 ПЛОМБИРОВАТЬ	-овав	impf	0	skip	flibusta 0
-ПЛУТОВАТЬ	-овав	impf	0	skip	flibusta 0
+ПЛУТОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 ПЛЮСОВАТЬ	-овав	impf	0	skip	flibusta 0
-ПОВЕСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
+ПОВЕСТВОВАТЬ	-овав	impf	0	add	rechecked with the full corpus 2026-11-30: contexts: gerund (2 distinct contexts)
 ПОДХАЛИМСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 ПОЗИРОВАТЬ	-овав	impf	0	skip	flibusta 0
-ПОКОРСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-ПОКРОВИТЕЛЬСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
+ПОКОРСТВОВАТЬ	-овав	impf	0	add	rechecked with the full corpus 2026-11-30: contexts: gerund (3 distinct contexts)
+ПОКРОВИТЕЛЬСТВОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 ПОЛЕМИЗИРОВАТЬ	-овав	impf	0	skip	flibusta 0
-ПОЛИРОВАТЬ	-овав	impf	1	skip	contexts: fewer than two gerund uses
-ПОЛИТИЗИРОВАТЬ	-овав	both	0	skip	flibusta 0
+ПОЛИРОВАТЬ	-овав	impf	1	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
+ПОЛИТИЗИРОВАТЬ	-овав	both	0	add	rechecked with the full corpus 2026-11-30: contexts: gerund (8 distinct contexts)
 ПОЛИТИКАНСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 ПОЛОСОВАТЬ	-овав	impf	0	skip	flibusta 0
-ПОЛЬЗОВАТЬ	-овав	impf	0	skip	flibusta 0
+ПОЛЬЗОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 ПОНОМАРСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-ПОНТИРОВАТЬ	-овав	impf	0	skip	flibusta 0
+ПОНТИРОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 ПОПЕЧИТЕЛЬСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 ПОПУЛЯРИЗИРОВАТЬ	-овав	both	3	add	contexts: gerund
-ПОПУСТИТЕЛЬСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-ПОРТРЕТИРОВАТЬ	-овав	impf	0	skip	flibusta 0
-ПОСПЕШЕСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
+ПОПУСТИТЕЛЬСТВОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
+ПОРТРЕТИРОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
+ПОСПЕШЕСТВОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 ПОСРЕДСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 ПОТВОРСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 ПРАВИТЕЛЬСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 ПРАЗДНОВАТЬ	-овав	impf	2	add	contexts: gerund
-ПРАКТИКОВАТЬ	-овав	impf	0	skip	flibusta 0
+ПРАКТИКОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 ПРЕВАЛИРОВАТЬ	-овав	impf	0	skip	flibusta 0
 ПРЕВОСХОДСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 ПРЕДВОДИТЕЛЬСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-ПРЕДЗНАМЕНОВАТЬ	-овав	impf	1	skip	contexts: fewer than two gerund uses
-ПРЕДСЕДАТЕЛЬСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
+ПРЕДЗНАМЕНОВАТЬ	-овав	impf	1	add	rechecked with the full corpus 2026-11-30: contexts: gerund (8 distinct contexts)
+ПРЕДСЕДАТЕЛЬСТВОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 ПРЕДСТАВИТЕЛЬСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 ПРЕДСТАТЕЛЬСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 ПРЕДЧУВСТВОВАТЬ	-овав	impf	2	add	contexts: gerund
-ПРЕДШЕСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
+ПРЕДШЕСТВОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 ПРЕЗИДЕНТСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 ПРЕИМУЩЕСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-ПРЕЛЮБОДЕЙСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-ПРЕПЯТСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-ПРЕСЛЕДОВАТЬ	-овав	impf	2	skip	contexts: fewer than two gerund uses
+ПРЕЛЮБОДЕЙСТВОВАТЬ	-овав	impf	0	add	rechecked with the full corpus 2026-11-30: contexts: gerund (2 distinct contexts)
+ПРЕПЯТСТВОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
+ПРЕСЛЕДОВАТЬ	-овав	impf	2	add	rechecked with the full corpus 2026-11-30: contexts: gerund (7 distinct contexts)
 ПРЕССОВАТЬ	-овав	impf	0	skip	flibusta 0
-ПРЕТЕНДОВАТЬ	-овав	impf	0	skip	flibusta 0
+ПРЕТЕНДОВАТЬ	-овав	impf	0	add	rechecked with the full corpus 2026-11-30: contexts: gerund (6 distinct contexts)
 ПРИЛИЧЕСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 ПРИСУТСТВОВАТЬ	-овав	impf	3	add	contexts: gerund
 ПРИТВОРСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 ПРИХЛЕБАТЕЛЬСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 ПРИХОДОВАТЬ	-овав	impf	0	skip	flibusta 0
 ПРИЯТЕЛЬСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-ПРОБИРОВАТЬ	-овав	impf	1	skip	contexts: fewer than two gerund uses
+ПРОБИРОВАТЬ	-овав	impf	1	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 ПРОБОВАТЬ	-овав	impf	8	add	contexts: gerund
-ПРОВОЦИРОВАТЬ	-овав	both	0	skip	flibusta 0
-ПРОГНОЗИРОВАТЬ	-овав	impf	0	skip	flibusta 0
+ПРОВОЦИРОВАТЬ	-овав	both	0	add	rechecked with the full corpus 2026-11-30: contexts: gerund (5 distinct contexts)
+ПРОГНОЗИРОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 ПРОГРАММИРОВАТЬ	-овав	impf	0	skip	flibusta 0
-ПРОГРЕССИРОВАТЬ	-овав	impf	0	skip	flibusta 0
-ПРОДОВОЛЬСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-ПРОЕКТИРОВАТЬ	-овав	impf	0	skip	flibusta 0
-ПРОЕЦИРОВАТЬ	-овав	impf	0	skip	flibusta 0
+ПРОГРЕССИРОВАТЬ	-овав	impf	0	add	rechecked with the full corpus 2026-11-30: contexts: gerund (3 distinct contexts)
+ПРОДОВОЛЬСТВОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
+ПРОЕКТИРОВАТЬ	-овав	impf	0	add	rechecked with the full corpus 2026-11-30: contexts: gerund (2 distinct contexts)
+ПРОЕЦИРОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 ПРОЖЕКТЁРСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-ПРОПАГАНДИРОВАТЬ	-овав	impf	0	skip	flibusta 0
-ПРОПОВЕДОВАТЬ	-овав	impf	0	skip	flibusta 0
+ПРОПАГАНДИРОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
+ПРОПОВЕДОВАТЬ	-овав	impf	0	add	rechecked with the full corpus 2026-11-30: contexts: gerund (8 distinct contexts)
 ПРОРОЧЕСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-ПРОСТИТУИРОВАТЬ	-овав	both	0	skip	flibusta 0
+ПРОСТИТУИРОВАТЬ	-овав	both	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 ПРОТЕЖИРОВАТЬ	-овав	impf	0	skip	flibusta 0
-ПРОТЕЗИРОВАТЬ	-овав	both	1	skip	contexts: fewer than two gerund uses
-ПРОТЕСТОВАТЬ	-овав	both impf	0	skip	flibusta 0
+ПРОТЕЗИРОВАТЬ	-овав	both	1	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
+ПРОТЕСТОВАТЬ	-овав	both impf	0	add	rechecked with the full corpus 2026-11-30: contexts: gerund (7 distinct contexts)
 ПРОТИВОБОРСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-ПРОТИВОДЕЙСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
+ПРОТИВОДЕЙСТВОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 ПРОТОКОЛИРОВАТЬ	-овав	impf	0	skip	flibusta 0
 ПРОФЕССОРСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-ПРОФИЛИРОВАТЬ	-овав	both	0	skip	flibusta 0
+ПРОФИЛИРОВАТЬ	-овав	both	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 ПСИХОВАТЬ	-овав	impf	0	skip	flibusta 0
-ПУБЛИКОВАТЬ	-овав	impf	0	skip	flibusta 0
-ПУЛЬСИРОВАТЬ	-овав	impf	1	skip	contexts: fewer than two gerund uses
+ПУБЛИКОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
+ПУЛЬСИРОВАТЬ	-овав	impf	1	add	rechecked with the full corpus 2026-11-30: contexts: gerund (2 distinct contexts)
 ПУСТОВАТЬ	-овав	impf	0	skip	flibusta 0
-ПУТЕШЕСТВОВАТЬ	-овав	impf	2	skip	contexts: fewer than two gerund uses
+ПУТЕШЕСТВОВАТЬ	-овав	impf	2	add	rechecked with the full corpus 2026-11-30: contexts: gerund (8 distinct contexts)
 ПЬЯНСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-РАБОЛЕПСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
+РАБОЛЕПСТВОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 РАБСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-РАДОВАТЬ	-овав	impf	0	skip	flibusta 0
+РАДОВАТЬ	-овав	impf	0	add	rechecked with the full corpus 2026-11-30: contexts: gerund (2 distinct contexts)
 РАЗГЛАГОЛЬСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 РАЗЛИЧЕСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 РАЗНСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
@@ -525,43 +525,43 @@ lemma	wiktionary	aspect in wiktionary	flibusta -в	decision	reason
 РАСПУТСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 РАСХОДОВАТЬ	-овав	impf	2	add	contexts: gerund
 РАТОБОРСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-РАТОВАТЬ	-овав	impf	0	skip	flibusta 0
+РАТОВАТЬ	-овав	impf	0	add	rechecked with the full corpus 2026-11-30: contexts: gerund (3 distinct contexts)
 РЕАГИРОВАТЬ	-овав	impf	1	skip	contexts: other words (a broken perfective: от реагировав)
-РЕВНОВАТЬ	-овав	impf	0	skip	flibusta 0
+РЕВНОВАТЬ	-овав	impf	0	add	rechecked with the full corpus 2026-11-30: contexts: gerund (5 distinct contexts)
 РЕГЕНТСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 РЕГИСТРИРОВАТЬ	-овав	impf	0	skip	flibusta 0
-РЕГРЕССИРОВАТЬ	-овав	both	0	skip	flibusta 0
-РЕГУЛИРОВАТЬ	-овав	impf	0	skip	flibusta 0
-РЕДАКТИРОВАТЬ	-овав	impf	0	skip	flibusta 0
+РЕГРЕССИРОВАТЬ	-овав	both	0	add	rechecked with the full corpus 2026-11-30: contexts: gerund (7 distinct contexts)
+РЕГУЛИРОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
+РЕДАКТИРОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 РЕДАКТОРСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 РЕЖИССЁРСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-РЕЖИССИРОВАТЬ	-овав	impf	0	skip	flibusta 0
+РЕЖИССИРОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 РЕЗОНЁРСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-РЕЗОНИРОВАТЬ	-овав	impf	0	skip	flibusta 0
+РЕЗОНИРОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 РЕЙДИРОВАТЬ	-овав	impf	0	skip	flibusta 0
 РЕЙДИРОВАТЬ	-овав	impf	0	skip	flibusta 0
 РЕКЛАМИРОВАТЬ	-овав	impf	0	skip	flibusta 0
 РЕКТОРСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-РЕЛАКСИРОВАТЬ	-овав	both	0	skip	flibusta 0
-РЕМОНТИРОВАТЬ	-овав	both impf	0	skip	flibusta 0
+РЕЛАКСИРОВАТЬ	-овав	both	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
+РЕМОНТИРОВАТЬ	-овав	both impf	0	add	rechecked with the full corpus 2026-11-30: contexts: gerund (3 distinct contexts)
 РЕНЕГАТСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-РЕПЕТИРОВАТЬ	-овав	impf	2	skip	contexts: fewer than two gerund uses
+РЕПЕТИРОВАТЬ	-овав	impf	2	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 РЕПЕТИТОРСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 РЕПОРТЁРСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 РЕТРАНСЛИРОВАТЬ	-овав	impf	4	add	contexts: gerund
 РЕФЕРИРОВАТЬ	-овав	impf	0	skip	flibusta 0
 РЕФЛЕКТИРОВАТЬ	-овав	impf	0	skip	flibusta 0
-РЕЦЕНЗИРОВАТЬ	-овав	impf	0	skip	flibusta 0
+РЕЦЕНЗИРОВАТЬ	-овав	impf	0	add	rechecked with the full corpus 2026-11-30: contexts: gerund (3 distinct contexts)
 РЕЦИРКУЛИРОВАТЬ	-овав	both	0	skip	flibusta 0
-РИСКОВАТЬ	-овав	impf	1	skip	contexts: fewer than two gerund uses
-РИСОВАТЬ	-овав	impf	0	skip	flibusta 0
+РИСКОВАТЬ	-овав	impf	1	add	rechecked with the full corpus 2026-11-30: contexts: gerund (7 distinct contexts)
+РИСОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 РИТОРСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-РИФМОВАТЬ	-овав	impf	0	skip	flibusta 0
+РИФМОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 РИХТОВАТЬ	-овав	impf	0	skip	flibusta 0
-РОМАНТИЗИРОВАТЬ	-овав	both	1	skip	contexts: fewer than two gerund uses
+РОМАНТИЗИРОВАТЬ	-овав	both	1	add	rechecked with the full corpus 2026-11-30: contexts: gerund (7 distinct contexts)
 РОСКОШЕСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 РОТОЗЕЙСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-РУКОВОДИТЕЛЬСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
+РУКОВОДИТЕЛЬСТВОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 РУКОВОДСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 РУКОПРИКЛАДСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 РУСТОВАТЬ	-овав	impf	0	skip	flibusta 0
@@ -576,29 +576,29 @@ lemma	wiktionary	aspect in wiktionary	flibusta -в	decision	reason
 СВЕТЛОВАТЬ	-овав	impf	0	skip	flibusta 0
 СВИДЕТЕЛЬСТВОВАТЬ	-овав	impf	1	skip	contexts: other words (a typo: об этом свидетельствовав и поза)
 СВИДЕТЕЛЬСТВОВАТЬ	-овав	impf	1	skip	contexts: other words (a typo: об этом свидетельствовав и поза)
-СВИРЕПСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
+СВИРЕПСТВОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 СВЯТОТАТСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-СВЯЩЕННОДЕЙСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-СВЯЩЕНСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
+СВЯЩЕННОДЕЙСТВОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
+СВЯЩЕНСТВОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 СЕКРЕТАРСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 СЕКУНДАНТСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-СЕТОВАТЬ	-овав	impf	0	skip	flibusta 0
+СЕТОВАТЬ	-овав	impf	0	add	rechecked with the full corpus 2026-11-30: contexts: gerund (4 distinct contexts)
 СИБАРИТСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 СИЛИЦИРОВАТЬ	-овав	impf	0	skip	flibusta 0
 СИЛОСОВАТЬ	-овав	impf	0	skip	flibusta 0
-СИМПАТИЗИРОВАТЬ	-овав	impf	0	skip	flibusta 0
-СИРОТСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-СКАНДИРОВАТЬ	-овав	both	0	skip	flibusta 0
+СИМПАТИЗИРОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
+СИРОТСТВОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
+СКАНДИРОВАТЬ	-овав	both	0	add	rechecked with the full corpus 2026-11-30: contexts: gerund (2 distinct contexts)
 СКАНИРОВАТЬ	-овав	both	7	add	contexts: gerund
 СКИРДОВАТЬ	-овав	impf	0	skip	flibusta 0
 СКОМОРОШЕСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 СКОПИДОМСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 СЛАВЯНОФИЛЬСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 СЛЕДОВАТЬ	-овав	impf	6	add	contexts: gerund
-СМАКОВАТЬ	-овав	impf	0	skip	flibusta 0
-СОБЕСЕДОВАТЬ	-овав	impf	0	skip	flibusta 0
-СОБОЛЕЗНОВАТЬ	-овав	impf	0	skip	flibusta 0
-СОВЕРШЕНСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
+СМАКОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
+СОБЕСЕДОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
+СОБОЛЕЗНОВАТЬ	-овав	impf	0	add	rechecked with the full corpus 2026-11-30: contexts: gerund (5 distinct contexts)
+СОВЕРШЕНСТВОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 СОВЕТОВАТЬ	-овав	impf	5	add	contexts: gerund
 СОВМЕСТИТЕЛЬСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 СОГЛЯДАТАЙСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
@@ -607,17 +607,17 @@ lemma	wiktionary	aspect in wiktionary	flibusta -в	decision	reason
 СОЛИРОВАТЬ	-овав	impf	0	skip	flibusta 0
 СООТВЕТСТВОВАТЬ	-овав	impf	2	skip	contexts: other words (a typo: наружность соответствовав возрасту)
 СОПРЕДСЕДАТЕЛЬСТВОВАТЬ	no article	-	0	skip	flibusta 0
-СОПРИСУТСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-СОПУТСТВОВАТЬ	-овав	both	0	skip	flibusta 0
+СОПРИСУТСТВОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
+СОПУТСТВОВАТЬ	-овав	both	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 СОРТИРОВАТЬ	-овав	impf	0	skip	flibusta 0
-СОСЕДСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-СОСУЩЕСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-СОУЧАСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-СОЧУВСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
+СОСЕДСТВОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
+СОСУЩЕСТВОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
+СОУЧАСТВОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
+СОЧУВСТВОВАТЬ	-овав	impf	0	add	rechecked with the full corpus 2026-11-30: contexts: gerund (3 distinct contexts)
 СПЕКУЛИРОВАТЬ	-овав	impf	0	skip	flibusta 0
 СПИРТОВАТЬ	-овав	impf	0	skip	flibusta 0
 СПОСОБСТВОВАТЬ	-овав	impf	20	add	contexts: gerund
-СПОСПЕШЕСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
+СПОСПЕШЕСТВОВАТЬ	-овав	impf	0	add	rechecked with the full corpus 2026-11-30: contexts: gerund (2 distinct contexts)
 СТАРШИНСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 СТЕКЛОВАТЬ	-овав	both	0	skip	flibusta 0
 СТЕНОГРАФИРОВАТЬ	-овав	both	0	skip	flibusta 0
@@ -635,18 +635,18 @@ lemma	wiktionary	aspect in wiktionary	flibusta -в	decision	reason
 СХОДСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 ТАСОВАТЬ	-овав	impf	0	skip	flibusta 0
 ТВИСТОВАТЬ	-овав	impf	0	skip	flibusta 0
-ТЕОРЕТИЗИРОВАТЬ	-овав	impf	0	skip	flibusta 0
+ТЕОРЕТИЗИРОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 ТЕРРОРИЗИРОВАТЬ	-овав	both	4	add	contexts: gerund
-ТЕСТИРОВАТЬ	-овав	impf	0	skip	flibusta 0
+ТЕСТИРОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 ТИРАНСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 ТИРОВАТЬ	-овав	impf	1	skip	contexts: other words (a broken word: Ориен тировав)
 ТИТРОВАТЬ	-овав	impf	0	skip	flibusta 0
 ТОКОВАТЬ	-овав	impf	0	skip	flibusta 0
-ТОЛКОВАТЬ	-овав	impf	0	skip	flibusta 0
-ТОНИЗИРОВАТЬ	-овав	both	1	skip	contexts: fewer than two gerund uses
+ТОЛКОВАТЬ	-овав	impf	0	add	rechecked with the full corpus 2026-11-30: contexts: gerund (5 distinct contexts)
+ТОНИЗИРОВАТЬ	-овав	both	1	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 ТОРГАШЕСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 ТОРГОВАТЬ	-овав	impf	1	skip	contexts: other words (a broken participle: торговав шей)
-ТОРЖЕСТВОВАТЬ	-овав	impf	1	skip	contexts: fewer than two gerund uses
+ТОРЖЕСТВОВАТЬ	-овав	impf	1	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 ТОСКОВАТЬ	-овав	impf	1	skip	contexts: other words (a broken perfective: за тосковав)
 ТРАКТОВАТЬ	-овав	impf	21	add	contexts: gerund
 ТРАМБОВАТЬ	-овав	impf	0	skip	flibusta 0
@@ -654,7 +654,7 @@ lemma	wiktionary	aspect in wiktionary	flibusta -в	decision	reason
 ТРАПЕЗОВАТЬ	-овав	impf	0	skip	flibusta 0
 ТРЕБОВАТЬ	-овав	impf	1	skip	contexts: other words (a typo: не давала покоя, требовав)
 ТРЕМОЛИРОВАТЬ	-овав	both	0	skip	flibusta 0
-ТРЕНИРОВАТЬ	-овав	impf	1	skip	contexts: fewer than two gerund uses
+ТРЕНИРОВАТЬ	-овав	impf	1	add	rechecked with the full corpus 2026-11-30: contexts: gerund (7 distinct contexts)
 ТРЕТИРОВАТЬ	-овав	impf	0	skip	flibusta 0
 ТРИЕРОВАТЬ	-овав	impf	0	skip	flibusta 0
 ТУНЕЯДСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
@@ -677,7 +677,7 @@ lemma	wiktionary	aspect in wiktionary	flibusta -в	decision	reason
 ФАСОВАТЬ	-овав	impf	0	skip	flibusta 0
 ФАШИСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 ФЕРМЕНТИРОВАТЬ	-овав	impf	0	skip	flibusta 0
-ФЕХТОВАТЬ	-овав	impf	0	skip	flibusta 0
+ФЕХТОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 ФИГЛЯРСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 ФИГУРИРОВАТЬ	-овав	impf	1	skip	contexts: other words (a typo: лишены возможности фигурировав)
 ФИЛИРОВАТЬ	-овав	impf	0	skip	flibusta 0
@@ -685,17 +685,17 @@ lemma	wiktionary	aspect in wiktionary	flibusta -в	decision	reason
 ФИЛЬТРОВАТЬ	-овав	impf	0	skip	flibusta 0
 ФЛАНИРОВАТЬ	-овав	impf	0	skip	flibusta 0
 ФЛЕКТИРОВАТЬ	-овав	impf	0	skip	flibusta 0
-ФЛИРТОВАТЬ	-овав	impf	1	skip	contexts: fewer than two gerund uses
+ФЛИРТОВАТЬ	-овав	impf	1	add	rechecked with the full corpus 2026-11-30: contexts: gerund (3 distinct contexts)
 ФЛУКТУИРОВАТЬ	-овав	impf	0	skip	flibusta 0
 ФЛУОРЕСЦИРОВАТЬ	-овав	impf	0	skip	flibusta 0
 ФЛЮОРЕСЦИРОВАТЬ	-овав	impf	0	skip	flibusta 0
 ФЛЮСОВАТЬ	-овав	impf	0	skip	flibusta 0
-ФОНТАНИРОВАТЬ	-овав	impf	0	skip	flibusta 0
-ФОРМИРОВАТЬ	-овав	impf	1	skip	contexts: fewer than two gerund uses
+ФОНТАНИРОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
+ФОРМИРОВАТЬ	-овав	impf	1	add	rechecked with the full corpus 2026-11-30: contexts: gerund (5 distinct contexts)
 ФОРМОВАТЬ	-овав	impf	0	skip	flibusta 0
-ФОРМУЛИРОВАТЬ	-овав	impf	0	skip	flibusta 0
+ФОРМУЛИРОВАТЬ	-овав	impf	0	add	rechecked with the full corpus 2026-11-30: contexts: gerund (6 distinct contexts)
 ФОСФОРЕСЦИРОВАТЬ	-овав	impf	0	skip	flibusta 0
-ФОТОГРАФИРОВАТЬ	-овав	impf	0	skip	flibusta 0
+ФОТОГРАФИРОВАТЬ	-овав	impf	0	add	rechecked with the full corpus 2026-11-30: contexts: gerund (4 distinct contexts)
 ФРАЗЁРСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 ФРАЗИРОВАТЬ	-овав	impf	0	skip	flibusta 0
 ФРАХТОВАТЬ	-овав	impf	0	skip	flibusta 0
@@ -703,52 +703,52 @@ lemma	wiktionary	aspect in wiktionary	flibusta -в	decision	reason
 ФРОНДЁРСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 ФРОНДИРОВАТЬ	-овав	impf	0	skip	flibusta 0
 ФУГОВАТЬ	-овав	impf	0	skip	flibusta 0
-ФУНКЦИОНИРОВАТЬ	-овав	impf	0	skip	flibusta 0
+ФУНКЦИОНИРОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 ФУРАЖИРОВАТЬ	-овав	impf	0	skip	flibusta 0
 ФУТЕРОВАТЬ	-овав	impf	0	skip	flibusta 0
 ХАМЕЛЕОНСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 ХЛЕБОПАШЕСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-ХОДАТАЙСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
+ХОДАТАЙСТВОВАТЬ	-овав	impf	0	add	rechecked with the full corpus 2026-11-30: contexts: gerund (3 distinct contexts)
 ХОЗЯЙСТВОВАТЬ	-овав	impf	1	skip	contexts: other words (a broken participle: хозяйствовав ший)
 ХОЛОПСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 ХОЛУЙСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 ХРИСТИАНСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 ХУЛИГАНСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 ЦАПКОВАТЬ	-овав	impf	0	skip	flibusta 0
-ЦАРСТВОВАТЬ	-овав	both	0	skip	flibusta 0
+ЦАРСТВОВАТЬ	-овав	both	0	add	rechecked with the full corpus 2026-11-30: contexts: gerund (8 distinct contexts)
 ЦЕЛОВАТЬ	-овав	impf	5	add	contexts: gerund
 ЦЕМЕНТИРОВАТЬ	-овав	impf	0	skip	flibusta 0
 ЦЕНЗУРОВАТЬ	-овав	impf	0	skip	flibusta 0
 ЦИНКОВАТЬ	-овав	impf	0	skip	flibusta 0
-ЦИРКУЛИРОВАТЬ	-овав	impf	0	skip	flibusta 0
-ЦИТИРОВАТЬ	-овав	impf	0	skip	flibusta 0
+ЦИРКУЛИРОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
+ЦИТИРОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 ЦИФРОВАТЬ	-овав	impf	0	skip	flibusta 0
 ЦЫГАНСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 ЧАРОВАТЬ	-овав	impf	0	skip	flibusta 0
 ЧАРОДЕЙСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-ЧЕРЕДОВАТЬ	-овав	impf	0	skip	flibusta 0
+ЧЕРЕДОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 ЧЕРЕНКОВАТЬ	-овав	impf	0	skip	flibusta 0
-ЧЕСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
+ЧЕСТВОВАТЬ	-овав	impf	0	add	rechecked with the full corpus 2026-11-30: contexts: gerund (7 distinct contexts)
 ЧУВСТВОВАТЬ	-овав	impf	19	skip	contexts: other words (typos for чувствовал, чувствуя: он чувствовав голод)
 ЧУДАЧЕСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-ЧУДОДЕЙСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
+ЧУДОДЕЙСТВОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 ЧУМАКОВАТЬ	-овав	impf	0	skip	flibusta 0
 ШАБРОВАТЬ	-овав	impf	0	skip	flibusta 0
 ШАЛОПАЙСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-ШАНТАЖИРОВАТЬ	-овав	impf	1	skip	contexts: fewer than two gerund uses
-ШАРЖИРОВАТЬ	-овав	impf	0	skip	flibusta 0
+ШАНТАЖИРОВАТЬ	-овав	impf	1	add	rechecked with the full corpus 2026-11-30: contexts: gerund (8 distinct contexts)
+ШАРЖИРОВАТЬ	-овав	impf	0	add	rechecked with the full corpus 2026-11-30: contexts: gerund (3 distinct contexts)
 ШАРЛАТАНСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 ШАТИРОВАТЬ	-овав	impf	0	skip	flibusta 0
 ШАХОВАТЬ	-овав	impf	0	skip	flibusta 0
 ШВАРТОВАТЬ	-овав	impf	0	skip	flibusta 0
-ШЕЛЬМОВАТЬ	-овав	impf	0	skip	flibusta 0
+ШЕЛЬМОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 ШЕЛЮГОВАТЬ	-овав	impf	0	skip	flibusta 0
-ШЕСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
+ШЕСТВОВАТЬ	-овав	impf	0	add	rechecked with the full corpus 2026-11-30: contexts: gerund (7 distinct contexts)
 ШЕФСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 ШИКОВАТЬ	-овав	impf	0	skip	flibusta 0
 ШИНКАРСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-ШИНКОВАТЬ	-овав	impf	0	skip	flibusta 0
-ШИНКОВАТЬ	-овав	impf	0	skip	flibusta 0
+ШИНКОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
+ШИНКОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 ШИФРОВАТЬ	-овав	impf	0	skip	flibusta 0
 ШИХТОВАТЬ	-овав	impf	0	skip	flibusta 0
 ШЛИФОВАТЬ	-овав	impf	0	skip	flibusta 0
@@ -757,7 +757,7 @@ lemma	wiktionary	aspect in wiktionary	flibusta -в	decision	reason
 ШПИГОВАТЬ	-овав	impf	0	skip	flibusta 0
 ШПЛИНТОВАТЬ	-овав	impf	0	skip	flibusta 0
 ШРЕДЕРОВАТЬ	-овав	impf	0	skip	flibusta 0
-ШТАМПОВАТЬ	-овав	impf	0	skip	flibusta 0
+ШТАМПОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
 ШТОРМОВАТЬ	-овав	impf	0	skip	flibusta 0
 ШТРАФОВАТЬ	-овав	impf	0	skip	flibusta 0
 ШТРИХОВАТЬ	-овав	impf	0	skip	flibusta 0
@@ -770,14 +770,14 @@ lemma	wiktionary	aspect in wiktionary	flibusta -в	decision	reason
 ШУСТОВАТЬ	-овав	impf	0	skip	flibusta 0
 ШУТКОВАТЬ	-овав	impf	1	skip	contexts: other words (Ukrainian text)
 ЭКВИЛИБРИРОВАТЬ	-овав	impf	0	skip	flibusta 0
-ЭКЗАМЕНОВАТЬ	-овав	impf	1	skip	contexts: fewer than two gerund uses
-ЭКСПЕРИМЕНТИРОВАТЬ	-овав	impf	0	skip	flibusta 0
-ЭКСПЛУАТИРОВАТЬ	-овав	impf	0	skip	flibusta 0
+ЭКЗАМЕНОВАТЬ	-овав	impf	1	add	rechecked with the full corpus 2026-11-30: contexts: gerund (5 distinct contexts)
+ЭКСПЕРИМЕНТИРОВАТЬ	-овав	impf	0	skip	rechecked with the full corpus 2026-11-30: contexts: broken participles, prefixes, misprints or fewer than two gerund uses
+ЭКСПЛУАТИРОВАТЬ	-овав	impf	0	add	rechecked with the full corpus 2026-11-30: contexts: gerund (3 distinct contexts)
 ЭКСПРОПРИИРОВАТЬ	-овав	both	43	add	contexts: gerund
 ЭЛЕКТРИЗОВАТЬ	-овав	both	0	skip	flibusta 0
 ЭПИГОНСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 ЭСТЕТСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
-ЭТАПИРОВАТЬ	-овав	both	1	skip	contexts: fewer than two gerund uses
+ЭТАПИРОВАТЬ	-овав	both	1	add	rechecked with the full corpus 2026-11-30: contexts: gerund (6 distinct contexts)
 ЭТИМОЛОГИЗИРОВАТЬ	-овав	both	0	skip	flibusta 0
 ЮРОДСТВОВАТЬ	-овав	impf	0	skip	flibusta 0
 ЯВСТВОВАТЬ	-овав	impf	0	skip	flibusta 0

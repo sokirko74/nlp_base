@@ -704,3 +704,13 @@ result/wiki_short_forms_added2.tsv`), at least two distinct predicative contexts
 words (`акающ-ія`, `близлежащ-ій`), folk full forms of an attribute (`тутошни казаки`, `чужедальня сторонушка`), nouns
 (`горнична`), broken words (`компьютерны-ми`), one context. 1039 still have no form. The comparison: `ADJ_SHORT: only
 wiki` 1500 -> 1333, equal adjective pairs 14810 -> 14966.
+
+## Past gerunds of imperfective verbs in -овать, rechecked
+The 707 verbs of `imperf_gerunds.tsv` without the gerund in -овав in the small corpus (664 with no form, 43 with one
+context) were rechecked with the full corpus: 234 have the form, their distinct contexts were read. Added 93 more
+(`add_imperf_gerunds.py --report result/imperf_gerunds_added2.tsv`), at least two distinct gerund contexts, bookish and
+church (`властвовав над Литвою`, `царствовав двадцать четыре года`, `много мужествовав и дерзость имев`, `чествовав
+послов`) and modern (`дважды ассистировав партнёрам`, `первенствовав на этапе`, `шантажировав декана`). Not added (141):
+broken participles (`агитировав-шие`, `господствовав-ший`), broken prefixes (`про-анализировав`, `по-рисовав`), misprints
+of the past (`Полиция бездействовав`, `Махно лютовав`), Ukrainian `колдовав`, fewer than two gerund uses. The comparison:
+`ADV_PARTICIPLE act past: different` 1334 -> 1242, equal verb pairs 26417 -> 26480.
