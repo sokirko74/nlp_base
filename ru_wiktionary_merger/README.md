@@ -714,3 +714,16 @@ church (`властвовав над Литвою`, `царствовав два
 broken participles (`агитировав-шие`, `господствовав-ший`), broken prefixes (`про-анализировав`, `по-рисовав`), misprints
 of the past (`Полиция бездействовав`, `Махно лютовав`), Ukrainian `колдовав`, fewer than two gerund uses. The comparison:
 `ADV_PARTICIPLE act past: different` 1334 -> 1242, equal verb pairs 26417 -> 26480.
+
+## Past passive participles of Wiktionary only, rechecked
+The 344 verbs of `participles_only_wiki.tsv` rejected with the small corpus (302 with no form, 42 with one use) were
+rechecked with the full corpus: 140 have a form that is not a form of another word of aot, their distinct contexts were
+read. Added 51 (`add_wiki_participles.py --decisions participles_only_wiki.tsv --report result/participles_added2.tsv`),
+at least two distinct participle contexts: `исковыренная пулями стена`, `разлакомлен успехом`, `власть окончательно
+пошатнута`, `сколько платьев было перемеряно`, `земля не сеяна, не скорожена`, `как шилом кольнутый`, `шугнутый кот`. Not
+added (87): nouns in the old spelling (`созерцаніе`, `лобзанія`, `лепетаніе`), broken prefixes (`провоз-глашен`,
+`при-стыженный`, `от-кровенен`), misprints of other words (`пложено` for `положено`, `тужен` for `нужен`, `подождан` for
+`подождал`, `умчан`), dictionaries only (`мездрённый`, `оплытый`), Church Slavonic, fewer than two uses. The decisions of
+ЗАДЕВАТЬ and ПРОБЕГАТЬ are not applied: aot has two verbs (`задевать ключи` and `задевать плечом`), the participle is
+of the perfective one. 11 participles have no stress in Wiktionary (`исковыренный`, `рванутый`, `стерпленный`). The
+comparison: `PARTICIPLE pass past: only wiki` is now 133, equal verb pairs 26480 -> 26517.
