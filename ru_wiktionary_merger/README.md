@@ -593,3 +593,21 @@ corpus has the participle (54: `отёсанный` 1618, `нафарширов�
 `рапортовать`). The kept pairs of both halves whose only difference is the participle are in `compare_decisions.tsv`
 (132 wiki_no_form, 307 wiki_doubtful, 7 wiki_error). The comparison: `PARTICIPLE pass past: only aot` 365 -> 200, `only
 wiki` 454 -> 140 (the accepted pairs included), equal verb pairs 26379 -> 26398.
+
+## Superlatives of aot only
+```
+python prune_aot_superlatives.py --input ../data/Russian/morphs.json --output ../data/Russian/morphs.json
+slf_convert --to-mrd --slf empty.slf --mwz ../data/Russian/project.mwz --user guest
+```
+aot has the synthetic superlative (`A superl`: `богатейший`, `наиподробнейший`) for 522 adjectives, Wiktionary gives
+it for none: its silence is not a voice. The decisions are in `superl_only_aot.tsv`, as for the comparatives of aot
+only: the frequency of the forms without homographs in the ddc server on migalka (`простейшие`, the title `Светлейший`
+are not counted), the contexts of the forms with the frequency 1-4. The corpus matters: with the Flibusta books of >= 14
+ratings 65 adjectives had no form, with the books of >= 3 ratings, the books of Russian writers with a Wikipedia
+article (`правейший кадет`, `правейший меньшевик` of the memoirs and the history of the revolution) and Wikipedia only
+13. Removed the superlatives of these 13 adjectives, 351 forms (`result/aot_superlatives_removed.tsv`):
+`зеркальнейший`, `хозяйственнейший`, `добровольнейший`, `фиолетовейший`, `рыхлейший`. Kept: the frequency >= 5 (485:
+`милейший` 23620), the contexts show the superlative (24: `первобытный, животнейший ужас`, `озорнейший гоголевский
+рассказ`, `родственнейшею из душ`). 249 kept pairs whose only difference is the superlative are in
+`compare_decisions.tsv` (wiki_no_form). The comparison: `A superl: only aot` 521 -> 259, equal adjective pairs 15999 ->
+16006.
