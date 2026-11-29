@@ -229,7 +229,8 @@ results are in `result/compare/`:
 - `accepted.tsv`: the pairs with a decision in `compare_decisions.tsv`, they are not in the groups.
 
 `compare_decisions.tsv` is the list of reviewed differences (tab separated: `lemma`, `pos`, `reason`, `differences`
-as in `pairs.tsv`, an optional `comment` on what exactly is wrong). A decision holds for these exact differences, if they change, the pair comes up again.
+as in `pairs.tsv`, an optional `comment` on what exactly is wrong, `wiktionary_fix`: what to change in the Wiktionary
+article for a `wiki_error`, `wiktionary_status`: set by hand when the article is edited or patrolled). A decision holds for these exact differences, if they change, the pair comes up again.
 The grammem `arch` is removed before the comparison, so a form added to aot as obsolete is not a difference.
 The comparatives with `по-` of aot (`покраснее`, `A compar,2`) are not a difference if the Wiktionary article gives none
 of them: only 306 of 2843 adjectives with a comparative have them, the other articles do not mention them; the form is
@@ -237,7 +238,16 @@ normative (a softened comparative, it is formed of any synthetic one), aot is ke
 Reasons:
 - `wiki_no_form`: aot has the second genitive, the optional parameter `Р` of the article is empty, aot is kept;
 - `wiki_error`: the form of Wiktionary is wrong for this category (`блинов` in the parameter `Р`), it is not added;
-- `wiki_doubtful`: the form is doubtful, it is not added until it is checked in a corpus.
+- `wiki_doubtful`: the form is doubtful, it is not added until it is checked in a corpus;
+- `aot_adjective`: the participle of Wiktionary (`уважаемый` of `уважать`) is a separate adjective in aot
+  (`УВАЖАЕМЫЙ A`), not an error of Wiktionary.
+
+`python wiktionary_fixes.py` fills `wiktionary_fix` of the `wiki_error` decisions that have none, from the template of
+the article and the comment: the aspect (`{{гл ru 4c-т-сяСВ}} → {{гл ru 4c-т-ся}}` for `вводиться`; a biaspectual verb
+has `|2в=1`: `мобилизовать`), the imperative (the variant `-ь`, `-и`, `-г` of the template: `{{гл ru 4a-гСВ}} →
+{{гл ru 4a-ьСВ}}` for `вклинить`; a stem of `гл ru 1a` without its vowel: `основа=обка́рмлив`), an intransitive verb
+with a passive participle (`добавить |НП=1`: `стекать`), otherwise `проверить: ...`. The template names are checked
+against the templates of the dump; edit one article and look at the preview before the next ones of the same kind.
 
 ## The plural of nouns with sing_tant
 ```
