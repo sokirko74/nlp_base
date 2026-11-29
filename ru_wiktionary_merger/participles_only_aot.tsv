@@ -23,7 +23,7 @@ lemma	participle	wiktionary	corpus	decision	reason
 БУЗОВАТЬ	бузованный	imperf,intrans	0	remove	wiktionary: intransitive, corpus 0, claude: no passive
 БУККЕРОВАТЬ	буккерованный	imperf,trans	0	keep	wiktionary: the table of an imperfective verb has no participle without ПричСтрадПрош
 БУЛГАЧИТЬ	булгаченный	imperf,intrans	0	keep	claude: a transitive use (wiktionary: intransitive, corpus 0)
-БУНТОВАТЬ	бунтованный	imperf,intrans	0	remove	wiktionary: intransitive, corpus 0, claude: no passive
+БУНТОВАТЬ	бунтованный	imperf,intrans	0	restore	rechecked with the full corpus 2026-11-30: Солженицын: в защиту бунтованного солдата, из бунтованного города
 БУРКАТЬ	бурканный	imperf,trans	3	keep	wiktionary: the table of an imperfective verb has no participle without ПричСтрадПрош
 БУРТОВАТЬ	буртованный	imperf,trans	0	keep	wiktionary: the table of an imperfective verb has no participle without ПричСтрадПрош
 БУФЕРИЗОВАТЬ	буферизованный	imperf,trans	2	keep	wiktionary: the table of an imperfective verb has no participle without ПричСтрадПрош
@@ -213,9 +213,9 @@ lemma	participle	wiktionary	corpus	decision	reason
 ПОДНАБИРАТЬ	поднабиранный	imperf,trans	0	keep	wiktionary: the table of an imperfective verb has no participle without ПричСтрадПрош
 ПОДНАДОЕСТЬ	поднадоеденный	intrans,perf	0	remove	wiktionary: intransitive, corpus 0, claude: no passive
 ПОДНАЖАТЬ	поднажатый	intrans,perf	1	keep	contexts: the participle or a possible transitive use (wiktionary: intransitive)
-ПОДОВРАТЬ	подовранный	intrans,perf	1	remove	wiktionary: intransitive, contexts: other words (подовран крейсер (повреждён)), claude: no passive
+ПОДОВРАТЬ	подовранный	intrans,perf	1	restore	rechecked with the full corpus 2026-11-30: искусно подовранные шорки (Фраерман); Ушаков: подовранный
 ПОДОСТРИТЬ	подостренный	intrans,perf	3	keep	corpus: the participle (wiktionary: intransitive)
-ПОДРУЛИТЬ	подруленный	intrans,perf	1	remove	wiktionary: intransitive, contexts: other words (подрулена лапа (a misprint)), claude: no passive
+ПОДРУЛИТЬ	подруленный	intrans,perf	1	restore	rechecked with the full corpus 2026-11-30: Ушаков: подрулённый (авиац.)
 ПОДСУДИТЬ	подсуженный	intrans,perf	1	keep	contexts: the participle or a possible transitive use (wiktionary: intransitive)
 ПОДТОРМОЗИТЬ	подторможенный	intrans,perf	10	keep	corpus: the participle (wiktionary: intransitive)
 ПОЖАЛОВАТЬ	пожалованный	intrans,perf	17941	keep	corpus: the participle (wiktionary: intransitive)
@@ -234,7 +234,7 @@ lemma	participle	wiktionary	corpus	decision	reason
 ПРЕВАЛИРОВАТЬ	превалированный	imperf,intrans	0	remove	wiktionary: intransitive, corpus 0, claude: no passive
 ПРИВРАТЬ	привранный	intrans,perf	14	keep	corpus: the participle (wiktionary: intransitive)
 ПРИЗРЕТЬ	призренный	perf,trans	6	keep	wiktionary has the form: ПРИЗРИТЬ PARTICIPLE
-ПРИЛГАТЬ	прилганный	intrans,perf	0	remove	wiktionary: intransitive, corpus 0, claude: no passive
+ПРИЛГАТЬ	прилганный	intrans,perf	0	restore	rechecked with the full corpus 2026-11-30: столько прилгано; истинный мир только прилган к нему (Вересаев); Ушаков: прилганный
 ПРИСЛУЖИТЬ	прислуженный	intrans,perf	0	remove	wiktionary: intransitive, corpus 0, claude: no passive
 ПРИСТРАСТИТЬ	пристращенный	intrans,perf	1	keep	contexts: the participle or a possible transitive use (wiktionary: intransitive)
 ПРОВОЗИТЬ	провоженный	imperf,trans	15	keep	wiktionary has the form: ПРОВОДИТЬ PARTICIPLE
@@ -292,7 +292,7 @@ lemma	participle	wiktionary	corpus	decision	reason
 СИНХРОНИЗОВАТЬ	синхронизованный	imperf,trans	82	keep	wiktionary: the table of an imperfective verb has no participle without ПричСтрадПрош
 СКУМЕКАТЬ	скумеканный	intrans,perf	0	keep	claude: a transitive use (wiktionary: intransitive, corpus 0)
 СЛУЖИТЬ	служенный	imperf,intrans	37	keep	corpus: the participle (wiktionary: intransitive)
-СМАКЛАЧИТЬ	смаклаченный	intrans,perf	0	remove	wiktionary: intransitive, corpus 0, claude: no passive
+СМАКЛАЧИТЬ	смаклаченный	intrans,perf	0	restore	rechecked with the full corpus 2026-11-30: пепельницу, смаклаченную умельцем-матросом; Ушаков: смаклаченный
 СМЕШИТЬ	смешенный	imperf,intrans	277	keep	wiktionary has the form: СМЕСИТЬ PARTICIPLE
 СОПРИЧЕСТЬ	сопричтенный	intrans,perf	5	keep	corpus: the participle (wiktionary: intransitive)
 СОЧЕТАТЬ	сочетанный	imperf,perf,trans	484	keep	wiktionary: the table of an imperfective verb has no participle without ПричСтрадПрош

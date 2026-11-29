@@ -677,3 +677,18 @@ their 378 short forms back with the gramcodes and stress of the dictionary befor
 vowel shortens the stem of the paradigm (`суконен` of `сукон|ный`); the first run of `restore_aot_comparatives.py`
 lost `недороже` this way, it was added. 75 restored pairs whose only difference is the short forms are in
 `compare_decisions.tsv` (wiki_no_form). The comparison: equal adjective pairs 14887 -> 14810.
+
+## Past passive participles of aot restored
+```
+git show d999b79^:data/Russian/morphs.json > old_morphs.json
+python restore_aot_participles.py --input ../data/Russian/morphs.json --output ../data/Russian/morphs.json --old old_morphs.json
+slf_convert --to-mrd --slf empty.slf --mwz ../data/Russian/project.mwz --user guest
+```
+The 36 verbs whose participles `remove_aot_participles.py` removed were rechecked with the full corpus: 16 have forms,
+the contexts were read. The corpus contains the dictionary of Ushakov (`ПОДОВРАННЫЙ, подовранная…`), another voice.
+Restored (the rows `restore` of `participles_only_aot.tsv`, 155 forms): БУНТОВАТЬ (`в защиту бунтованного солдата` of
+Solzhenitsyn), ПРИЛГАТЬ (`столько прилгано`, `истинный мир только прилган к нему`, Ushakov), СМАКЛАЧИТЬ (`пепельницу,
+смаклаченную умельцем-матросом`, Ushakov), ПОДОВРАТЬ (`искусно подовранные шорки`, Ushakov), ПОДРУЛИТЬ (Ushakov:
+`подрулённый (авиац.)`). The others stay removed: misprints (`отчаленный крик` for `отчаянный`, `повранном поясе` for
+`повреждённом`, `дворец подовран` for `подорван`), Serbian `удружена`, nouns (`шушукан`), a short adjective (`ветерок
+прислужен`, Капнист), single errors (`превалированное`).
