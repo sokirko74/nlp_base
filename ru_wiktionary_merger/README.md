@@ -727,3 +727,16 @@ added (87): nouns in the old spelling (`созерцаніе`, `лобзанія
 ЗАДЕВАТЬ and ПРОБЕГАТЬ are not applied: aot has two verbs (`задевать ключи` and `задевать плечом`), the participle is
 of the perfective one. 11 participles have no stress in Wiktionary (`исковыренный`, `рванутый`, `стерпленный`). The
 comparison: `PARTICIPLE pass past: only wiki` is now 133, equal verb pairs 26480 -> 26517.
+
+## Imperatives, rechecked
+The 300 verbs of `imperatives.tsv` left with aot for the small corpus (244 with no form, 56 with no clear majority)
+were rechecked with the full corpus: 174 have a form, the contexts of the 89 where the form of Wiktionary occurs were
+read. The forms in -ите of perfective verbs are mostly the future (`вы напроказите`, `привадите`, `раззадоритесь`), and
+many forms are homographs (`рознь`, `отжили`, `выволочь`, `волчья сыть`, `знахари`, the Ukrainian `прикраси`), so only
+clear imperative contexts count. Applied with `fix_imperatives.py --report result/imperatives_changed2.tsv`:
+- wiki (9): the form of Wiktionary replaces that of aot (`мантуль, вкалывай`, `ну, мыкни`, `ну, вызверись на меня`,
+  `выметись из кабинета`, `лучше сахари`, `гробани их`, `раззявься`, `прокудахтай`, `обмашите меня ветками`);
+- add (14): both forms are used (`не стебись` and `не стебайся`, `выцыгань` and `выцыгани`, `перепоясайся` and
+  `перепояшься`, `волокись` and `волочись`, `хлестайся` and `хлещись`, `переполощи` as `полощи`).
+Wiktionary gives `сахари` / `сахарьте`, the plural is `сахарите`. `реорганизуй` of РЕОРГАНИЗОВЫВАТЬ is an error of
+Wiktionary (the imperative of реорганизовать). The others stay with aot. Equal verb pairs 26517 -> 26522.
