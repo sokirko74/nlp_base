@@ -611,3 +611,22 @@ article (`правейший кадет`, `правейший меньшевик
 рассказ`, `родственнейшею из душ`). 249 kept pairs whose only difference is the superlative are in
 `compare_decisions.tsv` (wiki_no_form). The comparison: `A superl: only aot` 521 -> 259, equal adjective pairs 15999 ->
 16006.
+
+## Present passive participles of Wiktionary only
+```
+python add_wiki_participles.py --tense pres --input ../data/Russian/morphs.json --output ../data/Russian/morphs.json
+slf_convert --to-mrd --slf empty.slf --mwz ../data/Russian/project.mwz --user guest
+```
+The verbs whose Wiktionary paradigm has the present passive participle and whose aot paradigm has none (399,
+`participles_pres_only_wiki.tsv`). 14 of them are adjectives of aot (`уважаемый`, `слышимый`, `гонимый`). The short
+masculine form is also the 1st person plural of the verb (`несом`, `чешем`), as in all aot verbs with the participle:
+this homonymy within the paradigm is allowed, a form of another word is not (10: `зовом`, `пасом`, `гнётом`). Added 67
+verbs (68 decisions; ПОДЁРГИВАТЬ has two imperfective aot homonyms), 2077 forms (`result/wiki_pres_participles_added.tsv`), the contexts show the participle of a transitive verb:
+`несомый на крыльях удачи`, `колеблемые лёгким волнением`, `оброки, платимые натурой`, `дискутируемой поправки`,
+`стерегомый белыми собаками`, `протестуемый мною вексель`, the bookish `чтомыми о спасении`, `ратуемы лукавыми
+помыслами`; of two aot homonyms the imperfective one gets it (`избегать`). Not added: no form in the corpus (236),
+fewer than two participle uses (27), other words (20: the verb `лицезреем`, Ukrainian `кажемо`, nouns `трясом`, misprints
+`невередимым`), errors of speech of intransitive verbs (24, Claude: `стекаемой жидкостью`, `не иссякаемый голод`,
+`срабатываемых ловушек`, `простаиваемых квартир`). The skipped pairs whose only difference is the participle are in
+`compare_decisions.tsv` (172 wiki_doubtful, 23 wiki_error). The comparison: `PARTICIPLE pass pres: only wiki` 343 ->
+101, equal verb pairs 26398 -> 26421.

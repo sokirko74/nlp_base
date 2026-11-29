@@ -15,6 +15,9 @@ frequency of the participle forms without homographs in Flibusta + Wikipedia (th
   (`шибанутый`, `долбанутый`, `гребанутый`: `crazy`).
 The short form in -нут of a verb in -нуть is also its 3rd person plural future (`толкнут`), as in 454 of the 455 aot
 verbs in -нуть with the participle: a homonymy within the paradigm is kept.
+`--tense pres`: the present passive participles, the decisions in `participles_pres_only_wiki.tsv` (`несомый`,
+`колеблемый`, `платимый`, `дискутируемый`; not the errors of speech of intransitive verbs: `стекаемой жидкостью`,
+`срабатываемых ловушек`; the short masculine form is also the 1st person plural of the verb: `несом`, as in aot).
 The forms and their gramcodes are taken from the Wiktionary dictionary `result/mrd` (its gramtab is the aot one without
 the codes added later), the stress from `result/verbs.jsonl` (the slf of Wiktionary has no stress marks).
 
@@ -64,7 +67,7 @@ def main():
 
     def is_participle(gramcode: str) -> bool:
         value = codes[gramcode[:2]]
-        return value["p"] in ("PARTICIPLE", "PARTICIPLE_SHORT") and "pass" in value["g"] and "past" in value["g"]
+        return value["p"] in ("PARTICIPLE", "PARTICIPLE_SHORT") and "pass" in value["g"] and args.tense in value["g"]
 
     def is_verb(model) -> bool:
         return codes[model["endings"][0]["gramcode"][:2]]["p"] in ("INFINITIVE", "V")
@@ -81,7 +84,7 @@ def main():
         word = article["title"].upper().replace("Ё", "Е")
         if word in added:
             for name, values in article["generated_forms"].items():
-                if name.startswith("ptcp-pst-pass"):
+                if name.startswith("ptcp-pst-pass" if args.tense == "past" else "ptcp-prs-pass"):
                     for value in values:
                         form, accent = plain_and_accent(value)
                         if accent != UNKNOWN_ACCENT:
@@ -103,6 +106,10 @@ def main():
             continue
         targets = [lemma for lemma in data["lemmas"] if lemma["l"] == word and "n" not in lemma
                    and is_verb(flexia[lemma["f"]]) and not any(is_participle(c) for _, c, _ in forms(data, lemma))]
+        if len(targets) > 1 and args.tense == "pres":
+            # `избегать` (avoid) and `избегать` (run all over): a present participle is of the imperfective one
+            targets = [lemma for lemma in targets if lemma.get("t") and "imperf" in codes[lemma["t"]]["g"]
+                       and "perf" not in codes[lemma["t"]]["g"]]
         if len(targets) != 1:
             counts[f"{len(targets)} aot verbs without the participle"] += 1
             continue
@@ -144,7 +151,13 @@ if __name__ == "__main__":
     parser.add_argument("--wiki", default="result/mrd/morphs.json")
     parser.add_argument("--verbs", default="result/verbs.jsonl")
     parser.add_argument("--gramtab", default="../data/Russian/gramtab.json")
-    parser.add_argument("--decisions", default="participles_only_wiki.tsv")
-    parser.add_argument("--report", default="result/wiki_participles_added.tsv")
+    parser.add_argument("--tense", choices=["past", "pres"], default="past")
+    parser.add_argument("--decisions")
+    parser.add_argument("--report")
     args = parser.parse_args()
+    if args.decisions is None:
+        args.decisions = "participles_only_wiki.tsv" if args.tense == "past" else "participles_pres_only_wiki.tsv"
+    if args.report is None:
+        args.report = "result/wiki_participles_added.tsv" if args.tense == "past" else \
+            "result/wiki_pres_participles_added.tsv"
     main()

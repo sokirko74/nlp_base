@@ -1,0 +1,401 @@
+# the present passive participles that Wiktionary gives and aot does not (in no lemma); the corpus is the ddc server on migalka without homographs
+lemma	participle	corpus	homonyms of other words	decision	reason
+АДМИНИСТРИРОВАТЬ	администрируемый	146		add	contexts: participle
+АККОМПАНИРОВАТЬ	аккомпанируемый	53		add	contexts: participle
+АКРОБАТНИЧАТЬ	акробатничаемый	0		skip	corpus 0: one voice of Wiktionary
+АМИКОШОНСТВОВАТЬ	амикошонствуемый	0		skip	corpus 0: one voice of Wiktionary
+АРТИКУЛИРОВАТЬ	артикулируемый	226		add	contexts: participle
+АССИСТИРОВАТЬ	ассистируемый	35		add	contexts: participle
+БАЛАКАТЬ	балакаемый	3		skip	contexts: other words (балакаемо (Ukrainian))
+БАЛАНСИРОВАТЬ	балансируемый	33		add	contexts: participle
+БЕЗОБРАЗИТЬ	безобразимый	0		skip	corpus 0: one voice of Wiktionary
+БЛАГОДЕТЕЛЬСТВОВАТЬ	благодетельствуемый	86		add	contexts: participle
+БЛАГОРОДИТЬ	благородимый	0		skip	corpus 0: one voice of Wiktionary
+БЛЮСТИ	блюдомый	72	блюдом	skip	homonyms of other words: блюдом
+БОГОСЛОВСТВОВАТЬ	богословствуемый	0		skip	corpus 0: one voice of Wiktionary
+БУДИРОВАТЬ	будируемый	2		add	contexts: participle
+БЫТОВАТЬ	бытуемый	8		skip	contexts: errors of speech, an intransitive verb (claude)
+ВБУХИВАТЬ	вбухиваемый	15		add	contexts: participle
+ВЕРЕДИТЬ	вередимый	18		skip	contexts: other words (невередимым (невредимым))
+ВЕРОВАТЬ	веруемый	119		add	contexts: participle
+ВЕРТЕТЬ	вертимый	18		add	contexts: participle
+ВЕСИТЬ	весимый	14		skip	contexts: other words (весима (a joke))
+ВЕСТИ	ведомый			skip	aot has the form: ВЕДОМЫЙ A, ВЕДОМЫЙ N
+ВЗБЕЛЕНИТЬ	взбеленимый	0		skip	corpus 0: one voice of Wiktionary
+ВЗГЛЯДЫВАТЬ	взглядываемый	0		skip	corpus 0: one voice of Wiktionary
+ВИЗИТИРОВАТЬ	визитируемый	4		add	contexts: participle
+ВОЕВАТЬ	воюемый	21		add	contexts: participle
+ВОЛОЧЬ	волокомый	10	волоком	skip	homonyms of other words: волоком
+ВСПАРХИВАТЬ	вспархиваемый	0		skip	corpus 0: one voice of Wiktionary
+ВСПОЛЗАТЬ	всползаемый	0		skip	corpus 0: one voice of Wiktionary
+ВСПОМОЩЕСТВОВАТЬ	вспомоществуемый	211		add	contexts: participle
+ВЫБРЕДАТЬ	выбредаемый	0		skip	corpus 0: one voice of Wiktionary
+ВЫВЕДРИВАТЬ	выведриваемый	0		skip	corpus 0: one voice of Wiktionary
+ВЫГЛЯДЫВАТЬ	выглядываемый	2		skip	contexts: errors of speech, an intransitive verb (claude)
+ВЫГОРАТЬ	выгораемый	8		skip	contexts: errors of speech, an intransitive verb (claude)
+ВЫКИПАТЬ	выкипаемый	0		skip	corpus 0: one voice of Wiktionary
+ВЫЛЁЖИВАТЬ	вылеживаемый	1		skip	contexts: errors of speech, an intransitive verb (claude)
+ВЫМЕРЗАТЬ	вымерзаемый	0		skip	corpus 0: one voice of Wiktionary
+ВЫСКАЛЬЗЫВАТЬ	выскальзываемый	0		skip	corpus 0: one voice of Wiktionary
+ВЫСТЫВАТЬ	выстываемый	0		skip	corpus 0: one voice of Wiktionary
+ВЫШМЫГИВАТЬ	вышмыгиваемый	0		skip	corpus 0: one voice of Wiktionary
+ВЫЯСНИВАТЬ	выясниваемый	0		skip	corpus 0: one voice of Wiktionary
+ВЯЗАТЬ	вяжемый	18		skip	contexts: fewer than two participle uses
+ГАДИТЬ	гадимый	0	гадим,гадима,гадимом,гадимы	skip	homonyms of other words: гадим,гадима,гадимом,гадимы
+ГНАТЬ	гонимый			skip	aot has the form: ГОНИМЫЙ A
+ГНЕСТИ	гнетомый	108	гнетом	skip	homonyms of other words: гнетом
+ГОЛОСИТЬ	голосимый	2		add	contexts: participle
+ГОРЛАНИТЬ	горланимый	1		skip	contexts: fewer than two participle uses
+ГОРЧИТЬ	горчимый	1		skip	contexts: fewer than two participle uses
+ГРЕМЕТЬ	гремимый	0		skip	corpus 0: one voice of Wiktionary
+ГРЕСТИ	гребомый	7		skip	contexts: other words (гребом (a noun))
+ГРУБИТЬ	грубимый	0		skip	corpus 0: one voice of Wiktionary
+ГРЫЗТЬ	грызомый	51		add	contexts: participle
+ДЕГЕНЕРИРОВАТЬ	дегенерируемый	3		skip	contexts: fewer than two participle uses
+ДЕЗИНФОРМИРОВАТЬ	дезинформируемый	6		add	contexts: participle
+ДЕЗОРГАНИЗОВАТЬ	дезорганизуемый	5		add	contexts: participle
+ДЕРЖАТЬ	держимый	378		add	contexts: participle
+ДЕЦЕНТРАЛИЗОВАТЬ	децентрализуемый	2		add	contexts: participle
+ДИСКУССИРОВАТЬ	дискуссируемый	1		skip	contexts: fewer than two participle uses
+ДИСКУТИРОВАТЬ	дискутируемый	291		add	contexts: participle
+ДОЖДИТЬ	дождимый	2		skip	contexts: fewer than two participle uses
+ДОЛИТЬ	долимый	16		skip	contexts: other words (долим (долгим))
+ДОМАХИВАТЬ	домахиваемый	0		skip	corpus 0: one voice of Wiktionary
+ДОНЫРИВАТЬ	доныриваемый	0		skip	corpus 0: one voice of Wiktionary
+ДОПЛЁВЫВАТЬ	доплевываемый	0		skip	corpus 0: one voice of Wiktionary
+ДОСКАКИВАТЬ	доскакиваемый	0		skip	corpus 0: one voice of Wiktionary
+ДОСТИГАТЬ	достигаемый			skip	aot has the form: ДОСТИГАЕМЫЙ A
+ДОСЯГАТЬ	досягаемый			skip	aot has the form: ДОСЯГАЕМЫЙ A
+ДОЧИТАТЬ	дочитаемый	0		skip	corpus 0: one voice of Wiktionary
+ДУМАТЬ	думаемый	45		add	contexts: participle
+ЖЕЛАТЬ	желаемый			skip	aot has the form: ЖЕЛАЕМЫЙ A
+ЖЕЧЬ	жгомый	38		add	contexts: participle
+ЖИЛИТЬ	жилимый	8		skip	contexts: other words (жилимы (жилыми))
+ЖОНГЛИРОВАТЬ	жонглируемый	8		add	contexts: participle
+ЗАБРОСАТЬ	забросаемый	0		skip	corpus 0: one voice of Wiktionary
+ЗАГНИВАТЬ	загниваемый	0		skip	corpus 0: one voice of Wiktionary
+ЗАГУЛИВАТЬ	загуливаемый	0		skip	corpus 0: one voice of Wiktionary
+ЗАЕЗЖАТЬ	заезжаемый	14		add	contexts: participle
+ЗАИЗОЛИРОВАТЬ	заизолируемый	0		skip	corpus 0: one voice of Wiktionary
+ЗАИНВЕНТАРИЗИРОВАТЬ	заинвентаризируемый	0		skip	corpus 0: one voice of Wiktionary
+ЗАПАРХИВАТЬ	запархиваемый	0		skip	corpus 0: one voice of Wiktionary
+ЗАПЛЫВАТЬ	заплываемый	0		skip	corpus 0: one voice of Wiktionary
+ЗАРИФМОВАТЬ	зарифмуемый	0		skip	corpus 0: one voice of Wiktionary
+ЗАСЕДАТЬ	заседаемый	3		skip	contexts: errors of speech, an intransitive verb (claude)
+ЗАСКОБИТЬ	заскобимый	0		skip	corpus 0: one voice of Wiktionary
+ЗАСТИТЬ	застимый	1		skip	contexts: fewer than two participle uses
+ЗАСТЫВАТЬ	застываемый	1		skip	contexts: errors of speech, an intransitive verb (claude)
+ЗАТОРГОВАТЬ	заторгуемый	0		skip	corpus 0: one voice of Wiktionary
+ЗАТУХАТЬ	затухаемый	3		skip	contexts: errors of speech, an intransitive verb (claude)
+ЗАТЫРКАТЬ	затыркаемый	0		skip	corpus 0: one voice of Wiktionary
+ЗАУМНИЧАТЬ	заумничаемый	0		skip	corpus 0: one voice of Wiktionary
+ЗАХВАРЫВАТЬ	захварываемый	0		skip	corpus 0: one voice of Wiktionary
+ЗАХРЕБЕТНИЧАТЬ	захребетничаемый	0		skip	corpus 0: one voice of Wiktionary
+ЗАЦВЕТАТЬ	зацветаемый	0		skip	corpus 0: one voice of Wiktionary
+ЗВАТЬ	зовомый	921	зовом	skip	homonyms of other words: зовом
+ЗДРАВСТВОВАТЬ	здравствуемый	1		skip	contexts: errors of speech, an intransitive verb (claude)
+ЗЛОЖЕЛАТЕЛЬСТВОВАТЬ	зложелательствуемый	0		skip	corpus 0: one voice of Wiktionary
+ИЗБЕГАТЬ	избегаемый	474		add	contexts: participle
+ИЗБЫТОЧЕСТВОВАТЬ	избыточествуемый	2		skip	contexts: fewer than two participle uses
+ИЗГНИВАТЬ	изгниваемый	0		skip	corpus 0: one voice of Wiktionary
+ИЗГОРАТЬ	изгораемый	1		skip	contexts: errors of speech, an intransitive verb (claude)
+ИЗЛЕТАТЬ	излетаемый	16		skip	contexts: other words (излетаемые (a pun))
+ИНДИВИДУАЛИЗИРОВАТЬ	индивидуализируемый	21		add	contexts: participle
+ИНКРУСТИРОВАТЬ	инкрустируемый	18		skip	contexts: errors of speech, an intransitive verb (claude)
+ИНСПИРИРОВАТЬ	инспирируемый	385		add	contexts: participle
+ИНТЕРПОЛИРОВАТЬ	интерполируемый	23		add	contexts: participle
+ИСПОЛОВНИЧАТЬ	исполовничаемый	0		skip	corpus 0: one voice of Wiktionary
+ИСПОЛЬНИЧАТЬ	испольничаемый	0		skip	corpus 0: one voice of Wiktionary
+ИССЯКАТЬ	иссякаемый	36		skip	contexts: errors of speech, an intransitive verb (claude)
+ИСТАИВАТЬ	истаиваемый	0		skip	corpus 0: one voice of Wiktionary
+ИСТЕКАТЬ	истекаемый	16		skip	contexts: errors of speech, an intransitive verb (claude)
+ИСХОДАТАЙСТВОВАТЬ	исходатайствуемый	0		skip	corpus 0: one voice of Wiktionary
+ИУДЕЙСТВОВАТЬ	иудействуемый	0		skip	corpus 0: one voice of Wiktionary
+КАЗАТЬ	кажемый	12		skip	contexts: other words (кажемо (Ukrainian))
+КАПЕРСТВОВАТЬ	каперствуемый	0		skip	corpus 0: one voice of Wiktionary
+КАПИТАЛИЗИРОВАТЬ	капитализируемый	53		add	contexts: participle
+КАРИКАТУРИТЬ	карикатуримый	0		skip	corpus 0: one voice of Wiktionary
+КАСКАДИРОВАТЬ	каскадируемый	1		skip	contexts: fewer than two participle uses
+КЛИКАТЬ	кликаемый	95	кличем	skip	homonyms of other words: кличем
+КЛЮКАТЬ	клюкаемый	0		skip	corpus 0: one voice of Wiktionary
+КОАЛИРОВАТЬ	коалируемый	0		skip	corpus 0: one voice of Wiktionary
+КОЗЫРЯТЬ	козыряемый	0		skip	corpus 0: one voice of Wiktionary
+КОЛЕБАТЬ	колеблемый	5628		add	contexts: participle
+КОЛОШМАТИТЬ	колошматимый	0		skip	corpus 0: one voice of Wiktionary
+КОНСУЛЬСТВОВАТЬ	консульствуемый	0		skip	corpus 0: one voice of Wiktionary
+КОРРЕГИРОВАТЬ	коррегируемый	9		add	contexts: participle
+КОРРЕЛИРОВАТЬ	коррелируемый	40		add	contexts: participle
+КРАПАТЬ	крапаемый	0		skip	corpus 0: one voice of Wiktionary
+КРЯКАТЬ	крякаемый	0		skip	corpus 0: one voice of Wiktionary
+КУЛЬМИНИРОВАТЬ	кульминируемый	0		skip	corpus 0: one voice of Wiktionary
+ЛЕПЕТАТЬ	лепечемый	0		skip	corpus 0: one voice of Wiktionary
+ЛИЗАТЬ	лижемый	0		skip	corpus 0: one voice of Wiktionary
+ЛИКОВАТЬ	ликуемый	4		skip	contexts: other words (пуб ликуемая (публикуемая))
+ЛИМОННИЧАТЬ	лимонничаемый	0		skip	corpus 0: one voice of Wiktionary
+ЛИЦЕЗРЕТЬ	лицезреемый	148		skip	contexts: other words (лицезреем (the verb))
+ЛОПОТАТЬ	лопочемый	0		skip	corpus 0: one voice of Wiktionary
+ЛЮМИНЕСЦИРОВАТЬ	люминесцируемый	0		skip	corpus 0: one voice of Wiktionary
+МАНТУЛИТЬ	мантулимый	0		skip	corpus 0: one voice of Wiktionary
+МАРОДЁРСТВОВАТЬ	мародерствуемый	0		skip	corpus 0: one voice of Wiktionary
+МИНУСОВАТЬ	минусуемый	2		skip	contexts: fewer than two participle uses
+МОЛВИТЬ	молвимый	0		skip	corpus 0: one voice of Wiktionary
+МУДРИТЬ	мудримый	0		skip	corpus 0: one voice of Wiktionary
+МЧАТЬ	мчимый	7		add	contexts: participle
+МШИТЬ	мшимый	0		skip	corpus 0: one voice of Wiktionary
+НАБУХАТЬ	набухаемый	0		skip	corpus 0: one voice of Wiktionary
+НАВОЛАКИВАТЬ	наволакиваемый	1		skip	contexts: fewer than two participle uses
+НАДГНИВАТЬ	надгниваемый	0		skip	corpus 0: one voice of Wiktionary
+НАДЗИРАТЬ	надзираемый	98		add	contexts: participle
+НАДМОКАТЬ	надмокаемый	0		skip	corpus 0: one voice of Wiktionary
+НАДРАСТАТЬ	надрастаемый	0		skip	corpus 0: one voice of Wiktionary
+НАКИСАТЬ	накисаемый	0		skip	corpus 0: one voice of Wiktionary
+НАЛЕЗАТЬ	налезаемый	0		skip	corpus 0: one voice of Wiktionary
+НАМЕКАТЬ	намекаемый	8		add	contexts: participle
+НАМЕРЗАТЬ	намерзаемый	0		skip	corpus 0: one voice of Wiktionary
+НАМЯКАТЬ	намякаемый	0		skip	corpus 0: one voice of Wiktionary
+НАПЛЫВАТЬ	наплываемый	0		skip	corpus 0: one voice of Wiktionary
+НАПУХАТЬ	напухаемый	0		skip	corpus 0: one voice of Wiktionary
+НАСЛЕДИТЬ	наследимый	1		skip	contexts: fewer than two participle uses
+НАСТЫВАТЬ	настываемый	0		skip	corpus 0: one voice of Wiktionary
+НАСЫХАТЬ	насыхаемый	0		skip	corpus 0: one voice of Wiktionary
+НАТЕКАТЬ	натекаемый	0		skip	corpus 0: one voice of Wiktionary
+НЕСТИ	несомый	6289		add	contexts: participle
+НИЗАТЬ	нижемый	0		skip	corpus 0: one voice of Wiktionary
+НИСПАДАТЬ	ниспадаемый	2		skip	contexts: errors of speech, an intransitive verb (claude)
+НЫРЯТЬ	ныряемый	0		skip	corpus 0: one voice of Wiktionary
+ОБЛЕЖАТЬ	облежимый	2		add	contexts: participle
+ОБМЕРЗАТЬ	обмерзаемый	0		skip	corpus 0: one voice of Wiktionary
+ОБМИРАТЬ	обмираемый	0		skip	corpus 0: one voice of Wiktionary
+ОБМИШУЛИТЬ	обмишулимый	0		skip	corpus 0: one voice of Wiktionary
+ОБМИШУРИТЬ	обмишуримый	0		skip	corpus 0: one voice of Wiktionary
+ОБМОКАТЬ	обмокаемый	0		skip	corpus 0: one voice of Wiktionary
+ОБМЯКАТЬ	обмякаемый	0		skip	corpus 0: one voice of Wiktionary
+ОБРАСТАТЬ	обрастаемый	2		skip	contexts: errors of speech, an intransitive verb (claude)
+ОДЕКОЛОНИТЬ	одеколонимый	0		skip	corpus 0: one voice of Wiktionary
+ОДЕРЖАТЬ	одержимый			skip	aot has the form: ОДЕРЖИМЫЙ A, ОДЕРЖИМЫЙ N
+ОКАМЕНЕВАТЬ	окаменеваемый	0		skip	corpus 0: one voice of Wiktionary
+ОНЕМЕВАТЬ	онемеваемый	0		skip	corpus 0: one voice of Wiktionary
+ОПОЧИВАТЬ	опочиваемый	0		skip	corpus 0: one voice of Wiktionary
+ОСТРЕКАТЬ	острекаемый	0		skip	corpus 0: one voice of Wiktionary
+ОТВЕЧАТЬ	отвечаемый	15		add	contexts: participle
+ОТВИЛИВАТЬ	отвиливаемый	0		skip	corpus 0: one voice of Wiktionary
+ОТМЕРЗАТЬ	отмерзаемый	0		skip	corpus 0: one voice of Wiktionary
+ОТМЩАТЬ	отмщаемый	14		add	contexts: participle
+ОТМЯКАТЬ	отмякаемый	0		skip	corpus 0: one voice of Wiktionary
+ОТОМЩАТЬ	отомщаемый	7		skip	contexts: fewer than two participle uses
+ОТПАРХИВАТЬ	отпархиваемый	0		skip	corpus 0: one voice of Wiktionary
+ОТПРЯДЫВАТЬ	отпрядываемый	0		skip	corpus 0: one voice of Wiktionary
+ОТРАСТАТЬ	отрастаемый	0		skip	corpus 0: one voice of Wiktionary
+ОТСТУПАТЬ	отступаемый	1		skip	contexts: other words (отступаемо (Ukrainian))
+ОТСЫХАТЬ	отсыхаемый	0		skip	corpus 0: one voice of Wiktionary
+ОТТЕКАТЬ	оттекаемый	0		skip	corpus 0: one voice of Wiktionary
+ОТЪЮСТИРОВАТЬ	отъюстируемый	0		skip	corpus 0: one voice of Wiktionary
+ОФИЦИАЛЬНИЧАТЬ	официальничаемый	0		skip	corpus 0: one voice of Wiktionary
+ПАРАШЮТИРОВАТЬ	парашютируемый	4		add	contexts: participle
+ПАРСИТЬ	парсимый	0		skip	corpus 0: one voice of Wiktionary
+ПАРТИЗАНСТВОВАТЬ	партизанствуемый	0		skip	corpus 0: one voice of Wiktionary
+ПАСТИ	пасомый	1815	пасом	skip	homonyms of other words: пасом
+ПАСТЬ	пасомый	1815	пасом	skip	homonyms of other words: пасом
+ПЕРЕАДМИНИСТРИРОВАТЬ	переадминистрируемый	0		skip	corpus 0: one voice of Wiktionary
+ПЕРЕАССИГНОВАТЬ	переассигнуемый	0		skip	corpus 0: one voice of Wiktionary
+ПЕРЕБРЕДАТЬ	перебредаемый	0		skip	corpus 0: one voice of Wiktionary
+ПЕРЕГАДЫВАТЬ	перегадываемый	0		skip	corpus 0: one voice of Wiktionary
+ПЕРЕГНИВАТЬ	перегниваемый	0		skip	corpus 0: one voice of Wiktionary
+ПЕРЕГУЛИВАТЬ	перегуливаемый	0		skip	corpus 0: one voice of Wiktionary
+ПЕРЕЗАБЫВАТЬ	перезабываемый			skip	aot has the form: ПЕРЕЗАБЫВАЕМЫЙ A
+ПЕРЕЗВАНИВАТЬ	перезваниваемый	1		skip	contexts: fewer than two participle uses
+ПЕРЕЛЁЖИВАТЬ	перележиваемый	0		skip	corpus 0: one voice of Wiktionary
+ПЕРЕЛЕЗАТЬ	перелезаемый	1		skip	contexts: fewer than two participle uses
+ПЕРЕМЕРЗАТЬ	перемерзаемый	0		skip	corpus 0: one voice of Wiktionary
+ПЕРЕОРГАНИЗОВАТЬ	переорганизуемый	0		skip	corpus 0: one voice of Wiktionary
+ПЕРЕПАРХИВАТЬ	перепархиваемый	0		skip	corpus 0: one voice of Wiktionary
+ПЕРЕПРЫСКИВАТЬ	перепрыскиваемый	0		skip	corpus 0: one voice of Wiktionary
+ПЕРЕСКАКИВАТЬ	перескакиваемый	6		add	contexts: participle
+ПЕРЕСПЕВАТЬ	переспеваемый	0		skip	corpus 0: one voice of Wiktionary
+ПЕРЕТЕКАТЬ	перетекаемый	2		skip	contexts: errors of speech, an intransitive verb (claude)
+ПЕРЕХЛЁСТЫВАТЬ	перехлестываемый	8		skip	contexts: fewer than two participle uses
+ПЕЧЬ	пекомый	6	пеком	skip	homonyms of other words: пеком
+ПЛАТИТЬ	платимый	606		add	contexts: participle
+ПЛУТОВАТЬ	плутуемый	0		skip	corpus 0: one voice of Wiktionary
+ПЛЯСАТЬ	пляшемый	0		skip	corpus 0: one voice of Wiktionary
+ПОВЕШАТЬ	повешаемый	0		skip	corpus 0: one voice of Wiktionary
+ПОВОДИТЬ	поводимый	30		skip	contexts: other words (поводимому (по-видимому))
+ПОГРЯЗАТЬ	погрязаемый	0		skip	corpus 0: one voice of Wiktionary
+ПОДЁРГИВАТЬ	подергиваемый	85		add	contexts: participle
+ПОДБРЕДАТЬ	подбредаемый	0		skip	corpus 0: one voice of Wiktionary
+ПОДВАНИВАТЬ	подваниваемый	0		skip	corpus 0: one voice of Wiktionary
+ПОДГАДЫВАТЬ	подгадываемый	0		skip	corpus 0: one voice of Wiktionary
+ПОДГУЛИВАТЬ	подгуливаемый	0		skip	corpus 0: one voice of Wiktionary
+ПОДКАШЛИВАТЬ	подкашливаемый	0		skip	corpus 0: one voice of Wiktionary
+ПОДКРЯКИВАТЬ	подкрякиваемый	0		skip	corpus 0: one voice of Wiktionary
+ПОДЛЕЗАТЬ	подлезаемый	0		skip	corpus 0: one voice of Wiktionary
+ПОДЛИПАТЬ	подлипаемый	0		skip	corpus 0: one voice of Wiktionary
+ПОДМЕРЗАТЬ	подмерзаемый	0		skip	corpus 0: one voice of Wiktionary
+ПОДМОКАТЬ	подмокаемый	0		skip	corpus 0: one voice of Wiktionary
+ПОДНИЗАТЬ	поднизаемый	0		skip	corpus 0: one voice of Wiktionary
+ПОДНЫРИВАТЬ	подныриваемый	0		skip	corpus 0: one voice of Wiktionary
+ПОДПЛЫВАТЬ	подплываемый	0		skip	corpus 0: one voice of Wiktionary
+ПОДПУХАТЬ	подпухаемый	0		skip	corpus 0: one voice of Wiktionary
+ПОДСТЫВАТЬ	подстываемый	0		skip	corpus 0: one voice of Wiktionary
+ПОДСЮСЮКИВАТЬ	подсюсюкиваемый	0		skip	corpus 0: one voice of Wiktionary
+ПОДТРЕНЬКИВАТЬ	подтренькиваемый	0		skip	corpus 0: one voice of Wiktionary
+ПОДУСТИТЬ	подустимый	0		skip	corpus 0: one voice of Wiktionary
+ПОДХАЛИМСТВОВАТЬ	подхалимствуемый	0		skip	corpus 0: one voice of Wiktionary
+ПОДХОЛАЖИВАТЬ	подхолаживаемый	0		skip	corpus 0: one voice of Wiktionary
+ПОДШАРКИВАТЬ	подшаркиваемый	0		skip	corpus 0: one voice of Wiktionary
+ПОДЩЁЛКИВАТЬ	подщелкиваемый	1		skip	contexts: fewer than two participle uses
+ПОЖЕНИТЬ	поженимый	1		skip	contexts: other words (поженимо (Ukrainian))
+ПОЗЕЛЕНИТЬ	позеленимый	0		skip	corpus 0: one voice of Wiktionary
+ПОЗНАБЛИВАТЬ	познабливаемый	0		skip	corpus 0: one voice of Wiktionary
+ПОЗЫВАТЬ	позываемый	10		skip	contexts: other words (позываем (the verb))
+ПОКАПЧИВАТЬ	покапчиваемый	0		skip	corpus 0: one voice of Wiktionary
+ПОЛЁЖИВАТЬ	полеживаемый	0		skip	corpus 0: one voice of Wiktionary
+ПОЛАМЫВАТЬ	поламываемый	0		skip	corpus 0: one voice of Wiktionary
+ПОЛИМЕРИЗОВАТЬ	полимеризуемый	9		add	contexts: participle
+ПОМАССИРОВАТЬ	помассируемый	0		skip	corpus 0: one voice of Wiktionary
+ПОМОШЕННИЧАТЬ	помошенничаемый	0		skip	corpus 0: one voice of Wiktionary
+ПОРЕШИТЬ	порешимый	0		skip	corpus 0: one voice of Wiktionary
+ПОРОТЬ	поремый	0		skip	corpus 0: one voice of Wiktionary
+ПОСМАТРИВАТЬ	посматриваемый	1		skip	contexts: fewer than two participle uses
+ПОСПРАШИВАТЬ	поспрашиваемый	0		skip	corpus 0: one voice of Wiktionary
+ПОСПРОШАТЬ	поспрошаемый	0		skip	corpus 0: one voice of Wiktionary
+ПОТАШНИВАТЬ	поташниваемый	0		skip	corpus 0: one voice of Wiktionary
+ПОТРАФЛЯТЬ	потрафляемый	0		skip	corpus 0: one voice of Wiktionary
+ПОТРУШИВАТЬ	потрушиваемый	0		skip	corpus 0: one voice of Wiktionary
+ПРЕГРЕШАТЬ	прегрешаемый	0		skip	corpus 0: one voice of Wiktionary
+ПРЕОБРАЗОВАТЬ	преобразуемый	712		add	contexts: participle
+ПРЕТИТЬ	претимый	3		skip	contexts: fewer than two participle uses
+ПРЕУМЕНЬШАТЬ	преуменьшаемый	12		add	contexts: participle
+ПРИКИПАТЬ	прикипаемый	0		skip	corpus 0: one voice of Wiktionary
+ПРИКОЧЁВЫВАТЬ	прикочевываемый	0		skip	corpus 0: one voice of Wiktionary
+ПРИКРИКИВАТЬ	прикрикиваемый	0		skip	corpus 0: one voice of Wiktionary
+ПРИМЕРЗАТЬ	примерзаемый	0		skip	corpus 0: one voice of Wiktionary
+ПРИНАЛЕГАТЬ	приналегаемый	0		skip	corpus 0: one voice of Wiktionary
+ПРИОБВЫКАТЬ	приобвыкаемый	0		skip	corpus 0: one voice of Wiktionary
+ПРИОСТЫВАТЬ	приостываемый	0		skip	corpus 0: one voice of Wiktionary
+ПРИПАЗДЫВАТЬ	припаздываемый	0		skip	corpus 0: one voice of Wiktionary
+ПРИПАРХИВАТЬ	припархиваемый	0		skip	corpus 0: one voice of Wiktionary
+ПРИПАХИВАТЬ	припахиваемый	2		add	contexts: participle
+ПРИСКАКИВАТЬ	прискакиваемый	0		skip	corpus 0: one voice of Wiktionary
+ПРИСКУЧИВАТЬ	прискучиваемый	0		skip	corpus 0: one voice of Wiktionary
+ПРИСЛУЖНИЧАТЬ	прислужничаемый	0		skip	corpus 0: one voice of Wiktionary
+ПРИСТЫВАТЬ	пристываемый	0		skip	corpus 0: one voice of Wiktionary
+ПРИСЫХАТЬ	присыхаемый	0		skip	corpus 0: one voice of Wiktionary
+ПРИТОПЫВАТЬ	притопываемый	0		skip	corpus 0: one voice of Wiktionary
+ПРИТУЛИТЬ	притулимый	0		skip	corpus 0: one voice of Wiktionary
+ПРИТУХАТЬ	притухаемый	0		skip	corpus 0: one voice of Wiktionary
+ПРИУТИХАТЬ	приутихаемый	0		skip	corpus 0: one voice of Wiktionary
+ПРИХВАРЫВАТЬ	прихварываемый	0		skip	corpus 0: one voice of Wiktionary
+ПРИХВАСТЫВАТЬ	прихвастываемый	0		skip	corpus 0: one voice of Wiktionary
+ПРИЦОКИВАТЬ	прицокиваемый	0		skip	corpus 0: one voice of Wiktionary
+ПРИЧИТАТЬ	причитаемый	39		skip	contexts: errors of speech, an intransitive verb (claude)
+ПРИШЕПЁТЫВАТЬ	пришепетываемый	0		skip	corpus 0: one voice of Wiktionary
+ПРОБЛЁСКИВАТЬ	проблескиваемый	0		skip	corpus 0: one voice of Wiktionary
+ПРОГАДЫВАТЬ	прогадываемый	0		skip	corpus 0: one voice of Wiktionary
+ПРОГЛЯДЫВАТЬ	проглядываемый	202		add	contexts: participle
+ПРОГНИВАТЬ	прогниваемый	0		skip	corpus 0: one voice of Wiktionary
+ПРОДЫХАТЬ	продыхаемый	4		skip	contexts: errors of speech, an intransitive verb (claude)
+ПРОЗАКЛАДЫВАТЬ	прозакладываемый	0		skip	corpus 0: one voice of Wiktionary
+ПРОИНВЕНТАРИЗИРОВАТЬ	проинвентаризируемый	0		skip	corpus 0: one voice of Wiktionary
+ПРОКИПАТЬ	прокипаемый	0		skip	corpus 0: one voice of Wiktionary
+ПРОНИЦАТЬ	проницаемый			skip	aot has the form: ПРОНИЦАЕМЫЙ A
+ПРОНЫРИВАТЬ	проныриваемый	0		skip	corpus 0: one voice of Wiktionary
+ПРОПАРХИВАТЬ	пропархиваемый	0		skip	corpus 0: one voice of Wiktionary
+ПРОПАХИВАТЬ	пропахиваемый	3		add	contexts: participle
+ПРОПОВЕДАТЬ	проповедаемый	7		add	contexts: participle
+ПРОРАСТАТЬ	прорастаемый	1		skip	contexts: errors of speech, an intransitive verb (claude)
+ПРОСКАЛЬЗЫВАТЬ	проскальзываемый	8		skip	contexts: fewer than two participle uses
+ПРОСТАИВАТЬ	простаиваемый	3		skip	contexts: errors of speech, an intransitive verb (claude)
+ПРОСТИТУИРОВАТЬ	проституируемый	9		add	contexts: participle
+ПРОСТЫВАТЬ	простываемый	0		skip	corpus 0: one voice of Wiktionary
+ПРОТЕСТОВАТЬ	протестуемый	4		add	contexts: participle
+ПРОТУХАТЬ	протухаемый	0		skip	corpus 0: one voice of Wiktionary
+ПРЯСТЬ	прядомый	25		add	contexts: participle
+ПРЯТАТЬ	прячемый	1		skip	contexts: fewer than two participle uses
+РАЗБЛОКИРОВАТЬ	разблокируемый	158		add	contexts: participle
+РАЗВЕДРИВАТЬ	разведриваемый	0		skip	corpus 0: one voice of Wiktionary
+РАЗГОВАРИВАТЬ	разговариваемый	3		add	contexts: participle
+РАЗЛИЧЕСТВОВАТЬ	различествуемый	0		skip	corpus 0: one voice of Wiktionary
+РАЗМОКАТЬ	размокаемый	5		skip	contexts: errors of speech, an intransitive verb (claude)
+РАЗМОРИТЬ	разморимый	0		skip	corpus 0: one voice of Wiktionary
+РАЗНООБРАЗИТЬ	разнообразимый	16		add	contexts: participle
+РАЗОМЛЕВАТЬ	разомлеваемый	0		skip	corpus 0: one voice of Wiktionary
+РАСКОЛЫХИВАТЬ	расколыхиваемый	0		skip	corpus 0: one voice of Wiktionary
+РАСКОНСЕРВИРОВАТЬ	расконсервируемый	4		add	contexts: participle
+РАССУЖДАТЬ	рассуждаемый	87		add	contexts: participle
+РАСХАЖИВАТЬ	расхаживаемый	0		skip	corpus 0: one voice of Wiktionary
+РАТОВАТЬ	ратуемый	8		add	contexts: participle
+РЕВАНШИРОВАТЬ	реваншируемый	0		skip	corpus 0: one voice of Wiktionary
+РЕЖИССЁРСТВОВАТЬ	режиссерствуемый	0		skip	corpus 0: one voice of Wiktionary
+РЕЗАТЬ	режемый	0	режем	skip	homonyms of other words: режем
+РЕЛАКСИРОВАТЬ	релаксируемый	1		skip	contexts: fewer than two participle uses
+РЕЭМИГРИРОВАТЬ	реэмигрируемый	0		skip	corpus 0: one voice of Wiktionary
+РУКОВОДИТЬ	руководимый			skip	aot has the form: РУКОВОДИМЫЙ A
+СБЛЁВЫВАТЬ	сблевываемый	0		skip	corpus 0: one voice of Wiktionary
+СВИЛИВАТЬ	свиливаемый	0		skip	corpus 0: one voice of Wiktionary
+СВИСТАТЬ	свистаемый	0		skip	corpus 0: one voice of Wiktionary
+СВОЛОЧИТЬ	сволочимый	3		skip	contexts: other words (сволочима (a joke))
+СЕЧЬ	секомый	195		add	contexts: participle
+СКАЛЬКИРОВАТЬ	скалькируемый	0		skip	corpus 0: one voice of Wiktionary
+СКИДАТЬ	скидаемый	1		skip	contexts: fewer than two participle uses
+СКОВОРОДИТЬ	сковородимый	0		skip	corpus 0: one voice of Wiktionary
+СКОНФИГУРИРОВАТЬ	сконфигурируемый	0		skip	corpus 0: one voice of Wiktionary
+СКРЕСТИ	скребомый	32		skip	contexts: other words (скребом (a noun))
+СЛАДИТЬ	сладимый	245		skip	contexts: other words (сладимая водица (an adjective))
+СЛЕЗАТЬ	слезаемый	1		skip	contexts: errors of speech, an intransitive verb (claude)
+СЛИПАТЬ	слипаемый	0		skip	corpus 0: one voice of Wiktionary
+СЛЫШАТЬ	слышимый			skip	aot has the form: СЛЫШИМЫЙ A
+СМОТРЕТЬ	смотримый	33		add	contexts: participle
+СОБЛАГОВОЛЯТЬ	соблаговоляемый	0		skip	corpus 0: one voice of Wiktionary
+СОДЕЙСТВОВАТЬ	содействуемый	9		add	contexts: participle
+СОДЕРЖАТЬ	содержимый			skip	aot has the form: СОДЕРЖИМЫЙ A
+СОЖАЛЕТЬ	сожалеемый	3		add	contexts: participle
+СОЛИРОВАТЬ	солируемый	0		skip	corpus 0: one voice of Wiktionary
+СОСЕДИТЬ	соседимый	0		skip	corpus 0: one voice of Wiktionary
+СПАРХИВАТЬ	спархиваемый	0		skip	corpus 0: one voice of Wiktionary
+СРАБАТЫВАТЬ	срабатываемый	37		skip	contexts: errors of speech, an intransitive verb (claude)
+СРАВНИТЬ	сравнимый			skip	aot has the form: СРАВНИМЫЙ A
+СТАИВАТЬ	стаиваемый	0		skip	corpus 0: one voice of Wiktionary
+СТЕКАТЬ	стекаемый	24		skip	contexts: errors of speech, an intransitive verb (claude)
+СТЕРЕЧЬ	стерегомый	37		add	contexts: participle
+СТЛАТЬ	стелемый	0		skip	corpus 0: one voice of Wiktionary
+СТРОБИРОВАТЬ	стробируемый	7		add	contexts: participle
+СЪЕЗЖАТЬ	съезжаемый	0		skip	corpus 0: one voice of Wiktionary
+ТЕРПЕТЬ	терпимый			skip	aot has the form: ТЕРПИМЫЙ A
+ТЕСАТЬ	тешемый	0		skip	corpus 0: one voice of Wiktionary
+ТОПТАТЬ	топчемый	0		skip	corpus 0: one voice of Wiktionary
+ТОРЖЕСТВОВАТЬ	торжествуемый	17		skip	contexts: fewer than two participle uses
+ТРАФАРЕТИТЬ	трафаретимый	0		skip	corpus 0: one voice of Wiktionary
+ТРЕМОЛИРОВАТЬ	тремолируемый	1		skip	contexts: fewer than two participle uses
+ТРЕПАТЬ	треплемый	117		add	contexts: participle
+ТРЕЩАТЬ	трещимый	0		skip	corpus 0: one voice of Wiktionary
+ТРУХТЕТЬ	трухтимый	0		skip	corpus 0: one voice of Wiktionary
+ТРЯСТИ	трясомый	92		skip	contexts: other words (трясом (a noun))
+УВАЖАТЬ	уважаемый			skip	aot has the form: УВАЖАЕМЫЙ A
+УДЕЛИТЬ	уделимый	0		skip	corpus 0: one voice of Wiktionary
+УКИПАТЬ	укипаемый	0		skip	corpus 0: one voice of Wiktionary
+УМАТЫВАТЬ	уматываемый	0		skip	corpus 0: one voice of Wiktionary
+УНЫРИВАТЬ	уныриваемый	0		skip	corpus 0: one voice of Wiktionary
+УСКАКИВАТЬ	ускакиваемый	0		skip	corpus 0: one voice of Wiktionary
+УСЛУЖИВАТЬ	услуживаемый	6		skip	contexts: fewer than two participle uses
+УСОВЕРШЕНСТВОВАТЬ	усовершенствуемый	22		add	contexts: participle
+УХАЖИВАТЬ	ухаживаемый	12		skip	contexts: errors of speech, an intransitive verb (claude)
+ФОРСИТЬ	форсимый	0		skip	corpus 0: one voice of Wiktionary
+ФРОНДЁРСТВОВАТЬ	фрондерствуемый	0		skip	corpus 0: one voice of Wiktionary
+ХАРЧЕВНИЧАТЬ	харчевничаемый	0		skip	corpus 0: one voice of Wiktionary
+ХЛОБЫСТАТЬ	хлобыстаемый	0		skip	corpus 0: one voice of Wiktionary
+ХЛЫСТАТЬ	хлыстаемый	0		skip	corpus 0: one voice of Wiktionary
+ХРИПЕТЬ	хрипимый	0		skip	corpus 0: one voice of Wiktionary
+ХРИСТИАНСТВОВАТЬ	христианствуемый	0		skip	corpus 0: one voice of Wiktionary
+ЧЕРНЕТЬ	чернеемый	0		skip	corpus 0: one voice of Wiktionary
+ЧЕСАТЬ	чешемый	0		skip	corpus 0: one voice of Wiktionary
+ЧЕСТЬ	чтомый	166		add	contexts: participle
+ЧИКАТЬ	чикаемый	1		skip	contexts: other words (чикаемо (Ukrainian))
+ЧРЕВОВЕЩАТЬ	чревовещаемый	0		skip	corpus 0: one voice of Wiktionary
+ЧУМАКОВАТЬ	чумакуемый	0		skip	corpus 0: one voice of Wiktionary
+ШАЛОПАЙСТВОВАТЬ	шалопайствуемый	0		skip	corpus 0: one voice of Wiktionary
+ШАРИТЬ	шаримый	6		skip	contexts: other words (шарима (a noun))
+ШЕПТАТЬ	шепчемый	0		skip	corpus 0: one voice of Wiktionary
+ШИНКАРСТВОВАТЬ	шинкарствуемый	0		skip	corpus 0: one voice of Wiktionary
+ШИРЯТЬ	ширяемый	2		skip	contexts: fewer than two participle uses
+ШТУКАТУРИТЬ	штукатуримый	0		skip	corpus 0: one voice of Wiktionary
