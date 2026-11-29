@@ -642,3 +642,21 @@ fewer than two participle uses (27), other words (20: the verb `лицезрее
 `срабатываемых ловушек`, `простаиваемых квартир`). The skipped pairs whose only difference is the participle are in
 `compare_decisions.tsv` (172 wiki_doubtful, 23 wiki_error). The comparison: `PARTICIPLE pass pres: only wiki` 343 ->
 101, equal verb pairs 26398 -> 26421.
+
+## Comparatives of aot restored
+```
+git show 34ea8df^:data/Russian/morphs.json > old_morphs.json
+python restore_aot_comparatives.py --input ../data/Russian/morphs.json --output ../data/Russian/morphs.json \
+    --old old_morphs.json --freq FREQ.tsv
+slf_convert --to-mrd --slf empty.slf --mwz ../data/Russian/project.mwz --user guest
+```
+`prune_aot_comparatives.py` removed the comparatives of 6301 adjectives with "no form in Flibusta" while the ddc server
+had only the Flibusta books with >= 14 ratings (3.3e9 tokens). With the full corpus (Flibusta with >= 3 ratings, the
+books of Russian writers with a Wikipedia article, Wikipedia) 1235 of them have the comparative: the user decided to
+restore all of them, 4956 forms with their gramcodes and stress from the dictionary before the removal, also those with
+`по-` (`restored_comparatives.tsv`: 370 with >= 5 uses, `безыскусственнее` 28, `фосфорнее`, `коряжистее`; 865 with 1-4,
+`"Термит" стал еще ракетнее`, `червивее`, `фарфоровее`). FREQ.tsv: the lowercase counts (`ddc_freq_lower.py`) of the
+comparatives without `по-`; a form of another word of aot is not counted. 5059 adjectives stay without a comparative,
+6 had two old adjectives. The canon of `test_lem/test/Russian/test.txt` has the comparative of РАКЕТНЫЙ again. 1118
+restored pairs whose only difference is the comparative are in `compare_decisions.tsv` (wiki_no_form). The comparison:
+equal adjective pairs 16006 -> 14887, `A compar: only aot` 1738.
