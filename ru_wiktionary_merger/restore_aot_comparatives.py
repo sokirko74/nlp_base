@@ -76,8 +76,14 @@ def main():
         if any(is_comparative(e["gramcode"]) for e, _ in pairs):
             counts["has a comparative already"] += 1
             continue
-        new_pairs = pairs + [(dict(e, flexia=(old_base + e["flexia"])[len(base):]), a) for e, a in comparative
-                             if (old_base + e["flexia"]).startswith(base)]
+        # `недороже` of `недорог|ой`: the stem is shortened to the common beginning of all forms
+        all_forms = [(e, base + e["flexia"], a) for e, a in pairs] + \
+            [(e, old_base + e["flexia"], a) for e, a in comparative]
+        new_base = base
+        for _, form, _ in all_forms:
+            while not form.startswith(new_base):
+                new_base = new_base[:-1]
+        new_pairs = [(dict(e, flexia=form[len(new_base):]), a) for e, form, a in all_forms]
         model = {"endings": [e for e, _ in new_pairs]}
         if model in flexia:
             lemma["f"] = flexia.index(model)

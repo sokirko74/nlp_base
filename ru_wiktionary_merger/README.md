@@ -660,3 +660,20 @@ comparatives without `по-`; a form of another word of aot is not counted. 5059
 6 had two old adjectives. The canon of `test_lem/test/Russian/test.txt` has the comparative of РАКЕТНЫЙ again. 1118
 restored pairs whose only difference is the comparative are in `compare_decisions.tsv` (wiki_no_form). The comparison:
 equal adjective pairs 16006 -> 14887, `A compar: only aot` 1738.
+
+## Short forms of aot restored
+```
+git show 23a94bb^:data/Russian/morphs.json > old_morphs.json
+python restore_aot_short_forms.py --input ../data/Russian/morphs.json --output ../data/Russian/morphs.json --old old_morphs.json
+slf_convert --to-mrd --slf empty.slf --mwz ../data/Russian/project.mwz --user guest
+```
+`prune_aot_short_forms.py` removed the short forms of 1382 adjectives with the small corpus. In the full corpus 409 of
+them have a form m, f or pl (lowercase, not a form of another word of aot), but unlike the comparatives the counts are
+mostly other words, so the contexts were read (`restored_short_forms.tsv`): 100 show a predicative short form and get
+their 378 short forms back with the gramcodes and stress of the dictionary before the removal (`полковник был молод,
+широкоплеч, бритоголов`, `эмали атмосферостойки`, `язык совершенно суконен`, `воздух был цветочен и прян`, `земля
+обетованна`); 309 are other words: folk full forms of an attribute (`батистовы рукава`, `шкатулка малахитова`), nouns
+(`внучат`, `мотострелков` 3402, `бомбов`), names (`айвов`, the German `ist` 19586), broken words. A form with a fleeting
+vowel shortens the stem of the paradigm (`суконен` of `сукон|ный`); the first run of `restore_aot_comparatives.py`
+lost `недороже` this way, it was added. 75 restored pairs whose only difference is the short forms are in
+`compare_decisions.tsv` (wiki_no_form). The comparison: equal adjective pairs 14887 -> 14810.

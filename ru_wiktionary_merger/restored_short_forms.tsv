@@ -1,0 +1,411 @@
+# the short forms removed by prune_aot_short_forms.py with the small corpus; the counts are the ddc server since 2026-11-29 (m, f, pl in lowercase, no forms of other words); restore = the contexts show a predicative short form
+lemma	corpus	decision	reason
+АВИАПРОМЫШЛЕННЫЙ	2	skip	contexts: other words (folk full forms, nouns, names, broken words)
+АГАРНЫЙ	9	skip	contexts: other words (folk full forms, nouns, names, broken words)
+АДРЕНАЛИНОВЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+АЗОТИСТЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+АЙВОВЫЙ	218	skip	contexts: other words (folk full forms, nouns, names, broken words)
+АКОНИТОВЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+АКТИНИЕВЫЙ	2	skip	contexts: other words (folk full forms, nouns, names, broken words)
+АКТОВЫЙ	10	skip	contexts: other words (folk full forms, nouns, names, broken words)
+АЛЕБАРДОВЫЙ	10	skip	contexts: other words (folk full forms, nouns, names, broken words)
+АЛЕБАСТРОВЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+АЛЮМИНИЕВЫЙ	2	skip	contexts: other words (folk full forms, nouns, names, broken words)
+АМБАРНЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+АМБРОВЫЙ	2	skip	contexts: other words (folk full forms, nouns, names, broken words)
+АНАЛОГОВЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+АНТИПРАВИТЕЛЬСТВЕННЫЙ	4	restore	contexts: a predicative short form
+АНТРАЦИТОВЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+АРГОНОВЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+АРШИННЫЙ	4	skip	contexts: other words (folk full forms, nouns, names, broken words)
+АСБЕСТОВЫЙ	2	skip	contexts: other words (folk full forms, nouns, names, broken words)
+АТЛАСИСТЫЙ	5	restore	contexts: a predicative short form
+АТМОСФЕРОСТОЙКИЙ	6	restore	contexts: a predicative short form
+БАЗАЛЬТОВЫЙ	3	skip	contexts: other words (folk full forms, nouns, names, broken words)
+БАЛЬЗАМИНОВЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+БАНАНОВЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+БАТИСТОВЫЙ	6	skip	contexts: other words (folk full forms, nouns, names, broken words)
+БАЦИЛЛОВЫЙ	3	skip	contexts: other words (folk full forms, nouns, names, broken words)
+БАШЕННЫЙ	3	skip	contexts: other words (folk full forms, nouns, names, broken words)
+БЕЗВИЗОВЫЙ	14	restore	contexts: a predicative short form
+БЕЗДАННЫЙ	5	restore	contexts: a predicative short form
+БЕЗДЕФЕКТНЫЙ	3	restore	contexts: a predicative short form
+БЕЗУХИЙ	12	restore	contexts: a predicative short form
+БЕЛОРУКИЙ	1	restore	contexts: a predicative short form
+БЕНЗИННЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+БЕРГАМОТОВЫЙ	4	skip	contexts: other words (folk full forms, nouns, names, broken words)
+БЕРЕСКЛЕТОВЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+БЕРЦОВЫЙ	99	skip	contexts: other words (folk full forms, nouns, names, broken words)
+БЕСКЛАССОВЫЙ	7	restore	contexts: a predicative short form
+БЕСПЕРЕМЕННЫЙ	11	restore	contexts: a predicative short form
+БЕСПЛАНОВЫЙ	5	restore	contexts: a predicative short form
+БЛИКОВЫЙ	2	skip	contexts: other words (folk full forms, nouns, names, broken words)
+БЛИННЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+БЛОШИНЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+БОДУЧИЙ	6	restore	contexts: a predicative short form
+БОЛЬШЕГУБЫЙ	3	restore	contexts: a predicative short form
+БОЛЬШЕЛОБЫЙ	1	restore	contexts: a predicative short form
+БОЛЬШЕРУКИЙ	33	restore	contexts: a predicative short form
+БОМБОВЫЙ	115	skip	contexts: other words (folk full forms, nouns, names, broken words)
+БОРЩОВЫЙ	8	skip	contexts: other words (folk full forms, nouns, names, broken words)
+БОСТОНОВЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+БРАНЫЙ	2252	skip	contexts: other words (folk full forms, nouns, names, broken words)
+БРЕЗЕНТОВЫЙ	4	skip	contexts: other words (folk full forms, nouns, names, broken words)
+БРИЛЬЯНТОВЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+БРИТОГОЛОВЫЙ	46	restore	contexts: a predicative short form
+БРОМИСТЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+БРОНЕТАНКОВЫЙ	15	skip	contexts: other words (folk full forms, nouns, names, broken words)
+БРУСКОВАТЫЙ	9	restore	contexts: a predicative short form
+БРУСЧАТЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+БРЮШИННЫЙ	4	skip	contexts: other words (folk full forms, nouns, names, broken words)
+БУГОРЧАТЫЙ	5	restore	contexts: a predicative short form
+БУНЧУКОВЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ВАГОННЫЙ	4	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ВЕТРЯНЫЙ	30	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ВИНИЛОВЫЙ	2	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ВИННОВЫЙ	32	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ВИТРИННЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ВЛАЖНОСТНЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ВНЕШНЕТОРГОВЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ВНУЧАТЫЙ	79	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ВОДОРОСЛЕВЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ВОЗГОРАЕМЫЙ	1	restore	contexts: a predicative short form
+ВОЛЬНООТПУЩЕННЫЙ	23	restore	contexts: a predicative short form
+ВОЛЬФРАМОВЫЙ	7	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ВОРОБЬИНЫЙ	11	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ВРУБОВЫЙ	3	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ВЫСОКОУВАЖАЕМЫЙ	2	restore	contexts: a predicative short form
+ВЯЗКОУПРУГИЙ	2	restore	contexts: a predicative short form
+ГАЗОННЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ГАОЛЯНОВЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ГАРУСНЫЙ	6	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ГИДРОПОННЫЙ	1	restore	contexts: a predicative short form
+ГИЛЬЗОВЫЙ	6	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ГЛАЗЧАТЫЙ	11	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ГЛУБОКОУВАЖАЕМЫЙ	4	restore	contexts: a predicative short form
+ГОДОВАЛЫЙ	170	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ГОРЯЧЕНЬКИЙ	5	restore	contexts: a predicative short form
+ГРЕБЕНЧАТЫЙ	1	restore	contexts: a predicative short form
+ГРОШОВЫЙ	21	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ДАЧНЫЙ	21	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ДЕЛЬТОВЫЙ	12	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ДЕРМАТИНОВЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ДИАЛОГОВЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ДЛИННОПОЛЫЙ	7	restore	contexts: a predicative short form
+ДОЛГОГРИВЫЙ	8	restore	contexts: a predicative short form
+ДОЛГОПОЛЫЙ	4	restore	contexts: a predicative short form
+ДОМЕННЫЙ	2	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ДОМОТКАНЫЙ	7	restore	contexts: a predicative short form
+ДОННЫЙ	2	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ДОРЕВОЛЮЦИОННЫЙ	2	restore	contexts: a predicative short form
+ДЮЙМОВЫЙ	3	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ЕРУНДОВЫЙ	2	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ЖАККАРДОВЫЙ	12	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ЖАНРОВЫЙ	7	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ЖЕЛТОКРЫЛЫЙ	10	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ЖЕЛТОНОСЫЙ	4	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ЖЕСТКОКРЫЛЫЙ	4	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ЖИРАФОВЫЙ	7	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ЖУРАВЛИНЫЙ	25	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ЗАВЕДОМЫЙ	31	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ЗАВЗЯТЫЙ	18	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ЗАКАДРОВЫЙ	3	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ЗАМШЕВЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ЗАРОДЫШЕВЫЙ	3	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ЗДОРОВЕННЫЙ	43	restore	contexts: a predicative short form
+ЗЕЛЕНОВАТО-СИНИЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ЗЛАТОВЕРХИЙ	5	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ЗОБАСТЫЙ	5	restore	contexts: a predicative short form
+ЗОЛОТОГРИВЫЙ	2	restore	contexts: a predicative short form
+ИБИСОВЫЙ	4	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ИВОВЫЙ	24	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ИЗВЕСТКОВЫЙ	4	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ИЗЮБРОВЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ИЛЛЮСТРАЦИОННЫЙ	1	restore	contexts: a predicative short form
+ИЛОВЫЙ	11	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ИЛЬМОВЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ИСПЫТУЕМЫЙ	98	restore	contexts: a predicative short form
+ИСТЫЙ	19586	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ИТОГОВЫЙ	2	restore	contexts: a predicative short form
+КАБАРЖИНЫЙ	7	skip	contexts: other words (folk full forms, nouns, names, broken words)
+КАДАСТРОВЫЙ	6	skip	contexts: other words (folk full forms, nouns, names, broken words)
+КАЗАРМЕННЫЙ	3	restore	contexts: a predicative short form
+КАЛЬЦИЕВЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+КАПРОНОВЫЙ	5	skip	contexts: other words (folk full forms, nouns, names, broken words)
+КАРАКУЛЕВЫЙ	6	skip	contexts: other words (folk full forms, nouns, names, broken words)
+КАРАСИНЫЙ	246	skip	contexts: other words (folk full forms, nouns, names, broken words)
+КАРСТОВЫЙ	3	skip	contexts: other words (folk full forms, nouns, names, broken words)
+КАССОВЫЙ	86	skip	contexts: other words (folk full forms, nouns, names, broken words)
+КАСТОРОВЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+КАШЕМИРОВЫЙ	2	skip	contexts: other words (folk full forms, nouns, names, broken words)
+КВАНТОВЫЙ	5	restore	contexts: a predicative short form
+КВИНТОВЫЙ	164	skip	contexts: other words (folk full forms, nouns, names, broken words)
+КЕРОСИНОВЫЙ	2	skip	contexts: other words (folk full forms, nouns, names, broken words)
+КИЛОМЕТРОВЫЙ	2	skip	contexts: other words (folk full forms, nouns, names, broken words)
+КИРЗОВЫЙ	4	skip	contexts: other words (folk full forms, nouns, names, broken words)
+КЛАДЕНЫЙ	147	restore	contexts: a predicative short form
+КЛОКАСТЫЙ	7	restore	contexts: a predicative short form
+КНИГОТОРГОВЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+КОБЕЛИНЫЙ	1925	skip	contexts: other words (folk full forms, nouns, names, broken words)
+КОДОВЫЙ	23	skip	contexts: other words (folk full forms, nouns, names, broken words)
+КОЛЕНЧАТЫЙ	8	restore	contexts: a predicative short form
+КОЛОНЧАТЫЙ	1	restore	contexts: a predicative short form
+КОЛОСИСТЫЙ	18	restore	contexts: a predicative short form
+КОНОПЛЯНЫЙ	10	skip	contexts: other words (folk full forms, nouns, names, broken words)
+КОНТРАЛЬТОВЫЙ	2	skip	contexts: other words (folk full forms, nouns, names, broken words)
+КООРДИНАЦИОННЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+КОСТОЧКОВЫЙ	6	skip	contexts: other words (folk full forms, nouns, names, broken words)
+КРАБОВЫЙ	15	skip	contexts: other words (folk full forms, nouns, names, broken words)
+КРУТОРОГИЙ	122	skip	contexts: other words (folk full forms, nouns, names, broken words)
+КУБКОВЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+КУЛЬТОВЫЙ	7	skip	contexts: other words (folk full forms, nouns, names, broken words)
+КУМАЧОВЫЙ	6	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ЛАБИРИНТОВЫЙ	2	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ЛАВАНДОВЫЙ	2	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ЛАВИННЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ЛАКМУСОВЫЙ	37	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ЛАМИНАРИЕВЫЙ	3	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ЛАМПОВЫЙ	12	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ЛЕГАВЫЙ	11	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ЛЕКЦИОННЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ЛЕОПАРДОВЫЙ	46	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ЛИАНОВЫЙ	21	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ЛИТИЕВЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ЛИТРОВЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ЛОСИНОВЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ЛОШАДИНЫЙ	51	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ЛУПОГЛАЗЫЙ	341	restore	contexts: a predicative short form
+ЛЫСЕНЬКИЙ	1	restore	contexts: a predicative short form
+ЛЮТНЕВЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ЛЯГУШИНЫЙ	3	skip	contexts: other words (folk full forms, nouns, names, broken words)
+МАГАЗИННЫЙ	17	skip	contexts: other words (folk full forms, nouns, names, broken words)
+МАГНИЕВЫЙ	5	skip	contexts: other words (folk full forms, nouns, names, broken words)
+МАГНОЛИЕВЫЙ	2	skip	contexts: other words (folk full forms, nouns, names, broken words)
+МАЙОРАНОВЫЙ	7	skip	contexts: other words (folk full forms, nouns, names, broken words)
+МАКАРОННЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+МАЛАХИТОВЫЙ	75	skip	contexts: other words (folk full forms, nouns, names, broken words)
+МАЛЬВОВЫЙ	7	skip	contexts: other words (folk full forms, nouns, names, broken words)
+МАЛЮСЕНЬКИЙ	44	skip	contexts: other words (folk full forms, nouns, names, broken words)
+МАНГОВЫЙ	32	skip	contexts: other words (folk full forms, nouns, names, broken words)
+МАНГРОВЫЙ	716	skip	contexts: other words (folk full forms, nouns, names, broken words)
+МАРГАНЦЕВЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+МАРГАНЦОВЫЙ	2	skip	contexts: other words (folk full forms, nouns, names, broken words)
+МАТЧЕВЫЙ	9	skip	contexts: other words (folk full forms, nouns, names, broken words)
+МЕЛЬХИОРОВЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+МЕНТОЛОВЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+МЕТРОВЫЙ	7	skip	contexts: other words (folk full forms, nouns, names, broken words)
+МИКРОФОННЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+МИОЦЕНОВЫЙ	4	skip	contexts: other words (folk full forms, nouns, names, broken words)
+МНОГОГЛАВЫЙ	40	restore	contexts: a predicative short form
+МНОГОКИЛОМЕТРОВЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+МНОГОМЕТРОВЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+МОДЕРНОВЫЙ	12	restore	contexts: a predicative short form
+МОЖЖЕВЕЛОВЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+МОТОСТРЕЛКОВЫЙ	3402	skip	contexts: other words (folk full forms, nouns, names, broken words)
+МУРАВЬИНЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+МУХОРТЫЙ	15	restore	contexts: a predicative short form
+МШАНЫЙ	4	skip	contexts: other words (folk full forms, nouns, names, broken words)
+МЯКОНЬКИЙ	13	restore	contexts: a predicative short form
+НАЛОГОВЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+НАРОДНОХОЗЯЙСТВЕННЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+НАТРИЕВЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+НЕБЫВАЛЫЙ	45	restore	contexts: a predicative short form
+НЕВЕЧЕРНИЙ	7	skip	contexts: other words (folk full forms, nouns, names, broken words)
+НЕИСПОЛНЕННЫЙ	45	restore	contexts: a predicative short form
+НЕЛЬМОВЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+НЕПОЛОВОЗРЕЛЫЙ	1	restore	contexts: a predicative short form
+НЕУПРУГИЙ	6	restore	contexts: a predicative short form
+НИЗИННЫЙ	3	restore	contexts: a predicative short form
+НИКЕЛЕВЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+НОВООТКРЫТЫЙ	2	restore	contexts: a predicative short form
+НУКЛЕИНОВЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ОБЕТОВАННЫЙ	13	restore	contexts: a predicative short form
+ОБРЯДОВЫЙ	10	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ОВСЯНЫЙ	18	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ОГЛАШЕННЫЙ	5	restore	contexts: a predicative short form
+ОЗИМЫЙ	30	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ОКОННЫЙ	4	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ОКУНЕВЫЙ	7	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ОПОКОВЫЙ	3	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ОПТОВЫЙ	4	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ОРКЕСТРОВЫЙ	1	restore	contexts: a predicative short form
+ОСТРОВЕРХИЙ	22	restore	contexts: a predicative short form
+ОСТРОГРУДЫЙ	5	restore	contexts: a predicative short form
+ОЧЕРЕТЯНЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ОЧЕРКОВЫЙ	4	restore	contexts: a predicative short form
+ПАДЕВЫЙ	3	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ПАДУБОВЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ПАЛЕВЫЙ	1330	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ПАЛИСАНДРОВЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ПАЛЛАДИЕВЫЙ	11	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ПАРЧОВЫЙ	13	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ПАСТУШЕСКИЙ	20	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ПАТРУЛЬНЫЙ	2	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ПАШЕННЫЙ	2	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ПЕЛЕСЫЙ	5	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ПЕРЕПЕЛЕСЫЙ	3	restore	contexts: a predicative short form
+ПЕРЕПЕЛИНЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ПЕРЕПОНЧАТОКРЫЛЫЙ	2	restore	contexts: a predicative short form
+ПЕТУШИНЫЙ	54	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ПЛАСТИКОВЫЙ	3	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ПЛАСТИЛИНОВЫЙ	2	restore	contexts: a predicative short form
+ПЛАТИНОВЫЙ	5	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ПЛЮШЕВЫЙ	11	restore	contexts: a predicative short form
+ПОВАРЕННЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ПОДКОРКОВЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ПОДОХОДНЫЙ	3	restore	contexts: a predicative short form
+ПОДРОСТКОВЫЙ	1	restore	contexts: a predicative short form
+ПОДСОЛНУХОВЫЙ	9	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ПОДУЗДОВАТЫЙ	45	restore	contexts: a predicative short form
+ПОДУЗДЫЙ	3	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ПОДШИПНИКОВЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ПОЗАПРОШЛЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ПОЛОТНЯНЫЙ	51	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ПОЛУДЕННЫЙ	40	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ПОНТОННЫЙ	2	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ПОРОГОВЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ПОСЕЛКОВЫЙ	3	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ПОЧТОВЫЙ	97	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ПРАВОФЛАНГОВЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ПРЕССОВЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ПРИДВОРНЫЙ	17	restore	contexts: a predicative short form
+ПРИПОРТОВЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ПРОБКОВЫЙ	3	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ПРОДУКТОВЫЙ	2	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ПРОСТЕНЬКИЙ	9	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ПРОТИВОПРАВИТЕЛЬСТВЕННЫЙ	3	restore	contexts: a predicative short form
+ПРОТИВОТАНКОВЫЙ	7	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ПСОВЫЙ	26	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ПУЛЬСОВЫЙ	2	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ПУСТОЗВОННЫЙ	9	restore	contexts: a predicative short form
+ПУШЕЧНЫЙ	4	skip	contexts: other words (folk full forms, nouns, names, broken words)
+РАДИЕВЫЙ	3	skip	contexts: other words (folk full forms, nouns, names, broken words)
+РАКЕТНЫЙ	22	skip	contexts: other words (folk full forms, nouns, names, broken words)
+РАПСОВЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+РЕВЕННЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+РЕЛИКТОВЫЙ	1	restore	contexts: a predicative short form
+РЕМОНТНЫЙ	3	skip	contexts: other words (folk full forms, nouns, names, broken words)
+РЕПЧАТЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+РЕСТОРАННЫЙ	2	restore	contexts: a predicative short form
+РИБОНУКЛЕИНОВЫЙ	2	skip	contexts: other words (folk full forms, nouns, names, broken words)
+РОДОДЕНДРОВЫЙ	3	skip	contexts: other words (folk full forms, nouns, names, broken words)
+РОСНЫЙ	42	skip	contexts: other words (folk full forms, nouns, names, broken words)
+РОТНЫЙ	59	skip	contexts: other words (folk full forms, nouns, names, broken words)
+РУДОКОПНЫЙ	16	skip	contexts: other words (folk full forms, nouns, names, broken words)
+РУСОГОЛОВЫЙ	23	restore	contexts: a predicative short form
+РЫБОПРОМЫСЛОВЫЙ	2	skip	contexts: other words (folk full forms, nouns, names, broken words)
+САЛАМАНДРОВЫЙ	72	skip	contexts: other words (folk full forms, nouns, names, broken words)
+САЛЬДОВЫЙ	54	skip	contexts: other words (folk full forms, nouns, names, broken words)
+САМОГОННЫЙ	2	skip	contexts: other words (folk full forms, nouns, names, broken words)
+САМОДЕЛКОВЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+САНТИМЕТРОВЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+САПФИРОВЫЙ	2	skip	contexts: other words (folk full forms, nouns, names, broken words)
+САРАНЧОВЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+СВЕРХВЫСОКИЙ	5	restore	contexts: a predicative short form
+СВЕРХПЛАНОВЫЙ	4	skip	contexts: other words (folk full forms, nouns, names, broken words)
+СВЕРХТЯЖЁЛЫЙ	1	restore	contexts: a predicative short form
+СВЕТЛО-КОРИЧНЕВЫЙ	9	skip	contexts: other words (folk full forms, nouns, names, broken words)
+СВЕТЛОКУДРЫЙ	18	restore	contexts: a predicative short form
+СВИЛЕВАТЫЙ	11	restore	contexts: a predicative short form
+СВИНОГОЛОВЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+СЕЛИТРЯНЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+СЕРЕБРЯНЫЙ	787	restore	contexts: a predicative short form
+СЕРЕНЬКИЙ	9	restore	contexts: a predicative short form
+СИТЦЕВЫЙ	10	skip	contexts: other words (folk full forms, nouns, names, broken words)
+СЛАБОИЗВИЛИСТЫЙ	1	restore	contexts: a predicative short form
+СЛАБОКИСЛЫЙ	1	restore	contexts: a predicative short form
+СЛИВОВЫЙ	5	skip	contexts: other words (folk full forms, nouns, names, broken words)
+СЛУЖИВЫЙ	3	skip	contexts: other words (folk full forms, nouns, names, broken words)
+СМОРОДИННЫЙ	3	skip	contexts: other words (folk full forms, nouns, names, broken words)
+СОДОВЫЙ	2	skip	contexts: other words (folk full forms, nouns, names, broken words)
+СОЕВЫЙ	17	skip	contexts: other words (folk full forms, nouns, names, broken words)
+СОЛОВЬИНЫЙ	32	skip	contexts: other words (folk full forms, nouns, names, broken words)
+СОЛОНЧАКОВЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+СОЛЯНЫЙ	13	skip	contexts: other words (folk full forms, nouns, names, broken words)
+СОРГОВЫЙ	139	skip	contexts: other words (folk full forms, nouns, names, broken words)
+СОТЕННЫЙ	40	skip	contexts: other words (folk full forms, nouns, names, broken words)
+СПУТНИКОВЫЙ	3	skip	contexts: other words (folk full forms, nouns, names, broken words)
+СРЕДНЕВЕКОВЫЙ	32	restore	contexts: a predicative short form
+СТАДИОННЫЙ	1	restore	contexts: a predicative short form
+СТАЛАКТИТОВЫЙ	2	skip	contexts: other words (folk full forms, nouns, names, broken words)
+СТАРТОВЫЙ	7	skip	contexts: other words (folk full forms, nouns, names, broken words)
+СТООКИЙ	6	restore	contexts: a predicative short form
+СТРЕКОЗИНЫЙ	6	skip	contexts: other words (folk full forms, nouns, names, broken words)
+СУКОННЫЙ	22	restore	contexts: a predicative short form
+СХВАТЧИВЫЙ	27	restore	contexts: a predicative short form
+ТАБАЧНЫЙ	6	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ТВИДОВЫЙ	13	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ТЕЗОИМЕНИТЫЙ	54	restore	contexts: a predicative short form
+ТЕННИСНЫЙ	3	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ТЕПЛОСТОЙКИЙ	6	restore	contexts: a predicative short form
+ТЕПЛОУСТОЙЧИВЫЙ	2	restore	contexts: a predicative short form
+ТЕРРАКОТОВЫЙ	8	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ТЕТЕРЕВИНЫЙ	10	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ТИГРИНЫЙ	10	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ТИХЕНЬКИЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ТКАНЕВЫЙ	3	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ТОВАРИЩЕСКИЙ	674	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ТОЛЕВЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ТОЛСТОНОСЫЙ	30	restore	contexts: a predicative short form
+ТОНЕНЬКИЙ	104	restore	contexts: a predicative short form
+ТОПОЛИНЫЙ	32	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ТОРИЕВЫЙ	7	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ТРИАСОВЫЙ	2	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ТРИДЕВЯТЫЙ	3	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ТРОННЫЙ	2	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ТУЕВЫЙ	574	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ТУПОРЫЛЫЙ	133	restore	contexts: a predicative short form
+ТУРМАЛИНОВЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ТЮЛЕВЫЙ	14	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ТЯГЛЫЙ	25	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ТЯГОВЫЙ	9	skip	contexts: other words (folk full forms, nouns, names, broken words)
+УГЛЕКИСЛЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+УЗЛИСТЫЙ	2	restore	contexts: a predicative short form
+УЛИТКОВЫЙ	3	skip	contexts: other words (folk full forms, nouns, names, broken words)
+УЛЬТРАУСТОЙЧИВЫЙ	1	restore	contexts: a predicative short form
+УСОНОГИЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+УСТУПНЫЙ	17	skip	contexts: other words (folk full forms, nouns, names, broken words)
+УТЛЫЙ	751	skip	contexts: other words (folk full forms, nouns, names, broken words)
+УЧАСТКОВЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ФЕРМОВЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ФИБРОВЫЙ	54	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ФИЛЬДЕКОСОВЫЙ	8	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ФИЛЬДЕПЕРСОВЫЙ	6	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ФИНАНСОВЫЙ	11	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ФИСТАШКОВЫЙ	37	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ФЛЕЙТОВЫЙ	215	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ФОЛИЕВЫЙ	5	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ФРАЗОВЫЙ	12	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ФРАЧНЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ФРЕСКОВЫЙ	33	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ФУГОВЫЙ	33	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ХИТИНОВЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ХОЛДИНГОВЫЙ	7	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ХОРДОВЫЙ	35	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ЦАНГОВЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ЦВЕТОЧНЫЙ	5	restore	contexts: a predicative short form
+ЦЕЛИННЫЙ	2	restore	contexts: a predicative short form
+ЦИТРУСОВЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ЧЕПУХОВЫЙ	9	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ЧЕРНОМОРДЫЙ	8	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ЧЕТВЕРОНОГИЙ	118	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ЧЕШУЕКРЫЛЫЙ	34	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ШАГРЕНЕВЫЙ	6	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ШАРЖЕВЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ШИЛОЗАДЫЙ	5	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ШИХТОВЫЙ	3	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ШЛАКОВЫЙ	2	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ШМЕЛИНЫЙ	7	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ШТАНГОВЫЙ	7	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ЩЕДРОВАТЫЙ	8	restore	contexts: a predicative short form
+ЩУПЛЕНЬКИЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ЭБЕНОВЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ЯБЛОНЕВЫЙ	16	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ЯГУАРОВЫЙ	37	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ЯЙЦЕНОСКИЙ	12	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ЯМИСТЫЙ	8	restore	contexts: a predicative short form
+ЯСТРЕБИНЫЙ	13	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ЯЧЕЙКОВЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ЯЧМЕННЫЙ	22	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ЯЧНЕВЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
+ЯШМОВЫЙ	1	skip	contexts: other words (folk full forms, nouns, names, broken words)
