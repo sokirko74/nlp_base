@@ -692,3 +692,15 @@ Solzhenitsyn), ПРИЛГАТЬ (`столько прилгано`, `истин�
 `подрулённый (авиац.)`). The others stay removed: misprints (`отчаленный крик` for `отчаянный`, `повранном поясе` for
 `повреждённом`, `дворец подовран` for `подорван`), Serbian `удружена`, nouns (`шушукан`), a short adjective (`ветерок
 прислужен`, Капнист), single errors (`превалированное`).
+
+## Short forms of Wiktionary only, rechecked
+The 1386 adjectives of `short_only_wiki.tsv` with "flibusta 0" (the small corpus) were rechecked with the full corpus
+(Flibusta with >= 3 ratings, the books of Russian writers with a Wikipedia article, Wikipedia): 347 have a form m, f or
+pl (lowercase, not a form of another word of aot), their distinct contexts were read (a text reprinted in several
+editions is one context). Added 167 adjectives, 661 forms (`add_wiki_short_forms.py --report
+result/wiki_short_forms_added2.tsv`), at least two distinct predicative contexts, mostly of science and technology:
+`гидроксид мышьяка амфотерен`, `множества дизъюнктны`, `точка и прямая инцидентны`, `токсины термолабильны`, `квантовая
+физика нелокальна`, `Аннушка была домоседлива`, `жених был беден, нечиновен`. Not added (180): pre-reform broken
+words (`акающ-ія`, `близлежащ-ій`), folk full forms of an attribute (`тутошни казаки`, `чужедальня сторонушка`), nouns
+(`горнична`), broken words (`компьютерны-ми`), one context. 1039 still have no form. The comparison: `ADJ_SHORT: only
+wiki` 1500 -> 1333, equal adjective pairs 14810 -> 14966.
