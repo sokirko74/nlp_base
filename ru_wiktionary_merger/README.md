@@ -125,8 +125,8 @@ The Lua module of `прил-ru` (4253 articles) builds the comparative and the s
 `~` or ✕ in the index, also of relative ones (`гиперзвукове́е`, `кружко́вы`); unless the article gives them
 (`степень=`, `srt-sg-m=`) they get the mark `module`, and `compare_with_aot.py` does not count them as a difference if
 aot does not have them. Errors of the articles: `степень=1` in `прил-ru` is shown as `1` (`взаимозависимый`, a
-warning, no comparative), `{{{основа1}}}` instead of the short masculine form (107 articles, a warning), `степень` of
-`хороший` gives the forms of `лучший` (see `compare_decisions.tsv`).
+warning, no comparative), `{{{основа1}}}` instead of the short masculine form (107 articles, a warning). Not an error: `степень` of `хороший`
+gives `лучший` as the comparative, aot has it as the superlative (`convention` in `compare_decisions.tsv`).
 
 ### Verbs
 The sections of the table: `Настоящее время`, `Будущее время`, `Настоящее/будущее время` (`npst-sg-1` ...
@@ -239,6 +239,8 @@ Reasons:
 - `wiki_no_form`: aot has the second genitive, the optional parameter `Р` of the article is empty, aot is kept;
 - `wiki_error`: the form of Wiktionary is wrong for this category (`блинов` in the parameter `Р`), it is not added;
 - `wiki_doubtful`: the form is doubtful, it is not added until it is checked in a corpus;
+- `convention`: the dictionaries classify the form differently and both are right (`лучший` is the superlative of
+  ХОРОШИЙ in aot and the comparative in Wiktionary; Ushakov: "сравн. к хороший");
 - `aot_adjective`: the participle of Wiktionary (`уважаемый` of `уважать`) is a separate adjective in aot
   (`УВАЖАЕМЫЙ A`), not an error of Wiktionary.
 
