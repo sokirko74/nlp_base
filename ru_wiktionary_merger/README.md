@@ -806,3 +806,13 @@ Wiktionary, whose index marks it as difficult (`ж 1a÷` of `Вязьма`, Zali
 contexts (`военных спецев`, `все поедут в пионерлагери`, `из Коломн и Калуг`), the frequent ones that Wiktionary lacks
 (`иг` 17881, `свеч` 17010, `прожекторы`, `князи`, `костьми`, `гроздей`, `адресы`), homographs only (`сот`, `чек`).
 Equal noun pairs 69970 -> 69989.
+
+## Instrumental singular in -ою/-ею
+```
+python add_instrumental_variants.py --input ../data/Russian/morphs.json --output ../data/Russian/morphs.json
+```
+Wiktionary gives the instrumental singular in -ою/-ею of the feminine nouns, aot lacks it for 148 toponyms
+(`Абхазиею`, `Австриею`, `Россиею`) and 9 common nouns (`сковородою`, `геоэкологиею`). The forms are added (they do not
+make homonyms) with the stress on the vowel of the form in -ой/-ей; the toponyms with the gramcode `Bb` (N
+fem,sg,ins,arch), the common nouns with the gramcode of the form in -ой/-ей, as the other common nouns of aot (`армиею`,
+`кошкою`). Not changed: the surnames of both genders (`Бульба`, `Вайда`, 55). Equal noun pairs 69989 -> 70129.
