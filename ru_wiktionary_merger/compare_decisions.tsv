@@ -2915,3 +2915,13 @@ lemma	pos	reason	differences	comment	wiktionary_fix	wiktionary_status
 ЩУПАЛЬЦЕ	N	wiki_no_form	N acc,neu,pl: 0 / -ЬЦЫ | N neu,nom,pl: 0 / -ЬЦЫ	aot has the form, Wiktionary does not; corpus 2204 (corpus >= 11) (plural_variants_only_aot.tsv)	щупальце: добавить вариант им./вин. мн. щупальцы (разг.)	
 ЭЛЕКТРОБАТАРЕЯ	N	wiki_no_form	N acc,fem,pl: 0 / -И | N fem,gen,pl: 0 / -Й	aot has the form, Wiktionary does not; corpus 49 (corpus >= 11) (plural_variants_only_aot.tsv)	электробатарея: добавить вариант род. мн. электробатарей	
 ЯНЫЧАР	N	wiki_no_form	N acc,mas,pl: 0 / -ОВ | N gen,mas,pl: 0 / -ОВ	aot has the form, Wiktionary does not; corpus 1204 (corpus >= 11) (plural_variants_only_aot.tsv)	янычар: добавить вариант род./вин. мн. янычаров (устар.)	
+И	N	convention	N 0,fem,mas; 0,neu: only wiki	the name of a letter (точки над и); letters are not added to aot (the user decided 2026-12-01: a homonym of a frequent function word, aot has no letter names)		
+И	PARTICLE	convention	PARTICLE: only wiki	the intensifying particle (и ты, Брут; и не думай); aot has the conjunction only; the particle and the conjunction are told apart by syntax, a homonym of the most frequent word would only add ambiguity		
+Я	N	convention	N 0,neu: only wiki	the name of a letter; letters are not added to aot (the user decided 2026-12-01)		
+А	N	convention	N 0,neu: only wiki	the name of a letter; letters are not added to aot (the user decided 2026-12-01)		
+О	N	convention	N 0,fem,mas; 0,neu: only wiki	the name of a letter; letters are not added to aot (the user decided 2026-12-01)		
+У	N	convention	N 0,neu: only wiki	the name of a letter; letters are not added to aot (the user decided 2026-12-01)		
+ОН	N	convention	N 0,neu: only wiki	the name of an Old Cyrillic letter; letters are not added to aot (the user decided 2026-12-01)		
+ЕСТЬ	N	convention	N 0,neu: only wiki	the name of an Old Cyrillic letter; letters are not added to aot (the user decided 2026-12-01)		
+ЖЕ	N	convention	N 0,neu: only wiki	the name of a letter; letters are not added to aot (the user decided 2026-12-01)		
+НИ	N	convention	N 0,neu: only wiki	the name of a Greek letter; letters are not added to aot (the user decided 2026-12-01)		

@@ -834,3 +834,23 @@ The stress is that of `result/verbs.jsonl`; it lists only the nominative of a pa
 vowel, and the forms in -нувш- without stress in Wiktionary take the stressed vowel of the infinitive of aot. The
 gerunds of aot that Wiktionary lacks are kept (188: `повиснув` 19196, `привыкнув` 14835; 7 with corpus 0 have too few
 uses of the other gerund to remove them). Equal verb pairs 26537 -> 26552.
+
+## Rare homonyms of frequent words
+```
+python add_rare_homonyms.py --input ../data/Russian/morphs.json --output ../data/Russian/morphs.json
+slf_convert --to-mrd --slf empty.slf --mwz ../data/Russian/project.mwz --user guest
+```
+The words of Wiktionary that are homonyms of very frequent words and are found in the corpus (`Эдгар По`, `река По`
+and the preposition `по`) are added to the dictionary, but they should not reach the syntax: the frequent homonym gets
+the weight 100000 in `../data/Russian/StatData.txt` (the homonyms not listed there have the weight 1), and the Mapost
+rule `Rule_DeleteRareHomonyms` (`Source/synan/MAPostLib`, the test `TestMapost/test/Russian/rare_homonyms.txt`)
+removes a homonym whose weight is 100000 times less than the weight of another homonym of the word, before all other
+rules. The weights up to 10000 keep their old meaning (synan removes 1:1000 in `DeleteHomOneToThousand` and prefers
+the 1:50 variants). This is a crutch until a contextual disambiguation. The decisions are in `rare_homonyms.tsv`: the
+new lemma takes the flexia and type models of a model lemma, the stress of all forms, the StatData line (the script
+checks it is there) and the corpus evidence:
+- По: the surname (as ДЮМА, `Эдгар По`, `Эдгара По` 13142) and the river (as МИССИСИПИ, `реки По` 2172).
+- Но: the Japanese theatre (as КАБУКИ, `театр Но`, `маски театра но` 1067) and the Korean surname (as ДЮМА,
+  `президент Но Му Хён`, `Но Му` 307); StatData gives 100000 to both the conjunction and the interjection НО.
+- Или: the river (as МИССИСИПИ, `в долине реки Или` 1406; also the town Ely, `собор в Или`); StatData gives 100000 to
+  both the conjunction and the particle ИЛИ.
