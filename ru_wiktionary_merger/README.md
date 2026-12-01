@@ -790,3 +790,19 @@ contexts show other words or one use (`последний из рода ртут
 212 with >= 5 uses (many of them are homonyms in Wiktionary: `зуб`, `колено`, `лист` have another article with the
 plural), 29 with homographs only (`будущее`, `сахар`). The type grammem `sing_tant` is not changed (aot has it for 25144
 nouns with the plural). Equal noun pairs 69876 -> 69970.
+
+## Variant plural forms of aot only
+```
+python remove_aot_plural_variants.py --input ../data/Russian/morphs.json --output ../data/Russian/morphs.json
+```
+302 common nouns have plural forms in aot that Wiktionary does not give; for 120 with one aot paradigm the forms are
+new words (`адресы`, `свеч`, `костьми`; for 113 only the gramcodes differ, 69 have several paradigms). The decisions
+are in `plural_variants_only_aot.tsv`: the lowercase corpus frequency of the forms that are not forms of other words,
+the contexts of 1-10 uses were read. Removed the forms of 23 nouns: corpus 0 (14: `велокресл`, `видеомонтажов`,
+`бугульм`, `радиоэх`) and contexts of other words (`Москв.` and `Лапт.` are abbreviations, `Сердцев` a surname, `Дубен`
+another town, `оттопок` another word). `видеомонтажов`, `строймонтажов`, `шефмонтажов` are replaced by the forms of
+Wiktionary (`видеомонтажей`); the genitive plural of 13 towns and of `лапта`, `радиоэхо` is left without a form, as in
+Wiktionary, whose index marks it as difficult (`ж 1a÷` of `Вязьма`, Zaliznyak's `затрудн.`). Kept 97: the forms of the
+contexts (`военных спецев`, `все поедут в пионерлагери`, `из Коломн и Калуг`), the frequent ones that Wiktionary lacks
+(`иг` 17881, `свеч` 17010, `прожекторы`, `князи`, `костьми`, `гроздей`, `адресы`), homographs only (`сот`, `чек`).
+Equal noun pairs 69970 -> 69989.

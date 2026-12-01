@@ -1,0 +1,122 @@
+# the nouns whose plural in aot has variant forms that Wiktionary does not give (адресы, свеч); corpus: the lowercase frequency of these forms that are not forms of other words (the full corpus of 2026-11-29), the contexts of 1-10 uses were read
+lemma	forms	corpus	decision	reason
+АДРЕС	адресы	558	keep	corpus >= 11
+АЙВА	айв	480	keep	corpus >= 11
+АКЦЕНТИРОВКА	акцентировок	4	keep	contexts: баланса акцентировок
+АЛМА-АТА	алма-ат	2	remove	contexts: алма-ат[инскими] is broken
+АНДЫ	андов	0	keep	homographs only: андов
+АРШИН	аршинов	0	keep	homographs only: аршинов
+БАБУШКИН	бабушкинов	2	remove	contexts: one use
+БАЛАХНА	балахон	0	keep	homographs only: балахон
+БАРИН	бары	0	keep	homographs only: бары
+БАШКА	башок	48	keep	corpus >= 11
+БЛЮДЦЕ	блюдцев	107	keep	corpus >= 11
+БОТИНОК	ботинков	239	keep	corpus >= 11
+БУГУЛЬМА	бугульм	0	remove	corpus 0
+ВЕЛОКРЕСЛО	велокресл	0	remove	corpus 0
+ВЕТФЕЛЬДШЕР	ветфельдшеры	2	keep	contexts: конюхи, кузнецы, ветфельдшеры
+ВИДЕОМОНТАЖ	видеомонтажов	0	remove	corpus 0
+ВОРОХ	ворохи	1796	keep	corpus >= 11
+ВЯЗЬМА	вязьм	0	remove	corpus 0
+ГОД	лета	0	keep	homographs only: лета
+ГОЛБЕЦ	голбцов	9	keep	contexts: крестов и голбцов
+ГРОЗДЬ	гроздей гроздям гроздями гроздях	2680	keep	corpus >= 11
+ГУЛЬКЕВИЧИ	гулькевич	0	keep	homographs only: гулькевич
+ДЕЛО	делов	0	keep	homographs only: делов
+ДУБНА	дубен	1	remove	contexts: Дубен is another town
+ДУПЛО	дупл	53	keep	corpus >= 11
+ЕЛЬНЯ	елен	0	keep	homographs only: елен
+ЗАРЯ	зарям	268	keep	corpus >= 11
+ЗВЕРЬ	зверьми	4826	keep	corpus >= 11
+ЗЛО	злам злами злах	115	keep	corpus >= 11
+ЗОЛОТЦЕ	золотцев	0	keep	homographs only: золотцев
+ИГО	иг	17881	keep	corpus >= 11
+КАЗНА	казн	161	keep	corpus >= 11
+КАРАЧЕВ	карачевов	0	remove	corpus 0
+КЕД	кедов	519	keep	corpus >= 11
+КНЯЗЬ	князи	11852	keep	corpus >= 11
+КОЛОМНА	коломн	1	keep	contexts: из Коломн и Калуг
+КОРМА	корм	0	keep	homographs only: корм
+КОРПУС	корпусы	1209	keep	corpus >= 11
+КОСТЬ	костьми	11638	keep	corpus >= 11
+КОШМА	кошм	299	keep	corpus >= 11
+КРАСА	крас	1103	keep	corpus >= 11
+КЮРИН	кюринов	0	remove	corpus 0
+ЛАГЕРЬ	лагери	2562	keep	corpus >= 11
+ЛАПТА	лапт	2	remove	contexts: Лапт. is an abbreviation
+ЛИТВА	литв	16	keep	corpus >= 11
+ЛОБНЯ	лобен	0	keep	homographs only: лобен
+ЛЫСЬВА	лысьв	0	remove	corpus 0
+МАЛЕЦ	мальцев	0	keep	homographs only: мальцев
+МАРКЕР	маркёры	0	keep	homographs only: маркёры
+МЕЖА	межей	583	keep	corpus >= 11
+МЕЧТА	мечт	1733	keep	corpus >= 11
+МОЛЬБА	мольб	349	keep	corpus >= 11
+МОСКВА	москв	6	remove	contexts: Москв. is an abbreviation
+МУЛЛА	мулл	3209	keep	corpus >= 11
+НАРОВЛЯ	наровель	0	remove	corpus 0
+НИДЕРЛАНДЫ	нидерланд	34	keep	corpus >= 11
+НОВОЗЫБКОВ	новозыбковов	0	remove	corpus 0
+НОЖНЫ	ножон	376	keep	corpus >= 11
+ОБЕЗЬЯНОЧЕЛОВЕК	обезьяночеловекам обезьяночеловеками обезьяночеловеках	7	keep	contexts: питекантропами, т. е. обезьяночеловеками
+ОБЖА	обж	75	keep	corpus >= 11
+ОВОД	оводы	2143	keep	corpus >= 11
+ОРДЕР	ордеры	409	keep	corpus >= 11
+ОСЕВКИ	осевков	0	remove	corpus 0
+ОТСЕВКИ	отсевок	13	keep	corpus >= 11
+ОТТОПКИ	оттопок	7	remove	contexts: оттопок is another word
+ПЕШНЯ	пешен	17	keep	corpus >= 11
+ПИОНЕРЛАГЕРЬ	пионерлагери	7	keep	contexts: все поедут в пионерлагери
+ПИРОСВЕЧА	пиросвечей	1	remove	contexts: one use
+ПЛЕВЕЛ	плевелов	153	keep	corpus >= 11
+ПЛУТНЯ	плутен	14	keep	corpus >= 11
+ПОЛЕНО	полен	289	keep	corpus >= 11
+ПОЛОТЕНЦЕ	полотенцев	136	keep	corpus >= 11
+ПОЛУТОН	полутоны	345	keep	corpus >= 11
+ПОРХОВ	порховов	0	remove	corpus 0
+ПРОЖЕКТОР	прожекторы	16121	keep	corpus >= 11
+ПЯЛЬЦЫ	пяльцев	284	keep	corpus >= 11
+РАДИОЭХО	радиоэх	0	remove	corpus 0
+РАЙЯ	райи райям райями райях	290	keep	corpus >= 11
+РУСЛО	русл	264	keep	corpus >= 11
+САЖЕНЬ	сажен	0	keep	homographs only: сажен
+САЙГА	сайг	70	keep	corpus >= 11
+СВЕЧА	свеч	17010	keep	corpus >= 11
+СЕРДЦЕ	сердцев	7	remove	contexts: Сердцев is a surname
+СОБРАТ	собратий	1879	keep	corpus >= 11
+СОПЛО	сопл	350	keep	corpus >= 11
+СОСАЛЬЦЕ	сосалец	1	remove	contexts: one use
+СОТНЯ	сот	0	keep	homographs only: сот
+СОТЫ	сот	0	keep	homographs only: сот
+СПЕЦ	спецев	8	keep	contexts: военных спецев
+СТАВЕЦ	ставцов	16	keep	corpus >= 11
+СТРОЙМОНТАЖ	строймонтажов	0	remove	corpus 0
+СТРУП	струпов	34	keep	corpus >= 11
+СУКОНЦЕ	суконцев	0	keep	homographs only: суконцев
+СУМА	сум	0	keep	homographs only: сум
+СУСЛО	сусл	14	keep	corpus >= 11
+ТАМАДА	тамад	8	keep	contexts: в качестве тамад, на саммите тамад
+ТАМГА	тамг	151	keep	corpus >= 11
+ТАХТА	тахт	81	keep	corpus >= 11
+ТЕТИВА	тетив	1129	keep	corpus >= 11
+ТЯГЛО	тягл	76	keep	corpus >= 11
+УФА	уф	0	keep	homographs only: уф
+ФАТА	фат	0	keep	homographs only: фат
+ФИТА	фит	505	keep	corpus >= 11
+ХВАЛА	хвал	208	keep	corpus >= 11
+ХУЛА	хул	141	keep	corpus >= 11
+ХУРМА	хурм	13	keep	corpus >= 11
+ЦАЦКА	цацок	431	keep	corpus >= 11
+ЦЫГАН	цыганы	624	keep	corpus >= 11
+ЧАВЫЧА	чавыч	15	keep	corpus >= 11
+ЧАДРА	чадр	59	keep	corpus >= 11
+ЧЕКА	чек	0	keep	homographs only: чек
+ЧУРЧХЕЛА	чурчхели	105	keep	corpus >= 11
+ЧУХА	чух	198	keep	corpus >= 11
+ШЕФМОНТАЖ	шефмонтажов	0	remove	corpus 0
+ШУЛЕР	шулеры	1079	keep	corpus >= 11
+ШУРЫ-МУРЫ	шур-мур	44	keep	corpus >= 11
+ЩУПАЛЬЦЕ	щупальцы	2204	keep	corpus >= 11
+ЭЛЕКТРОБАТАРЕЯ	электробатарей	49	keep	corpus >= 11
+ЭХО	эх	0	keep	homographs only: эх
+ЯНЫЧАР	янычаров	1204	keep	corpus >= 11
