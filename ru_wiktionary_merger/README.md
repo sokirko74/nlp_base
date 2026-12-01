@@ -756,3 +756,22 @@ Changed 24 (`set_verb_aspects.py --report result/verb_aspects_changed2.tsv`):
 Kept: the modal frames of perfectives (`надо будет походатайствовать`, `легко будет исходатайствовать`, `обмишурить`),
 the impersonal `будет несдобровать`, the imperfective gerund `задорясь`, the broken `счас-тлив` for ТЛИТЬ, and 270
 verbs with no evidence. Equal verb pairs 26522 -> 26537.
+
+## Animacy of nouns
+```
+python set_noun_animacy.py --input ../data/Russian/morphs.json --output ../data/Russian/morphs.json
+```
+The accusative plural of 356 common nouns differs in aot and Wiktionary, of 249 as the animacy (154 animate in
+Wiktionary only, 95 in aot only), the others differ in the stem (`-ки / -ок`). The corpus test (`noun_animacy.tsv`,
+295 nouns with one paradigm and different nominative and genitive plural): the accusative after `на / про / через /
+за`, the nominative plural is inanimate (`на фотки`), the genitive plural is animate (`охота на буйволов`); the
+contexts were read. Changed 34:
+- anim (27): `охота на буйволов`, `на дзеренов`, `на глиптодонтов`, `работал на браминов`, `атаки на суфиев`, `через
+  туроператоров`, `за социал-демократов`, `делились на эвпатридов`, `на барристеров`, `на гаулейтеров`;
+- inanim (7): `на фотки`, `на кабинки`, `на фотороботы`, `на теги`, `на риффы`, `на чокеры`, `влиять на базофилы`;
+  aot had `фотка` with `inanim` and the accusative `фоток`.
+The accusative plural and the accusative singular of the masculine nouns take the form of the genitive (anim) or the
+nominative (inanim), the type grammems get the animacy. Not changed: `риелтор` (the count of `на риелтора` is the
+singular), `пупочка` (`на пупочек` is of `пупочек`), the nouns with fewer than 3 uses (157) or a corpus that agrees with
+aot (`двойка`, `гулянка`, `коммуникатор` animate in Wiktionary) or shows both (`лобстер`, `полтергейст`). Equal noun pairs
+69842 -> 69876.

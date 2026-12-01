@@ -1,0 +1,297 @@
+# the nouns whose accusative plural differs in aot and Wiktionary as the animacy; corpus: на/про/через/за + the nominative plural (inanim) or the genitive plural (anim), the full corpus of 2026-11-29
+lemma	decision	wiktionary	aot	corpus anim	corpus inanim	reason
+АБОНЕНТ	keep	anim/inanim	anim/anim	20	0	corpus agrees with aot
+АВИАПЕРЕВОЗЧИК	keep	anim	inanim	1	0	corpus: fewer than 3
+АВТОМАТИЗАТОР	keep	anim	inanim	0	0	corpus: fewer than 3
+АВТОПРОИЗВОДИТЕЛЬ	anim	anim	inanim	5	0	contexts: охота на буйволов, на браминов, через туроператоров
+АВТОТРОФ	keep	inanim	anim	6	1	corpus agrees with aot
+АГЕНС	keep	anim	inanim	0	0	corpus: fewer than 3
+АДАМСИЯ	keep	inanim	anim	0	0	corpus: fewer than 3
+АЙМАР	keep	anim	inanim	0	0	corpus: fewer than 3
+АКОЛИТ	anim	anim	inanim	22	0	contexts: охота на буйволов, на браминов, через туроператоров
+АКТОР	anim	anim	inanim	11	1	contexts: охота на буйволов, на браминов, через туроператоров
+АЛЕКСАНДРИЙКА	keep	inanim	anim	0	0	corpus: fewer than 3
+АЛМАЗОДОБЫТЧИК	keep	inanim	anim	0	0	corpus: fewer than 3
+АМАЗОН	keep	anim	inanim	3	4	corpus: both or several paradigms
+АМОРИТ	anim	anim	inanim	5	0	contexts: охота на буйволов, на браминов, через туроператоров
+АМПЕЛОЛОГИЯ	keep	anim	inanim	0	0	corpus: fewer than 3
+АНГЛОФОН	keep	anim	inanim	0	0	corpus: fewer than 3
+АНДЕРРАЙТЕР	keep	anim	inanim	0	0	corpus: fewer than 3
+АНТАГОНИСТКА	keep	inanim	anim	0	0	corpus: fewer than 3
+АНХИТЕРИЙ	keep	anim	inanim	1	0	corpus: fewer than 3
+АПАШ	keep	inanim	anim	9	0	corpus agrees with aot
+АПОЛИД	keep	anim	inanim	0	0	corpus: fewer than 3
+АПОСТАТ	keep	anim	inanim	0	0	corpus: fewer than 3
+АРСАМАК	keep	anim	inanim	0	0	corpus: fewer than 3
+АРХИПЕЛАГ	keep	anim	inanim	1	88	corpus agrees with aot
+АСКОЛЬД	keep	anim	inanim/anim	2	0	corpus: fewer than 3
+АТТРАКТОР	keep	anim	inanim	0	7	corpus agrees with aot
+БАГРЯНКА	keep	anim	inanim	0	0	corpus: fewer than 3
+БАЗОФИЛ	inanim	inanim	anim	0	6	contexts: на фотки, на кабинки, на теги
+БАРАБУЛЬКА	anim	anim	inanim	3	1	contexts: охота на буйволов, на браминов, через туроператоров
+БАРРИСТЕР	anim	anim	inanim	8	0	contexts: охота на буйволов, на браминов, через туроператоров
+БЕЛАН	keep	anim/anim	inanim/anim	0	0	corpus: fewer than 3
+БЕЛОКОПЫТНИК	keep	inanim	anim	0	0	corpus: fewer than 3
+БЕЛОМОР	keep	anim	inanim	0	0	corpus: fewer than 3
+БИОНТ	keep	anim	inanim	1	0	corpus: fewer than 3
+БОРИСЛАВ	keep	anim	anim/inanim	0	0	corpus: fewer than 3
+БОРОВОЙ	keep	inanim/anim	anim	20	8	corpus: both or several paradigms
+БОУЛЕР	keep	anim	inanim	0	0	corpus: fewer than 3
+БОУЛИНГ	keep	inanim	anim	0	0	corpus: fewer than 3
+БОШ	keep	inanim/?/anim	anim	71	1	corpus agrees with aot
+БРАМИН	anim	anim	inanim	23	0	contexts: охота на буйволов, на браминов, через туроператоров
+БРАХМАН	keep	inanim	anim/anim	35	0	corpus agrees with aot
+БРУСЧАТНИК	keep	inanim	anim	0	0	corpus: fewer than 3
+БУЙВОЛ	anim	anim	inanim	489	1	contexts: охота на буйволов, на браминов, через туроператоров
+ВАН	keep	anim/?/anim	inanim/anim	32	1	corpus: both or several paradigms
+ВАТРУШЕЧКА	keep	anim	inanim	0	1	corpus: fewer than 3
+ВЕДУНЬЯ	keep	inanim	anim	36	1	corpus agrees with aot
+ВЕНД	keep	inanim	anim	81	0	corpus agrees with aot
+ВЕНКА	keep	inanim	anim	1271	365	corpus agrees with aot
+ВЕРТИГОЛОВКА	keep	inanim	anim	0	0	corpus: fewer than 3
+ВИДЕОГИД	keep	inanim	anim	0	0	corpus: fewer than 3
+ВИНСЕНТ	keep	anim	inanim	0	0	corpus: fewer than 3
+ВОЗБУДИТЕЛЬ	keep	inanim	anim	55	16	corpus agrees with aot
+ВОЛК	keep	anim/anim/?	anim/inanim	9862	117	corpus: both or several paradigms
+ВОСПРОИЗВОДИТЕЛЬ	keep	anim	inanim	1	0	corpus: fewer than 3
+ВЫЧЕТ	keep	anim	inanim	2	50	corpus agrees with aot
+ГАЛАТЕЯ	keep	anim	anim/inanim	0	0	corpus: fewer than 3
+ГАЛИФАКС	keep	anim/anim	inanim	0	0	corpus: fewer than 3
+ГАРИБАЛЬДИЙКА	keep	inanim	anim	0	0	corpus: fewer than 3
+ГАРМОНИЗАТОР	keep	anim	inanim	0	0	corpus: fewer than 3
+ГАСИТЕЛЬ	keep	anim	inanim	3	10	corpus agrees with aot
+ГАТТЕРИЯ	keep	anim	inanim	2	6	corpus agrees with aot
+ГАУЛЕЙТЕР	anim	anim	inanim	10	0	contexts: охота на буйволов, на браминов, через туроператоров
+ГЕЛИЙ	keep	?/anim	anim/inanim	0	64	corpus: both or several paradigms
+ГЕРАЛЬД	keep	anim	anim/inanim	3	1	corpus: both or several paradigms
+ГЕТЕРОТРОФ	keep	inanim	anim	1	0	corpus: fewer than 3
+ГИГРОФИЛ	keep	inanim	anim	0	0	corpus: fewer than 3
+ГИНЬОЛЬ	keep	inanim	anim	0	0	corpus: fewer than 3
+ГЛИПТОДОНТ	anim	anim	inanim	3	0	contexts: охота на буйволов, на браминов, через туроператоров
+ГОАЦИН	keep	anim	inanim	2	0	corpus: fewer than 3
+ГОНВЕД	keep	inanim	anim	3	0	corpus agrees with aot
+ГОРБАТЫЙ	keep	inanim	anim	405	179	corpus: both or several paradigms
+ГОРЛАЧ	keep	inanim	anim	0	0	corpus: fewer than 3
+ГРАВИРОВКА	keep	anim	inanim	0	12	corpus agrees with aot
+ГРУЗОПЕРЕВОЗЧИК	keep	anim	inanim	2	0	corpus: fewer than 3
+ГРУППЕНФЮРЕР	keep	inanim	anim	2	0	corpus: fewer than 3
+ГУЛЯНКА	keep	anim	inanim	0	741	corpus agrees with aot
+ДВОЙКА	keep	anim	inanim	4	1801	corpus agrees with aot
+ДВУГЛАСНЫЙ	keep	anim	inanim	0	0	corpus: fewer than 3
+ДЕГТЯРКА	keep	anim	inanim	0	1	corpus: fewer than 3
+ДЕЗИНФЕКТОР	anim	anim	inanim	3	1	contexts: охота на буйволов, на браминов, через туроператоров
+ДЕЛИНКВЕНТ	keep	anim	inanim	1	0	corpus: fewer than 3
+ДЖЕЙК	keep	anim	inanim	0	0	corpus: fewer than 3
+ДЗЕРЕН	anim	anim	inanim	23	0	contexts: охота на буйволов, на браминов, через туроператоров
+ДИКСИКРАТ	keep	inanim	anim	0	0	corpus: fewer than 3
+ДИНОРНИС	keep	anim	inanim	0	0	corpus: fewer than 3
+ДИСПАШЕР	keep	anim	inanim	0	0	corpus: fewer than 3
+ДИЦИНОДОНТ	keep	anim	inanim	2	0	corpus: fewer than 3
+ДОЖ	keep	inanim	anim	8	1	corpus agrees with aot
+ДОИЛЬНИК	keep	anim	inanim	0	0	corpus: fewer than 3
+ДОНАТОР	keep	inanim	anim	4	0	corpus agrees with aot
+ДОСУГ	keep	anim	inanim	0	8	corpus agrees with aot
+ДРАЙВЕР	keep	anim	inanim	1	32	corpus agrees with aot
+ДРОМ	keep	inanim	anim	9	2	corpus agrees with aot
+ЕККЛЕЗИАСТ	keep	inanim	anim	0	0	corpus: fewer than 3
+ЕРМАК	keep	anim/anim	anim/inanim	0	0	corpus: fewer than 3
+ЖЕСТОКОСТЬ	keep	anim	inanim	1	661	corpus agrees with aot
+ЖУРАВЕЛЬ	keep	anim/inanim	anim/inanim	0	0	corpus: fewer than 3
+ЗАДНЕСКАМЕЕЧНИК	keep	anim	inanim	2	0	corpus: fewer than 3
+ЗАПЛЕЧИК	keep	anim	inanim	0	6	corpus agrees with aot
+ЗАСТУПНИЧЕК	keep	inanim	anim	4	0	corpus agrees with aot
+ЗЕМЛЕДЕЛ	anim	anim	inanim	5	0	contexts: охота на буйволов, на браминов, через туроператоров
+ЗЕМНОВОДНОЕ	keep	inanim	anim	99	3	corpus agrees with aot
+ЗЕРНОПРОИЗВОДИТЕЛЬ	keep	anim	inanim	1	0	corpus: fewer than 3
+ЗУБАРЬ	keep	anim	inanim/anim	0	0	corpus: fewer than 3
+ЗУБНОЙ	keep	anim	inanim	100	177	corpus: both or several paradigms
+ИБЕРИЙКА	keep	inanim	anim	0	0	corpus: fewer than 3
+ИДЕФИКС	keep	anim	inanim	0	0	corpus: fewer than 3
+ИЖЕВКА	keep	inanim	anim	0	0	corpus: fewer than 3
+ИЗВЕЩАТЕЛЬ	keep	inanim	anim	0	2	corpus: fewer than 3
+ИСКАЗИТЕЛЬ	keep	anim	inanim	1	1	corpus: fewer than 3
+ЙОДЛЕР	keep	inanim	anim	0	0	corpus: fewer than 3
+КАБИНКА	inanim	inanim	anim	0	271	contexts: на фотки, на кабинки, на теги
+КАДАВР	anim	anim	inanim	68	4	contexts: охота на буйволов, на браминов, через туроператоров
+КАЗБЕК	keep	?/anim	anim/inanim	0	0	corpus: fewer than 3
+КАИР	keep	?/anim	inanim	0	0	corpus: fewer than 3
+КАПУЦИНКА	keep	inanim	anim	0	0	corpus: fewer than 3
+КАРМЕЛИТКА	keep	anim	inanim	2	0	corpus: fewer than 3
+КАТАР	keep	inanim/anim	inanim/inanim	56	14	corpus: both or several paradigms
+КАТЕХИЗАТОР	anim	anim	inanim	4	0	contexts: охота на буйволов, на браминов, через туроператоров
+КИРОВОГРАД	keep	anim	inanim	0	0	corpus: fewer than 3
+КОБЫЛОЧКА	keep	anim	inanim	0	0	corpus: fewer than 3
+КОЛХОЗНИЧЕК	keep	inanim	anim	2	0	corpus: fewer than 3
+КОЛЫМКА	keep	inanim	anim	0	0	corpus: fewer than 3
+КОММУНИКАТОР	keep	anim	inanim	10	376	corpus agrees with aot
+КОМПОЗЕР	keep	anim	inanim	0	0	corpus: fewer than 3
+КОМПОНОВЩИК	keep	inanim	anim	0	0	corpus: fewer than 3
+КОНТРАТЕНОР	keep	inanim	anim	0	0	corpus: fewer than 3
+КОПНОВОЗ	keep	anim	inanim	1	0	corpus: fewer than 3
+КОРВАН	keep	inanim	anim	0	0	corpus: fewer than 3
+КОРИБАНТ	keep	anim	inanim	0	0	corpus: fewer than 3
+КОСМЕТИЧКА	keep	inanim	anim	6	2	corpus agrees with aot
+КОЧЕГАРКА	keep	anim	inanim	0	15	corpus agrees with aot
+КРИПТОГРАФ	keep	anim	inanim	0	0	corpus: fewer than 3
+КУЛЬТОРГ	anim	anim	inanim	3	0	contexts: охота на буйволов, на браминов, через туроператоров
+ЛАБИРИНТОДОНТ	anim	anim	inanim	3	0	contexts: охота на буйволов, на браминов, через туроператоров
+ЛАНГУСТИН	keep	anim	inanim	1	2	corpus: both or several paradigms
+ЛАТИМЕРИЯ	keep	anim	inanim	1	1	corpus: fewer than 3
+ЛАЧИН	keep	anim/anim	inanim/anim	0	0	corpus: fewer than 3
+ЛЕВАНТИН	keep	inanim	anim	0	0	corpus: fewer than 3
+ЛЕВЕЛЛЕР	anim	anim	inanim	3	0	contexts: охота на буйволов, на браминов, через туроператоров
+ЛЕЙБ-ДРАГУН	keep	anim	inanim	1	0	corpus: fewer than 3
+ЛЕНИВКА	keep	inanim	anim	0	0	corpus: fewer than 3
+ЛЕСОСПЛАВ	keep	inanim	anim	0	2	corpus: fewer than 3
+ЛИЗГОЛЬДЕР	keep	anim	inanim	0	0	corpus: fewer than 3
+ЛОБСТЕР	keep	anim	inanim	62	59	corpus: both or several paradigms
+ЛОЗОИСКАТЕЛЬ	keep	anim	inanim	0	0	corpus: fewer than 3
+ЛУГОВКА	keep	anim	inanim	0	0	corpus: fewer than 3
+МАЛЯВКА	keep	anim/inanim	anim/anim	39	3	corpus agrees with aot
+МАСКОТ	anim	anim	inanim	4	0	contexts: охота на буйволов, на браминов, через туроператоров
+МАССОВИЧКА	keep	anim	inanim	0	0	corpus: fewer than 3
+МАШУК	keep	?/anim	inanim	0	0	corpus: fewer than 3
+МЕЛОЗАВР	keep	inanim	anim	0	0	corpus: fewer than 3
+МЕТЧИК	keep	inanim	anim/inanim	1	1	corpus: fewer than 3
+МИКСОТРОФ	keep	inanim	anim	0	0	corpus: fewer than 3
+МОЕВКА	keep	anim	inanim	0	0	corpus: fewer than 3
+МОЗГОВИК	keep	anim/?	inanim	2	0	corpus: fewer than 3
+МОЛОТОГЛАВ	keep	anim	inanim	0	0	corpus: fewer than 3
+МОРОК	keep	?/anim	inanim	18	62	corpus agrees with aot
+МУРМАНКА	keep	inanim	anim	0	0	corpus: fewer than 3
+НАЧАЛЬНИЧЕК	keep	inanim	anim	6	0	corpus agrees with aot
+НЕМИРОВ	keep	anim/anim	inanim/anim	0	0	corpus: fewer than 3
+НЕЧИСТЬ	keep	anim	inanim	1	84	corpus agrees with aot
+НЕЧЛЕН	keep	inanim	anim	0	0	corpus: fewer than 3
+НИЗОВИК	keep	inanim	anim	9	0	corpus agrees with aot
+НОСОВИК	keep	inanim	anim	0	0	corpus: fewer than 3
+ОБОГАТИТЕЛЬ	keep	anim	inanim	0	1	corpus: fewer than 3
+ОЛИМ	keep	anim	inanim	0	0	corpus: fewer than 3
+ОПОЗНАВАТЕЛЬ	keep	anim	inanim	3	2	corpus: both or several paradigms
+ОПРОТЕСТОВАТЕЛЬ	keep	anim	inanim	0	0	corpus: fewer than 3
+ОРТОПТЕР	keep	inanim	anim	0	0	corpus: fewer than 3
+ОСКАР	keep	anim	anim/inanim	1	1	corpus: fewer than 3
+ОХОТНИЧЕК	keep	inanim	anim	14	5	corpus: both or several paradigms
+ПАРАКЛЕТ	keep	anim	inanim	0	0	corpus: fewer than 3
+ПЕРСЕЯ	keep	anim	inanim	1	0	corpus: fewer than 3
+ПЕТРУШКА	keep	inanim/anim/inanim/inanim	anim/inanim	1	1	corpus: fewer than 3
+ПИТЕР	keep	anim	anim/inanim	3	0	corpus: both or several paradigms
+ПОДКОРМЩИК	keep	inanim	anim	2	0	corpus: fewer than 3
+ПОКЛАЖЕПРИНИМАТЕЛЬ	keep	anim	inanim	0	0	corpus: fewer than 3
+ПОЛИТТЕХНОЛОГ	keep	inanim	anim	11	1	corpus agrees with aot
+ПОЛОЛКА	keep	anim	inanim	2	0	corpus: fewer than 3
+ПОЛТЕРГЕЙСТ	keep	anim	inanim	25	16	corpus: both or several paradigms
+ПОХОДНИК	anim	anim	inanim	12	1	contexts: охота на буйволов, на браминов, через туроператоров
+ПОЧВООБРАЗОВАТЕЛЬ	keep	anim	inanim	0	0	corpus: fewer than 3
+ПРЕБЕНДАРИЙ	keep	anim	inanim	0	0	corpus: fewer than 3
+ПРЕСС-ПОДБОРЩИК	keep	inanim	anim	0	0	corpus: fewer than 3
+ПРОПАГАНДИСТ	keep	inanim	anim	55	1	corpus agrees with aot
+ПРОСТРЕЛ	keep	anim	inanim	0	13	corpus agrees with aot
+ПРОТОТРОФ	keep	inanim	anim	0	0	corpus: fewer than 3
+ПРОФИЛИРОВЩИК	keep	anim	inanim	0	0	corpus: fewer than 3
+ПРОФКОНСУЛЬТАНТ	keep	anim	inanim	0	0	corpus: fewer than 3
+ПСЕВДОГЕРМАФРОДИТ	keep	inanim	anim	1	0	corpus: fewer than 3
+ПСИХИАТРИЧКА	keep	anim	inanim	0	0	corpus: fewer than 3
+ПСИХОНЕВРОТИК	keep	anim	inanim	0	0	corpus: fewer than 3
+ПУПОЧКА	keep	anim	inanim	20	2	на пупочек is of пупочек
+ПЬЕЗОЭЛЕКТРИК	keep	inanim	anim	0	0	corpus: fewer than 3
+РАДИОИНЖЕНЕР	keep	anim	inanim	2	0	corpus: fewer than 3
+РАЗГРЕБАТЕЛЬ	keep	anim	inanim	0	0	corpus: fewer than 3
+РАЗДУВАТЕЛЬ	keep	anim	inanim	0	0	corpus: fewer than 3
+РАЗРЕШИТЕЛЬ	keep	inanim	anim	0	0	corpus: fewer than 3
+РАСПОЗНАВАТЕЛЬ	keep	anim	inanim	0	0	corpus: fewer than 3
+РАСПРЕДЕЛИТЕЛЬ	keep	anim	inanim	1	45	corpus agrees with aot
+РЕВТРИБУНАЛ	keep	anim	inanim	0	3	corpus agrees with aot
+РЕДУЦЕНТ	keep	inanim	anim	0	0	corpus: fewer than 3
+РИЕЛТОР	keep	inanim	anim	29	128	the inanimate count is the singular на риелтора
+РИФФ	inanim	inanim	anim	2	13	contexts: на фотки, на кабинки, на теги
+РОВЕСНИЧЕК	keep	inanim	anim	1	0	corpus: fewer than 3
+РОГАТИК	keep	inanim	anim	7	0	corpus agrees with aot
+РОТ	keep	inanim/inanim/anim	anim/inanim	1	203	corpus: both or several paradigms
+РУДОЛЬФ	keep	anim/anim	anim/inanim	0	0	corpus: fewer than 3
+РУСИФИКАТОР	keep	inanim	anim	0	0	corpus: fewer than 3
+РУССКИЙ	keep	inanim/anim	anim	25910	14430	corpus: both or several paradigms
+САРАН	keep	anim	inanim	0	0	corpus: fewer than 3
+САРДИНОПС	keep	inanim	anim	0	0	corpus: fewer than 3
+СЕТ	keep	inanim/anim	inanim/inanim	0	15	corpus: both or several paradigms
+СИЛЬВАН	anim	anim	inanim	3	0	contexts: охота на буйволов, на браминов, через туроператоров
+СИМ	keep	anim/?	inanim	5	2	corpus: both or several paradigms
+СИНЕГЛАЗКА	keep	anim	inanim	2	0	corpus: fewer than 3
+СИНЕРГИСТ	keep	inanim	anim	0	0	corpus: fewer than 3
+СКАДОВСК	keep	anim	inanim	0	0	corpus: fewer than 3
+СКОТОКРАД	keep	inanim	anim	4	0	corpus agrees with aot
+СМОЛЯНКА	anim	anim	inanim	7	0	contexts: охота на буйволов, на браминов, через туроператоров
+СНОПОВЯЗКА	keep	anim	inanim	0	0	corpus: fewer than 3
+СОЦИАЛ-ДЕМОКРАТ	anim	anim	inanim	326	0	contexts: охота на буйволов, на браминов, через туроператоров
+СПОРТ	keep	?/anim	inanim	0	0	corpus: fewer than 3
+СПОРТЗАЛ	keep	anim	inanim	0	17	corpus agrees with aot
+СТАМБУЛКА	keep	inanim	anim	0	0	corpus: fewer than 3
+СТАРТЕР	keep	anim	anim/inanim	2	24	corpus: both or several paradigms
+СТЫДОБУШКА	keep	anim	inanim	0	0	corpus: fewer than 3
+СУЛЕЙМАН	keep	anim	anim/inanim/anim	0	0	corpus: fewer than 3
+СУМРАК	keep	anim	inanim	7	0	one book
+СУПЕРВИЗОР	keep	inanim	anim	0	0	corpus: fewer than 3
+СУССЕКС	keep	inanim	anim	0	0	corpus: fewer than 3
+СУФИЙ	anim	anim	inanim	23	1	contexts: охота на буйволов, на браминов, через туроператоров
+СУЩИК	keep	inanim	anim	0	0	corpus: fewer than 3
+СЮРВЕЙЕР	keep	anim	inanim	0	0	corpus: fewer than 3
+ТАГАНЕЦ	keep	anim	inanim	0	0	corpus: fewer than 3
+ТАЙКА	keep	inanim	anim	6	0	corpus agrees with aot
+ТЕГ	inanim	inanim	anim	2	12	contexts: на фотки, на кабинки, на теги
+ТЕМИР	keep	anim	inanim	0	0	corpus: fewer than 3
+ТЕСТЮШКА	keep	inanim	anim	0	0	corpus: fewer than 3
+ТИМ	keep	anim	inanim	0	0	corpus: fewer than 3
+ТИТ	keep	anim	anim/inanim	1	0	corpus: fewer than 3
+ТОБОЛЕЦ	keep	inanim	anim	1	0	corpus: fewer than 3
+ТОЛКУНЧИК	keep	anim	inanim	0	0	corpus: fewer than 3
+ТОМИЧАНКА	keep	inanim	anim	0	0	corpus: fewer than 3
+ТРАНСКРИПТОР	keep	anim	inanim	0	0	corpus: fewer than 3
+ТРЕХВОСТКА	keep	anim	inanim	0	0	corpus: fewer than 3
+ТРОГЛОБИОНТ	keep	inanim	anim	1	0	corpus: fewer than 3
+ТУЙМАЗИНЕЦ	keep	inanim	anim	0	0	corpus: fewer than 3
+ТУРИК	keep	anim	inanim/anim	2	1	corpus: both or several paradigms
+ТУРОПЕРАТОР	anim	anim	inanim	7	0	contexts: охота на буйволов, на браминов, через туроператоров
+ТЫНЗЕЙ	keep	inanim	anim	0	0	corpus: fewer than 3
+ТЭК	keep	anim/?	inanim	0	0	corpus: fewer than 3
+ТЯГАЧ	keep	anim	inanim	1	124	corpus agrees with aot
+УБИКВИСТ	keep	anim	inanim	0	0	corpus: fewer than 3
+УЛЬТРАМОНТАН	keep	anim	inanim	2	0	corpus: fewer than 3
+УНИАТ	keep	inanim	anim	87	0	corpus agrees with aot
+УНИТАРИЙ	keep	anim	inanim	2	0	corpus: fewer than 3
+ФАЙЛ-СЕРВЕР	keep	inanim	anim	0	0	corpus: fewer than 3
+ФИЛОН	keep	anim	inanim	1	0	corpus: fewer than 3
+ФИЛЭЛЛИН	keep	anim	inanim	2	0	corpus: fewer than 3
+ФИЛЯРИЯ	keep	anim	inanim	0	0	corpus: fewer than 3
+ФЛАМИН	keep	anim	inanim	0	0	corpus: fewer than 3
+ФОНДОДЕРЖАТЕЛЬ	keep	inanim	anim	0	0	corpus: fewer than 3
+ФОТКА	inanim	inanim	anim	1	575	contexts: на фотки, на кабинки, на теги
+ФОТОРОБОТ	inanim	inanim	anim	1	48	contexts: на фотки, на кабинки, на теги
+ХАБАРОВКА	keep	inanim	anim	0	0	corpus: fewer than 3
+ХАСАН	keep	anim/anim	anim/inanim	3	0	corpus: both or several paradigms
+ХАУС	keep	?/anim	inanim	0	0	corpus: fewer than 3
+ХИЛИАСТ	keep	anim	inanim	1	0	corpus: fewer than 3
+ХОДУНОК	keep	anim	inanim	0	227	corpus agrees with aot
+ЦЕЛАКАНТ	keep	anim	inanim	0	0	corpus: fewer than 3
+ЦЕЛКОВЫЙ	keep	anim	inanim	1	9	corpus agrees with aot
+ЦЕССИОНАРИЙ	keep	anim	inanim	0	2	corpus: fewer than 3
+ЦИСТИЦЕРК	keep	inanim	anim	0	0	corpus: fewer than 3
+ЧАШЕЧКА	keep	anim	inanim	0	132	corpus agrees with aot
+ЧЕКЕР	keep	anim	inanim	0	0	corpus: fewer than 3
+ЧЕТВЕРТОК	keep	anim	inanim	0	7	corpus agrees with aot
+ЧИНАЗ	keep	anim	inanim	0	0	corpus: fewer than 3
+ЧИНУК	keep	inanim	anim	1	0	corpus: fewer than 3
+ЧОКЕР	inanim	inanim	anim	0	5	contexts: на фотки, на кабинки, на теги
+ШАЛТАЙ-БОЛТАЙ	keep	anim	anim/inanim	0	0	corpus: fewer than 3
+ШОН	keep	anim	inanim	3	0	two contexts
+ШРИМС	keep	anim	inanim	0	0	corpus: fewer than 3
+ШРОПШИР	keep	inanim	anim	1	0	corpus: fewer than 3
+ШТАБЕЛЕУКЛАДЧИК	keep	anim	inanim	0	0	corpus: fewer than 3
+ЩИТОДЕРЖАТЕЛЬ	keep	anim	inanim	2	0	corpus: fewer than 3
+ЭВПАТРИД	anim	anim	inanim	13	0	contexts: охота на буйволов, на браминов, через туроператоров
+ЭЙР	keep	anim/anim	inanim	16	0	corpus: both or several paradigms
+ЭКСКРЕТ	keep	anim	inanim	0	0	corpus: fewer than 3
+ЭЛАМИТ	anim	anim	inanim	8	0	contexts: охота на буйволов, на браминов, через туроператоров
+ЭМИТЕНТ	keep	inanim	anim	6	0	corpus agrees with aot
+ЭНТОМОФАГ	keep	anim	inanim	1	0	corpus: fewer than 3
+ЮЛИУС	keep	anim	inanim/anim	0	0	corpus: fewer than 3
+ЮПИТЕР	keep	anim/inanim	inanim/inanim	0	4	corpus: both or several paradigms
