@@ -854,3 +854,5 @@ checks it is there) and the corpus evidence:
   `президент Но Му Хён`, `Но Му` 307); StatData gives 100000 to both the conjunction and the interjection НО.
 - Или: the river (as МИССИСИПИ, `в долине реки Или` 1406; also the town Ely, `собор в Или`); StatData gives 100000 to
   both the conjunction and the particle ИЛИ.
+- Ли: the surname (as ДЮМА, `Брюс Ли` 2010, `генерал Ли` 3180, `Ли Куан Ю` 1154); StatData gives 100000 to the
+  particle and the conjunction ЛИ, so the first name ЛИ of aot is removed by Mapost too.
