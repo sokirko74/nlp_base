@@ -1,0 +1,374 @@
+# the nouns without the plural in Wiktionary that have it in aot; corpus: the lowercase frequency of the plural forms that are not forms of other words (the full corpus of 2026-11-29), the contexts of 1-4 uses were read
+lemma	corpus	decision	reason
+АБСОЛЮТ	2293	keep	corpus >= 5
+АВИАТРАНСПОРТ	186	keep	corpus >= 5
+АВТОДЕЛО	16	keep	corpus >= 5
+АГАН	68	keep	corpus >= 5
+АГРОБИЗНЕС	3	keep	contexts: агробизнесы могут запатентовывать
+АДЕН	0	keep	all plural forms are homographs
+АДЖИКА	6	keep	corpus >= 5
+АКТИНИЗМ	0	remove	corpus 0
+АЛИТУС	0	remove	corpus 0
+АЛЮМИНИЙ	3	keep	contexts: прочих алюминиев, в металлах и алюминиях
+АНТИКВАРИАТ	78	keep	corpus >= 5
+АНТИМИЛИТАРИЗМ	0	remove	corpus 0
+АНТРАКНОЗ	0	remove	corpus 0
+АНТРОПОГЕН	2	remove	contexts: other words, names, misprints or one use
+АНТРОПОЦЕНТРИЗМ	1	remove	contexts: other words, names, misprints or one use
+АППАРЕЛЬ	6843	keep	corpus >= 5
+АРАКС	165	keep	corpus >= 5
+АССАМ	8	keep	corpus >= 5
+АСТАТ	1	remove	contexts: other words, names, misprints or one use
+АСУНСЬОН	0	remove	corpus 0
+АТАМАНЩИНА	0	remove	corpus 0
+АТЕИЗМ	61	keep	corpus >= 5
+АТЛАНТИЗМ	1	remove	contexts: other words, names, misprints or one use
+АФАГИЯ	0	remove	corpus 0
+АФАР	222	keep	corpus >= 5
+АЦЕТИЛЕН	35	keep	corpus >= 5
+АЦИДОФИЛИН	4	remove	contexts: other words, names, misprints or one use
+АЭРОПЛАНКТОН	0	remove	corpus 0
+БАЙКАЛ	11	keep	corpus >= 5
+БАСКЕТБОЛ	16	keep	corpus >= 5
+БАСМАЧЕСТВО	1	remove	contexts: other words, names, misprints or one use
+БЕЗВКУСИЦА	27	keep	corpus >= 5
+БЕЗГРЕШНОСТЬ	1	remove	contexts: other words, names, misprints or one use
+БЕЗОШИБОЧНОСТЬ	0	remove	corpus 0
+БЕЛГРАД	0	remove	corpus 0
+БЕЛИЛА	5256	keep	corpus >= 5
+БЕЛИЦКОЕ	0	keep	all plural forms are homographs
+БЕССНЕЖЬЕ	0	remove	corpus 0
+БИОСИНТЕЗ	16	keep	corpus >= 5
+БИРШТОНАС	0	remove	corpus 0
+БЛАЖЕНСТВО	1475	keep	corpus >= 5
+БОГОЧЕЛОВЕК	88	keep	corpus >= 5
+БОРЩОК	5	keep	corpus >= 5
+БРАЖКА	21	keep	corpus >= 5
+БРЕМЯ	0	remove	corpus 0
+БУДДИЗМ	11	keep	corpus >= 5
+БУДУЩЕЕ	0	keep	all plural forms are homographs
+БУЗИНА	1	remove	contexts: other words, names, misprints or one use
+ВАБАЛЬНИНКАС	0	remove	corpus 0
+ВАНАДЗОР	0	remove	corpus 0
+ВАРВАРСТВО	166	keep	corpus >= 5
+ВАСХНИЛ	0	remove	corpus 0
+ВЕГЕТАРИАНСТВО	0	remove	corpus 0
+ВЕЛИКОЕ	0	keep	all plural forms are homographs
+ВЕЛОРИКША	379	keep	corpus >= 5
+ВЕРМАХТ	4	keep	contexts: были б тут вермахты, на пять вермахтов
+ВОЛЕЙБОЛ	18	keep	corpus >= 5
+ВОРВАНЬ	2	remove	contexts: other words, names, misprints or one use
+ВСЕВЫШНИЙ	0	keep	all plural forms are homographs
+ВЫМЯ	241	keep	corpus >= 5
+ВЫШИНА	145	keep	corpus >= 5
+ГАЛЬВАНИЗМ	2	remove	contexts: other words, names, misprints or one use
+ГАНДБОЛ	2	keep	contexts: прочие гандболы
+ГАФНИЙ	0	remove	corpus 0
+ГАШИШ	8	keep	corpus >= 5
+ГВОЗДОК	27	keep	corpus >= 5
+ГЕРМАНИЙ	4	remove	contexts: other words, names, misprints or one use
+ГЕРМАНОФОБСТВО	0	remove	corpus 0
+ГИГИЕНА	28	keep	corpus >= 5
+ГИПЕРКЕРАТОЗ	5	keep	corpus >= 5
+ГЛАЗЕТ	34	keep	corpus >= 5
+ГЛАЗОМЕР	12	keep	corpus >= 5
+ГЛАС	1818	keep	corpus >= 5
+ГЛУБЬ	254	keep	corpus >= 5
+ГЛУМ	268	keep	corpus >= 5
+ГЛУШЬ	10	keep	corpus >= 5
+ГНЕВ	206	keep	corpus >= 5
+ГНЕДКО	8	keep	corpus >= 5
+ГНОСТИЦИЗМ	2	keep	contexts: существовали гностицизмы
+ГОЛОВИЗНА	9	keep	corpus >= 5
+ГОЛОД	59	keep	corpus >= 5
+ГОЛЬМИЙ	0	remove	corpus 0
+ГОНКОНГ	12	keep	corpus >= 5
+ГОРБОК	5	keep	corpus >= 5
+ГОРСКОЕ	0	keep	all plural forms are homographs
+ГОРЯЧЕЕ	0	keep	all plural forms are homographs
+ГОХРАН	1	remove	contexts: other words, names, misprints or one use
+ГРУЗДОК	17	keep	corpus >= 5
+ГРЯДУЩЕЕ	0	keep	all plural forms are homographs
+ГУЛЯЙ-ГОРОД	223	keep	corpus >= 5
+ГУРЬБА	98	keep	corpus >= 5
+ДАЛЬНОВИДНОСТЬ	4	keep	contexts: никакими дальновидностями
+ДВОЕЖЕНСТВО	2	keep	contexts: адюльтеров, двоеженств
+ДЕЗИНФОРМАЦИЯ	79	keep	corpus >= 5
+ДЕМПИНГ	16	keep	corpus >= 5
+ДЕНЬГА	159	keep	corpus >= 5
+ДЕРЕВО	1628637	keep	corpus >= 5
+ДЕРЖИДЕРЕВО	0	remove	corpus 0
+ДИЧЬ	17	keep	corpus >= 5
+ДНЕПР	7	keep	corpus >= 5
+ДНЕПРОПЕТРОВСК	0	remove	corpus 0
+ДНО	74	keep	corpus >= 5
+ДОГМАТИЗМ	7	keep	corpus >= 5
+ДОМОК	145	keep	corpus >= 5
+ДОНКИХОТСТВО	2	remove	contexts: other words, names, misprints or one use
+ДОС	181	keep	corpus >= 5
+ДРЕВО	5675	keep	corpus >= 5
+ДРОЖЬ	32	keep	corpus >= 5
+ДЯДЯ	19312	keep	corpus >= 5
+ЕБАРИШКА	0	keep	all plural forms are homographs
+ЕБИШКА	0	remove	corpus 0
+ЕВФРАТ	6	keep	corpus >= 5
+ЕРЕВАН	1	remove	contexts: other words, names, misprints or one use
+ЖЕНСТВЕННОСТЬ	19	keep	corpus >= 5
+ЖЭК	232	keep	corpus >= 5
+ЗАЛИВНОЕ	0	keep	all plural forms are homographs
+ЗАМКОМАНДУЮЩЕГО	2	keep	contexts: замкомандующих фронтами
+ЗАНЯТОСТЬ	12	keep	corpus >= 5
+ЗДОРОВЬЕ	172	keep	corpus >= 5
+ЗЕЛЕНЬ	0	keep	all plural forms are homographs
+ЗОДИАК	4320	keep	corpus >= 5
+ЗООПЛАНКТОН	6	keep	corpus >= 5
+ЗУБ	2019956	keep	corpus >= 5
+ИЗВЕСТЬ	131	keep	corpus >= 5
+ИЗМОР	7	keep	corpus >= 5
+ИЛОВАЙСК	0	remove	corpus 0
+ИНД	1136	keep	corpus >= 5
+ИНДИВИДУАЛИЗМ	11	keep	corpus >= 5
+ИНТЕРНЕТ	1302	keep	corpus >= 5
+ИРИДИЙ	2	remove	contexts: other words, names, misprints or one use
+ИХОР	400	keep	corpus >= 5
+ИХТИОФАУНА	2	keep	contexts: связь ихтиофаун Америки и Азии
+КАЛАР	43	keep	corpus >= 5
+КАЛИЙ	0	keep	all plural forms are homographs
+КАЛЛИОПА	13	keep	corpus >= 5
+КАЛЬЦИЙ	3	keep	contexts: никаких йодов и кальциев
+КАРТОФЕЛЬ	80	keep	corpus >= 5
+КАТОЛИЦИЗМ	5	keep	corpus >= 5
+КАУНАС	0	remove	corpus 0
+КВАРТИЛЬ	10	keep	corpus >= 5
+КЕРМА	29	keep	corpus >= 5
+КЗОТ	0	remove	corpus 0
+КИНШАСА	0	remove	corpus 0
+КИПРЕЙ	12	keep	corpus >= 5
+КИТАИЗАЦИЯ	0	remove	corpus 0
+КЛИМОВСК	0	remove	corpus 0
+КЛОК	168920	keep	corpus >= 5
+КОБАЛЬТИН	0	remove	corpus 0
+КОЖГАЛАНТЕРЕЯ	2	remove	contexts: other words, names, misprints or one use
+КОЛ	65823	keep	corpus >= 5
+КОЛЕНО	1918081	keep	corpus >= 5
+КОЛОТЬЕ	26	keep	corpus >= 5
+КОМЕЛЬ	1386	keep	corpus >= 5
+КОМСОМОЛИЯ	5	keep	corpus >= 5
+КОНСТРУКТИВИЗМ	13	keep	corpus >= 5
+КОНФОРМИЗМ	8	keep	corpus >= 5
+КОРА	37880	keep	corpus >= 5
+КОРЬ	11	keep	corpus >= 5
+КОЧАН	3780	keep	corpus >= 5
+КРАСНУХА	86	keep	corpus >= 5
+КРЕМ-СОДА	0	remove	corpus 0
+КРЫЛО	883485	keep	corpus >= 5
+КСЕНОФИЛИЯ	0	remove	corpus 0
+КУНГ	1351	keep	corpus >= 5
+КУСТОК	46	keep	corpus >= 5
+ЛИСТ	806084	keep	corpus >= 5
+ЛИХВА	25	keep	corpus >= 5
+ЛОХМОТЬЯ	99298	keep	corpus >= 5
+ЛУКСОР	51	keep	corpus >= 5
+ЛЮД	0	keep	all plural forms are homographs
+МАГНИЙ	6	keep	corpus >= 5
+МАДЕРА	70	keep	corpus >= 5
+МАЙКОП	0	remove	corpus 0
+МАЛЫШНЯ	2683	keep	corpus >= 5
+МАРКЕТИНГ	60	keep	corpus >= 5
+МАРКСИЗМ	60	keep	corpus >= 5
+МЕДНОГОРСК	0	remove	corpus 0
+МЕДОК	58	keep	corpus >= 5
+МЕНДЕЛЕВИЙ	0	remove	corpus 0
+МЕНДЕЛЕЕВСК	0	remove	corpus 0
+МЕЩЕРА	42	keep	corpus >= 5
+МИЛИТАРИЗМ	7	keep	corpus >= 5
+МИННЕЗАНГ	7	keep	corpus >= 5
+МИНСЕЛЬХОЗПРОД	0	remove	corpus 0
+МИРО	0	keep	all plural forms are homographs
+МИЧУРИНСК	6	keep	corpus >= 5
+МОК	75	keep	corpus >= 5
+МОЧЬ	199	keep	corpus >= 5
+МУЖЕСТВО	24	keep	corpus >= 5
+МУРМАНСК	2	keep	contexts: свои Ждановы, Мурмански
+МУС	0	keep	all plural forms are homographs
+МЫШЬЯК	8	keep	corpus >= 5
+НАЗЫВАЕВСК	0	remove	corpus 0
+НАРКОКАРТЕЛЬ	1096	keep	corpus >= 5
+НАСТОЯЩЕЕ	0	keep	all plural forms are homographs
+НАСТЫЛЬ	13	keep	corpus >= 5
+НАТРИЙ	1	remove	contexts: other words, names, misprints or one use
+НАТУРАЛИЗМ	27	keep	corpus >= 5
+НЕГНОЙ-ДЕРЕВО	0	remove	corpus 0
+НЕДРА	181527	keep	corpus >= 5
+НИГЕЛЛА	2	remove	contexts: other words, names, misprints or one use
+НИКОЛАЕВСК	2	remove	contexts: other words, names, misprints or one use
+НИОБИЙ	2	remove	contexts: other words, names, misprints or one use
+НИЩЕНСТВО	18	keep	corpus >= 5
+НОВОЕ	0	keep	all plural forms are homographs
+НОЧНОЕ	0	keep	all plural forms are homographs
+НУАКШОТ	0	remove	corpus 0
+НУБИЯ	0	remove	corpus 0
+ОБУВЬ	17	keep	corpus >= 5
+ОБЪЕДЬЯ	151	keep	corpus >= 5
+ОЛЕКМИНСК	0	remove	corpus 0
+ОМБР	8	keep	corpus >= 5
+ОМОН	32	keep	corpus >= 5
+ОСМОЛЬ	0	remove	corpus 0
+ПАЛЕОЦЕН	0	remove	corpus 0
+ПАНАМЕРИКАНИЗМ	0	remove	corpus 0
+ПАРАБАЗА	6	keep	corpus >= 5
+ПАТЕРНАЛИЗМ	1	remove	contexts: other words, names, misprints or one use
+ПЕДОФИЛИЯ	2	keep	contexts: тайных педофилиях
+ПЕНОЛОГИЯ	1	remove	contexts: other words, names, misprints or one use
+ПЕРВОКЛАССНОСТЬ	0	remove	corpus 0
+ПЕРИЛА	215695	keep	corpus >= 5
+ПЕРХОТЬ	0	remove	corpus 0
+ПЕТЕРГОФ	4	keep	contexts: Версали и Петергофы
+ПИЕТЕТ	137	keep	corpus >= 5
+ПИКОН	2	keep	contexts: после трёх пиконов
+ПЛАМЯ	721	keep	corpus >= 5
+ПЛАНКТОН	97	keep	corpus >= 5
+ПЛОВДИВ	0	remove	corpus 0
+ПОГАНЬ	3	keep	contexts: этим поганям в рожу
+ПОДДЕРЕВО	184	keep	corpus >= 5
+ПОЖИВА	9	keep	corpus >= 5
+ПОЛДЕНЬ	2798	keep	corpus >= 5
+ПОЛИВИНИЛХЛОРИД	1	remove	contexts: other words, names, misprints or one use
+ПОЛЛИТРА	1169	keep	corpus >= 5
+ПОЛУПАР	23	keep	corpus >= 5
+ПОЛУСМЕРТЬ	3	keep	contexts: одну из десяти тысяч полусмертей
+ПОЛУШИРИНА	5	keep	corpus >= 5
+ПОМКОМВЗВОДА	79	keep	corpus >= 5
+ПОРТЕР	287	keep	corpus >= 5
+ПОЧЕСУХА	18	keep	corpus >= 5
+ПРИПАЙ	90	keep	corpus >= 5
+ПРОПОЙ	3	keep	contexts: без смотрин, без пропоев
+ПРОШЛОЕ	0	keep	all plural forms are homographs
+ПРУТ	129728	keep	corpus >= 5
+ПУШНИНА	1	remove	contexts: other words, names, misprints or one use
+ПЯТИГОРСК	0	remove	corpus 0
+РАБА	0	keep	all plural forms are homographs
+РАЗОК	151	keep	corpus >= 5
+РАЗЪЕБУХА	0	remove	corpus 0
+РАЙ-ДЕРЕВО	2	keep	contexts: тополя, вербы, рай-деревья
+РАПИД	69	keep	corpus >= 5
+РЕБЯТНЯ	2121	keep	corpus >= 5
+РЕЛЯТИВИЗМ	7	keep	corpus >= 5
+РИГОРИЗМ	12	keep	corpus >= 5
+РОДНЯ	5	keep	corpus >= 5
+РОТОК	34	keep	corpus >= 5
+РТУТЬ	4	remove	contexts: other words, names, misprints or one use
+РУБРИЦИРОВАНИЕ	0	remove	corpus 0
+РУГНЯ	117	keep	corpus >= 5
+РУМЯНА	3937	keep	corpus >= 5
+САКИ	0	keep	all plural forms are homographs
+САЛЕХАРД	2	remove	contexts: other words, names, misprints or one use
+САЛО	2962	keep	corpus >= 5
+САМОРЕКЛАМА	4	keep	contexts: подобных самореклам
+САРАНСК	0	remove	corpus 0
+САРАЮШКО	0	keep	all plural forms are homographs
+САХАР	0	keep	all plural forms are homographs
+САХАРИН	11	keep	corpus >= 5
+СБЕР	1	remove	contexts: other words, names, misprints or one use
+СВАЗИЛЕНД	0	remove	corpus 0
+СЕДИЛЬ	42	keep	corpus >= 5
+СИНЬ	15	keep	corpus >= 5
+СКОПЬЕ	74	keep	corpus >= 5
+СКОРБУТ	9	keep	corpus >= 5
+СКРАП	10	keep	corpus >= 5
+СЛАДКОЕ	0	keep	all plural forms are homographs
+СМЕХ	888	keep	corpus >= 5
+СОДОМИЯ	2	remove	contexts: other words, names, misprints or one use
+СПИД	730	keep	corpus >= 5
+СТОПРОЦЕНТНОСТЬ	0	remove	corpus 0
+СУЕВЕРНОСТЬ	0	remove	corpus 0
+СУННИЗМ	0	remove	corpus 0
+СУСАЛА	2192	keep	corpus >= 5
+СУШЬ	0	keep	all plural forms are homographs
+СЧЕТ-ФАКТУРА	31	keep	corpus >= 5
+СЫН	558784	keep	corpus >= 5
+ТАЛДОМ	0	remove	corpus 0
+ТАЛЛИЙ	2	remove	contexts: other words, names, misprints or one use
+ТАРЫ-БАРЫ	1047	keep	corpus >= 5
+ТАСС	36	keep	corpus >= 5
+ТЕГЕРАН	0	remove	corpus 0
+ТЕРЕК	3	remove	contexts: other words, names, misprints or one use
+ТЕХАС	449	keep	corpus >= 5
+ТИБЕТ	20	keep	corpus >= 5
+ТИФЛИС	0	remove	corpus 0
+ТОЛ	27	keep	corpus >= 5
+ТОРУНЬ	0	remove	corpus 0
+ТРАНСЦЕНДЕНТАЛИЗМ	0	remove	corpus 0
+ТРИТИЙ	20	keep	corpus >= 5
+ТУПИЗДЕНЬ	0	remove	corpus 0
+ТУРАН	169	keep	corpus >= 5
+ТУФТА	3	keep	contexts: по лицам, то есть туфтам
+ТУХЛИНКА	0	remove	corpus 0
+ТЯВКАНЬЕ	27	keep	corpus >= 5
+УАЗ	38	keep	corpus >= 5
+УКСУС	122	keep	corpus >= 5
+УЛЬТРАМОНТАНСТВО	0	remove	corpus 0
+УРОН	472	keep	corpus >= 5
+УСТАЛЬ	2	remove	contexts: other words, names, misprints or one use
+УТРЕЧКО	19	keep	corpus >= 5
+ФАБРИКАЦИЯ	114	keep	corpus >= 5
+ФАЙ	75	keep	corpus >= 5
+ФАЙДЕШИН	4	keep	contexts: крепдешины, файдешины
+ФАТАЛИЗМ	9	keep	corpus >= 5
+ФЕЛЬДСВЯЗЬ	0	remove	corpus 0
+ФИГНЯ	9744	keep	corpus >= 5
+ФИНЬШАМПАНЬ	2	remove	contexts: other words, names, misprints or one use
+ФИТОПЛАНКТОН	5	keep	corpus >= 5
+ФОЛЬГА	19	keep	corpus >= 5
+ФРАКТАЛЬ	17	keep	corpus >= 5
+ФРАНКО-ВАГОН	0	remove	corpus 0
+ФУТБОЛ	179	keep	corpus >= 5
+ХАМАС	2	remove	contexts: other words, names, misprints or one use
+ХАСАВЮРТ	3	keep	contexts: на грани «хасавюртов»
+ХВОСТИЗМ	1	remove	contexts: other words, names, misprints or one use
+ХЛОПОТЫ	191086	keep	corpus >= 5
+ХЛОПЬЯ	75160	keep	corpus >= 5
+ХОД	94449	keep	corpus >= 5
+ХОЗЯИН	536660	keep	corpus >= 5
+ХОЗЯЙСТВЕННОСТЬ	0	remove	corpus 0
+ХОККЕЙ	49	keep	corpus >= 5
+ХОЛМОК	7	keep	corpus >= 5
+ХОЛОДОК	56	keep	corpus >= 5
+ХОЛОДОУСТОЙЧИВОСТЬ	0	remove	corpus 0
+ХОПЕР	5	keep	corpus >= 5
+ХРИСТИАНСТВО	61	keep	corpus >= 5
+ХРЯСТ	6	keep	corpus >= 5
+ХУДО	59	keep	corpus >= 5
+ХУЯРА	0	remove	corpus 0
+ЦАРЬ-ПУШКА	13	keep	corpus >= 5
+ЦВЕЛЬ	3	remove	contexts: other words, names, misprints or one use
+ЦВЕТОК	32115	keep	corpus >= 5
+ЦЮРИХ	5	keep	corpus >= 5
+ЧАРУСА	201	keep	corpus >= 5
+ЧАСОК	106	keep	corpus >= 5
+ЧЕЛОВЕЧИШКА	0	keep	all plural forms are homographs
+ЧЕЛОВЕЧИШКО	0	keep	all plural forms are homographs
+ЧЕРНИЛА	62037	keep	corpus >= 5
+ЧИСТОКРОВНОСТЬ	1	remove	contexts: other words, names, misprints or one use
+ЧРЕСЛА	14446	keep	corpus >= 5
+ЧУДИЛО	0	keep	all plural forms are homographs
+ЧУДО	352951	keep	corpus >= 5
+ЧУДЬ	175	keep	corpus >= 5
+ЧУЖОЕ	0	keep	all plural forms are homographs
+ШИК	187	keep	corpus >= 5
+ШИРПОТРЕБ	10	keep	corpus >= 5
+ШЛИХТА	29	keep	corpus >= 5
+ШПИНЕЛЬ	641	keep	corpus >= 5
+ШУРИН	868	keep	corpus >= 5
+ЩЕНОЧЕК	1554	keep	corpus >= 5
+ЭБЕН	17	keep	corpus >= 5
+ЭГОИЗМ	311	keep	corpus >= 5
+ЭЗОТЕРИКА	839	keep	corpus >= 5
+ЭКВИЛИБРИСТИКА	7	keep	corpus >= 5
+ЭЛЕКТРИЧЕСТВО	66	keep	corpus >= 5
+ЭСПАДА	46	keep	corpus >= 5
+ЭСТ	6722	keep	corpus >= 5
+ЭХОЛАЛИЯ	9	keep	corpus >= 5
+ЮЖНО-САХАЛИНСК	0	remove	corpus 0
+ЮНКТАД	0	remove	corpus 0
+ЯЧЕСТВО	1	remove	contexts: other words, names, misprints or one use

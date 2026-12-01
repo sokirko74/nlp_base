@@ -775,3 +775,18 @@ nominative (inanim), the type grammems get the animacy. Not changed: `риелт
 singular), `пупочка` (`на пупочек` is of `пупочек`), the nouns with fewer than 3 uses (157) or a corpus that agrees with
 aot (`двойка`, `гулянка`, `коммуникатор` animate in Wiktionary) or shows both (`лобстер`, `полтергейст`). Equal noun pairs
 69842 -> 69876.
+
+## Plural of nouns of aot only
+```
+python prune_aot_plurals.py --input ../data/Russian/morphs.json --output ../data/Russian/morphs.json
+```
+419 common nouns have no plural in Wiktionary and the full plural in aot (`актинизм`, `гафний`, `Каунас`, `бремя`).
+`plurals_only_aot.tsv`: 372 with one aot paradigm, the lowercase corpus frequency of the plural forms that are not forms
+of other words (`аджики` is also the genitive singular). Removed the plural of 108 nouns (660 forms): corpus 0 (71:
+chemical elements, cities, `антимилитаризм`, `бесснежье`, `вегетарианство`, `бремя`) and 37 of 59 with 1-4 uses whose
+contexts show other words or one use (`последний из рода ртутей`, `германиев` the people, `Тереки` the name, `отделов
+с кожгалантерей`, `глутаматных натриев`). Kept: 22 with plurals in the contexts (`агробизнесы могут запатентовывать`,
+`Версали и Петергофы`, `без смотрин, без пропоев`, `одну из десяти тысяч полусмертей`, `свои Ждановы, Мурмански`), the
+212 with >= 5 uses (many of them are homonyms in Wiktionary: `зуб`, `колено`, `лист` have another article with the
+plural), 29 with homographs only (`будущее`, `сахар`). The type grammem `sing_tant` is not changed (aot has it for 25144
+nouns with the plural). Equal noun pairs 69876 -> 69970.
