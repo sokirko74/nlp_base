@@ -1,0 +1,412 @@
+# the past gerunds and active participles of the verbs in -нуть and -зти/-сти that differ in aot and Wiktionary (взмокнув / взмокши, утопнувший / утопший, привезя / привёзши); corpus: the lowercase frequency of the forms that are not forms of other words (the full corpus of 2026-11-29), the contexts of the gerunds of Wiktionary and of 1-4 participles were read
+lemma	kind	forms	corpus	decision	reason
+ВВЕЗТИ	wiki gerund	ввезши	0	skip	corpus 0
+ВВЕРГНУТЬСЯ	aot gerund	ввергнувшись	7	keep	corpus 7; Wiktionary lacks it
+ВВЕРГНУТЬСЯ	wiki participle	ввергшаяся ввергшегося ввергшееся ...	8	add	corpus >= 5
+ВВЯЗНУТЬ	aot gerund	ввязнув ввязнувши	6	keep	corpus 6; Wiktionary lacks it
+ВЗБУХНУТЬ	aot gerund	взбухнув	12	keep	corpus 12; Wiktionary lacks it
+ВЗБУХНУТЬ	wiki participle	взбухнувшая взбухнувшего взбухнувшее ...	20	add	corpus >= 5
+ВЗВЕЗТИ	wiki gerund	взвезши	2	skip	contexts: names (Мокша, Липши), other words or one use
+ВЗМОКНУТЬ	aot gerund	взмокнув	538	keep	corpus 538; Wiktionary lacks it
+ВЗМОКНУТЬ	wiki participle	взмокнувшая взмокнувшего взмокнувшее ...	18	add	corpus >= 5
+ВЛИПНУТЬ	aot gerund	влипнув	524	keep	corpus 524; Wiktionary lacks it
+ВЛИПНУТЬ	wiki participle	влипнувшая влипнувшего влипнувшее ...	77	add	corpus >= 5
+ВСКИСНУТЬ	aot gerund	вскиснув	0	keep	corpus 0 for all gerunds (вскисши)
+ВСКИСНУТЬ	wiki participle	вскиснувшая вскиснувшего вскиснувшее ...	3	add	contexts: participle
+ВСПУХНУТЬ	aot gerund	вспухнув	154	keep	corpus 154; Wiktionary lacks it
+ВСПУХНУТЬ	wiki participle	вспухнувшая вспухнувшего вспухнувшее ...	89	add	corpus >= 5
+ВТОРГНУТЬСЯ	aot gerund	вторгнувшись	843	keep	corpus 843; Wiktionary lacks it
+ВЫДОХНУТЬСЯ	wiki participle	выдохнувшаяся выдохнувшегося выдохнувшееся ...	170	add	corpus >= 5
+ВЫЗЯБНУТЬ	aot gerund	вызябнув	0	keep	corpus 0 for all gerunds (вызябши)
+ВЫЗЯБНУТЬ	wiki participle	вызябнувшая вызябнувшего вызябнувшее ...	7	add	corpus >= 5
+ВЫКИСНУТЬ	aot gerund	выкиснув	0	keep	corpus 0 for all gerunds (выкисши)
+ВЫКИСНУТЬ	wiki participle	выкиснувшая выкиснувшего выкиснувшее ...	1	skip	contexts: one use or broken words
+ВЫМЕРЗНУТЬ	aot gerund	вымерзнув	9	keep	corpus 9; Wiktionary lacks it
+ВЫМЕРЗНУТЬ	wiki participle	вымерзнувшая вымерзнувшего вымерзнувшее ...	5	add	corpus >= 5
+ВЫМОКНУТЬ	aot gerund	вымокнув	533	keep	corpus 533; Wiktionary lacks it
+ВЫМОКНУТЬ	wiki participle	вымокнувшая вымокнувшего вымокнувшее ...	6	add	corpus >= 5
+ВЫСОХНУТЬ	aot gerund	высохнув	740	keep	corpus 740; Wiktionary lacks it
+ВЫСОХНУТЬ	wiki participle	высохнувшая высохнувшего высохнувшее ...	52	add	corpus >= 5
+ГЛОХНУТЬ	wiki gerund	глохши	0	skip	corpus 0
+ГРЯЗНУТЬ	aot gerund	грязнув грязнувши	0	keep	corpus 0 for all gerunds (none)
+ГРЯЗНУТЬ	wiki gerund	грязши	0	skip	corpus 0
+ГРЯЗНУТЬ	wiki participle	грязшая грязшего грязшее ...	2	skip	contexts: one use or broken words
+ДОВЕЗТИ	wiki gerund	довезши	14	add	contexts: не довёзши до границы
+ДОКИСНУТЬ	aot gerund	докиснув	0	keep	corpus 0 for all gerunds (докисши)
+ДОКИСНУТЬ	wiki participle	докиснувшая докиснувшего докиснувшее ...	1	skip	contexts: one use or broken words
+ДОСОХНУТЬ	aot gerund	досохнув	2	keep	corpus 2; Wiktionary lacks it
+ДОСОХНУТЬ	wiki participle	досохнувшая досохнувшего досохнувшее ...	0	skip	corpus 0
+ДОХНУТЬ	wiki gerund	дохши	0	skip	corpus 0
+ДРОГНУТЬ	wiki gerund	дрогши	0	skip	corpus 0
+ЗАБУХНУТЬ	aot gerund	забухши	0	keep	corpus 0, the other gerund забухнув 7: too few uses to remove
+ЗАБУХНУТЬ	wiki gerund	забухнувши	0	skip	corpus 0
+ЗАБУХНУТЬ	wiki participle	забухнувшая забухнувшего забухнувшее ...	0	skip	corpus 0
+ЗАВЕЗТИ	wiki gerund	завезши	14	add	contexts: gerund
+ЗАВИСНУТЬ	aot gerund	зависнув	11986	keep	corpus 11986; Wiktionary lacks it
+ЗАВИСНУТЬ	wiki participle	зависнувшая зависнувшего зависнувшее ...	181	add	corpus >= 5
+ЗАВЯЗНУТЬ	aot gerund	завязнув завязнувши	1273	keep	corpus 1273; Wiktionary lacks it
+ЗАВЯНУТЬ	aot gerund	завянув	27	keep	corpus 27; Wiktionary lacks it
+ЗАГАСНУТЬ	aot gerund	загаснув загаснувши	0	keep	corpus 0 for all gerunds (загасши)
+ЗАГРУЗНУТЬ	aot gerund	загрузнув загрузнувши	7	keep	corpus 7; Wiktionary lacks it
+ЗАГРУЗНУТЬ	wiki gerund	загрузши	0	skip	corpus 0
+ЗАГРУЗНУТЬ	wiki participle	загрузшая загрузшего загрузшее ...	37	add	corpus >= 5
+ЗАГРЯЗНУТЬ	aot gerund	загрязнув	0	keep	corpus 0 for all gerunds (загрязши)
+ЗАГРЯЗНУТЬ	wiki participle	загрязнувшая загрязнувшего загрязнувшее ...	3	skip	contexts: one use or broken words
+ЗАДРЫХНУТЬ	aot gerund	задрыхнув	15	keep	corpus 15; Wiktionary lacks it
+ЗАДРЫХНУТЬ	wiki participle	задрыхнувшая задрыхнувшего задрыхнувшее ...	6	add	corpus >= 5
+ЗАЖУХНУТЬ	aot gerund	зажухнув зажухнувши	3	keep	corpus 3; Wiktionary lacks it
+ЗАЗЯБНУТЬ	aot gerund	зазябнув	19	keep	corpus 19; Wiktionary lacks it
+ЗАЗЯБНУТЬ	wiki participle	зазябнувшая зазябнувшего зазябнувшее ...	17	add	corpus >= 5
+ЗАКИСНУТЬ	aot gerund	закиснув	10	keep	corpus 10; Wiktionary lacks it
+ЗАКИСНУТЬ	wiki participle	закиснувшая закиснувшего закиснувшее ...	7	add	corpus >= 5
+ЗАЛИПНУТЬ	aot gerund	залипнув	379	keep	corpus 379; Wiktionary lacks it
+ЗАЛИПНУТЬ	wiki participle	залипнувшая залипнувшего залипнувшее ...	16	add	corpus >= 5
+ЗАМОКНУТЬ	aot gerund	замокнув	2	keep	corpus 2; Wiktionary lacks it
+ЗАМОКНУТЬ	wiki participle	замокнувшая замокнувшего замокнувшее ...	2	skip	contexts: one use or broken words
+ЗАПУХНУТЬ	aot gerund	запухнув	0	keep	corpus 0, the other gerund запухши 1: too few uses to remove
+ЗАПУХНУТЬ	wiki participle	запухнувшая запухнувшего запухнувшее ...	0	skip	corpus 0
+ЗАСОХНУТЬ	aot gerund	засохнув	147	keep	corpus 147; Wiktionary lacks it
+ЗАСОХНУТЬ	wiki participle	засохнувшая засохнувшего засохнувшее ...	64	add	corpus >= 5
+ЗАСТЫНУТЬ	wiki participle	застынувшая застынувшего застынувшее ...	27	add	corpus >= 5
+ЗАТЕРПНУТЬ	aot gerund	затерпши	0	keep	corpus 0 for all gerunds (затерпнув)
+ЗАТЕРПНУТЬ	wiki gerund	затерпнувши	0	skip	corpus 0
+ЗАТЕРПНУТЬ	wiki participle	затерпнувшая затерпнувшего затерпнувшее ...	2	add	contexts: participle
+ЗАТРЯСТИ	aot gerund	затряся	29	keep	corpus 29; Wiktionary lacks it
+ЗАТРЯСТИ	wiki gerund	затрясши	53	add	contexts: gerund
+ЗАТРЯСТИСЬ	aot gerund	затрясясь	38	keep	corpus 38; Wiktionary lacks it
+ЗАТРЯСТИСЬ	wiki gerund	затрясшись	298	add	contexts: затрясшись от возмущения
+ЗАТУХНУТЬ	aot gerund	затухнув затухнувши	46	keep	corpus 46; Wiktionary lacks it
+ЗАХРЯСНУТЬ	wiki gerund	захряснувши	0	skip	corpus 0
+ЗАХРЯСНУТЬ	wiki participle	захряснувшая захряснувшего захряснувшее ...	1	skip	contexts: one use or broken words
+ЗАЧАХНУТЬ	aot gerund	зачахнув	64	keep	corpus 64; Wiktionary lacks it
+ЗАЧАХНУТЬ	wiki participle	зачахнувшая зачахнувшего зачахнувшее ...	77	add	corpus >= 5
+ЗЯБНУТЬ	wiki gerund	зябши	0	skip	corpus 0
+ИЗВЕРГНУТЬСЯ	aot gerund	извергнувшись	38	keep	corpus 38; Wiktionary lacks it
+ИЗДОХНУТЬ	aot gerund	издохнув	64	keep	corpus 64; Wiktionary lacks it
+ИЗДОХНУТЬ	wiki participle	издохнувшая издохнувшего издохнувшее ...	15	add	corpus >= 5
+ИЗДРОГНУТЬ	aot gerund	издрогнув	147	keep	corpus 147; Wiktionary lacks it
+ИЗДРОГНУТЬ	wiki participle	издрогнувшая издрогнувшего издрогнувшее ...	26	add	corpus >= 5
+ИЗЗЯБНУТЬ	aot gerund	иззябнув	39	keep	corpus 39; Wiktionary lacks it
+ИЗЗЯБНУТЬ	wiki participle	иззябнувшая иззябнувшего иззябнувшее ...	20	add	corpus >= 5
+ИЗМОКНУТЬ	aot gerund	измокнув	40	keep	corpus 40; Wiktionary lacks it
+ИЗМОКНУТЬ	wiki participle	измокнувшая измокнувшего измокнувшее ...	2	add	contexts: participle
+ИССОХНУТЬ	aot gerund	иссохнув	90	keep	corpus 90; Wiktionary lacks it
+ИССОХНУТЬ	wiki participle	иссохнувшая иссохнувшего иссохнувшее ...	38	add	corpus >= 5
+ИСТОРГНУТЬСЯ	aot gerund	исторгнувшись	21	keep	corpus 21; Wiktionary lacks it
+ИСЧАХНУТЬ	aot gerund	исчахнув	18	keep	corpus 18; Wiktionary lacks it
+ИСЧАХНУТЬ	wiki participle	исчахнувшая исчахнувшего исчахнувшее ...	10	add	corpus >= 5
+ЛИПНУТЬ	wiki gerund	липши	2	skip	contexts: names (Мокша, Липши), other words or one use
+МЕРКНУТЬ	wiki gerund	меркши	0	skip	corpus 0
+МЕРКНУТЬ	wiki participle	меркшая меркшего меркшее ...	6	add	corpus >= 5
+МОКНУТЬ	wiki gerund	мокши	966	skip	contexts: names (Мокша, Липши), other words or one use
+НАБРЯКНУТЬ	aot gerund	набрякши	17	keep	corpus 17; Wiktionary lacks it
+НАБРЯКНУТЬ	wiki gerund	набрякнувши	0	skip	corpus 0
+НАБРЯКНУТЬ	wiki participle	набрякнувшая набрякнувшего набрякнувшее ...	2	add	contexts: participle
+НАБУХНУТЬ	aot gerund	набухнув	185	keep	corpus 185; Wiktionary lacks it
+НАБУХНУТЬ	wiki participle	набухнувшая набухнувшего набухнувшее ...	31	add	corpus >= 5
+НАВЕЗТИ	wiki gerund	навезши	0	skip	corpus 0
+НАВИСНУТЬ	aot gerund	нависнув	8312	keep	corpus 8312; Wiktionary lacks it
+НАВИСНУТЬ	wiki participle	нависнувшая нависнувшего нависнувшее ...	175	add	corpus >= 5
+НАВЫКНУТЬ	aot gerund	навыкнув	28	keep	corpus 28; Wiktionary lacks it
+НАВЫКНУТЬ	wiki participle	навыкнувшая навыкнувшего навыкнувшее ...	3	add	contexts: participle
+НАВЯЗНУТЬ	aot gerund	навязнув	3	keep	corpus 3; Wiktionary lacks it
+НАВЯЗНУТЬ	wiki participle	навязнувшая навязнувшего навязнувшее ...	4	add	contexts: participle
+НАДМОКНУТЬ	aot gerund	надмокнув	0	keep	corpus 0 for all gerunds (надмокши)
+НАДМОКНУТЬ	wiki participle	надмокнувшая надмокнувшего надмокнувшее ...	0	skip	corpus 0
+НАЗЯБНУТЬ	aot gerund	назябнув	7	keep	corpus 7; Wiktionary lacks it
+НАЗЯБНУТЬ	wiki participle	назябнувшая назябнувшего назябнувшее ...	0	skip	corpus 0
+НАКИСНУТЬ	aot gerund	накиснув	0	keep	corpus 0 for all gerunds (накисши)
+НАКИСНУТЬ	wiki participle	накиснувшая накиснувшего накиснувшее ...	0	skip	corpus 0
+НАЛИПНУТЬ	aot gerund	налипнув	47	keep	corpus 47; Wiktionary lacks it
+НАЛИПНУТЬ	wiki participle	налипнувшая налипнувшего налипнувшее ...	16	add	corpus >= 5
+НАМОКНУТЬ	aot gerund	намокнув	914	keep	corpus 914; Wiktionary lacks it
+НАМОКНУТЬ	wiki participle	намокнувшая намокнувшего намокнувшее ...	38	add	corpus >= 5
+НАМЯКНУТЬ	aot gerund	намякнув	1	keep	corpus 1; Wiktionary lacks it
+НАМЯКНУТЬ	wiki participle	намякнувшая намякнувшего намякнувшее ...	0	skip	corpus 0
+НАПУХНУТЬ	aot gerund	напухнув	0	keep	corpus 0 for all gerunds (напухши)
+НАПУХНУТЬ	wiki participle	напухнувшая напухнувшего напухнувшее ...	5	add	corpus >= 5
+НАСОХНУТЬ	aot gerund	насохнув	0	keep	corpus 0 for all gerunds (насохши)
+НАСОХНУТЬ	wiki participle	насохнувшая насохнувшего насохнувшее ...	0	skip	corpus 0
+НАСТЫНУТЬ	wiki participle	настынувшая настынувшего настынувшее ...	6	add	corpus >= 5
+НАТРЯСТИ	aot gerund	натряся	1	keep	corpus 1; Wiktionary lacks it
+НАТРЯСТИ	wiki gerund	натрясши	0	skip	corpus 0
+НАТРЯСТИСЬ	aot gerund	натрясясь	4	keep	corpus 4; Wiktionary lacks it
+НАТРЯСТИСЬ	wiki gerund	натрясшись	9	add	contexts: gerund
+НИЗВЕРГНУТЬСЯ	aot gerund	низвергнувшись	68	keep	corpus 68; Wiktionary lacks it
+ОБВЕЗТИ	wiki gerund	обвезши	0	skip	corpus 0
+ОБВИСНУТЬ	aot gerund	обвиснув	865	keep	corpus 865; Wiktionary lacks it
+ОБВИСНУТЬ	wiki participle	обвиснувшая обвиснувшего обвиснувшее ...	34	add	corpus >= 5
+ОБВЫКНУТЬ	aot gerund	обвыкнув	112	keep	corpus 112; Wiktionary lacks it
+ОБВЫКНУТЬ	wiki participle	обвыкнувшая обвыкнувшего обвыкнувшее ...	1	skip	contexts: one use or broken words
+ОБЛИПНУТЬ	aot gerund	облипнув	5	keep	corpus 5; Wiktionary lacks it
+ОБЛИПНУТЬ	wiki participle	облипнувшая облипнувшего облипнувшее ...	6	add	corpus >= 5
+ОБМОКНУТЬ	aot gerund	обмокнув	63	keep	corpus 63; Wiktionary lacks it
+ОБМОКНУТЬ	wiki participle	обмокнувшая обмокнувшего обмокнувшее ...	3	skip	contexts: one use or broken words
+ОБМЯКНУТЬ	aot gerund	обмякнув	4333	keep	corpus 4333; Wiktionary lacks it
+ОБМЯКНУТЬ	wiki participle	обмякнувшая обмякнувшего обмякнувшее ...	28	add	corpus >= 5
+ОБРЫДНУТЬ	wiki gerund	обрыдши	0	skip	corpus 0
+ОБРЫДНУТЬ	wiki participle	обрыдшая обрыдшего обрыдшее ...	325	add	corpus >= 5
+ОБРЮЗГНУТЬ	aot gerund	обрюзгнув	11	keep	corpus 11; Wiktionary lacks it
+ОБРЮЗГНУТЬ	wiki participle	обрюзгнувшая обрюзгнувшего обрюзгнувшее ...	7	add	corpus >= 5
+ОБСОХНУТЬ	aot gerund	обсохнув	683	keep	corpus 683; Wiktionary lacks it
+ОБСОХНУТЬ	wiki participle	обсохнувшая обсохнувшего обсохнувшее ...	29	add	corpus >= 5
+ОБТРЯСТИ	aot gerund	обтряся	2	keep	corpus 2; Wiktionary lacks it
+ОБТРЯСТИ	wiki gerund	обтрясши	0	skip	corpus 0
+ОГЛОХНУТЬ	aot gerund	оглохнув	1376	keep	corpus 1376; Wiktionary lacks it
+ОГЛОХНУТЬ	wiki participle	оглохнувшая оглохнувшего оглохнувшее ...	17	add	corpus >= 5
+ОДРЯБНУТЬ	aot gerund	одрябши	0	keep	corpus 0, the other gerund одрябнув 5: too few uses to remove
+ОДРЯБНУТЬ	wiki gerund	одрябнувши	0	skip	corpus 0
+ОДРЯБНУТЬ	wiki participle	одрябнувшая одрябнувшего одрябнувшее ...	5	add	corpus >= 5
+ОДРЯХНУТЬ	aot gerund	одряхнув	1	keep	corpus 1; Wiktionary lacks it
+ОДРЯХНУТЬ	wiki participle	одряхнувшая одряхнувшего одряхнувшее ...	0	skip	corpus 0
+ОЗЯБНУТЬ	aot gerund	озябнув	666	keep	corpus 666; Wiktionary lacks it
+ОЗЯБНУТЬ	wiki participle	озябнувшая озябнувшего озябнувшее ...	84	add	corpus >= 5
+ОКИСНУТЬ	aot gerund	окиснув	0	keep	corpus 0 for all gerunds (окисши)
+ОКИСНУТЬ	wiki participle	окиснувшая окиснувшего окиснувшее ...	1	skip	contexts: one use or broken words
+ОКРЕПНУТЬ	aot gerund	окрепнув	1876	keep	corpus 1876; Wiktionary lacks it
+ОКРЕПНУТЬ	wiki participle	окрепнувшая окрепнувшего окрепнувшее ...	191	add	corpus >= 5
+ОПОСТЫНУТЬ	aot gerund	опостыв опостывши	0	keep	corpus 0 for all gerunds (none)
+ОПОСТЫНУТЬ	wiki gerund	опостынув опостынувши	0	skip	corpus 0
+ОПОСТЫНУТЬ	wiki participle	опостынувшая опостынувшего опостынувшее ...	0	skip	corpus 0
+ОПУХНУТЬ	aot gerund	опухнув	55	keep	corpus 55; Wiktionary lacks it
+ОПУХНУТЬ	wiki participle	опухнувшая опухнувшего опухнувшее ...	19	add	corpus >= 5
+ОСИПНУТЬ	aot gerund	осипнув	330	keep	corpus 330; Wiktionary lacks it
+ОСИПНУТЬ	wiki participle	осипнувшая осипнувшего осипнувшее ...	5	add	corpus >= 5
+ОСКЛИЗНУТЬ	aot gerund	осклизши	0	keep	corpus 0, the other gerund осклизнув 7: too few uses to remove
+ОСКЛИЗНУТЬ	wiki gerund	осклизнувши	0	skip	corpus 0
+ОСКЛИЗНУТЬ	wiki participle	осклизнувшая осклизнувшего осклизнувшее ...	5	add	corpus >= 5
+ОСЛАБНУТЬ	aot gerund	ослабнув	516	keep	corpus 516; Wiktionary lacks it
+ОСЛЕПНУТЬ	aot gerund	ослепнув	2793	keep	corpus 2793; Wiktionary lacks it
+ОСЛЕПНУТЬ	wiki participle	ослепнувшая ослепнувшего ослепнувшее ...	49	add	corpus >= 5
+ОСЛИЗНУТЬ	aot gerund	ослизнув	0	keep	corpus 0 for all gerunds (ослизши)
+ОСЛИЗНУТЬ	wiki participle	ослизнувшая ослизнувшего ослизнувшее ...	0	skip	corpus 0
+ОТВЕЗТИ	wiki gerund	отвезши	26	add	contexts: gerund
+ОТВИСНУТЬ	aot gerund	отвиснув	130	keep	corpus 130; Wiktionary lacks it
+ОТВИСНУТЬ	wiki participle	отвиснувшая отвиснувшего отвиснувшее ...	41	add	corpus >= 5
+ОТВЫКНУТЬ	aot gerund	отвыкнув	771	keep	corpus 771; Wiktionary lacks it
+ОТВЫКНУТЬ	wiki participle	отвыкнувшая отвыкнувшего отвыкнувшее ...	47	add	corpus >= 5
+ОТЕРПНУТЬ	aot gerund	отерпши	0	keep	corpus 0, the other gerund отерпнув 1: too few uses to remove
+ОТЕРПНУТЬ	wiki gerund	отерпнувши	0	skip	corpus 0
+ОТЕРПНУТЬ	wiki participle	отерпнувшая отерпнувшего отерпнувшее ...	3	add	contexts: participle
+ОТЛИПНУТЬ	aot gerund	отлипнув	1221	keep	corpus 1221; Wiktionary lacks it
+ОТЛИПНУТЬ	wiki participle	отлипнувшая отлипнувшего отлипнувшее ...	21	add	corpus >= 5
+ОТМОКНУТЬ	aot gerund	отмокнув	172	keep	corpus 172; Wiktionary lacks it
+ОТМОКНУТЬ	wiki participle	отмокнувшая отмокнувшего отмокнувшее ...	0	skip	corpus 0
+ОТМЯКНУТЬ	aot gerund	отмякнув	138	keep	corpus 138; Wiktionary lacks it
+ОТМЯКНУТЬ	wiki participle	отмякнувшая отмякнувшего отмякнувшее ...	1	skip	contexts: one use or broken words
+ОТРЯСТИ	aot gerund	отряся	24	keep	corpus 24; Wiktionary lacks it
+ОТРЯСТИ	wiki gerund	отрясши	49	add	contexts: отрясши прах от ног
+ОТРЯСТИСЬ	aot gerund	отрясясь	0	keep	corpus 0 for all gerunds (none)
+ОТРЯСТИСЬ	wiki gerund	отрясшись	0	skip	corpus 0
+ОТСОХНУТЬ	aot gerund	отсохнув	5	keep	corpus 5; Wiktionary lacks it
+ОТСОХНУТЬ	wiki participle	отсохнувшая отсохнувшего отсохнувшее ...	2	add	contexts: participle
+ОТТОРГНУТЬСЯ	aot gerund	отторгнувшись	23	keep	corpus 23; Wiktionary lacks it
+ОТТРЯСТИ	aot gerund	оттряся	0	keep	corpus 0 for all gerunds (none)
+ОТТРЯСТИ	wiki gerund	оттрясши	3	add	contexts: gerund
+ОТТРЯСТИСЬ	aot gerund	оттрясясь	2	keep	corpus 2; Wiktionary lacks it
+ОТТРЯСТИСЬ	wiki gerund	оттрясшись	0	skip	corpus 0
+ОХРИПНУТЬ	aot gerund	охрипнув	1550	keep	corpus 1550; Wiktionary lacks it
+ОХРИПНУТЬ	wiki participle	охрипнувшая охрипнувшего охрипнувшее ...	47	add	corpus >= 5
+ПАХНУТЬ	wiki gerund	пахши	2	skip	contexts: names (Мокша, Липши), other words or one use
+ПЕРЕВЕЗТИ	wiki gerund	перевезши	6	add	contexts: gerund
+ПЕРЕГАСНУТЬ	aot gerund	перегаснув перегаснувши	0	keep	corpus 0 for all gerunds (перегасши)
+ПЕРЕДРОГНУТЬ	aot gerund	передрогнув	4	keep	corpus 4; Wiktionary lacks it
+ПЕРЕДРОГНУТЬ	wiki participle	передрогнувшая передрогнувшего передрогнувшее ...	8	add	corpus >= 5
+ПЕРЕЗЯБНУТЬ	aot gerund	перезябнув	8	keep	corpus 8; Wiktionary lacks it
+ПЕРЕЗЯБНУТЬ	wiki participle	перезябнувшая перезябнувшего перезябнувшее ...	0	skip	corpus 0
+ПЕРЕМОКНУТЬ	aot gerund	перемокнув	3	keep	corpus 3; Wiktionary lacks it
+ПЕРЕМОКНУТЬ	wiki participle	перемокнувшая перемокнувшего перемокнувшее ...	0	skip	corpus 0
+ПЕРЕМЯКНУТЬ	aot gerund	перемякнув	0	keep	corpus 0 for all gerunds (перемякши)
+ПЕРЕМЯКНУТЬ	wiki participle	перемякнувшая перемякнувшего перемякнувшее ...	0	skip	corpus 0
+ПЕРЕСОХНУТЬ	aot gerund	пересохнув	24	keep	corpus 24; Wiktionary lacks it
+ПЕРЕСОХНУТЬ	wiki participle	пересохнувшая пересохнувшего пересохнувшее ...	13	add	corpus >= 5
+ПЕРЕСТЫНУТЬ	wiki participle	перестынувшая перестынувшего перестынувшее ...	0	skip	corpus 0
+ПЕРЕТИХНУТЬ	aot gerund	перетихнув перетихнувши	0	keep	corpus 0 for all gerunds (перетихши)
+ПЕРЕТРЯСТИ	aot gerund	перетряся	16	keep	corpus 16; Wiktionary lacks it
+ПЕРЕТРЯСТИ	wiki gerund	перетрясши	1	skip	contexts: names (Мокша, Липши), other words or one use
+ПЕРЕТРЯСТИСЬ	aot gerund	перетрясясь	0	keep	corpus 0 for all gerunds (none)
+ПЕРЕТРЯСТИСЬ	wiki gerund	перетрясшись	1	skip	contexts: names (Мокша, Липши), other words or one use
+ПЕРЕЧАХНУТЬ	aot gerund	перечахнув	0	keep	corpus 0 for all gerunds (перечахши)
+ПЕРЕЧАХНУТЬ	wiki participle	перечахнувшая перечахнувшего перечахнувшее ...	0	skip	corpus 0
+ПОВЕРГНУТЬСЯ	aot gerund	повергнувшись	41	keep	corpus 41; Wiktionary lacks it
+ПОВИСНУТЬ	aot gerund	повиснув	19196	keep	corpus 19196; Wiktionary lacks it
+ПОВИСНУТЬ	wiki participle	повиснувшая повиснувшего повиснувшее ...	424	add	corpus >= 5
+ПОВЫМЕРЗНУТЬ	aot gerund	повымерзнув	0	keep	corpus 0 for all gerunds (повымерзши)
+ПОВЫМЕРЗНУТЬ	wiki participle	повымерзнувшая повымерзнувшего повымерзнувшее ...	0	skip	corpus 0
+ПОВЯНУТЬ	aot gerund	повянув	3	keep	corpus 3; Wiktionary lacks it
+ПОГИБНУТЬ	aot gerund	погибнув	3695	keep	corpus 3695; Wiktionary lacks it
+ПОГИБНУТЬ	wiki participle	погибнувшая погибнувшего погибнувшее ...	130	add	corpus >= 5
+ПОГРЯЗНУТЬ	wiki gerund	погрязнувши	3	add	contexts: погрязнувши в латинской ереси
+ПОГРЯЗНУТЬ	wiki participle	погрязнувшая погрязнувшего погрязнувшее ...	55	add	corpus >= 5
+ПОДВЕЗТИ	wiki gerund	подвезши	8	add	contexts: gerund
+ПОДВЕРГНУТЬСЯ	aot gerund	подвергнувшись	709	keep	corpus 709; Wiktionary lacks it
+ПОДКИСНУТЬ	aot gerund	подкиснув	0	keep	corpus 0 for all gerunds (подкисши)
+ПОДКИСНУТЬ	wiki participle	подкиснувшая подкиснувшего подкиснувшее ...	0	skip	corpus 0
+ПОДЛИПНУТЬ	aot gerund	подлипнув	0	keep	corpus 0 for all gerunds (подлипши)
+ПОДЛИПНУТЬ	wiki participle	подлипнувшая подлипнувшего подлипнувшее ...	0	skip	corpus 0
+ПОДМОКНУТЬ	aot gerund	подмокнув	18	keep	corpus 18; Wiktionary lacks it
+ПОДМОКНУТЬ	wiki participle	подмокнувшая подмокнувшего подмокнувшее ...	3	add	contexts: participle
+ПОДМЯКНУТЬ	aot gerund	подмякнув	0	keep	corpus 0 for all gerunds (подмякши)
+ПОДМЯКНУТЬ	wiki participle	подмякнувшая подмякнувшего подмякнувшее ...	0	skip	corpus 0
+ПОДОХНУТЬ	aot gerund	подохнув	139	keep	corpus 139; Wiktionary lacks it
+ПОДОХНУТЬ	wiki participle	подохнувшая подохнувшего подохнувшее ...	8	add	corpus >= 5
+ПОДПУХНУТЬ	aot gerund	подпухнув	0	keep	corpus 0, the other gerund подпухши 3: too few uses to remove
+ПОДПУХНУТЬ	wiki participle	подпухнувшая подпухнувшего подпухнувшее ...	0	skip	corpus 0
+ПОДСОХНУТЬ	aot gerund	подсохнув	193	keep	corpus 193; Wiktionary lacks it
+ПОДСОХНУТЬ	wiki participle	подсохнувшая подсохнувшего подсохнувшее ...	47	add	corpus >= 5
+ПОДСТЫНУТЬ	wiki participle	подстынувшая подстынувшего подстынувшее ...	0	skip	corpus 0
+ПОЗЯБНУТЬ	aot gerund	позябнув	1	keep	corpus 1; Wiktionary lacks it
+ПОЗЯБНУТЬ	wiki participle	позябнувшая позябнувшего позябнувшее ...	0	skip	corpus 0
+ПОМЕРКНУТЬ	aot gerund	померкнув померкнувши	249	keep	corpus 249; Wiktionary lacks it
+ПОМОКНУТЬ	aot gerund	помокнув	21	keep	corpus 21; Wiktionary lacks it
+ПОМОКНУТЬ	wiki participle	помокнувшая помокнувшего помокнувшее ...	0	skip	corpus 0
+ПОНАВЕЗТИ	wiki gerund	понавезши	0	skip	corpus 0
+ПООБВИСНУТЬ	aot gerund	пообвинув	0	keep	corpus 0 for all gerunds (пообвисши)
+ПООБВИСНУТЬ	wiki participle	пообвиснувшая пообвиснувшего пообвиснувшее ...	0	skip	corpus 0
+ПООБВЫКНУТЬ	aot gerund	пообвыкнув	323	keep	corpus 323; Wiktionary lacks it
+ПООБВЫКНУТЬ	wiki participle	пообвыкнувшая пообвыкнувшего пообвыкнувшее ...	1	skip	contexts: one use or broken words
+ПООБМЯКНУТЬ	aot gerund	пообмякнув	6	keep	corpus 6; Wiktionary lacks it
+ПООБМЯКНУТЬ	wiki participle	пообмякнувшая пообмякнувшего пообмякнувшее ...	0	skip	corpus 0
+ПООБСОХНУТЬ	aot gerund	пообсохнув	30	keep	corpus 30; Wiktionary lacks it
+ПООБСОХНУТЬ	wiki participle	пообсохнувшая пообсохнувшего пообсохнувшее ...	0	skip	corpus 0
+ПООСТЫНУТЬ	wiki participle	поостынувшая поостынувшего поостынувшее ...	0	skip	corpus 0
+ПООТВЫКНУТЬ	aot gerund	поотвыкнув	5	keep	corpus 5; Wiktionary lacks it
+ПООТВЫКНУТЬ	wiki participle	поотвыкнувшая поотвыкнувшего поотвыкнувшее ...	0	skip	corpus 0
+ПООТМЯКНУТЬ	aot gerund	поотмякнув	1	keep	corpus 1; Wiktionary lacks it
+ПООТМЯКНУТЬ	wiki participle	поотмякнувшая поотмякнувшего поотмякнувшее ...	0	skip	corpus 0
+ПОПРИВЫКНУТЬ	aot gerund	попривыкнув	585	keep	corpus 585; Wiktionary lacks it
+ПОПРИВЫКНУТЬ	wiki participle	попривыкнувшая попривыкнувшего попривыкнувшее ...	5	add	corpus >= 5
+ПОПРОСОХНУТЬ	aot gerund	попросохнув	0	keep	corpus 0 for all gerunds (попросохши)
+ПОПРОСОХНУТЬ	wiki participle	попросохнувшая попросохнувшего попросохнувшее ...	0	skip	corpus 0
+ПОРАСТРЯСТИ	aot gerund	порастряся	8	keep	corpus 8; Wiktionary lacks it
+ПОРАСТРЯСТИ	wiki gerund	порастрясши	0	skip	corpus 0
+ПОСОХНУТЬ	aot gerund	посохнув	5	keep	corpus 5; Wiktionary lacks it
+ПОСОХНУТЬ	wiki participle	посохнувшая посохнувшего посохнувшее ...	1	skip	contexts: one use or broken words
+ПОСТИХНУТЬ	aot gerund	постихнув постихнувши	0	keep	corpus 0 for all gerunds (постихши)
+ПОСТЫНУТЬ	wiki participle	постынувшая постынувшего постынувшее ...	0	skip	corpus 0
+ПОТРЯСТИ	aot gerund	потряся	326	keep	corpus 326; Wiktionary lacks it
+ПОТРЯСТИ	wiki gerund	потрясши	178	add	contexts: потрясши свет
+ПОТРЯСТИСЬ	aot gerund	потрясясь	10	keep	corpus 10; Wiktionary lacks it
+ПОТРЯСТИСЬ	wiki gerund	потрясшись	23	add	contexts: gerund
+ПОУТИХНУТЬ	aot gerund	поутихнув поутихнувши	69	keep	corpus 69; Wiktionary lacks it
+ПОЧАХНУТЬ	aot gerund	почахнув	3	keep	corpus 3; Wiktionary lacks it
+ПОЧАХНУТЬ	wiki participle	почахнувшая почахнувшего почахнувшее ...	0	skip	corpus 0
+ПРИВЕЗТИ	wiki gerund	привезши	109	add	contexts: привёзши от Георгия икону
+ПРИВЫКНУТЬ	aot gerund	привыкнув	14835	keep	corpus 14835; Wiktionary lacks it
+ПРИВЯНУТЬ	aot gerund	привянув	3	keep	corpus 3; Wiktionary lacks it
+ПРИВЯНУТЬ	wiki participle	привядшая привядшего привядшее ...	999	add	corpus >= 5
+ПРИЛИПНУТЬ	aot gerund	прилипнув	3432	keep	corpus 3432; Wiktionary lacks it
+ПРИЛИПНУТЬ	wiki participle	прилипнувшая прилипнувшего прилипнувшее ...	119	add	corpus >= 5
+ПРИНИКНУТЬ	aot gerund	приникнув приникнувши	4195	keep	corpus 4195; Wiktionary lacks it
+ПРИОБВЫКНУТЬ	aot gerund	приобвыкнув	10	keep	corpus 10; Wiktionary lacks it
+ПРИОБВЫКНУТЬ	wiki participle	приобвыкнувшая приобвыкнувшего приобвыкнувшее ...	0	skip	corpus 0
+ПРИОСТЫНУТЬ	wiki participle	приостынувшая приостынувшего приостынувшее ...	0	skip	corpus 0
+ПРИПУХНУТЬ	aot gerund	припухнув	21	keep	corpus 21; Wiktionary lacks it
+ПРИПУХНУТЬ	wiki participle	припухнувшая припухнувшего припухнувшее ...	10	add	corpus >= 5
+ПРИСОХНУТЬ	aot gerund	присохнув	26	keep	corpus 26; Wiktionary lacks it
+ПРИСОХНУТЬ	wiki participle	присохнувшая присохнувшего присохнувшее ...	6	add	corpus >= 5
+ПРИСТЫНУТЬ	wiki participle	пристынувшая пристынувшего пристынувшее ...	5	add	corpus >= 5
+ПРИТУХНУТЬ	aot gerund	притухнув притухнувши	12	keep	corpus 12; Wiktionary lacks it
+ПРИУТИХНУТЬ	aot gerund	приутихнув приутихнувши	56	keep	corpus 56; Wiktionary lacks it
+ПРОВЕЗТИ	wiki gerund	провезши	4	add	contexts: gerund
+ПРОВЕЗТИ	wiki participle	провезшая провезшего провезшее ...	37	add	corpus >= 5
+ПРОВИСНУТЬ	aot gerund	провиснув	232	keep	corpus 232; Wiktionary lacks it
+ПРОВИСНУТЬ	wiki participle	провиснувшая провиснувшего провиснувшее ...	19	add	corpus >= 5
+ПРОГОРКНУТЬ	aot gerund	прогоркнув	3	keep	corpus 3; Wiktionary lacks it
+ПРОГОРКНУТЬ	wiki participle	прогоркнувшая прогоркнувшего прогоркнувшее ...	6	add	corpus >= 5
+ПРОДРОГНУТЬ	aot gerund	продрогнув	1051	keep	corpus 1051; Wiktionary lacks it
+ПРОДРОГНУТЬ	wiki participle	продрогнувшая продрогнувшего продрогнувшее ...	87	add	corpus >= 5
+ПРОДРЫХНУТЬ	aot gerund	продрыхнув	55	keep	corpus 55; Wiktionary lacks it
+ПРОДРЫХНУТЬ	wiki participle	продрыхнувшая продрыхнувшего продрыхнувшее ...	6	add	corpus >= 5
+ПРОЗЯБНУТЬ	aot gerund	прозябнув	125	keep	corpus 125; Wiktionary lacks it
+ПРОКИСНУТЬ	aot gerund	прокиснув	13	keep	corpus 13; Wiktionary lacks it
+ПРОКИСНУТЬ	wiki participle	прокиснувшая прокиснувшего прокиснувшее ...	9	add	corpus >= 5
+ПРОМОЗГНУТЬ	aot gerund	промозгнув	0	keep	corpus 0 for all gerunds (промозгши)
+ПРОМОЗГНУТЬ	wiki participle	промозгнувшая промозгнувшего промозгнувшее ...	0	skip	corpus 0
+ПРОМЯКНУТЬ	aot gerund	промякнув	0	keep	corpus 0 for all gerunds (промякши)
+ПРОМЯКНУТЬ	wiki participle	промякнувшая промякнувшего промякнувшее ...	0	skip	corpus 0
+ПРОНИКНУТЬСЯ	aot gerund	проникнувшись	2836	keep	corpus 2836; Wiktionary lacks it
+ПРОПАХНУТЬ	aot gerund	пропахнув пропахнувши	101	keep	corpus 101; Wiktionary lacks it
+ПРОСОХНУТЬ	aot gerund	просохнув	169	keep	corpus 169; Wiktionary lacks it
+ПРОСОХНУТЬ	wiki participle	просохнувшая просохнувшего просохнувшее ...	22	add	corpus >= 5
+ПРОСТЫНУТЬ	wiki participle	простынувшая простынувшего простынувшее ...	2	add	contexts: participle
+ПРОТРЯСТИ	aot gerund	протряся	7	keep	corpus 7; Wiktionary lacks it
+ПРОТРЯСТИ	wiki gerund	протрясши	0	skip	corpus 0
+ПРОТРЯСТИСЬ	aot gerund	протрясясь	42	keep	corpus 42; Wiktionary lacks it
+ПРОТРЯСТИСЬ	wiki gerund	протрясшись	28	add	contexts: gerund
+ПРОТУХНУТЬ	wiki gerund	протухнувши	0	skip	corpus 0
+ПРОТУХНУТЬ	wiki participle	протухнувшая протухнувшего протухнувшее ...	2	add	contexts: participle
+ПУХНУТЬ	wiki gerund	пухши	1	skip	contexts: names (Мокша, Липши), other words or one use
+РАЗБУХНУТЬ	aot gerund	разбухнув	195	keep	corpus 195; Wiktionary lacks it
+РАЗБУХНУТЬ	wiki participle	разбухнувшая разбухнувшего разбухнувшее ...	17	add	corpus >= 5
+РАЗВЕЗТИ	wiki gerund	развезши	2	skip	contexts: names (Мокша, Липши), other words or one use
+РАЗВЕРЗНУТЬСЯ	wiki participle	разверзнувшаяся разверзнувшегося разверзнувшееся ...	984	add	corpus >= 5
+РАЗВИСНУТЬ	aot gerund	развисши	0	keep	corpus 0, the other gerund развиснув 3: too few uses to remove
+РАЗВИСНУТЬ	wiki gerund	развиснувши	0	skip	corpus 0
+РАЗВИСНУТЬ	wiki participle	развиснувшая развиснувшего развиснувшее ...	0	skip	corpus 0
+РАЗЛИПНУТЬСЯ	aot gerund	разлипшись	2	keep	corpus 2; Wiktionary lacks it
+РАЗЛИПНУТЬСЯ	wiki gerund	разлипнувшись	0	skip	corpus 0
+РАЗЛИПНУТЬСЯ	wiki participle	разлипнувшаяся разлипнувшегося разлипнувшееся ...	0	skip	corpus 0
+РАЗМОКНУТЬ	aot gerund	размокнув	104	keep	corpus 104; Wiktionary lacks it
+РАЗМОКНУТЬ	wiki participle	размокнувшая размокнувшего размокнувшее ...	5	add	corpus >= 5
+РАЗМЯКНУТЬ	aot gerund	размякнув	572	keep	corpus 572; Wiktionary lacks it
+РАЗМЯКНУТЬ	wiki participle	размякнувшая размякнувшего размякнувшее ...	6	add	corpus >= 5
+РАСКИСНУТЬ	aot gerund	раскиснув	122	keep	corpus 122; Wiktionary lacks it
+РАСКИСНУТЬ	wiki participle	раскиснувшая раскиснувшего раскиснувшее ...	28	add	corpus >= 5
+РАСПУХНУТЬ	aot gerund	распухнув	148	keep	corpus 148; Wiktionary lacks it
+РАСПУХНУТЬ	wiki participle	распухнувшая распухнувшего распухнувшее ...	119	add	corpus >= 5
+РАССЛАБНУТЬ	aot gerund	расслабнув	14	keep	corpus 14; Wiktionary lacks it
+РАССЛАБНУТЬ	wiki participle	расслабнувшая расслабнувшего расслабнувшее ...	2	add	contexts: participle
+РАСТРЯСТИ	aot gerund	растряся	38	keep	corpus 38; Wiktionary lacks it
+РАСТРЯСТИ	wiki gerund	растрясши	1	add	contexts: gerund
+РАСТРЯСТИСЬ	aot gerund	растрясясь	3	keep	corpus 3; Wiktionary lacks it
+РАСТРЯСТИСЬ	wiki gerund	растрясшись	0	skip	corpus 0
+СВЕЗТИ	wiki gerund	свезши	5	add	contexts: gerund
+СВЕРГНУТЬСЯ	aot gerund	свергнувшись	15	keep	corpus 15; Wiktionary lacks it
+СВИСНУТЬ	wiki gerund	свиснувши	2	skip	contexts: names (Мокша, Липши), other words or one use
+СВИСНУТЬ	wiki participle	свиснувшая свиснувшего свиснувшее ...	15	add	corpus >= 5
+СГИБНУТЬ	aot gerund	сгибнув	1	keep	corpus 1; Wiktionary lacks it
+СГИБНУТЬ	wiki participle	сгибнувшая сгибнувшего сгибнувшее ...	40	add	corpus >= 5
+СДОХНУТЬ	aot gerund	сдохнув	493	keep	corpus 493; Wiktionary lacks it
+СДОХНУТЬ	wiki participle	сдохнувшая сдохнувшего сдохнувшее ...	122	add	corpus >= 5
+СКИСНУТЬ	aot gerund	скиснув	200	keep	corpus 200; Wiktionary lacks it
+СКИСНУТЬ	wiki participle	скиснувшая скиснувшего скиснувшее ...	36	add	corpus >= 5
+СКИСНУТЬСЯ	aot gerund	скисшись	0	keep	corpus 0 for all gerunds (none)
+СКИСНУТЬСЯ	wiki gerund	скиснувшись	0	skip	corpus 0
+СКИСНУТЬСЯ	wiki participle	скиснувшаяся скиснувшегося скиснувшееся ...	6	add	corpus >= 5
+СЛЕПНУТЬ	wiki gerund	слепши	0	skip	corpus 0
+СЛИПНУТЬСЯ	wiki participle	слипнувшаяся слипнувшегося слипнувшееся ...	29	add	corpus >= 5
+СМОКНУТЬ	aot gerund	смокнув	19	keep	corpus 19; Wiktionary lacks it
+СМОКНУТЬ	wiki participle	смокнувшая смокнувшего смокнувшее ...	0	skip	corpus 0
+СМЯКНУТЬ	aot gerund	смякнув	1	keep	corpus 1; Wiktionary lacks it
+СМЯКНУТЬ	wiki participle	смякнувшая смякнувшего смякнувшее ...	0	skip	corpus 0
+СОТРЯСТИ	aot gerund	сотряся	37	keep	corpus 37; Wiktionary lacks it
+СОТРЯСТИ	wiki gerund	сотрясши	128	add	contexts: сотрясши землю
+СОТРЯСТИСЬ	aot gerund	сотрясясь	7	keep	corpus 7; Wiktionary lacks it
+СОТРЯСТИСЬ	wiki gerund	сотрясшись	32	add	contexts: gerund
+СОХНУТЬ	wiki gerund	сохши	1	skip	contexts: names (Мокша, Липши), other words or one use
+СТРЯСТИ	aot gerund	стряся	24	keep	corpus 24; Wiktionary lacks it
+СТРЯСТИ	wiki gerund	стрясши	1	skip	contexts: names (Мокша, Липши), other words or one use
+СТРЯСТИСЬ	aot gerund	стрясясь	0	keep	corpus 0 for all gerunds (none)
+СТРЯСТИСЬ	wiki gerund	стрясшись	3	skip	contexts: names (Мокша, Липши), other words or one use
+СТУХНУТЬ	wiki gerund	стухнувши	0	skip	corpus 0
+СТУХНУТЬ	wiki participle	стухнувшая стухнувшего стухнувшее ...	2	add	contexts: participle
+УВЕЗТИ	wiki gerund	увезши	12	add	contexts: gerund
+УВЯЗНУТЬ	aot gerund	увязнув увязнувши	2875	keep	corpus 2875; Wiktionary lacks it
+УВЯНУТЬ	aot gerund	увянув	77	keep	corpus 77; Wiktionary lacks it
+УКИСНУТЬ	aot gerund	укиснув	0	keep	corpus 0 for all gerunds (укисши)
+УКИСНУТЬ	wiki participle	укиснувшая укиснувшего укиснувшее ...	0	skip	corpus 0
+УМОКНУТЬ	aot gerund	умокнув	10	keep	corpus 10; Wiktionary lacks it
+УМОКНУТЬ	wiki participle	умокнувшая умокнувшего умокнувшее ...	1	skip	contexts: one use or broken words
+УМЯКНУТЬ	aot gerund	умякнув	0	keep	corpus 0 for all gerunds (умякши)
+УМЯКНУТЬ	wiki participle	умякнувшая умякнувшего умякнувшее ...	0	skip	corpus 0
+УСОХНУТЬ	aot gerund	усохнув	83	keep	corpus 83; Wiktionary lacks it
+УСОХНУТЬ	wiki participle	усохнувшая усохнувшего усохнувшее ...	4	add	contexts: participle
+УТИХНУТЬ	aot gerund	утихнув утихнувши	392	keep	corpus 392; Wiktionary lacks it
+УТОПНУТЬ	aot gerund	утопнув утопнувши	38	keep	corpus 38; Wiktionary lacks it
+УТОПНУТЬ	wiki gerund	утопши	9	skip	contexts: names (Мокша, Липши), other words or one use
+УТОПНУТЬ	wiki participle	утопшая утопшего утопшее ...	2030	add	corpus >= 5
+УТРЯСТИ	aot gerund	утряся	51	keep	corpus 51; Wiktionary lacks it
+УТРЯСТИ	wiki gerund	утрясши	4	add	contexts: утрясши все вопросы
+УТРЯСТИСЬ	aot gerund	утрясясь	1	keep	corpus 1; Wiktionary lacks it
+УТРЯСТИСЬ	wiki gerund	утрясшись	0	skip	corpus 0

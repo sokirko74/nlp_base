@@ -816,3 +816,21 @@ Wiktionary gives the instrumental singular in -ою/-ею of the feminine nouns,
 make homonyms) with the stress on the vowel of the form in -ой/-ей; the toponyms with the gramcode `Bb` (N
 fem,sg,ins,arch), the common nouns with the gramcode of the form in -ой/-ей, as the other common nouns of aot (`армиею`,
 `кошкою`). Not changed: the surnames of both genders (`Бульба`, `Вайда`, 55). Equal noun pairs 69989 -> 70129.
+
+## Past gerunds and active participles of the verbs in -нуть and -зти/-сти
+```
+python add_wiki_verb_forms.py --input ../data/Russian/morphs.json --output ../data/Russian/morphs.json
+```
+249 verbs with the past in -к/-п/-х/-з (`взмок`, `привёз`, `затрясся`) have different past gerunds or active participles
+in aot and Wiktionary: Wiktionary gives `взмокнувший` and `утопший` that aot lacks, aot gives `взмокнув`, `повиснув`
+that Wiktionary lacks, Wiktionary gives `привёзши`, `затрясшись` next to `привезя`. The decisions are in
+`nut_verbs.tsv` (the lowercase corpus frequency of the forms that are not forms of other words; the contexts of the
+gerunds of Wiktionary and of 1-4 participles were read). Added to 115 verbs (2560 forms):
+- 22 gerunds: `не довёзши до границы`, `привёзши икону`, `затрясшись от возмущения`, `потрясши свет`, `отрясши прах
+  от ног`, `утрясши все вопросы`, `погрязнувши в ереси`; not `мокши` (the Moksha), `Липши`, `пахши`, `сохши` (names);
+- 96 participles with >= 5 uses or two contexts: `утопший`, `привядший`, `разверзнувшийся`, `повиснувший`,
+  `выдохнувшийся`, `навязнувшие в зубах`, `с отерпнувшими ногами`.
+The stress is that of `result/verbs.jsonl`; it lists only the nominative of a participle, the other forms take the same
+vowel, and the forms in -нувш- without stress in Wiktionary take the stressed vowel of the infinitive of aot. The
+gerunds of aot that Wiktionary lacks are kept (188: `повиснув` 19196, `привыкнув` 14835; 7 with corpus 0 have too few
+uses of the other gerund to remove them). Equal verb pairs 26537 -> 26552.
