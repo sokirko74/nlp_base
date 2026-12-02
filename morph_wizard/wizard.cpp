@@ -1127,9 +1127,12 @@ void MorphoWizard::pack() {
 
 
         LOGD << "creating new flexia models without unused items";
+        // a model with a Wiktionary template (`wiki`) is kept even if no lemma uses it: it describes a type of
+        // Zaliznyak; of equal models the first one is kept, the templates of the others are added to it
         std::vector<CFlexiaModel> NewParadigms;
         for (size_t i = 0; i < m_FlexiaModels.size(); i++)
-            if (UsedFlexiaModels.find((uint16_t)i) != UsedFlexiaModels.end()) {
+            if (UsedFlexiaModels.find((uint16_t)i) != UsedFlexiaModels.end()
+                || !m_FlexiaModels[i].m_WiktionaryMorphTemplate.empty()) {
 
                 size_t j = 0;
 
@@ -1143,6 +1146,7 @@ void MorphoWizard::pack() {
                 }
                 else // equal paradigm is already in the list
                 {
+                    NewParadigms[j].MergeWiktionaryTemplates(m_FlexiaModels[i].m_WiktionaryMorphTemplate);
                     OldFlexiaModelsToNewFlexiaModels[(int)i] = (int)j;
                 };
             }

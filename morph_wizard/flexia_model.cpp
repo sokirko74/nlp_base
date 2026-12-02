@@ -1,3 +1,4 @@
+#include <algorithm>
 #include "flexia_model.h"
 #include "../common/util_classes.h"
 
@@ -111,6 +112,31 @@ CFlexiaModel& CFlexiaModel::FromJson(const rapidjson::Value& inj) {
     c = rapidjson::Pointer("/wiki").Get(inj);
     if (c) m_WiktionaryMorphTemplate = c->GetString();
     return *this;
+}
+
+void CFlexiaModel::MergeWiktionaryTemplates(const std::string& templates) {
+    auto split = [](const std::string& s) {
+        std::vector<std::string> result;
+        size_t prev = 0;
+        while (prev <= s.size()) {
+            size_t i = s.find(WiktionaryMorphTemplateDelim, prev);
+            if (i == std::string::npos) i = s.size();
+            if (i > prev) result.push_back(s.substr(prev, i - prev));
+            prev = i + 1;
+        }
+        return result;
+    };
+    auto own = split(m_WiktionaryMorphTemplate);
+    for (const auto& t : split(templates)) {
+        if (std::find(own.begin(), own.end(), t) == own.end()) {
+            own.push_back(t);
+        }
+    }
+    m_WiktionaryMorphTemplate.clear();
+    for (const auto& t : own) {
+        if (!m_WiktionaryMorphTemplate.empty()) m_WiktionaryMorphTemplate += WiktionaryMorphTemplateDelim;
+        m_WiktionaryMorphTemplate += t;
+    }
 }
 
 std::string CFlexiaModel::ToString() const {

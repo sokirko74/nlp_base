@@ -863,3 +863,24 @@ checks it is there) and the corpus evidence:
   both the conjunction and the particle ИЛИ.
 - Ли: the surname (as ДЮМА, `Брюс Ли` 2010, `генерал Ли` 3180, `Ли Куан Ю` 1154); StatData gives 100000 to the
   particle and the conjunction ЛИ, so the first name ЛИ of aot is removed by Mapost too.
+
+## Wiktionary templates of flexia models
+```
+python fill_flexia_wiki.py --input ../data/Russian/morphs.json --output ../data/Russian/morphs.json
+slf_convert --to-mrd --slf empty.slf --mwz ../data/Russian/project.mwz --user guest
+```
+The field `wiki` of a flexia model (`CFlexiaModel::m_WiktionaryMorphTemplate`, the templates separated by `;`) lists
+the Wiktionary inflection templates of the lemmas of the model; the template contains the index of Zaliznyak, a model
+has no stress, so the templates that differ by the stress letter are all listed: the model 32 (`взгляд`) has
+`сущ ru m ina 1a;сущ ru m ina 1b;сущ ru m ina 1c;...`. `MorphoWizard::pack` keeps a model with `wiki` even if no
+lemma uses it and joins the templates of equal models. The templates are canonical (`{{сущ-ru|..|м 1a}}` is written
+`сущ ru m ina 1a`), in cp1251 (`①` is `(1)`), with at least 3 lemmas (half of the lemmas of a model of less than 6);
+the templates without an index (`прил-ru`, `Фам ru`) are not written. A template that contradicts the model (the
+animacy of a noun, the gender, an indeclinable template of a declined model, the aspect of a verb against the present
+or the future of the model) is taken for a homonym if another template of the lemma fits (`метр` the unit and `метр`
+the master, `заходить` imperfective and perfective). Result: 2592 of 3433 used models got `wiki`, they have 98% of
+the nouns, 97% of the adjectives and 98% of the verbs; the indeclinable words, pronouns and numerals have no index.
+The 1491 lemmas with no fitting template are kept in `flexia_wiki_contradictions.tsv` (lemma, pos, model, reason,
+template): animacy 670 (`шпингалет`, `манекен`, `двояшка`), gender 404 (`кабуки`: `n` in Wiktionary, `mas` in aot),
+aspect 288 (`дезинформировать`, `позеленить`), indeclinable 129; they are the candidates for the next decisions.
+`result/flexia_wiki.tsv` gives for each model the written templates and the others with the number of lemmas.

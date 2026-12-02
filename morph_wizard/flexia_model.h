@@ -39,6 +39,8 @@ struct  CFlexiaModel
 	std::string		ToString() const;
 	CFlexiaModel& FromString(const std::string& s);
 
+	// adds the templates of `templates` (separated by `;`) that are not in m_WiktionaryMorphTemplate
+	void MergeWiktionaryTemplates(const std::string& templates);
 	const std::string& get_first_flex() const;
 	const std::string& get_first_code() const;
 	bool		has_ancode(const std::string& search_ancode) const;

@@ -1,0 +1,1492 @@
+lemma	pos	model	reason	template
+ЛАМПОВАЯ	N	80	animacy	сущ ru f a (п 1b)
+КУКЛА	N	1408	animacy	сущ ru f a 1*a
+АГЕНТУРА	N	50	animacy	сущ ru f a 1a
+АМБИСТОМА	N	50	animacy	сущ ru f a 1a
+БЕЛОГВАРДЕЙЩИНА	N	50	animacy	сущ ru f a 1a
+БОГЕМА	N	50	animacy	сущ ru f a 1a
+ГИТАНА	N	50	animacy	сущ ru f a 1a
+ГРУДА	N	50	animacy	сущ ru f a 1a
+ДОМИНА	N	898	animacy	сущ ru f a 1a
+ЖИВОТИНА	N	50	animacy	сущ ru f a 1a
+ЖИВОТИНА	N	898	animacy	сущ ru f a 1a
+ЗАРАЗА	N	50	animacy	сущ ru f a 1a
+КАЛЛИОПА	N	50	animacy	сущ ru f a 1a
+КОБЫЛА	N	50	animacy	сущ ru f a 1a
+КУРФЮРСТИНА	N	50	animacy	сущ ru f a 1a
+МАМБА	N	50	animacy	сущ ru f a 1a
+НИМФА	N	50	animacy	сущ ru f a 1a
+НОРА	N	50	animacy	сущ ru f a 1a
+ОНДАТРА	N	50	animacy	сущ ru f a 1a
+ПАСТВА	N	50	animacy	сущ ru f a 1a
+ПИРОСОМА	N	50	animacy	сущ ru f a 1a
+ПСИНА	N	50	animacy	сущ ru f a 1a
+САЛЬМОНЕЛЛА	N	50	animacy	сущ ru f a 1a
+САРДИНЕЛЛА	N	50	animacy	сущ ru f a 1a
+СКОТИНА	N	50	animacy	сущ ru f a 1a
+СТЕЛЛА	N	50	animacy	сущ ru f a 1a
+ТРИПАНОСОМА	N	50	animacy	сущ ru f a 1a
+ТРИХОМОНАДА	N	50	animacy	сущ ru f a 1a
+ХРИЗАЛИДА	N	50	animacy	сущ ru f a 1a
+ШИНШИЛЛА	N	50	animacy	сущ ru f a 1a
+СКАЛА	N	235	animacy	сущ ru f a 1b
+ШИЗА	N	50	animacy	сущ ru f a 1d
+КОЗЮЛЯ	N	224	animacy	сущ ru f a 2a
+НЯНЯ	N	224	animacy	сущ ru f a 2a
+ЭРЗЯ	N	398	animacy	сущ ru f a 2a(2)
+РЕБЯТНЯ	N	251	animacy	сущ ru f a 2b
+АСТРАХАНКА	N	15	animacy	сущ ru f a 3*a
+БАБОЧКА	N	16	animacy	сущ ru f a 3*a
+БАГРЯНКА	N	15	animacy	сущ ru f a 3*a
+БАЛАБОШКА	N	16	animacy	сущ ru f a 3*a
+ВАРШАВЯНКА	N	15	animacy	сущ ru f a 3*a
+ВАТРУШЕЧКА	N	16	animacy	сущ ru f a 3*a
+ВОЛНЯНКА	N	15	animacy	сущ ru f a 3*a
+ВОЛЬНЯШКА	N	16	animacy	сущ ru f a 3*a
+ГАДЮЧКА	N	16	animacy	сущ ru f a 3*a
+ГРАВИРОВКА	N	15	animacy	сущ ru f a 3*a
+ГУЛЯНКА	N	15	animacy	сущ ru f a 3*a
+ДВОЙКА	N	104	animacy	сущ ru f a 3*a
+ДВОЙНЯШКА	N	16	animacy	сущ ru f a 3*a
+ДВУХВОСТКА	N	15	animacy	сущ ru f a 3*a
+ДЕГТЯРКА	N	15	animacy	сущ ru f a 3*a
+ЗАЗНОБУШКА	N	16	animacy	сущ ru f a 3*a
+ИЛЬКА	N	90	animacy	сущ ru f a 3*a
+КАРМЕЛИТКА	N	15	animacy	сущ ru f a 3*a
+КИЛЕЧКА	N	16	animacy	сущ ru f a 3*a
+КИЛЬКА	N	90	animacy	сущ ru f a 3*a
+КОБЫЛКА	N	15	animacy	сущ ru f a 3*a
+КОБЫЛОЧКА	N	16	animacy	сущ ru f a 3*a
+КОЧЕГАРКА	N	15	animacy	сущ ru f a 3*a
+КРЕВЕТКА	N	15	animacy	сущ ru f a 3*a
+КУКУШКА	N	16	animacy	сущ ru f a 3*a
+ЛУГОВКА	N	15	animacy	сущ ru f a 3*a
+МАРИОНЕТКА	N	15	animacy	сущ ru f a 3*a
+МАССОВИЧКА	N	16	animacy	сущ ru f a 3*a
+МОЕВКА	N	15	animacy	сущ ru f a 3*a
+НЕВИДИМКА	N	15	animacy	сущ ru f a 3*a
+ПЕНОЧКА	N	16	animacy	сущ ru f a 3*a
+ПЕСЧАНКА	N	15	animacy	сущ ru f a 3*a
+ПОЛОЛКА	N	15	animacy	сущ ru f a 3*a
+ПСИХИАТРИЧКА	N	16	animacy	сущ ru f a 3*a
+ПТИЧКА	N	16	animacy	сущ ru f a 3*a
+ПУЛЯРКА	N	15	animacy	сущ ru f a 3*a
+СИНЕГЛАЗКА	N	15	animacy	сущ ru f a 3*a
+СКОТИНКА	N	15	animacy	сущ ru f a 3*a
+СНОПОВЯЗКА	N	15	animacy	сущ ru f a 3*a
+СТЫДОБУШКА	N	16	animacy	сущ ru f a 3*a
+СУДОМОЙКА	N	104	animacy	сущ ru f a 3*a
+ТРЕХВОСТКА	N	15	animacy	сущ ru f a 3*a
+УТОЧКА	N	16	animacy	сущ ru f a 3*a
+ЦЫПКА	N	15	animacy	сущ ru f a 3*a
+ЧАШЕЧКА	N	16	animacy	сущ ru f a 3*a
+ШВЕЙКА	N	104	animacy	сущ ru f a 3*a
+ШОРКА	N	15	animacy	сущ ru f a 3*a
+ПРИСЛУГА	N	86	animacy	сущ ru f a 3a
+ПРИСТРУГА	N	86	animacy	сущ ru f a 3a
+РАЗВАЛЮГА	N	86	animacy	сущ ru f a 3a
+ЧЕРЕПАХА	N	86	animacy	сущ ru f a 3a
+ПУСТЕЛЬГА	N	86	animacy	сущ ru f a 3b
+РАКА	N	86	animacy	сущ ru f a 3b
+РОНЖА	N	68	animacy	сущ ru f a 4a
+БУЛАВОЧНИЦА	N	101	animacy	сущ ru f a 5a
+ДЕГТЯРНИЦА	N	101	animacy	сущ ru f a 5a
+ПОЛУНОЩНИЦА	N	101	animacy	сущ ru f a 5a
+ТАБАЧНИЦА	N	101	animacy	сущ ru f a 5a
+ТУПИЦА	N	101	animacy	сущ ru f a 5a
+ЦАЦА	N	101	animacy	сущ ru f a 5a
+ЧЕСНОЧНИЦА	N	101	animacy	сущ ru f a 5a
+АЗОТОБАКТЕРИЯ	N	134	animacy	сущ ru f a 7a
+АМПЕЛОЛОГИЯ	N	37	animacy	сущ ru f a 7a
+АМФИБИЯ	N	37	animacy	сущ ru f a 7a
+АСЦИДИЯ	N	37	animacy	сущ ru f a 7a
+ГАТТЕРИЯ	N	37	animacy	сущ ru f a 7a
+ЖЕЛЕЗОБАКТЕРИЯ	N	134	animacy	сущ ru f a 7a
+ЛАТИМЕРИЯ	N	37	animacy	сущ ru f a 7a
+РАДИОЛЯРИЯ	N	37	animacy	сущ ru f a 7a
+ФИЛЯРИЯ	N	37	animacy	сущ ru f a 7a
+БЕЗДАРЬ	N	17	animacy	сущ ru f a 8a
+ЖЕСТОКОСТЬ	N	17	animacy	сущ ru f a 8a
+КОШЕНИЛЬ	N	17	animacy	сущ ru f a 8a
+НАВЬ	N	17	animacy	сущ ru f a 8a
+НЕЧИСТЬ	N	17	animacy	сущ ru f a 8a
+ЯВЬ	N	17	animacy	сущ ru f a 8a
+СЕЛЬДЬ	N	17	animacy	сущ ru f a 8e
+КРИВАЯ	N	250	animacy	сущ ru f ina (п 1b)
+АНГОРА	N	48	animacy	сущ ru f ina 1a
+БЫЧИНА	N	18	animacy	сущ ru f ina 1a
+ГНИДА	N	48	animacy	сущ ru f ina 1a
+ГРОМАДИНА	N	221	animacy	сущ ru f ina 1a
+ДЖУЛИАНА	N	59	animacy	сущ ru f ina 1a
+ДИВЧИНА	N	48	animacy	сущ ru f ina 1a
+ДУБИНА	N	221	animacy	сущ ru f ina 1a
+ЖЕРТВА	N	48	animacy	сущ ru f ina 1a
+ЖИЛА	N	221	animacy	сущ ru f ina 1a
+ЗАНОЗА	N	221	animacy	сущ ru f ina 1a
+КАНДИДАТУРА	N	48	animacy	сущ ru f ina 1a
+КАРИАТИДА	N	48	animacy	сущ ru f ina 1a
+КИСЛЯТИНА	N	221	animacy	сущ ru f ina 1a
+КОБРА	N	48	animacy	сущ ru f ina 1a
+КОНТРА	N	221	animacy	сущ ru f ina 1a
+МАЛЯВА	N	221	animacy	сущ ru f ina 1a
+МЕНАДА	N	48	animacy	сущ ru f ina 1a
+МУЛЬТИПАРА	N	48	animacy	сущ ru f ina 1a
+НАТУРА	N	48	animacy	сущ ru f ina 1a
+ОБРАЗИНА	N	48	animacy	сущ ru f ina 1a
+ПОЛОВИНА	N	48	animacy	сущ ru f ina 1a
+РУИНА	N	48	animacy	сущ ru f ina 1a
+РЫНДА	N	18	animacy	сущ ru f ina 1a
+СТАРИНА	N	18	animacy	сущ ru f ina 1a
+СТАРШИНА	N	18	animacy	сущ ru f ina 1a
+ФАВЕЛА	N	48	animacy	сущ ru f ina 1a
+ХИМЕРА	N	48	animacy	сущ ru f ina 1a
+ХЛАМИДОМОНАДА	N	48	animacy	сущ ru f ina 1a
+ЧЕЛОВЕЧИНА	N	18	animacy	сущ ru f ina 1a
+ШКОДА	N	221	animacy	сущ ru f ina 1a
+ШУБА	N	393	animacy	сущ ru f ina 1a
+ШУШЕРА	N	221	animacy	сущ ru f ina 1a
+ЭСПАДА	N	18	animacy	сущ ru f ina 1a
+ЭФЕМЕРИДА	N	48	animacy	сущ ru f ina 1a
+ЯБЕДА	N	221	animacy	сущ ru f ina 1a
+ЯЗВА	N	48	animacy	сущ ru f ina 1a
+КОНТРА	N	221	animacy	сущ ru f ina 1b
+ШАБАЛА	N	48	animacy	сущ ru f ina 1b
+ГЛАВА	N	18	animacy	сущ ru f ina 1d
+СТАРИНА	N	18	animacy	сущ ru f ina 1d
+ЦЕЛИНА	N	48	animacy	сущ ru f ina 1d
+ЗВЕЗДА	N	1227	animacy	сущ ru f ina 1d, е
+ГОЛОВА	N	18	animacy	сущ ru f ina 1f'
+РАЗМАЗНЯ	N	1782	animacy	сущ ru f ina 2*b
+ГУЛЯ	N	938	animacy	сущ ru f ina 2a
+ЛИЛЯ	N	2457	animacy	сущ ru f ina 2a
+АЛЕКСАНДРИЙКА	N	93	animacy	сущ ru f ina 3*a
+АНТАГОНИСТКА	N	36	animacy	сущ ru f ina 3*a
+БОСОНОЖКА	N	94	animacy	сущ ru f ina 3*a
+ВЕРТИГОЛОВКА	N	36	animacy	сущ ru f ina 3*a
+ВЕРТУШКА	N	218	animacy	сущ ru f ina 3*a
+ВЕСНЯНКА	N	36	animacy	сущ ru f ina 3*a
+ГАРИБАЛЬДИЙКА	N	93	animacy	сущ ru f ina 3*a
+ГРАБАРКА	N	36	animacy	сущ ru f ina 3*a
+ГУБКА	N	36	animacy	сущ ru f ina 3*a
+ГУЛЬКА	N	238	animacy	сущ ru f ina 3*a
+ДАМКА	N	36	animacy	сущ ru f ina 3*a
+ДАРМОВЩИНКА	N	36	animacy	сущ ru f ina 3*a
+ДВОЕШКА	N	218	animacy	сущ ru f ina 3*a
+ДВОЯШКА	N	218	animacy	сущ ru f ina 3*a
+ДУБОВКА	N	36	animacy	сущ ru f ina 3*a
+ЗАВОДИЛОВКА	N	217	animacy	сущ ru f ina 3*a
+ЗАЗНАЙКА	N	695	animacy	сущ ru f ina 3*a
+ЗАСЫПКА	N	229	animacy	сущ ru f ina 3*a
+ЗЕРНОВКА	N	36	animacy	сущ ru f ina 3*a
+ИБЕРИЙКА	N	93	animacy	сущ ru f ina 3*a
+ИЖЕВКА	N	36	animacy	сущ ru f ina 3*a
+КАПУЦИНКА	N	36	animacy	сущ ru f ina 3*a
+КОЛЫМКА	N	36	animacy	сущ ru f ina 3*a
+КОЛЮЧКА	N	218	animacy	сущ ru f ina 3*a
+КОСМЕТИЧКА	N	94	animacy	сущ ru f ina 3*a
+КРОШКА	N	218	animacy	сущ ru f ina 3*a
+КРЫСОЛОВКА	N	36	animacy	сущ ru f ina 3*a
+КУБЫШКА	N	94	animacy	сущ ru f ina 3*a
+ЛАПУШКА	N	218	animacy	сущ ru f ina 3*a
+ЛЕНИВКА	N	36	animacy	сущ ru f ina 3*a
+ЛИЧИНКА	N	36	animacy	сущ ru f ina 3*a
+МАТКА	N	36	animacy	сущ ru f ina 3*a
+МАТРОСКА	N	36	animacy	сущ ru f ina 3*a
+МОРДАШКА	N	94	animacy	сущ ru f ina 3*a
+МОРДАШКА	N	218	animacy	сущ ru f ina 3*a
+МУРЗИЛКА	N	229	animacy	сущ ru f ina 3*a
+МУРМАНКА	N	36	animacy	сущ ru f ina 3*a
+МУХОЛОВКА	N	36	animacy	сущ ru f ina 3*a
+НЕВАЛЯШКА	N	94	animacy	сущ ru f ina 3*a
+НИТЧАТКА	N	36	animacy	сущ ru f ina 3*a
+ОДНОДНЕВКА	N	36	animacy	сущ ru f ina 3*a
+ПАПОЧКА	N	143	animacy	сущ ru f ina 3*a
+ПЕНКА	N	36	animacy	сущ ru f ina 3*a
+ПЕШКА	N	94	animacy	сущ ru f ina 3*a
+ПИЯВКА	N	36	animacy	сущ ru f ina 3*a
+ПОПКА	N	229	animacy	сущ ru f ina 3*a
+ПУСТОШКА	N	94	animacy	сущ ru f ina 3*a
+ПЫШЕЧКА	N	94	animacy	сущ ru f ina 3*a
+ПЫШКА	N	94	animacy	сущ ru f ina 3*a
+СВИРИСТЕЛКА	N	36	animacy	сущ ru f ina 3*a
+СЕРБИЯНКА	N	36	animacy	сущ ru f ina 3*a
+СКОРОСПЕЛКА	N	217	animacy	сущ ru f ina 3*a
+СКОТИНУШКА	N	94	animacy	сущ ru f ina 3*a
+СОШКА	N	94	animacy	сущ ru f ina 3*a
+СТАМБУЛКА	N	36	animacy	сущ ru f ina 3*a
+ТАЙКА	N	93	animacy	сущ ru f ina 3*a
+ТОМИЧАНКА	N	36	animacy	сущ ru f ina 3*a
+ТРЕЩОТКА	N	36	animacy	сущ ru f ina 3*a
+ТРЯПКА	N	36	animacy	сущ ru f ina 3*a
+ТУФЕЛЬКА	N	206	animacy	сущ ru f ina 3*a
+ХАБАРОВКА	N	36	animacy	сущ ru f ina 3*a
+ШИШКА	N	94	animacy	сущ ru f ina 3*a
+ШПАНКА	N	36	animacy	сущ ru f ina 3*a
+ШТАФИРКА	N	229	animacy	сущ ru f ina 3*a
+БОДЯГА	N	271	animacy	сущ ru f ina 3a
+ПРИСУХА	N	271	animacy	сущ ru f ina 3a
+РАСКОРЯКА	N	253	animacy	сущ ru f ina 3a
+СОБАКА	N	271	animacy	сущ ru f ina 3a
+ТОЛСТУХА	N	271	animacy	сущ ru f ina 3a
+ФАЛАНГА	N	271	animacy	сущ ru f ina 3a
+ЩУКА	N	271	animacy	сущ ru f ina 3a
+СЕЛЕНГА	N	271	animacy	сущ ru f ina 3b
+ВЕЛОРИКША	N	478	animacy	сущ ru f ina 4a
+ШУША	N	119	animacy	сущ ru f ina 4d'
+АГНИЦА	N	103	animacy	сущ ru f ina 5a
+ЕДИНИЦА	N	103	animacy	сущ ru f ina 5a
+ВЕДУНЬЯ	N	252	animacy	сущ ru f ina 6*a
+АДАМСИЯ	N	126	animacy	сущ ru f ina 7a
+МУМИЯ	N	126	animacy	сущ ru f ina 7a
+СЕПИЯ	N	126	animacy	сущ ru f ina 7a
+БЕСТОЛОЧЬ	N	292	animacy	сущ ru f ina 8a
+МРАЗЬ	N	258	animacy	сущ ru f ina 8a
+НЕЖИТЬ	N	258	animacy	сущ ru f ina 8a
+ПРИСТЯЖЬ	N	292	animacy	сущ ru f ina 8a-ш
+ТЕНЬ	N	2130	animacy	сущ ru f ina 8e
+ГЛАСНЫЙ	N	180	animacy	сущ ru m a (п 1a)
+ЦЕЛКОВЫЙ	N	180	animacy	сущ ru m a (п 1a)
+ПОМКОМВЗВОДА	N	1884	animacy	сущ ru m a 0
+САКИ	N	181	animacy	сущ ru m a 0
+ОДЕР	N	32	animacy	сущ ru m a 1*b
+АВАТАР	N	2366	animacy	сущ ru m a 1a
+АВТОМАТИЗАТОР	N	32	animacy	сущ ru m a 1a
+АВТОХТОН	N	32	animacy	сущ ru m a 1a
+АГЕНС	N	32	animacy	сущ ru m a 1a
+АЙМАР	N	32	animacy	сущ ru m a 1a
+АМАЗОН	N	32	animacy	сущ ru m a 1a
+АНГЛОФОН	N	32	animacy	сущ ru m a 1a
+АНДЕРРАЙТЕР	N	32	animacy	сущ ru m a 1a
+АНОНИМ	N	32	animacy	сущ ru m a 1a
+АНТИПОД	N	32	animacy	сущ ru m a 1a
+АНЧОУС	N	32	animacy	сущ ru m a 1a
+АПОЛИД	N	32	animacy	сущ ru m a 1a
+АПОСТАТ	N	32	animacy	сущ ru m a 1a
+АТТРАКТОР	N	32	animacy	сущ ru m a 1a
+БЕЛЕМНИТ	N	32	animacy	сущ ru m a 1a
+БЕЛОМОР	N	32	animacy	сущ ru m a 1a
+БИОНТ	N	32	animacy	сущ ru m a 1a
+БОТ	N	156	animacy	сущ ru m a 1a
+БОУЛЕР	N	32	animacy	сущ ru m a 1a
+БРОЙЛЕР	N	32	animacy	сущ ru m a 1a
+ВЕТРОГОН	N	32	animacy	сущ ru m a 1a
+ВОДОВОЗ	N	32	animacy	сущ ru m a 1a
+ВОДОЛЮБ	N	32	animacy	сущ ru m a 1a
+ВЫЧЕТ	N	32	animacy	сущ ru m a 1a
+ГАЛИФАКС	N	32	animacy	сущ ru m a 1a
+ГАРМОНИЗАТОР	N	32	animacy	сущ ru m a 1a
+ГЕРКУЛЕС	N	32	animacy	сущ ru m a 1a
+ГИГАНТ	N	32	animacy	сущ ru m a 1a
+ГОАЦИН	N	32	animacy	сущ ru m a 1a
+ДЕЛИНКВЕНТ	N	32	animacy	сущ ru m a 1a
+ДИНОРНИС	N	32	animacy	сущ ru m a 1a
+ДИСПАШЕР	N	32	animacy	сущ ru m a 1a
+ДИЦИНОДОНТ	N	32	animacy	сущ ru m a 1a
+ИДЕФИКС	N	32	animacy	сущ ru m a 1a
+ИСТУКАН	N	32	animacy	сущ ru m a 1a
+КАГАН	N	32	animacy	сущ ru m a 1a
+КАДР	N	32	animacy	сущ ru m a 1a
+КАЙМАН	N	32	animacy	сущ ru m a 1a
+КИНЕМАТОГРАФИСТ	N	32	animacy	сущ ru m a 1a
+КИРОВОГРАД	N	32	animacy	сущ ru m a 1a
+КОЛЛЕКТОР	N	32	animacy	сущ ru m a 1a
+КОММУНИКАТОР	N	32	animacy	сущ ru m a 1a
+КОМПОЗЕР	N	32	animacy	сущ ru m a 1a
+КОПНОВОЗ	N	32	animacy	сущ ru m a 1a
+КОРИБАНТ	N	32	animacy	сущ ru m a 1a
+КРИПТОГРАФ	N	32	animacy	сущ ru m a 1a
+ЛАНГУСТИН	N	32	animacy	сущ ru m a 1a
+ЛИЗГОЛЬДЕР	N	32	animacy	сущ ru m a 1a
+ЛОБСТЕР	N	105	animacy	сущ ru m a 1a
+МЕДПЕРСОНАЛ	N	32	animacy	сущ ru m a 1a
+МЕРИНОС	N	32	animacy	сущ ru m a 1a
+МИГРАНТ	N	32	animacy	сущ ru m a 1a
+МОЛОТОГЛАВ	N	32	animacy	сущ ru m a 1a
+МУТАНТ	N	32	animacy	сущ ru m a 1a
+НЕМИРОВ	N	32	animacy	сущ ru m a 1a
+НЕФТЕЭКСПОРТЕР	N	32	animacy	сущ ru m a 1a
+ОЛИМ	N	32	animacy	сущ ru m a 1a
+ОПЕРАТОР	N	32	animacy	сущ ru m a 1a
+ОРИГИНАТОР	N	32	animacy	сущ ru m a 1a
+ПАЛАВАН	N	32	animacy	сущ ru m a 1a
+ПАРАЗИТ	N	32	animacy	сущ ru m a 1a
+ПАРАКЛЕТ	N	32	animacy	сущ ru m a 1a
+ПИКЕР	N	32	animacy	сущ ru m a 1a
+ПОЛИП	N	32	animacy	сущ ru m a 1a
+ПОЛТЕРГЕЙСТ	N	32	animacy	сущ ru m a 1a
+ПРОСТРЕЛ	N	32	animacy	сущ ru m a 1a
+ПРОФКОНСУЛЬТАНТ	N	32	animacy	сущ ru m a 1a
+РАДИОИНЖЕНЕР	N	32	animacy	сущ ru m a 1a
+РЕВТРИБУНАЛ	N	32	animacy	сущ ru m a 1a
+РЕЦИПИЕНТ	N	32	animacy	сущ ru m a 1a
+РОЗМЫСЛ	N	32	animacy	сущ ru m a 1a
+РЯСОФОР	N	32	animacy	сущ ru m a 1a
+САРАН	N	32	animacy	сущ ru m a 1a
+САРДАР	N	32	animacy	сущ ru m a 1a
+СЕРФЕР	N	32	animacy	сущ ru m a 1a
+СИМ	N	32	animacy	сущ ru m a 1a
+СИМБИОНТ	N	32	animacy	сущ ru m a 1a
+СПЕЦЭКСПОРТЕР	N	32	animacy	сущ ru m a 1a
+СПОРТЗАЛ	N	32	animacy	сущ ru m a 1a
+СТАРТЕР	N	1786	animacy	сущ ru m a 1a
+СЮРВЕЙЕР	N	32	animacy	сущ ru m a 1a
+ТАРХАН	N	32	animacy	сущ ru m a 1a
+ТЕПЛОЛЮБ	N	32	animacy	сущ ru m a 1a
+ТЕРМОФОБ	N	32	animacy	сущ ru m a 1a
+ТИХОХОД	N	32	animacy	сущ ru m a 1a
+ТРАНСКРИПТОР	N	32	animacy	сущ ru m a 1a
+УБИКВИСТ	N	32	animacy	сущ ru m a 1a
+УЛЬТРАМОНТАН	N	32	animacy	сущ ru m a 1a
+УТИЛИЗАТОР	N	32	animacy	сущ ru m a 1a
+ФИЛОН	N	32	animacy	сущ ru m a 1a
+ФИЛЭЛЛИН	N	32	animacy	сущ ru m a 1a
+ФЛАМИН	N	32	animacy	сущ ru m a 1a
+ХАСАН	N	32	animacy	сущ ru m a 1a
+ХИЛИАСТ	N	32	animacy	сущ ru m a 1a
+ЦЕЛАКАНТ	N	32	animacy	сущ ru m a 1a
+ЧЕКЕР	N	32	animacy	сущ ru m a 1a
+ШИПУН	N	32	animacy	сущ ru m a 1a
+ШРИМС	N	32	animacy	сущ ru m a 1a
+ЭЙР	N	32	animacy	сущ ru m a 1a
+ЭКСКРЕТ	N	32	animacy	сущ ru m a 1a
+ЭКСПОНЕНТ	N	32	animacy	сущ ru m a 1a
+ЛЕЙБ-ДРАГУН	N	156	animacy	сущ ru m a 1a((2))
+МОЛОКАН	N	32	animacy	сущ ru m a 1a(2)
+БОЛТУН	N	32	animacy	сущ ru m a 1b
+ВЕРТУН	N	32	animacy	сущ ru m a 1b
+ГОРЮН	N	32	animacy	сущ ru m a 1b
+ЕДУН	N	32	animacy	сущ ru m a 1b
+РЫСКУН	N	32	animacy	сущ ru m a 1b
+ВОСПРОИЗВОДИТЕЛЬ	N	66	animacy	сущ ru m a 2a
+ВЫЧИСЛИТЕЛЬ	N	66	animacy	сущ ru m a 2a
+ГАСИТЕЛЬ	N	66	animacy	сущ ru m a 2a
+ЗЕРНОПРОИЗВОДИТЕЛЬ	N	66	animacy	сущ ru m a 2a
+ИСКАЗИТЕЛЬ	N	66	animacy	сущ ru m a 2a
+ИСКАТЕЛЬ	N	66	animacy	сущ ru m a 2a
+ЛОЗОИСКАТЕЛЬ	N	66	animacy	сущ ru m a 2a
+НОСИТЕЛЬ	N	66	animacy	сущ ru m a 2a
+ОБОГАТИТЕЛЬ	N	66	animacy	сущ ru m a 2a
+ОПОЗНАВАТЕЛЬ	N	66	animacy	сущ ru m a 2a
+ОПРОТЕСТОВАТЕЛЬ	N	66	animacy	сущ ru m a 2a
+ОПЫЛИТЕЛЬ	N	66	animacy	сущ ru m a 2a
+ПОБУДИТЕЛЬ	N	66	animacy	сущ ru m a 2a
+ПОКЛАЖЕПРИНИМАТЕЛЬ	N	66	animacy	сущ ru m a 2a
+ПОЧВООБРАЗОВАТЕЛЬ	N	66	animacy	сущ ru m a 2a
+РАЗГРЕБАТЕЛЬ	N	66	animacy	сущ ru m a 2a
+РАЗДУВАТЕЛЬ	N	66	animacy	сущ ru m a 2a
+РАСПОЗНАВАТЕЛЬ	N	66	animacy	сущ ru m a 2a
+СОБИРАТЕЛЬ	N	66	animacy	сущ ru m a 2a
+СОБОЛЬ	N	159	animacy	сущ ru m a 2a
+СПАСАТЕЛЬ	N	66	animacy	сущ ru m a 2a
+ТОЛКАТЕЛЬ	N	66	animacy	сущ ru m a 2a
+ТОЛКОВАТЕЛЬ	N	66	animacy	сущ ru m a 2a
+ШВАЛЬ	N	17	animacy	сущ ru m a 2a
+ЩИТОДЕРЖАТЕЛЬ	N	66	animacy	сущ ru m a 2a
+ЗУБАРЬ	N	66	animacy	сущ ru m a 2b
+РАСПРЕДЕЛИТЕЛЬ	N	66	animacy	сущ ru m a 2c(1)
+ЧЕРВЬ	N	130	animacy	сущ ru m a 2f
+ЖАВОРОНОК	N	99	animacy	сущ ru m a 3*a
+НЕДОРОСТОК	N	99	animacy	сущ ru m a 3*a
+ПЕРЕРОСТОК	N	99	animacy	сущ ru m a 3*a
+ПОДГОЛОСОК	N	99	animacy	сущ ru m a 3*a
+КОЧЕТОК	N	99	animacy	сущ ru m a 3*b
+СКАКУНОК	N	99	animacy	сущ ru m a 3*b
+ХОДУНОК	N	99	animacy	сущ ru m a 3*b
+ЧЕТВЕРТОК	N	99	animacy	сущ ru m a 3*b
+ЯСТРЕБОК	N	99	animacy	сущ ru m a 3*b
+АВИАПЕРЕВОЗЧИК	N	21	animacy	сущ ru m a 3a
+АРХИПЕЛАГ	N	21	animacy	сущ ru m a 3a
+БОЛВАНЧИК	N	21	animacy	сущ ru m a 3a
+БУЛАВОЧНИК	N	21	animacy	сущ ru m a 3a
+ВЕСТНИК	N	21	animacy	сущ ru m a 3a
+ВОЗДУШНИК	N	21	animacy	сущ ru m a 3a
+ВОЛОСАТИК	N	21	animacy	сущ ru m a 3a
+ГОЛУБЯТНИК	N	21	animacy	сущ ru m a 3a
+ГРУЗОПЕРЕВОЗЧИК	N	21	animacy	сущ ru m a 3a
+ДОИЛЬНИК	N	21	animacy	сущ ru m a 3a
+ДОСУГ	N	21	animacy	сущ ru m a 3a
+ЗАДНЕСКАМЕЕЧНИК	N	21	animacy	сущ ru m a 3a
+ЗАЙЧИК	N	21	animacy	сущ ru m a 3a
+ЗАКОННИК	N	21	animacy	сущ ru m a 3a
+ЗАПЛЕЧИК	N	21	animacy	сущ ru m a 3a
+КАНОННИК	N	21	animacy	сущ ru m a 3a
+КОДИРОВЩИК	N	21	animacy	сущ ru m a 3a
+КОТИК	N	21	animacy	сущ ru m a 3a
+ЛОСЯТНИК	N	21	animacy	сущ ru m a 3a
+НАВОЗНИК	N	21	animacy	сущ ru m a 3a
+ОТМЕТЧИК	N	21	animacy	сущ ru m a 3a
+ОТПРЫСК	N	21	animacy	сущ ru m a 3a
+ПЕРЕХВАТЧИК	N	21	animacy	сущ ru m a 3a
+ПЕСЕННИК	N	21	animacy	сущ ru m a 3a
+ПОДБОРЩИК	N	21	animacy	сущ ru m a 3a
+ПОДРУЧНИК	N	21	animacy	сущ ru m a 3a
+ПРОКЛАДЧИК	N	21	animacy	сущ ru m a 3a
+ПРОФИЛИРОВЩИК	N	21	animacy	сущ ru m a 3a
+ПСИХОНЕВРОТИК	N	21	animacy	сущ ru m a 3a
+ПУГОВИЧНИК	N	21	animacy	сущ ru m a 3a
+ПУЗАНЧИК	N	21	animacy	сущ ru m a 3a
+РЕЗЧИК	N	21	animacy	сущ ru m a 3a
+РЫБНИК	N	21	animacy	сущ ru m a 3a
+СЕТОЧНИК	N	21	animacy	сущ ru m a 3a
+СКАДОВСК	N	21	animacy	сущ ru m a 3a
+СУМРАК	N	21	animacy	сущ ru m a 3a
+ТЕЛЯТНИК	N	21	animacy	сущ ru m a 3a
+ТОЛКУНЧИК	N	21	animacy	сущ ru m a 3a
+ТРУБОУКЛАДЧИК	N	21	animacy	сущ ru m a 3a
+ТУРИК	N	21	animacy	сущ ru m a 3a
+ТЭК	N	21	animacy	сущ ru m a 3a
+УГОЛЬЩИК	N	21	animacy	сущ ru m a 3a
+ШТАБЕЛЕУКЛАДЧИК	N	21	animacy	сущ ru m a 3a
+ЭНТОМОФАГ	N	21	animacy	сущ ru m a 3a
+ЛОХ	N	21	animacy	сущ ru m a 3a//3b
+БИТЮГ	N	21	animacy	сущ ru m a 3b
+БЫК	N	21	animacy	сущ ru m a 3b
+БЫК	N	21	animacy	сущ ru m a 3b
+ДВОЙНИК	N	21	animacy	сущ ru m a 3b
+МЕРТВЯК	N	21	animacy	сущ ru m a 3b
+ТРЕТЬЯК	N	21	animacy	сущ ru m a 3b
+ПЕРСОНАЖ	N	61	animacy	сущ ru m a 4a
+ПОГАНЫШ	N	61	animacy	сущ ru m a 4a
+МОСКВИЧ	N	96	animacy	сущ ru m a 4b
+ТЯГАЧ	N	96	animacy	сущ ru m a 4b
+СТОРОЖ	N	2101	animacy	сущ ru m a 4c(1)
+ЛЕТОПИСЕЦ	N	81	animacy	сущ ru m a 5*a
+ТАГАНЕЦ	N	186	animacy	сущ ru m a 5*a
+ГОРНОСТАЙ	N	125	animacy	сущ ru m a 6a
+СИВОЛДАЙ	N	125	animacy	сущ ru m a 6a
+СКАРАБЕЙ	N	125	animacy	сущ ru m a 6a
+АНХИТЕРИЙ	N	62	animacy	сущ ru m a 7a
+ПРЕБЕНДАРИЙ	N	62	animacy	сущ ru m a 7a
+УНИТАРИЙ	N	62	animacy	сущ ru m a 7a
+ЦЕССИОНАРИЙ	N	62	animacy	сущ ru m a 7a
+ДВУГЛАСНЫЙ	N	180	animacy	сущ ru m a <п 1a>
+ЗУБНОЙ	N	109	animacy	сущ ru m a <п 1b>
+ГОРБАТЫЙ	N	145	animacy	сущ ru m ina (п 1a)
+БОРОВОЙ	N	313	animacy	сущ ru m ina (п 1b)
+РУССКИЙ	N	311	animacy	сущ ru m ina (п 3a)
+РОТ	N	2016	animacy	сущ ru m ina 1*b,(во)
+АВТОТРОФ	N	47	animacy	сущ ru m ina 1a
+АЗОТОБАКТЕР	N	47	animacy	сущ ru m ina 1a
+АЛЛОХТОН	N	47	animacy	сущ ru m ina 1a
+АСОН	N	43	animacy	сущ ru m ina 1a
+АФРИКАН	N	43	animacy	сущ ru m ina 1a
+АЭРОБ	N	47	animacy	сущ ru m ina 1a
+БАЛАБАН	N	47	animacy	сущ ru m ina 1a
+БАРИТОН	N	47	animacy	сущ ru m ina 1a
+БОЛВАН	N	47	animacy	сущ ru m ina 1a
+БРАХМАН	N	47	animacy	сущ ru m ina 1a
+БРЕНДОН	N	43	animacy	сущ ru m ina 1a
+ВЕНД	N	47	animacy	сущ ru m ina 1a
+ВИБРИОН	N	47	animacy	сущ ru m ina 1a
+ВИДЕОГИД	N	47	animacy	сущ ru m ina 1a
+ГАЗИФИКАТОР	N	47	animacy	сущ ru m ina 1a
+ГЕТЕРОТРОФ	N	47	animacy	сущ ru m ina 1a
+ГИГРОФИЛ	N	47	animacy	сущ ru m ina 1a
+ГНОТОБИОНТ	N	47	animacy	сущ ru m ina 1a
+ГНУС	N	47	animacy	сущ ru m ina 1a
+ГОНВЕД	N	47	animacy	сущ ru m ina 1a
+ГРУППЕНФЮРЕР	N	47	animacy	сущ ru m ina 1a
+ДЕГАЗАТОР	N	47	animacy	сущ ru m ina 1a
+ДИКСИКРАТ	N	47	animacy	сущ ru m ina 1a
+ДОНАТОР	N	47	animacy	сущ ru m ina 1a
+ДРОМ	N	47	animacy	сущ ru m ina 1a
+ЕККЛЕЗИАСТ	N	47	animacy	сущ ru m ina 1a
+ИНИЦИАЛИЗАТОР	N	47	animacy	сущ ru m ina 1a
+ЙОДЛЕР	N	47	animacy	сущ ru m ina 1a
+КАПЕР	N	47	animacy	сущ ru m ina 1a
+КЕННЕТ	N	43	animacy	сущ ru m ina 1a
+КОЛИН	N	43	animacy	сущ ru m ina 1a
+КОЛОСС	N	47	animacy	сущ ru m ina 1a
+КОНТРАТЕНОР	N	47	animacy	сущ ru m ina 1a
+КОРВАН	N	47	animacy	сущ ru m ina 1a
+ЛАЗ	N	47	animacy	сущ ru m ina 1a
+ЛЕВАНТИН	N	47	animacy	сущ ru m ina 1a
+ЛЕСОСПЛАВ	N	47	animacy	сущ ru m ina 1a
+ЛИС	N	47	animacy	сущ ru m ina 1a
+МАНЕКЕН	N	47	animacy	сущ ru m ina 1a
+МЕЛОЗАВР	N	47	animacy	сущ ru m ina 1a
+МИКСОТРОФ	N	47	animacy	сущ ru m ina 1a
+МОВЕТОН	N	47	animacy	сущ ru m ina 1a
+МОЛОКОВОЗ	N	47	animacy	сущ ru m ina 1a
+НЕЧЛЕН	N	47	animacy	сущ ru m ina 1a
+ОРТОПТЕР	N	47	animacy	сущ ru m ina 1a
+ПРОЛАЗ	N	47	animacy	сущ ru m ina 1a
+ПРОПАГАНДИСТ	N	47	animacy	сущ ru m ina 1a
+ПРОТОТИП	N	47	animacy	сущ ru m ina 1a
+ПРОТОТРОФ	N	47	animacy	сущ ru m ina 1a
+ПСЕВДОГЕРМАФРОДИТ	N	47	animacy	сущ ru m ina 1a
+ПУСТОЦВЕТ	N	47	animacy	сущ ru m ina 1a
+РЕДУЦЕНТ	N	47	animacy	сущ ru m ina 1a
+РИЕЛТОР	N	574	animacy	сущ ru m ina 1a
+РОЗАН	N	47	animacy	сущ ru m ina 1a
+РОТ	N	2016	animacy	сущ ru m ina 1a
+РУСИФИКАТОР	N	47	animacy	сущ ru m ina 1a
+САЛЬВАДОР	N	43	animacy	сущ ru m ina 1a
+САМОСТРЕЛ	N	47	animacy	сущ ru m ina 1a
+САРДИНОПС	N	47	animacy	сущ ru m ina 1a
+САТЕЛЛИТ	N	47	animacy	сущ ru m ina 1a
+СЕЛЕНИТ	N	47	animacy	сущ ru m ina 1a
+СИНЕРГИСТ	N	47	animacy	сущ ru m ina 1a
+СКОТОКРАД	N	47	animacy	сущ ru m ina 1a
+СПАС	N	47	animacy	сущ ru m ina 1a
+СУБСТИТУТ	N	47	animacy	сущ ru m ina 1a
+СУБЪЕКТ	N	47	animacy	сущ ru m ina 1a
+СУПЕРВИЗОР	N	47	animacy	сущ ru m ina 1a
+СУССЕКС	N	47	animacy	сущ ru m ina 1a
+ТЕЛЕСУФЛЕР	N	47	animacy	сущ ru m ina 1a
+ТЕРМОФИЛ	N	47	animacy	сущ ru m ina 1a
+ТИП	N	47	animacy	сущ ru m ina 1a
+ТОТЕМ	N	47	animacy	сущ ru m ina 1a
+ТРОГЛОБИОНТ	N	47	animacy	сущ ru m ina 1a
+УНИАТ	N	47	animacy	сущ ru m ina 1a
+УНИКУМ	N	47	animacy	сущ ru m ina 1a
+ФАБИАН	N	43	animacy	сущ ru m ina 1a
+ФАЙЛ-СЕРВЕР	N	47	animacy	сущ ru m ina 1a
+ФЕОФИЛАКТ	N	43	animacy	сущ ru m ina 1a
+ФИКСАТОР	N	47	animacy	сущ ru m ina 1a
+ФЛАГМАН	N	47	animacy	сущ ru m ina 1a
+ФРУКТ	N	47	animacy	сущ ru m ina 1a
+ЧЕКАН	N	47	animacy	сущ ru m ina 1a
+ЧЕРТОГОН	N	47	animacy	сущ ru m ina 1a
+ЧУРБАН	N	47	animacy	сущ ru m ina 1a
+ШИБЕР	N	78	animacy	сущ ru m ina 1a
+ШПИНГАЛЕТ	N	47	animacy	сущ ru m ina 1a
+ШРОПШИР	N	47	animacy	сущ ru m ina 1a
+ЭКЗОТ	N	47	animacy	сущ ru m ina 1a
+ЭМИТЕНТ	N	47	animacy	сущ ru m ina 1a
+ТУЗ	N	47	animacy	сущ ru m ina 1a // 1b
+ЖИВОТ	N	47	animacy	сущ ru m ina 1b
+ПЛАКУН	N	47	animacy	сущ ru m ina 1b
+СТОЛП	N	47	animacy	сущ ru m ina 1b
+ТУЗ	N	47	animacy	сущ ru m ina 1b
+ЧИН	N	47	animacy	сущ ru m ina 1c
+ТЕНОР	N	78	animacy	сущ ru m ina 1c(1)
+ЛАПОТЬ	N	1419	animacy	сущ ru m ina 2*e
+ВОЗБУДИТЕЛЬ	N	83	animacy	сущ ru m ina 2a
+ГИНЬОЛЬ	N	83	animacy	сущ ru m ina 2a
+ГЛУШИТЕЛЬ	N	83	animacy	сущ ru m ina 2a
+ИЗВЕЩАТЕЛЬ	N	83	animacy	сущ ru m ina 2a
+ОРОСИТЕЛЬ	N	83	animacy	сущ ru m ina 2a
+ПАСКАЛЬ	N	248	animacy	сущ ru m ina 2a
+ПЕХТЕРЬ	N	350	animacy	сущ ru m ina 2a
+РАЗРЕШИТЕЛЬ	N	83	animacy	сущ ru m ina 2a
+ТЕКСТИЛЬ	N	240	animacy	сущ ru m ina 2a
+ФОНДОДЕРЖАТЕЛЬ	N	83	animacy	сущ ru m ina 2a
+ПУЗЫРЬ	N	240	animacy	сущ ru m ina 2b
+РОГАЛЬ	N	240	animacy	сущ ru m ina 2b
+СУХАРЬ	N	240	animacy	сущ ru m ina 2b
+КОЗЫРЬ	N	83	animacy	сущ ru m ina 2e
+ЗАСТУПНИЧЕК	N	169	animacy	сущ ru m ina 3*a
+КОЛХОЗНИЧЕК	N	169	animacy	сущ ru m ina 3*a
+НАЧАЛЬНИЧЕК	N	169	animacy	сущ ru m ina 3*a
+НЕДОМЕРОК	N	168	animacy	сущ ru m ina 3*a
+ОХОТНИЧЕК	N	169	animacy	сущ ru m ina 3*a
+ПОЧИНОК	N	168	animacy	сущ ru m ina 3*a
+ПРИСЕЛОК	N	168	animacy	сущ ru m ina 3*a
+РОВЕСНИЧЕК	N	169	animacy	сущ ru m ina 3*a
+САМОРОДОК	N	168	animacy	сущ ru m ina 3*a
+ЖЕРЕБОК	N	168	animacy	сущ ru m ina 3*b
+МАНОК	N	168	animacy	сущ ru m ina 3*b
+ПОЧИНОК	N	168	animacy	сущ ru m ina 3*b
+АЛИК	N	54	animacy	сущ ru m ina 3a
+АЛМАЗОДОБЫТЧИК	N	10	animacy	сущ ru m ina 3a
+БАКТЕРИОФАГ	N	10	animacy	сущ ru m ina 3a
+БАЛЯСНИК	N	10	animacy	сущ ru m ina 3a
+БЕЛОКОПЫТНИК	N	10	animacy	сущ ru m ina 3a
+БЛИННИК	N	10	animacy	сущ ru m ina 3a
+БОЛОТНИК	N	10	animacy	сущ ru m ina 3a
+БОУЛИНГ	N	10	animacy	сущ ru m ina 3a
+БРУСЧАТНИК	N	10	animacy	сущ ru m ina 3a
+ГОНОКОКК	N	10	animacy	сущ ru m ina 3a
+ДИПЛОКОКК	N	10	animacy	сущ ru m ina 3a
+КАПУСТНИК	N	10	animacy	сущ ru m ina 3a
+КОКК	N	10	animacy	сущ ru m ina 3a
+КОМПОНОВЩИК	N	10	animacy	сущ ru m ina 3a
+КРОЛЬЧАТНИК	N	10	animacy	сущ ru m ina 3a
+МАЛИННИК	N	10	animacy	сущ ru m ina 3a
+МАТОЧНИК	N	10	animacy	сущ ru m ina 3a
+МИКРОКОКК	N	10	animacy	сущ ru m ina 3a
+НАГРУЗЧИК	N	10	animacy	сущ ru m ina 3a
+ОГУРЕЧНИК	N	10	animacy	сущ ru m ina 3a
+ПАЛОЧНИК	N	10	animacy	сущ ru m ina 3a
+ПЕСЧАНИК	N	10	animacy	сущ ru m ina 3a
+ПНЕВМОКОКК	N	10	animacy	сущ ru m ina 3a
+ПОДКОРМЩИК	N	10	animacy	сущ ru m ina 3a
+ПОЛИТТЕХНОЛОГ	N	10	animacy	сущ ru m ina 3a
+ПРЕДВЕСТНИК	N	10	animacy	сущ ru m ina 3a
+ПРЕСС-ПОДБОРЩИК	N	10	animacy	сущ ru m ina 3a
+ПРИЗРАК	N	10	animacy	сущ ru m ina 3a
+ПРОБНИК	N	10	animacy	сущ ru m ina 3a
+ПРОБОЧНИК	N	10	animacy	сущ ru m ina 3a
+ПТИЧНИК	N	10	animacy	сущ ru m ina 3a
+ПЬЕЗОЭЛЕКТРИК	N	10	animacy	сущ ru m ina 3a
+РАЗГРУЗЧИК	N	10	animacy	сущ ru m ina 3a
+РОГАТИК	N	10	animacy	сущ ru m ina 3a
+РОЗАНЧИК	N	10	animacy	сущ ru m ina 3a
+РЫЖИК	N	10	animacy	сущ ru m ina 3a
+СПУТНИК	N	10	animacy	сущ ru m ina 3a
+СУЩИК	N	10	animacy	сущ ru m ina 3a
+УГОЛЬНИК	N	10	animacy	сущ ru m ina 3a
+ЦИСТИЦЕРК	N	10	animacy	сущ ru m ina 3a
+ЧИНУК	N	10	animacy	сущ ru m ina 3a
+ЭХИНОКОКК	N	10	animacy	сущ ru m ina 3a
+ЧАСТИК	N	10	animacy	сущ ru m ina 3a,
+ДРОВЯНИК	N	10	animacy	сущ ru m ina 3b
+НИЗОВИК	N	10	animacy	сущ ru m ina 3b
+НОСОВИК	N	10	animacy	сущ ru m ina 3b
+ОРЛЯК	N	10	animacy	сущ ru m ina 3b
+РЕЗАК	N	10	animacy	сущ ru m ina 3b
+РЫХЛЯК	N	10	animacy	сущ ru m ina 3b
+ТЮФЯК	N	10	animacy	сущ ru m ina 3b
+АПАШ	N	179	animacy	сущ ru m ina 4a
+БОШ	N	179	animacy	сущ ru m ina 4a
+ДОЖ	N	179	animacy	сущ ru m ina 4a
+СВЕТОЧ	N	179	animacy	сущ ru m ina 4a
+ШИШ	N	153	animacy	сущ ru m ina 4a
+БОШ	N	179	animacy	сущ ru m ina 4a-
+ГОРЛАЧ	N	153	animacy	сущ ru m ina 4b
+КУМАЧ	N	153	animacy	сущ ru m ina 4b
+ШИШ	N	153	animacy	сущ ru m ina 4b
+ТОБОЛЕЦ	N	170	animacy	сущ ru m ina 5*a
+ТУЙМАЗИНЕЦ	N	35	animacy	сущ ru m ina 5*a
+НУТРЕЦ	N	47	animacy	сущ ru m ina 5b
+БАЛЕЙ	N	56	animacy	сущ ru m ina 6a
+БЕЛЕБЕЙ	N	56	animacy	сущ ru m ina 6a
+ВОСКОБОЙ	N	56	animacy	сущ ru m ina 6a
+ТЫНЗЕЙ	N	56	animacy	сущ ru m ina 6a
+РЫНДА	N	18	animacy	сущ ru m ina <ж 1a>
+ВЫСОКОПРЕВОСХОДИТЕЛЬСТВО	N	49	animacy	сущ ru n a 1a
+БОЖЕСТВО	N	49	animacy	сущ ru n a 1b
+ДЕТИЩЕ	N	162	animacy	сущ ru n a 4a
+СОЗДАНЬИЦЕ	N	162	animacy	сущ ru n a 5a
+ИСКОПАЕМОЕ	N	1074	animacy	сущ ru n ina (п 1a)
+НИЧТОЖЕСТВО	N	1615	animacy	сущ ru n ina 1a
+ПРЕВОСХОДИТЕЛЬСТВО	N	338	animacy	сущ ru n ina 1a
+СВЕТИЛО	N	338	animacy	сущ ru n ina 1a
+СТРАШИЛО	N	338	animacy	сущ ru n ina 1a
+ХУИЛО	N	3681	animacy	сущ ru n ina 1a
+ЧУЧЕЛО	N	338	animacy	сущ ru n ina 1a
+ЛИЦО	N	338	animacy	сущ ru n ina 5d//со 5d
+ПРИВИДЕНИЕ	N	1915	animacy	сущ ru n ina 7a
+ЗЕМНОВОДНОЕ	N	1074	animacy	сущ ru n ina одуш. <п 1a>
+ПЕТЬСЯ	INFINITIVE	1773	aspect	гл ru 12b^-сяСВ
+ПЕРЕДАВАТЬ	INFINITIVE	3333	aspect	гл ru 13b
+НАПОДДАВАТЬ	INFINITIVE	613	aspect	гл ru 13bXСВ
+ВЗАЛКАТЬ	INFINITIVE	3546	aspect	гл ru 1a
+ВОЗМЕЧТАТЬ	INFINITIVE	3546	aspect	гл ru 1a
+ВЫБЕГАТЬ	INFINITIVE	2830	aspect	гл ru 1a
+ГОПАТЬ	INFINITIVE	3546	aspect	гл ru 1a
+ДОБЕГАТЬ	INFINITIVE	3546	aspect	гл ru 1a
+ДОГОНЯТЬ	INFINITIVE	2871	aspect	гл ru 1a
+ДОКОВЫЛЯТЬ	INFINITIVE	3546	aspect	гл ru 1a
+ДОКУПАТЬ	INFINITIVE	741	aspect	гл ru 1a
+ДОМЕТАТЬ	INFINITIVE	3562	aspect	гл ru 1a
+ДОЧИТАТЬ	INFINITIVE	2830	aspect	гл ru 1a
+ЗАБРОСАТЬ	INFINITIVE	741	aspect	гл ru 1a
+ЗАГАВКАТЬ	INFINITIVE	3546	aspect	гл ru 1a
+ЗАЛАЗАТЬ	INFINITIVE	3546	aspect	гл ru 1a
+ЗАЛЕТАТЬ	INFINITIVE	2871	aspect	гл ru 1a
+ЗАМЫКАТЬ	INFINITIVE	741	aspect	гл ru 1a
+ЗАТЫРКАТЬ	INFINITIVE	741	aspect	гл ru 1a
+ЗАХРОМАТЬ	INFINITIVE	3546	aspect	гл ru 1a
+ЗАЧЕРНЕТЬ	INFINITIVE	3546	aspect	гл ru 1a
+ИЗЛЕТАТЬ	INFINITIVE	3584	aspect	гл ru 1a
+НАГОНЯТЬ	INFINITIVE	2871	aspect	гл ru 1a
+НАПОЛЗАТЬ	INFINITIVE	741	aspect	гл ru 1a
+НАТОРЕТЬ	INFINITIVE	3546	aspect	гл ru 1a
+НАФЫРКАТЬ	INFINITIVE	3546	aspect	гл ru 1a
+НЕДОСЫПАТЬ	INFINITIVE	3603	aspect	гл ru 1a
+ОБПОЛЗАТЬ	INFINITIVE	741	aspect	гл ru 1a
+ОСТРЕКАТЬ	INFINITIVE	741	aspect	гл ru 1a
+ОТГОНЯТЬ	INFINITIVE	3546	aspect	гл ru 1a
+ОТМЕТАТЬ	INFINITIVE	3607	aspect	гл ru 1a
+ОТПАДАТЬ	INFINITIVE	3546	aspect	гл ru 1a
+ПЕРЕЗАБЫВАТЬ	INFINITIVE	3546	aspect	гл ru 1a
+ПЕРЕЗАНИМАТЬ	INFINITIVE	3546	aspect	гл ru 1a
+ПЕРЕМЕНЯТЬ	INFINITIVE	741	aspect	гл ru 1a
+ПЕРЕМЕТАТЬ	INFINITIVE	3562	aspect	гл ru 1a
+ПОВЕШАТЬ	INFINITIVE	741	aspect	гл ru 1a
+ПОВЫРАСТАТЬ	INFINITIVE	3546	aspect	гл ru 1a
+ПОДНИЗАТЬ	INFINITIVE	3622	aspect	гл ru 1a
+ПОИКАТЬ	INFINITIVE	3546	aspect	гл ru 1a
+ПОМОШЕННИЧАТЬ	INFINITIVE	3546	aspect	гл ru 1a
+ПОРАЗГОВАРИВАТЬ	INFINITIVE	3546	aspect	гл ru 1a
+ПОСПРАШИВАТЬ	INFINITIVE	3546	aspect	гл ru 1a
+ПОСПРОШАТЬ	INFINITIVE	2871	aspect	гл ru 1a
+ПРИМЕТАТЬ	INFINITIVE	3648	aspect	гл ru 1a
+ПРОЗАКЛАДЫВАТЬ	INFINITIVE	3546	aspect	гл ru 1a
+ПРОЛАЗАТЬ	INFINITIVE	3546	aspect	гл ru 1a
+ПРОЛЕТАТЬ	INFINITIVE	3546	aspect	гл ru 1a
+ПРОМЕТАТЬ	INFINITIVE	3648	aspect	гл ru 1a
+ПРОПУСКАТЬ	INFINITIVE	2830	aspect	гл ru 1a
+СРУБАТЬ	INFINITIVE	741	aspect	гл ru 1a
+УГОНЯТЬ	INFINITIVE	3546	aspect	гл ru 1a
+УМЕТАТЬ	INFINITIVE	3607	aspect	гл ru 1a
+УМЫКАТЬ	INFINITIVE	741	aspect	гл ru 1a
+ВБУХАТЬСЯ	INFINITIVE	3540	aspect	гл ru 1a-ся
+ВТЯПАТЬСЯ	INFINITIVE	3540	aspect	гл ru 1a-ся
+ВЫМЕТАТЬСЯ	INFINITIVE	2831	aspect	гл ru 1a-ся
+ДОКУПАТЬСЯ	INFINITIVE	3540	aspect	гл ru 1a-ся
+ЗАДЕВАТЬСЯ	INFINITIVE	3540	aspect	гл ru 1a-ся
+ЗАСЛОНЯТЬСЯ	INFINITIVE	3540	aspect	гл ru 1a-ся
+ЗАЧЕРНЕТЬСЯ	INFINITIVE	3540	aspect	гл ru 1a-ся
+ИЗЪЯБЕДНИЧАТЬСЯ	INFINITIVE	3540	aspect	гл ru 1a-ся
+ИСПАЯСНИЧАТЬСЯ	INFINITIVE	3540	aspect	гл ru 1a-ся
+ИСШАРКАТЬСЯ	INFINITIVE	3540	aspect	гл ru 1a-ся
+ОБВЕШАТЬСЯ	INFINITIVE	3540	aspect	гл ru 1a-ся
+ОКАПАТЬСЯ	INFINITIVE	3540	aspect	гл ru 1a-ся
+ОПРОСТАТЬСЯ	INFINITIVE	3540	aspect	гл ru 1a-ся
+ОСТРЕКАТЬСЯ	INFINITIVE	3540	aspect	гл ru 1a-ся
+ОТКУПАТЬСЯ	INFINITIVE	3540	aspect	гл ru 1a-ся
+ОТМЫКАТЬСЯ	INFINITIVE	3540	aspect	гл ru 1a-ся
+ПЕРЕКУПАТЬСЯ	INFINITIVE	3540	aspect	гл ru 1a-ся
+ПЕРЕМЕНЯТЬСЯ	INFINITIVE	3540	aspect	гл ru 1a-ся
+ПЕРЕПУТАТЬСЯ	INFINITIVE	3540	aspect	гл ru 1a-ся
+ПОДСЫПАТЬСЯ	INFINITIVE	3643	aspect	гл ru 1a-ся
+ПОНАВИДАТЬСЯ	INFINITIVE	3540	aspect	гл ru 1a-ся
+ПОШЛЯТЬСЯ	INFINITIVE	3540	aspect	гл ru 1a-ся
+ПРОТЫКАТЬСЯ	INFINITIVE	3540	aspect	гл ru 1a-ся
+РАЗМЫКАТЬСЯ	INFINITIVE	3540	aspect	гл ru 1a-ся
+РАЗЫГРАТЬСЯ	INFINITIVE	3540	aspect	гл ru 1a-ся
+РАСПОЛОСКАТЬСЯ	INFINITIVE	3540	aspect	гл ru 1a-ся
+РАСПЫЛАТЬСЯ	INFINITIVE	3540	aspect	гл ru 1a-ся
+УВАЛЯТЬСЯ	INFINITIVE	3540	aspect	гл ru 1a-ся
+УТИСКАТЬСЯ	INFINITIVE	3540	aspect	гл ru 1a-ся
+ДОКЛИКАТЬСЯ	INFINITIVE	149	aspect	гл ru 1a-сяСВ
+ДОПЛЯСЫВАТЬСЯ	INFINITIVE	149	aspect	гл ru 1a-сяСВ
+ЗАГРОМОЖДАТЬСЯ	INFINITIVE	149	aspect	гл ru 1a-сяСВ
+ИСТОЩАТЬСЯ	INFINITIVE	149	aspect	гл ru 1a-сяСВ
+НАКЛИКАТЬСЯ	INFINITIVE	149	aspect	гл ru 1a-сяСВ
+НАРЕЗАТЬСЯ	INFINITIVE	149	aspect	гл ru 1a-сяСВ
+НАРЯЖАТЬСЯ	INFINITIVE	149	aspect	гл ru 1a-сяСВ
+ОБМЕТАТЬСЯ	INFINITIVE	149	aspect	гл ru 1a-сяСВ
+ОРОШАТЬСЯ	INFINITIVE	149	aspect	гл ru 1a-сяСВ
+ОТСЕЛЯТЬСЯ	INFINITIVE	149	aspect	гл ru 1a-сяСВ
+ОТСЛОНЯТЬСЯ	INFINITIVE	149	aspect	гл ru 1a-сяСВ
+ОТТЫКАТЬСЯ	INFINITIVE	149	aspect	гл ru 1a-сяСВ
+ПЕРЕКРИВЛЯТЬСЯ	INFINITIVE	149	aspect	гл ru 1a-сяСВ
+ПЕРЕТЫКАТЬСЯ	INFINITIVE	149	aspect	гл ru 1a-сяСВ
+ПОВЕЩАТЬСЯ	INFINITIVE	149	aspect	гл ru 1a-сяСВ
+ПОЗАБЫВАТЬСЯ	INFINITIVE	149	aspect	гл ru 1a-сяСВ
+ПОЧЕРПАТЬСЯ	INFINITIVE	149	aspect	гл ru 1a-сяСВ
+ПРИЕДАТЬСЯ	INFINITIVE	149	aspect	гл ru 1a-сяСВ
+ПРОПЛЕТАТЬСЯ	INFINITIVE	149	aspect	гл ru 1a-сяСВ
+РАСПАДАТЬСЯ	INFINITIVE	149	aspect	гл ru 1a-сяСВ
+РАСТЫКАТЬСЯ	INFINITIVE	149	aspect	гл ru 1a-сяСВ
+СКУЧИВАТЬСЯ	INFINITIVE	149	aspect	гл ru 1a-сяСВ
+ЗАБУХАТЬ	INFINITIVE	2306	aspect	гл ru 1aСВ
+ЗАПУХАТЬ	INFINITIVE	2306	aspect	гл ru 1aСВ
+ЗАСНИМАТЬ	INFINITIVE	2407	aspect	гл ru 1aСВ
+КРОВОХАРКАТЬ	INFINITIVE	2306	aspect	гл ru 1aСВ
+НАТЫКАТЬ	INFINITIVE	2407	aspect	гл ru 1aСВ
+ОБМЕТАТЬ	INFINITIVE	2407	aspect	гл ru 1aСВ
+ОБУТРЕТЬ	INFINITIVE	470	aspect	гл ru 1aСВ
+ПЕРЕКЛИКАТЬ	INFINITIVE	2407	aspect	гл ru 1aСВ
+ПОВАРНИЧАТЬ	INFINITIVE	2306	aspect	гл ru 1aСВ
+ПОВЕСНИЧАТЬ	INFINITIVE	2306	aspect	гл ru 1aСВ
+ПОВЕЩАТЬ	INFINITIVE	2407	aspect	гл ru 1aСВ
+ПОЛУЗАСЫПАТЬ	INFINITIVE	2306	aspect	гл ru 1aСВ
+РЫХЛЕТЬ	INFINITIVE	2306	aspect	гл ru 1aСВ
+САДНЕТЬ	INFINITIVE	2306	aspect	гл ru 1aСВ
+СКУРИВАТЬ	INFINITIVE	2407	aspect	гл ru 1aСВ
+СМЯКАТЬ	INFINITIVE	2306	aspect	гл ru 1aСВ
+ГАЗИРОВАТЬ	INFINITIVE	3545	aspect	гл ru 2a
+ДЕЗИНФОРМИРОВАТЬ	INFINITIVE	4385	aspect	гл ru 2a
+ДЕЗОРГАНИЗОВАТЬ	INFINITIVE	4385	aspect	гл ru 2a
+ДЕКЛАМИРОВАТЬ	INFINITIVE	3545	aspect	гл ru 2a
+ДЕЦЕНТРАЛИЗОВАТЬ	INFINITIVE	4385	aspect	гл ru 2a
+ДИФФУНДИРОВАТЬ	INFINITIVE	3559	aspect	гл ru 2a
+ДИФФУНДИРОВАТЬ	INFINITIVE	4344	aspect	гл ru 2a
+ЗАИЗОЛИРОВАТЬ	INFINITIVE	3545	aspect	гл ru 2a
+ЗАИНВЕНТАРИЗИРОВАТЬ	INFINITIVE	3545	aspect	гл ru 2a
+ЗАПИРОВАТЬ	INFINITIVE	3559	aspect	гл ru 2a
+ЗАРИФМОВАТЬ	INFINITIVE	3545	aspect	гл ru 2a
+ЗАТОРГОВАТЬ	INFINITIVE	3545	aspect	гл ru 2a
+ИММИГРИРОВАТЬ	INFINITIVE	3559	aspect	гл ru 2a
+ИНДИВИДУАЛИЗИРОВАТЬ	INFINITIVE	4385	aspect	гл ru 2a
+ИНКРУСТИРОВАТЬ	INFINITIVE	3545	aspect	гл ru 2a
+ИНСПИРИРОВАТЬ	INFINITIVE	4385	aspect	гл ru 2a
+ИНСТРУКТИРОВАТЬ	INFINITIVE	3545	aspect	гл ru 2a
+ИНТЕРПОЛИРОВАТЬ	INFINITIVE	4385	aspect	гл ru 2a
+ИСХОДАТАЙСТВОВАТЬ	INFINITIVE	3545	aspect	гл ru 2a
+КОММУТИРОВАТЬ	INFINITIVE	3545	aspect	гл ru 2a
+КОРРЕГИРОВАТЬ	INFINITIVE	4385	aspect	гл ru 2a
+НЕСДОБРОВАТЬ	INFINITIVE	3559	aspect	гл ru 2a
+ОТЪЮСТИРОВАТЬ	INFINITIVE	3545	aspect	гл ru 2a
+ПЕРЕАДМИНИСТРИРОВАТЬ	INFINITIVE	3559	aspect	гл ru 2a
+ПЕРЕАССИГНОВАТЬ	INFINITIVE	3545	aspect	гл ru 2a
+ПЕРЕДНЕВАТЬ	INFINITIVE	3609	aspect	гл ru 2a
+ПЕРЕОРГАНИЗОВАТЬ	INFINITIVE	3545	aspect	гл ru 2a
+ПИКИРОВАТЬ	INFINITIVE	2812	aspect	гл ru 2a
+ПИКИРОВАТЬ	INFINITIVE	3150	aspect	гл ru 2a
+ПОЛИМЕРИЗОВАТЬ	INFINITIVE	4385	aspect	гл ru 2a
+ПОМАССИРОВАТЬ	INFINITIVE	3545	aspect	гл ru 2a
+ПОПИРОВАТЬ	INFINITIVE	3150	aspect	гл ru 2a
+ПОПРИСУТСТВОВАТЬ	INFINITIVE	3559	aspect	гл ru 2a
+ПОУМСТВОВАТЬ	INFINITIVE	3559	aspect	гл ru 2a
+ПОХОДАТАЙСТВОВАТЬ	INFINITIVE	3559	aspect	гл ru 2a
+ПРЕОБРАЗОВАТЬ	INFINITIVE	4385	aspect	гл ru 2a
+ПРОГАЛОПИРОВАТЬ	INFINITIVE	3559	aspect	гл ru 2a
+ПРОИНВЕНТАРИЗИРОВАТЬ	INFINITIVE	3545	aspect	гл ru 2a
+РАЗБЛОКИРОВАТЬ	INFINITIVE	4385	aspect	гл ru 2a
+РАСКОНСЕРВИРОВАТЬ	INFINITIVE	4385	aspect	гл ru 2a
+РЕЙДИРОВАТЬ	INFINITIVE	3545	aspect	гл ru 2a
+РЕЙДИРОВАТЬ	INFINITIVE	3559	aspect	гл ru 2a
+СИНТЕЗИРОВАТЬ	INFINITIVE	3545	aspect	гл ru 2a
+СКАЛЬКИРОВАТЬ	INFINITIVE	3545	aspect	гл ru 2a
+СКОНФИГУРИРОВАТЬ	INFINITIVE	3545	aspect	гл ru 2a
+СПОНТИРОВАТЬ	INFINITIVE	3559	aspect	гл ru 2a
+СТРОБИРОВАТЬ	INFINITIVE	4385	aspect	гл ru 2a
+УСОВЕРШЕНСТВОВАТЬ	INFINITIVE	4385	aspect	гл ru 2a
+ФЕРМЕНТИРОВАТЬ	INFINITIVE	3545	aspect	гл ru 2a
+ДЕЗОРГАНИЗОВАТЬСЯ	INFINITIVE	1035	aspect	гл ru 2a-ся
+ДЕМОБИЛИЗОВАТЬСЯ	INFINITIVE	1035	aspect	гл ru 2a-ся
+ЗАИЗОЛИРОВАТЬСЯ	INFINITIVE	1035	aspect	гл ru 2a-ся
+ЗАПАКОВАТЬСЯ	INFINITIVE	1035	aspect	гл ru 2a-ся
+ЛЕГАЛИЗОВАТЬСЯ	INFINITIVE	1035	aspect	гл ru 2a-ся
+МИНОВАТЬСЯ	INFINITIVE	1035	aspect	гл ru 2a-ся
+ОРГАНИЗОВАТЬСЯ	INFINITIVE	1035	aspect	гл ru 2a-ся
+ОШЛАКОВАТЬСЯ	INFINITIVE	1035	aspect	гл ru 2a-ся
+ПЕРЕОРГАНИЗОВАТЬСЯ	INFINITIVE	1035	aspect	гл ru 2a-ся
+СООБРАЗОВАТЬСЯ	INFINITIVE	1035	aspect	гл ru 2a-ся
+ДЕМИЛИТАРИЗОВАТЬСЯ	INFINITIVE	98	aspect	гл ru 2a-сяСВ
+ОБНАРОДОВАТЬСЯ	INFINITIVE	98	aspect	гл ru 2a-сяСВ
+ОПРОБОВАТЬСЯ	INFINITIVE	98	aspect	гл ru 2a-сяСВ
+ПЕРЕКОПИРОВАТЬСЯ	INFINITIVE	98	aspect	гл ru 2a-сяСВ
+ПЕРЕФОРМУЛИРОВАТЬСЯ	INFINITIVE	98	aspect	гл ru 2a-сяСВ
+ПОДКОРРЕКТИРОВАТЬСЯ	INFINITIVE	98	aspect	гл ru 2a-сяСВ
+ПОЭТИЗИРОВАТЬСЯ	INFINITIVE	98	aspect	гл ru 2a-сяСВ
+ПРОДОВОЛЬСТВОВАТЬСЯ	INFINITIVE	98	aspect	гл ru 2a-сяСВ
+РЕОРГАНИЗОВАТЬСЯ	INFINITIVE	98	aspect	гл ru 2a-сяСВ
+ХРЯСТНУТЬ	INFINITIVE	3660	aspect	гл ru 3a
+ДРЯБНУТЬ	INFINITIVE	857	aspect	гл ru 3aСВ
+СКЛИЗНУТЬ	INFINITIVE	387	aspect	гл ru 3bСВ
+ПАРСИТЬ	INFINITIVE	1739	aspect	гл ru 4a((2))
+ЗНАХАРИТЬ	INFINITIVE	3570	aspect	гл ru 4a-и
+УДОСТОИТЬСЯ	INFINITIVE	3659	aspect	гл ru 4a-и-ся
+ЦИКЛИТЬСЯ	INFINITIVE	212	aspect	гл ru 4a-и-сяСВ
+МОЛВИТЬ	INFINITIVE	3556	aspect	гл ru 4a-л-и
+СХИМИТЬСЯ	INFINITIVE	204	aspect	гл ru 4a-л-и-сяСВ
+ПРОСТАВИТЬ	INFINITIVE	3600	aspect	гл ru 4a-л-ь
+СДОБИТЬСЯ	INFINITIVE	204	aspect	гл ru 4a-л-ь-сяСВ
+СУПИТЬ	INFINITIVE	290	aspect	гл ru 4a-л-ьСВ
+ЗАСТИТЬСЯ	INFINITIVE	295	aspect	гл ru 4a-т-и-сяСВ
+НАВОЗИТЬ	INFINITIVE	3595	aspect	гл ru 4a-т-ь
+ПРОКАЗИТЬ	INFINITIVE	2425	aspect	гл ru 4a-т-ь
+ИСПАКОСТИТЬСЯ	INFINITIVE	3586	aspect	гл ru 4a-т-ь-ся
+ДУБАСИТЬСЯ	INFINITIVE	494	aspect	гл ru 4a-т-ь-сяСВ
+КОНФУЗИТЬСЯ	INFINITIVE	320	aspect	гл ru 4a-т-ь-сяСВ
+ОБИХОДИТЬСЯ	INFINITIVE	861	aspect	гл ru 4a-т-ь-сяСВ
+ЗАМАЯЧИТЬ	INFINITIVE	3573	aspect	гл ru 4a-ш-ь
+УПРУЖИТЬСЯ	INFINITIVE	13	aspect	гл ru 4a-ш-ь-сяСВ
+ПЕРЕВЬЮЧИВАТЬ	INFINITIVE	2407	aspect	гл ru 4a-ш-ьСВ
+ПОРТНЯЖИТЬ	INFINITIVE	239	aspect	гл ru 4a-ш-ьСВ
+УПРУЖИТЬ	INFINITIVE	12	aspect	гл ru 4a-ш-ьСВ
+ОБМИШУЛИТЬ	INFINITIVE	3604	aspect	гл ru 4a-ь
+ОБМИШУРИТЬ	INFINITIVE	3604	aspect	гл ru 4a-ь
+УТОРИТЬ	INFINITIVE	3547	aspect	гл ru 4a-ь
+ЗАКЛИНИТЬСЯ	INFINITIVE	3571	aspect	гл ru 4a-ь-ся
+НАСПОРИТЬСЯ	INFINITIVE	3601	aspect	гл ru 4a-ь-ся
+ОБМИШУРИТЬСЯ	INFINITIVE	3601	aspect	гл ru 4a-ь-ся
+РАСФУФЫРИТЬСЯ	INFINITIVE	3601	aspect	гл ru 4a-ь-ся
+ЗАДОРИТЬСЯ	INFINITIVE	164	aspect	гл ru 4a-ь-сяСВ
+ОБЕЗЬЯНИТЬ	INFINITIVE	187	aspect	гл ru 4a-ьСВ
+ВЗБЕЛЕНИТЬ	INFINITIVE	3547	aspect	гл ru 4b
+ЗАСКОБИТЬ	INFINITIVE	3577	aspect	гл ru 4b
+ПОЗЕЛЕНИТЬ	INFINITIVE	3547	aspect	гл ru 4b
+РАЗМОРИТЬ	INFINITIVE	3547	aspect	гл ru 4b
+СРАВНИТЬ	INFINITIVE	2873	aspect	гл ru 4b
+УДЕЛИТЬ	INFINITIVE	3547	aspect	гл ru 4b
+НАДИВИТЬСЯ	INFINITIVE	3597	aspect	гл ru 4b-л-ся
+СКОБИТЬСЯ	INFINITIVE	348	aspect	гл ru 4b-л-сяСВ
+ВОССОЕДИНИТЬСЯ	INFINITIVE	3552	aspect	гл ru 4b-ся
+ЗАРОИТЬСЯ	INFINITIVE	3552	aspect	гл ru 4b-ся
+УБЛАГОТВОРИТЬСЯ	INFINITIVE	3552	aspect	гл ru 4b-ся
+ВОСТРИТЬСЯ	INFINITIVE	212	aspect	гл ru 4b-сяСВ
+ПОДУСТИТЬ	INFINITIVE	3644	aspect	гл ru 4b-т
+СНАСТИТЬСЯ	INFINITIVE	295	aspect	гл ru 4b-т-сяСВ
+ПОРЕШИТЬ	INFINITIVE	2894	aspect	гл ru 4b-ш
+ТЛИТЬ	INFINITIVE	315	aspect	гл ru 4bСВ
+ТРУНИТЬ	INFINITIVE	227	aspect	гл ru 4bСВ
+ПОЖЕНИТЬ	INFINITIVE	3231	aspect	гл ru 4c
+ПРИТУЛИТЬ	INFINITIVE	3547	aspect	гл ru 4c
+ЗАСЛОНИТЬСЯ	INFINITIVE	1923	aspect	гл ru 4c-ся
+ПРИТУЛИТЬСЯ	INFINITIVE	3552	aspect	гл ru 4c-ся
+НАВОЗИТЬ	INFINITIVE	3595	aspect	гл ru 4c-т
+ОБХОДИТЬ	INFINITIVE	693	aspect	гл ru 4c-т
+ПЕРЕХОДИТЬ	INFINITIVE	740	aspect	гл ru 4c-т
+ПОВОДИТЬ	INFINITIVE	3616	aspect	гл ru 4c-т
+ПОДНОСИТЬ	INFINITIVE	1739	aspect	гл ru 4c-т
+ПРОВОЗИТЬ	INFINITIVE	3595	aspect	гл ru 4c-т
+ПРОНОСИТЬ	INFINITIVE	1739	aspect	гл ru 4c-т
+ДОВОЗИТЬСЯ	INFINITIVE	1912	aspect	гл ru 4c-т-ся
+ЗАГОРОДИТЬСЯ	INFINITIVE	3567	aspect	гл ru 4c-т-ся
+ЗАХОДИТЬСЯ	INFINITIVE	3581	aspect	гл ru 4c-т-ся
+ОБГОРОДИТЬСЯ	INFINITIVE	3567	aspect	гл ru 4c-т-ся
+ОТГОРОДИТЬСЯ	INFINITIVE	3567	aspect	гл ru 4c-т-ся
+ОТНОСИТЬСЯ	INFINITIVE	3599	aspect	гл ru 4c-т-ся
+ОТХОДИТЬСЯ	INFINITIVE	3581	aspect	гл ru 4c-т-ся
+ПЕРЕГОРОДИТЬСЯ	INFINITIVE	3567	aspect	гл ru 4c-т-ся
+ПЕРЕНОСИТЬСЯ	INFINITIVE	3102	aspect	гл ru 4c-т-ся
+ПОВОДИТЬСЯ	INFINITIVE	3581	aspect	гл ru 4c-т-ся
+ПОДНОСИТЬСЯ	INFINITIVE	3599	aspect	гл ru 4c-т-ся
+РАЗВОЗИТЬСЯ	INFINITIVE	1912	aspect	гл ru 4c-т-ся
+ВВОДИТЬСЯ	INFINITIVE	276	aspect	гл ru 4c-т-сяСВ
+ВОЗНОСИТЬСЯ	INFINITIVE	287	aspect	гл ru 4c-т-сяСВ
+ПЕРЕВОЗИТЬСЯ	INFINITIVE	449	aspect	гл ru 4c-т-сяСВ
+ПРОИЗНОСИТЬСЯ	INFINITIVE	287	aspect	гл ru 4c-т-сяСВ
+СНОСИТЬСЯ	INFINITIVE	287	aspect	гл ru 4c-т-сяСВ
+СТУДИТЬ	INFINITIVE	395	aspect	гл ru 4c-тСВ
+СВОЛОЧИТЬСЯ	INFINITIVE	339	aspect	гл ru 4c-ш-сяСВ
+ПРЕДВИДЕТЬСЯ	INFINITIVE	562	aspect	гл ru 5a-т-сяСВ
+ПРОВИДЕТЬСЯ	INFINITIVE	562	aspect	гл ru 5a-т-сяСВ
+ЗАТРЕЩАТЬ	INFINITIVE	836	aspect	гл ru 5b-ш
+СВЕРЧАТЬ	INFINITIVE	369	aspect	гл ru 5b-шСВ
+СОДЕРЖАТЬСЯ	INFINITIVE	970	aspect	гл ru 5c-ш-сяСВ
+ЗАПРЯТАТЬСЯ	INFINITIVE	1759	aspect	гл ru 6a-т-ся
+НАРЕЗАТЬСЯ	INFINITIVE	149	aspect	гл ru 6a-т-сяСВ
+ПЕРЕРЕЗАТЬСЯ	INFINITIVE	149	aspect	гл ru 6a-т-сяСВ
+ПРОРЕЗАТЬСЯ	INFINITIVE	149	aspect	гл ru 6a-т-сяСВ
+УРЕЗАТЬСЯ	INFINITIVE	149	aspect	гл ru 6a-т-сяСВ
+ВЫКЛИКАТЬ	INFINITIVE	2407	aspect	гл ru 6a-тСВ
+УСЫПАТЬСЯ	INFINITIVE	149	aspect	гл ru 6a^-сяСВ
+СНИЗАТЬ	INFINITIVE	3622	aspect	гл ru 6c
+ЗАШЕПТАТЬСЯ	INFINITIVE	1211	aspect	гл ru 6c-ся
+ВВЯЗАТЬ	INFINITIVE	2306	aspect	гл ru 6cСВ
+РАЗОБРАТЬ	INFINITIVE	2947	aspect	гл ru 6°*b/c^
+ВЫРАСТИ	INFINITIVE	3119	aspect	гл ru 7a^
+ПОДВЫРАСТИ	INFINITIVE	3119	aspect	гл ru 7a^
+ИССЕЧЬСЯ	INFINITIVE	3550	aspect	гл ru 8b/b-ся
+АГА	N	113	gender	сущ ru f a 0
+АЛЬПАГА	N	25	gender	сущ ru f a 0
+АЛЬПАГА	N	122	gender	сущ ru f a 0
+ВАМП	N	47	gender	сущ ru f a 0
+ГНУ	N	122	gender	сущ ru f a 0
+КОИПУ	N	30	gender	сущ ru f a 0
+КОКЕТ	N	47	gender	сущ ru f a 0
+КОМИ	N	122	gender	сущ ru f a 0
+ПРОФИ	N	106	gender	сущ ru f a 0
+БОНЗА	N	18	gender	сущ ru f a 1a
+БУБА	N	600	gender	сущ ru f a 1a
+БУДДА	N	2726	gender	сущ ru f a 1a
+БЫЧИНА	N	18	gender	сущ ru f a 1a
+ВОВА	N	600	gender	сущ ru f a 1a
+ВОЕВОДА	N	18	gender	сущ ru f a 1a
+ВОРОТИЛА	N	18	gender	сущ ru f a 1a
+ВЫШИБАЛА	N	18	gender	сущ ru f a 1a
+ГЕНА	N	600	gender	сущ ru f a 1a
+ГРОМИЛА	N	18	gender	сущ ru f a 1a
+ДАЛАЙ-ЛАМА	N	18	gender	сущ ru f a 1a
+ДЕРЖИМОРДА	N	18	gender	сущ ru f a 1a
+ДЕТИНА	N	18	gender	сущ ru f a 1a
+ДИМА	N	600	gender	сущ ru f a 1a
+ДУРАЧИНА	N	18	gender	сущ ru f a 1a
+ЖОРА	N	600	gender	сущ ru f a 1a
+ЗАПРАВИЛА	N	18	gender	сущ ru f a 1a
+ЗДОРОВИЛА	N	18	gender	сущ ru f a 1a
+ИУДА	N	18	gender	сущ ru f a 1a
+КАЗАЧИНА	N	18	gender	сущ ru f a 1a
+КУПЧИНА	N	18	gender	сущ ru f a 1a
+КУТИЛА	N	18	gender	сущ ru f a 1a
+ЛАМА	N	18	gender	сущ ru f a 1a
+МЕНЯЛА	N	18	gender	сущ ru f a 1a
+МУЖИЧИНА	N	18	gender	сущ ru f a 1a
+ПАНЧЕН-ЛАМА	N	18	gender	сущ ru f a 1a
+ПОВЕСА	N	18	gender	сущ ru f a 1a
+ПСИНА	N	18	gender	сущ ru f a 1a
+РОМА	N	600	gender	сущ ru f a 1a
+СЕМА	N	600	gender	сущ ru f a 1a
+СТАРЕЙШИНА	N	18	gender	сущ ru f a 1a
+СТЕПА	N	600	gender	сущ ru f a 1a
+ТАТА	N	18	gender	сущ ru f a 1a
+ЧЕЛОВЕЧИНА	N	18	gender	сущ ru f a 1a
+ШУДРА	N	18	gender	сущ ru f a 1a
+ЮРА	N	600	gender	сущ ru f a 1a
+ГОЛОВА	N	18	gender	сущ ru f a 1b
+МИРЗА	N	18	gender	сущ ru f a 1b
+МУРЗА	N	18	gender	сущ ru f a 1b
+САТАНА	N	18	gender	сущ ru f a 1b
+СТАРИНА	N	18	gender	сущ ru f a 1b
+МУЛЛА	N	18	gender	сущ ru f a 1b?
+ТАМАДА	N	18	gender	сущ ru f a 1b?
+СТАРШИНА	N	18	gender	сущ ru f a 1d
+БОРЯ	N	2456	gender	сущ ru f a 2a
+ВОЛОДЯ	N	2456	gender	сущ ru f a 2a
+ДЕДУЛЯ	N	962	gender	сущ ru f a 2a
+КОСТЯ	N	2456	gender	сущ ru f a 2a
+МИТЯ	N	2456	gender	сущ ru f a 2a
+ОФЕНЯ	N	241	gender	сущ ru f a 2a
+ПАПАНЯ	N	962	gender	сущ ru f a 2a
+ПАПУЛЯ	N	962	gender	сущ ru f a 2a
+ПАРЯ	N	241	gender	сущ ru f a 2a
+ПЕТЯ	N	2456	gender	сущ ru f a 2a
+ТОЛЯ	N	2456	gender	сущ ru f a 2a
+ФЕДЯ	N	2456	gender	сущ ru f a 2a
+БАТЯ	N	241	gender	сущ ru f a 2a(2)
+ГУЛЯ	N	938	gender	сущ ru f a 2a(2)
+ДЯДЯ	N	1059	gender	сущ ru f a 2a(2)
+ТЯТЯ	N	241	gender	сущ ru f a 2a(2)
+АЛЕШКА	N	150	gender	сущ ru f a 3*a
+АРИСТОКРАТИШКА	N	143	gender	сущ ru f a 3*a
+БАТЕНЬКА	N	238	gender	сущ ru f a 3*a
+БАТЬКА	N	2398	gender	сущ ru f a 3*a
+БАТЮШКА	N	143	gender	сущ ru f a 3*a
+БОЖЕНЬКА	N	238	gender	сущ ru f a 3*a
+БРАТИШКА	N	143	gender	сущ ru f a 3*a
+БУЛЬДОЖКА	N	143	gender	сущ ru f a 3*a
+ВАНЬКА	N	158	gender	сущ ru f a 3*a
+ВЕЙКА	N	475	gender	сущ ru f a 3*a
+ВИТЕНЬКА	N	158	gender	сущ ru f a 3*a
+ВОВОЧКА	N	150	gender	сущ ru f a 3*a
+ВОРИШКА	N	143	gender	сущ ru f a 3*a
+ГУЛЬКА	N	238	gender	сущ ru f a 3*a
+ДЕДКА	N	229	gender	сущ ru f a 3*a
+ДЕДУШКА	N	143	gender	сущ ru f a 3*a
+ДЕТИНУШКА	N	143	gender	сущ ru f a 3*a
+ДРУЖКА	N	143	gender	сущ ru f a 3*a
+ДЯДЕНЬКА	N	238	gender	сущ ru f a 3*a
+ДЯДЕЧКА	N	143	gender	сущ ru f a 3*a
+ДЯДЮШКА	N	143	gender	сущ ru f a 3*a
+ЗАИНЬКА	N	238	gender	сущ ru f a 3*a
+ЗАЙКА	N	475	gender	сущ ru f a 3*a
+ЗАЙЧИШКА	N	143	gender	сущ ru f a 3*a
+ЗАСЫПКА	N	229	gender	сущ ru f a 3*a
+ЗЯТЮШКА	N	143	gender	сущ ru f a 3*a
+ИВАНУШКА	N	150	gender	сущ ru f a 3*a
+ИТАЛЬЯШКА	N	143	gender	сущ ru f a 3*a
+ИУДУШКА	N	143	gender	сущ ru f a 3*a
+КОНДРАШКА	N	143	gender	сущ ru f a 3*a
+КОТИШКА	N	143	gender	сущ ru f a 3*a
+КУЗЬКА	N	238	gender	сущ ru f a 3*a
+КУПЧИШКА	N	143	gender	сущ ru f a 3*a
+МАЛЬЧИШЕЧКА	N	143	gender	сущ ru f a 3*a
+МАЛЬЧИШКА	N	143	gender	сущ ru f a 3*a
+МАЛЬЧУГАШКА	N	143	gender	сущ ru f a 3*a
+МИШЕНЬКА	N	158	gender	сущ ru f a 3*a
+МИШКА	N	143	gender	сущ ru f a 3*a
+МУЖИЧОНКА	N	229	gender	сущ ru f a 3*a
+МУРЗИЛКА	N	229	gender	сущ ru f a 3*a
+ОФИЦЕРИШКА	N	143	gender	сущ ru f a 3*a
+ПАПЕНЬКА	N	238	gender	сущ ru f a 3*a
+ПАПОЧКА	N	143	gender	сущ ru f a 3*a
+ПАРНИШКА	N	143	gender	сущ ru f a 3*a
+ПИСАРИШКА	N	143	gender	сущ ru f a 3*a
+ПЛУТИШКА	N	143	gender	сущ ru f a 3*a
+ПОПКА	N	229	gender	сущ ru f a 3*a
+ПОРТНЯЖКА	N	143	gender	сущ ru f a 3*a
+ПРАДЕДУШКА	N	143	gender	сущ ru f a 3*a
+ПРАПРАДЕДУШКА	N	143	gender	сущ ru f a 3*a
+РАЧИШКА	N	143	gender	сущ ru f a 3*a
+РЕПОРТЕРИШКА	N	143	gender	сущ ru f a 3*a
+СВАТУШКА	N	143	gender	сущ ru f a 3*a
+СЕНЬКА	N	158	gender	сущ ru f a 3*a
+СОЛОВУШКА	N	143	gender	сущ ru f a 3*a
+СТАРИКАШКА	N	143	gender	сущ ru f a 3*a
+ТЯТЕНЬКА	N	238	gender	сущ ru f a 3*a
+ТЯТЬКА	N	238	gender	сущ ru f a 3*a
+УРКА	N	229	gender	сущ ru f a 3*a
+ФЕДЬКА	N	158	gender	сущ ru f a 3*a
+ЧЕЛОВЕЧИШКА	N	143	gender	сущ ru f a 3*a
+ШТАФИРКА	N	229	gender	сущ ru f a 3*a
+АГА	N	113	gender	сущ ru f a 3a
+ВЛАДЫКА	N	113	gender	сущ ru f a 3a
+ВОЯКА	N	113	gender	сущ ru f a 3a
+ЗАБУЛДЫГА	N	113	gender	сущ ru f a 3a
+ЛЕХА	N	2052	gender	сущ ru f a 3a
+ПАРНЮГА	N	113	gender	сущ ru f a 3a
+ПАРНЯГА	N	113	gender	сущ ru f a 3a
+РАССТРИГА	N	113	gender	сущ ru f a 3a
+РУБАКА	N	113	gender	сущ ru f a 3a
+СЕРЕГА	N	2052	gender	сущ ru f a 3a
+СЛУЖАКА	N	113	gender	сущ ru f a 3a
+ЧЕРТЯГА	N	113	gender	сущ ru f a 3a
+ЧЕРТЯКА	N	113	gender	сущ ru f a 3a
+ЮНГА	N	113	gender	сущ ru f a 3a
+ЯРЫГА	N	113	gender	сущ ru f a 3a
+АНДРЮША	N	63	gender	сущ ru f a 4a
+АРКАША	N	63	gender	сущ ru f a 4a
+ГОША	N	63	gender	сущ ru f a 4a
+ЛЕША	N	63	gender	сущ ru f a 4a
+МАГАРАДЖА	N	1452	gender	сущ ru f a 4a
+ПАПАША	N	478	gender	сущ ru f a 4a
+ПАША	N	63	gender	сущ ru f a 4a
+РАДЖА	N	1971	gender	сущ ru f a 4a
+ЧИНУША	N	478	gender	сущ ru f a 4a
+ЯША	N	63	gender	сущ ru f a 4a
+ПАША	N	63	gender	сущ ru f a 4b
+ХОДЖА	N	2193	gender	сущ ru f a 4b
+ЯША	N	63	gender	сущ ru f a 4b
+ЖЕНОУБИЙЦА	N	1083	gender	сущ ru f a 5a
+КШАТРИЯ	N	570	gender	сущ ru f a 7a
+МЕССИЯ	N	570	gender	сущ ru f a 7a
+ПОДЛИНЬ	N	83	gender	сущ ru f a 8a
+АФГАНИ	N	25	gender	сущ ru f ina 0
+БАНГЛАДЕШ	N	41	gender	сущ ru f ina 0
+БЕРИ-БЕРИ	N	25	gender	сущ ru f ina 0
+БОДАЙБО	N	30	gender	сущ ru f ina 0
+БОРЖОМИ	N	30	gender	сущ ru f ina 0
+БОРЖОМИ	N	25	gender	сущ ru f ina 0
+БРИНДИЗИ	N	30	gender	сущ ru f ina 0
+БУРКИНА-ФАСО	N	106	gender	сущ ru f ina 0
+ЖЕТЕ	N	122	gender	сущ ru f ina 0
+ЗЮЗИНО	N	51	gender	сущ ru f ina 0
+МАЛАВИ	N	30	gender	сущ ru f ina 0
+МАЛАВИ	N	106	gender	сущ ru f ina 0
+МАЛИ	N	106	gender	сущ ru f ina 0
+МЕДЖИДИЕ	N	25	gender	сущ ru f ina 0
+НИКАРАГУА	N	106	gender	сущ ru f ina 0
+ПЕПСИ	N	25	gender	сущ ru f ina 0
+СУОМИ	N	122	gender	сущ ru f ina 0
+ТАУ	N	30	gender	сущ ru f ina 0
+УАГАДУГУ	N	30	gender	сущ ru f ina 0
+АЙОВА	N	30	gender	сущ ru f ina 1a
+ГОЛОСИНА	N	898	gender	сущ ru f ina 1a
+ГОРБИНА	N	898	gender	сущ ru f ina 1a
+ДОЖДИНА	N	898	gender	сущ ru f ina 1a
+ДОМИНА	N	898	gender	сущ ru f ina 1a
+КАЛИМБА	N	122	gender	сущ ru f ina 1a
+КИРПИЧИНА	N	898	gender	сущ ru f ina 1a
+ЛБИНА	N	898	gender	сущ ru f ina 1a
+ОСТРОВИНА	N	898	gender	сущ ru f ina 1a
+ПОЛЛИТРА	N	1851	gender	сущ ru f ina 1a
+САЙМА	N	106	gender	сущ ru f ina 1a
+СТВОЛИНА	N	898	gender	сущ ru f ina 1a
+СУГРОБИНА	N	898	gender	сущ ru f ina 1a
+АБА	N	30	gender	сущ ru f ina 1b
+ШАСЛА	N	122	gender	сущ ru f ina 1b
+АРАМИЛЬ	N	65	gender	сущ ru f ina 2a
+ХАНКА	N	106	gender	сущ ru f ina 3*a
+АЛЬПАКА	N	122	gender	сущ ru f ina 3a
+КАКА	N	30	gender	сущ ru f ina 3a
+КОНГА	N	122	gender	сущ ru f ina 3a
+ТОНГА	N	30	gender	сущ ru f ina 3a
+ТОНГА	N	106	gender	сущ ru f ina 3a
+ЛИЕПАЯ	N	122	gender	сущ ru f ina 6a
+АППАРЕЛЬ	N	66	gender	сущ ru f ina 8a
+КИПЕНЬ	N	66	gender	сущ ru f ina 8a
+НАСТЫЛЬ	N	66	gender	сущ ru f ina 8a
+РОНДЕЛЬ	N	66	gender	сущ ru f ina 8a
+СЕДИЛЬ	N	66	gender	сущ ru f ina 8a
+ШПИНЕЛЬ	N	66	gender	сущ ru f ina 8a
+КОЗЛИЩЕ	N	972	gender	сущ ru m a (с4а(1))
+АНРИ	N	128	gender	сущ ru m a 0
+БЕБЕ	N	25	gender	сущ ru m a 0
+ГРИЗЛИ	N	25	gender	сущ ru m a 0
+ДЖЕССИ	N	128	gender	сущ ru m a 0
+ДИНГО	N	27	gender	сущ ru m a 0
+ЖАКО	N	27	gender	сущ ru m a 0
+ИНКОГНИТО	N	25	gender	сущ ru m a 0
+КАУРИ	N	118	gender	сущ ru m a 0
+КЕЛЛИ	N	27	gender	сущ ru m a 0
+КИКИ	N	128	gender	сущ ru m a 0
+КОНЬКОВО	N	51	gender	сущ ru m a 0
+КОРТНИ	N	128	gender	сущ ru m a 0
+МАГО	N	27	gender	сущ ru m a 0
+МАКИ	N	25	gender	сущ ru m a 0
+МИМИ	N	128	gender	сущ ru m a 0
+ОКАПИ	N	27	gender	сущ ru m a 0
+ПУЭБЛО	N	25	gender	сущ ru m a 0
+РЕНАТО	N	128	gender	сущ ru m a 0
+ХАНЬ	N	27	gender	сущ ru m a 0
+ГАЕР	N	118	gender	сущ ru m a 1a
+ДЖАНЕТ	N	128	gender	сущ ru m a 1a
+ЛОРЕН	N	128	gender	сущ ru m a 1a
+МАДЛЕН	N	128	gender	сущ ru m a 1a
+ХАМАТ	N	128	gender	сущ ru m a 1a
+АКСЕЛЬ	N	128	gender	сущ ru m a 2a
+АУРЕЛЬ	N	128	gender	сущ ru m a 2a
+ВЫХУХОЛЬ	N	258	gender	сущ ru m a 2a
+МАНУЭЛЬ	N	128	gender	сущ ru m a 2a
+ШВАЛЬ	N	258	gender	сущ ru m a 2a
+ЭМАНУЭЛЬ	N	128	gender	сущ ru m a 2a
+ПРУСАК	N	27	gender	сущ ru m a 3b
+ДЖЕЙ	N	118	gender	сущ ru m a 6a
+АТТИЛА	N	59	gender	сущ ru m a <жо 1a>
+ДЖАНЛУКА	N	151	gender	сущ ru m a <жо 3a>
+ЧУДИЛО	N	338	gender	сущ ru m a <со 1a>
+МОРОЗКО	N	106	gender	сущ ru m a <со 3*a(1)>
+ДВОРИЩЕ	N	162	gender	сущ ru m ina (n 4a((1)))
+КОСТРИЩЕ	N	162	gender	сущ ru m ina (n 4a((1)))
+АЗАНДЕ	N	106	gender	сущ ru m ina 0
+АЙ-ПЕТРИ	N	27	gender	сущ ru m ina 0
+АКСУ	N	27	gender	сущ ru m ina 0
+АНТИГУА	N	106	gender	сущ ru m ina 0
+АНТИГУА	N	118	gender	сущ ru m ina 0
+АНТУКА	N	25	gender	сущ ru m ina 0
+БАМАКО	N	27	gender	сущ ru m ina 0
+БАРБИ	N	2763	gender	сущ ru m ina 0
+БЕШТАУ	N	118	gender	сущ ru m ina 0
+БИГУДИ	N	25	gender	сущ ru m ina 0
+ВИСКИ	N	25	gender	сущ ru m ina 0
+ВОЛЬВО	N	106	gender	сущ ru m ina 0
+ГЕНРИ	N	25	gender	сущ ru m ina 0
+ДЗАЙБАЦУ	N	118	gender	сущ ru m ina 0
+ДИСКО	N	106	gender	сущ ru m ina 0
+ЕНАКИЕВО	N	51	gender	сущ ru m ina 0
+КАННАДА	N	29	gender	сущ ru m ina 0
+КЕЧУА	N	25	gender	сущ ru m ina 0
+КОСА	N	344	gender	сущ ru m ina 0
+КОФЕ	N	25	gender	сущ ru m ina 0
+КРУЗЕЙРО	N	25	gender	сущ ru m ina 0
+КУРАХОВО	N	51	gender	сущ ru m ina 0
+КЮРИ	N	25	gender	сущ ru m ina 0
+ЛОГО	N	106	gender	сущ ru m ina 0
+МАКИ	N	25	gender	сущ ru m ina 0
+МАРАВЕДИ	N	118	gender	сущ ru m ina 0
+МОЛОДЕЧНО	N	51	gender	сущ ru m ina 0
+НАРГИЛЕ	N	25	gender	сущ ru m ina 0
+НЕРОЛИ	N	106	gender	сущ ru m ina 0
+ПЕНАЛЬТИ	N	25	gender	сущ ru m ina 0
+ПЕХЛЕВИ	N	25	gender	сущ ru m ina 0
+ПОЛПУТИ	N	2432	gender	сущ ru m ina 0
+СКА	N	118	gender	сущ ru m ina 0
+СКОПЬЕ	N	138	gender	сущ ru m ina 0
+СОМАЛИ	N	106	gender	сущ ru m ina 0
+СТАТУС-КВО	N	25	gender	сущ ru m ina 0
+СУ	N	2749	gender	сущ ru m ina 0
+СУЛУГУНИ	N	25	gender	сущ ru m ina 0
+ТОБАГО	N	106	gender	сущ ru m ina 0
+ТОРПЕДО	N	27	gender	сущ ru m ina 0
+ФЕРРАРИ	N	27	gender	сущ ru m ina 0
+ФУЛА	N	29	gender	сущ ru m ina 0
+ЧАПАТИ	N	118	gender	сущ ru m ina 0
+ГАМИЛЬТОН	N	118	gender	сущ ru m ina 1a
+ГАС	N	1547	gender	сущ ru m ina 1a
+КЕННЕТ	N	128	gender	сущ ru m ina 1a
+АЛАТЫРЬ	N	69	gender	сущ ru m ina 2a
+АНАДЫРЬ	N	69	gender	сущ ru m ina 2a
+ИВДЕЛЬ	N	69	gender	сущ ru m ina 2a
+КВАРТИЛЬ	N	17	gender	сущ ru m ina 2a
+НАРКОКАРТЕЛЬ	N	17	gender	сущ ru m ina 2a
+ОСМОЛЬ	N	69	gender	сущ ru m ina 2a
+ПАРАСОЛЬ	N	17	gender	сущ ru m ina 2a
+ПЕРКАЛЬ	N	17	gender	сущ ru m ina 2a
+САРСАПАРЕЛЬ	N	17	gender	сущ ru m ina 2a
+САССАПАРЕЛЬ	N	17	gender	сущ ru m ina 2a
+СИАЛЬ	N	69	gender	сущ ru m ina 2a
+СУЗДАЛЬ	N	69	gender	сущ ru m ina 2a
+ТАБЕЛЬ	N	17	gender	сущ ru m ina 2a
+ХАНЬ	N	27	gender	сущ ru m ina 2a
+ФРАКТАЛЬ	N	17	gender	сущ ru m ina 2a//ж 8a
+КЕТМЕНЬ	N	69	gender	сущ ru m ina 2b
+ПСАЛТЫРЬ	N	17	gender	сущ ru m ina 2b
+ПОЧИНОК	N	27	gender	сущ ru m ina 3*a
+ПОЧИНОК	N	27	gender	сущ ru m ina 3*b
+КИНЕЛЬ	N	69	gender	сущ ru m ina 8a
+ВАДИ	N	25	gender	сущ ru m ina мн. 0
+ГАУЧО	N	30	gender	сущ ru n a 0
+ГУАНАКО	N	122	gender	сущ ru n a 0
+ГУАНАКО	N	27	gender	сущ ru n a 0
+ДАНИО	N	30	gender	сущ ru n a 0
+ЛЭНГЛИ	N	118	gender	сущ ru n a 0
+ХУИЛО	N	3681	gender	сущ ru n a 1a
+АЛЬПАКА	N	122	gender	сущ ru n ina 0
+АФРО	N	118	gender	сущ ru n ina 0
+БРЕНДИ	N	122	gender	сущ ru n ina 0
+БУРУНДИ	N	30	gender	сущ ru n ina 0
+БУРУНДИ	N	118	gender	сущ ru n ina 0
+ВИРЕЛЕ	N	122	gender	сущ ru n ina 0
+ГАББРО	N	122	gender	сущ ru n ina 0
+ГАБОРОНЕ	N	27	gender	сущ ru n ina 0
+ГАИТИ	N	30	gender	сущ ru n ina 0
+ГАИТИ	N	118	gender	сущ ru n ina 0
+ГОСКИНО	N	30	gender	сущ ru n ina 0
+ДЕРБИ	N	30	gender	сущ ru n ina 0
+ДЖЕРСИ	N	30	gender	сущ ru n ina 0
+ДЖИБУТИ	N	30	gender	сущ ru n ina 0
+ДЗЮДОГИ	N	122	gender	сущ ru n ina 0
+ДИ	N	118	gender	сущ ru n ina 0
+ДУО	N	122	gender	сущ ru n ina 0
+ЖЕТЕ	N	122	gender	сущ ru n ina 0
+ИДО	N	122	gender	сущ ru n ina 0
+ИН-ФОЛИО	N	122	gender	сущ ru n ina 0
+ИНЬ	N	122	gender	сущ ru n ina 0
+КАБУКИ	N	122	gender	сущ ru n ina 0
+КАНТРИ	N	122	gender	сущ ru n ina 0
+КАУРИ	N	118	gender	сущ ru n ina 0
+КИЛИМАНДЖАРО	N	30	gender	сущ ru n ina 0
+КЛУАЗОНЕ	N	118	gender	сущ ru n ina 0
+КОЛОРАДО	N	27	gender	сущ ru n ina 0
+КОМИ	N	122	gender	сущ ru n ina 0
+КОНТРАЛЬТО	N	27	gender	сущ ru n ina 0
+КОТО	N	122	gender	сущ ru n ina 0
+КУМИТЕ	N	122	gender	сущ ru n ina 0
+КУПЕРТИНО	N	40	gender	сущ ru n ina 0
+КЮСЮ	N	30	gender	сущ ru n ina 0
+ЛЕСОТО	N	30	gender	сущ ru n ina 0
+ЛЕСОТО	N	27	gender	сущ ru n ina 0
+МЕТАЗОА	N	122	gender	сущ ru n ina 0
+МЕЦЦО-СОПРАНО	N	27	gender	сущ ru n ina 0
+МИНПЕЧАТИ	N	30	gender	сущ ru n ina 0
+МОККО	N	122	gender	сущ ru n ina 0
+МОНТЕЖЮ	N	122	gender	сущ ru n ina 0
+МЮ	N	118	gender	сущ ru n ina 0
+НОУ-ХАУ	N	122	gender	сущ ru n ina 0
+НЬЮ-МЕКСИКО	N	30	gender	сущ ru n ina 0
+НЮ	N	27	gender	сущ ru n ina 0
+ОЛАЙНЕ	N	30	gender	сущ ru n ina 0
+ПА-ДЕ-ДЕ	N	122	gender	сущ ru n ina 0
+ПА-ДЕ-ТРУА	N	122	gender	сущ ru n ina 0
+ПАНЬЕ	N	27	gender	сущ ru n ina 0
+ПАСТИЧЧО	N	118	gender	сущ ru n ina 0
+ПАТИО	N	122	gender	сущ ru n ina 0
+ПЕРРИ	N	122	gender	сущ ru n ina 0
+ПЕСО	N	122	gender	сущ ru n ina 0
+ПИ	N	118	gender	сущ ru n ina 0
+РАЙЯ	N	1982	gender	сущ ru n ina 0
+РАМИ	N	118	gender	сущ ru n ina 0
+РОВНО	N	2289	gender	сущ ru n ina 0
+САМОА	N	30	gender	сущ ru n ina 0
+САМОА	N	118	gender	сущ ru n ina 0
+САН-МАРИНО	N	30	gender	сущ ru n ina 0
+САНТЬЯГО	N	30	gender	сущ ru n ina 0
+САРИ	N	30	gender	сущ ru n ina 0
+СОЛЬДО	N	122	gender	сущ ru n ina 0
+СОПРАНО	N	27	gender	сущ ru n ina 0
+СУКРЕ	N	30	gender	сущ ru n ina 0
+СУМО	N	118	gender	сущ ru n ina 0
+ТОСНО	N	30	gender	сущ ru n ina 0
+ТРАВЕСТИ	N	40	gender	сущ ru n ina 0
+ФИШЮ	N	122	gender	сущ ru n ina 0
+ФРАНКО-ВАГОН	N	184	gender	сущ ru n ina 0
+ХАМАС	N	184	gender	сущ ru n ina 0
+ЦЗЯО	N	122	gender	сущ ru n ina 0
+ЧАТНИ	N	118	gender	сущ ru n ina 0
+ЧИЛИ	N	30	gender	сущ ru n ina 0
+ШАТО	N	122	gender	сущ ru n ina 0
+ЭКЮ	N	122	gender	сущ ru n ina 0
+ЭСПЕРАНТО	N	122	gender	сущ ru n ina 0
+ГОСКОМРЫБОЛОВСТВО	N	30	gender	сущ ru n ina 1a
+УСТА	N	29	gender	сущ ru n ina 1b
+САРАЮШКО	N	160	gender	сущ ru n ina 3*a(1)
+ПОЖАРИЩЕ	N	161	gender	сущ ru n ina 4a
+ТОПОРИЩЕ	N	161	gender	сущ ru n ina 4a
+АБИДАТ	N	43	indeclinable	сущ ru f a 0
+АВИС	N	43	indeclinable	сущ ru f a 0
+АЗАУХАН	N	43	indeclinable	сущ ru f a 0
+АЙШЕТ	N	43	indeclinable	сущ ru f a 0
+АЛИМАТ	N	43	indeclinable	сущ ru f a 0
+АЛИСОН	N	43	indeclinable	сущ ru f a 0
+АЛУ	N	53	indeclinable	сущ ru f a 0
+АМИНАТ	N	43	indeclinable	сущ ru f a 0
+АМИНЕТ	N	43	indeclinable	сущ ru f a 0
+АНИСАТ	N	43	indeclinable	сущ ru f a 0
+АНЬЕС	N	43	indeclinable	сущ ru f a 0
+АРУЖАН	N	43	indeclinable	сущ ru f a 0
+АСЕТ	N	43	indeclinable	сущ ru f a 0
+АСИАТ	N	43	indeclinable	сущ ru f a 0
+АСИЯТ	N	43	indeclinable	сущ ru f a 0
+АШУ	N	53	indeclinable	сущ ru f a 0
+ГАБИБАТ	N	43	indeclinable	сущ ru f a 0
+ГАБИДАТ	N	43	indeclinable	сущ ru f a 0
+ДЕНИЗ	N	43	indeclinable	сущ ru f a 0
+ДЖАМИЛАТ	N	43	indeclinable	сущ ru f a 0
+ДИБАХАН	N	43	indeclinable	сущ ru f a 0
+ЗЕЙНАБ	N	43	indeclinable	сущ ru f a 0
+ЛЯЙСАН	N	43	indeclinable	сущ ru f a 0
+МАРЯН	N	43	indeclinable	сущ ru f a 0
+НИНО	N	140	indeclinable	сущ ru f a 0
+РАЙХАН	N	43	indeclinable	сущ ru f a 0
+УМАЙСАТ	N	43	indeclinable	сущ ru f a 0
+ЭДИТ	N	43	indeclinable	сущ ru f a 0
+ЭЛИ	N	53	indeclinable	сущ ru f a 0
+АБДУ	N	53	indeclinable	сущ ru m a 0
+АБИ	N	53	indeclinable	сущ ru m a 0
+АБУ	N	53	indeclinable	сущ ru m a 0
+АГАВЕРДИ	N	53	indeclinable	сущ ru m a 0
+АДУ	N	53	indeclinable	сущ ru m a 0
+АКИ	N	53	indeclinable	сущ ru m a 0
+АЛИ	N	53	indeclinable	сущ ru m a 0
+АЛИВЕРДИ	N	53	indeclinable	сущ ru m a 0
+АЛО	N	140	indeclinable	сущ ru m a 0
+АЛЫ	N	53	indeclinable	сущ ru m a 0
+АМАНДУРДЫ	N	53	indeclinable	сущ ru m a 0
+АНДРО	N	140	indeclinable	сущ ru m a 0
+АНРИ	N	53	indeclinable	сущ ru m a 0
+АСКЕРБИ	N	53	indeclinable	сущ ru m a 0
+БОББИ	N	53	indeclinable	сущ ru m a 0
+БОБО	N	140	indeclinable	сущ ru m a 0
+БУРАТИНО	N	140	indeclinable	сущ ru m a 0
+ВАНО	N	140	indeclinable	сущ ru m a 0
+ВЕЛИ	N	53	indeclinable	сущ ru m a 0
+ВИЛЛИ	N	53	indeclinable	сущ ru m a 0
+ГАДЖИ	N	53	indeclinable	сущ ru m a 0
+ГВИДО	N	140	indeclinable	сущ ru m a 0
+ГЕНРИ	N	53	indeclinable	сущ ru m a 0
+ГЕОРГИ	N	53	indeclinable	сущ ru m a 0
+ГНЕДКО	N	647	indeclinable	сущ ru m a 0
+ГОГИ	N	53	indeclinable	сущ ru m a 0
+ГРЕГОРИ	N	53	indeclinable	сущ ru m a 0
+ГУСТАВО	N	140	indeclinable	сущ ru m a 0
+ДЖАКОМО	N	140	indeclinable	сущ ru m a 0
+ДЖО	N	140	indeclinable	сущ ru m a 0
+ДЖОННИ	N	53	indeclinable	сущ ru m a 0
+ДЖОРДАНО	N	140	indeclinable	сущ ru m a 0
+ДЖОРДЖО	N	140	indeclinable	сущ ru m a 0
+ДЖУЗЕППЕ	N	140	indeclinable	сущ ru m a 0
+ЕЖИ	N	53	indeclinable	сущ ru m a 0
+ЗАМКОМАНДУЮЩЕГО	N	2405	indeclinable	сущ ru m a 0
+ЗАУРБИ	N	53	indeclinable	сущ ru m a 0
+ИМРЕ	N	140	indeclinable	сущ ru m a 0
+ИРЖИ	N	53	indeclinable	сущ ru m a 0
+КОФИ	N	53	indeclinable	сущ ru m a 0
+ЛАРРИ	N	53	indeclinable	сущ ru m a 0
+ЛАСЛО	N	140	indeclinable	сущ ru m a 0
+ЛЕО	N	140	indeclinable	сущ ru m a 0
+ЛИ	N	53	indeclinable	сущ ru m a 0
+ЛУИ	N	53	indeclinable	сущ ru m a 0
+ЛУИДЖИ	N	53	indeclinable	сущ ru m a 0
+МАРИО	N	140	indeclinable	сущ ru m a 0
+МАРКО	N	140	indeclinable	сущ ru m a 0
+МАРТИ	N	53	indeclinable	сущ ru m a 0
+МУХАРБИ	N	53	indeclinable	сущ ru m a 0
+МЭННИ	N	53	indeclinable	сущ ru m a 0
+МЭТЬЮ	N	140	indeclinable	сущ ru m a 0
+НАБИ	N	53	indeclinable	сущ ru m a 0
+НИКОЛЯ	N	53	indeclinable	сущ ru m a 0
+ОТТО	N	140	indeclinable	сущ ru m a 0
+РЕНЕ	N	140	indeclinable	сущ ru m a 0
+РИСТО	N	140	indeclinable	сущ ru m a 0
+РОННИ	N	53	indeclinable	сущ ru m a 0
+СИЛЬВИО	N	140	indeclinable	сущ ru m a 0
+ТИМОТИ	N	53	indeclinable	сущ ru m a 0
+ТОЙВО	N	140	indeclinable	сущ ru m a 0
+ТОММИ	N	53	indeclinable	сущ ru m a 0
+ТЬЕРРИ	N	53	indeclinable	сущ ru m a 0
+УЭСЛИ	N	53	indeclinable	сущ ru m a 0
+ФАБИО	N	140	indeclinable	сущ ru m a 0
+ФРАНСУА	N	53	indeclinable	сущ ru m a 0
+ФРЕДДИ	N	53	indeclinable	сущ ru m a 0
+ХАНИ	N	53	indeclinable	сущ ru m a 0
+ХАРУКИ	N	53	indeclinable	сущ ru m a 0
+ХАТУ	N	53	indeclinable	сущ ru m a 0
+ХАУА	N	53	indeclinable	сущ ru m a 0
+ХЬЮГО	N	140	indeclinable	сущ ru m a 0
+ШАМСИ	N	53	indeclinable	сущ ru m a 0
+ШЕЛЛИ	N	53	indeclinable	сущ ru m a 0
+ЭДДИ	N	53	indeclinable	сущ ru m a 0
+ЭДУАРДО	N	140	indeclinable	сущ ru m a 0
+ЭЛИ	N	53	indeclinable	сущ ru m a 0
+ЭМОМАЛИ	N	53	indeclinable	сущ ru m a 0
+ЭНДРЮ	N	53	indeclinable	сущ ru m a 0
+ЭНРИКО	N	140	indeclinable	сущ ru m a 0
+ЭШЛИ	N	53	indeclinable	сущ ru m a 0
+АФАР	N	32	indeclinable	сущ ru m ina 0
+ВАН	N	32	indeclinable	сущ ru m ina 0
+ЛАУРИ	N	53	indeclinable	сущ ru m ina 0
+ФИНЬШАМПАНЬ	N	65	indeclinable	сущ ru m ina 0
+ВНУКОВО	N	51	indeclinable	сущ ru n ina 0
+ДОРОГОМИЛОВО	N	51	indeclinable	сущ ru n ina 0
+ДУБРОВНО	N	51	indeclinable	сущ ru n ina 0
+КИРОВО	N	51	indeclinable	сущ ru n ina 0
+КОСОВО	N	51	indeclinable	сущ ru n ina 0
+КРАТОВО	N	51	indeclinable	сущ ru n ina 0
+КУНЦЕВО	N	51	indeclinable	сущ ru n ina 0
+ЛЕФОРТОВО	N	51	indeclinable	сущ ru n ina 0
+ОРЕХОВО	N	51	indeclinable	сущ ru n ina 0
+САКИ	N	181	indeclinable	сущ ru n ina 0
+ФОКИНО	N	51	indeclinable	сущ ru n ina 0
+ХОВРИНО	N	51	indeclinable	сущ ru n ina 0
+ЦАРИЦЫНО	N	51	indeclinable	сущ ru n ina 0
+ЯСЕНЕВО	N	51	indeclinable	сущ ru n ina 0
+ДИВЕЕВО	N	51	indeclinable	сущ ru n ina 1a—// с 0

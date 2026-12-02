@@ -92,6 +92,35 @@ TEST_CASE("paradigm_parts") {
 	CHECK("ЗДАНИЯВ" == forms.back());
 }
 
+TEST_CASE("pack_keeps_wiktionary_models") {
+	auto path = fs::path(TEST_FOLDER) / "Russian1" / "project.mwz";
+	MorphoWizard wizard;
+	wizard.load_wizard(path.string(), "guest", false, false, false);
+	wizard.pack();
+	size_t count = wizard.m_FlexiaModels.size();
+	// an equal copy of the first model with a template: merged into the first one
+	CFlexiaModel copy = wizard.m_FlexiaModels[0];
+	copy.m_WiktionaryMorphTemplate = "сущ ru m ina 1a;сущ ru m ina 1b";
+	wizard.m_FlexiaModels.push_back(copy);
+	// a model that no lemma uses, with a template: kept
+	CFlexiaModel unused = wizard.m_FlexiaModels[0];
+	unused.m_Flexia.push_back(CMorphForm(unused.m_Flexia[0].m_Gramcode, "ZZ", ""));
+	unused.m_WiktionaryMorphTemplate = "сущ ru m ina 3a";
+	wizard.m_FlexiaModels.push_back(unused);
+	// a model that no lemma uses, without a template: removed
+	CFlexiaModel removed = unused;
+	removed.m_Flexia.push_back(CMorphForm(unused.m_Flexia[0].m_Gramcode, "YY", ""));
+	removed.m_WiktionaryMorphTemplate.clear();
+	wizard.m_FlexiaModels.push_back(removed);
+	wizard.pack();
+	REQUIRE(count + 1 == wizard.m_FlexiaModels.size());
+	// the first model of the test dictionary has the template "somelink"
+	CHECK("somelink;сущ ru m ina 1a;сущ ru m ina 1b" == wizard.m_FlexiaModels[0].m_WiktionaryMorphTemplate);
+	CHECK("сущ ru m ina 3a" == wizard.m_FlexiaModels.back().m_WiktionaryMorphTemplate);
+	copy.MergeWiktionaryTemplates("сущ ru m ina 1b;сущ ru m ina 1c");
+	CHECK("сущ ru m ina 1a;сущ ru m ina 1b;сущ ru m ina 1c" == copy.m_WiktionaryMorphTemplate);
+}
+
 TEST_CASE("slf_parts") {
 	auto path = fs::path(TEST_FOLDER) / "Russian1" / "project.mwz";
 	MorphoWizard wizard;
