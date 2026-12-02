@@ -8462,7 +8462,7 @@
      "gramcode": "ER"
     }
    ],
-   "wiki": "прил ru 4a-ся"
+   "wiki": "прил ru 4a-ся;прил ru 4a"
   },
   {
    "endings": [
@@ -779300,7 +779300,7 @@
      "gramcode": "NF"
     }
    ],
-   "wiki": "прил ru 1a;прил ru 1*a;прил ru 1*a-;прил ru 1*a(1);прил ru 1*aX;прил ru 1*a~;прил ru 1*a((1));прил ru 1*a(2);прил ru 1a?7"
+   "wiki": "прил ru 1a;прил ru 1*a;прил ru 1*a(1);прил ru 1*a-;прил ru 1*aX~;прил ru 1*a~;прил ru 1*aX;прил ru 1*a[(1)];прил ru 1*a(2);прил ru 1*a((1));прил ru 1aX~;прил ru 1a~;прил ru 1a?7;прил ru 1*a(1)-"
   },
   {
    "endings": [
@@ -779554,7 +779554,7 @@
      "gramcode": "NF"
     }
    ],
-   "wiki": "прил ru 3*aX~;прил ru 3a;прил ru 3*a"
+   "wiki": "прил ru 3*aX~;прил ru 3a;прил ru 3*a;прил ru 3*a~"
   },
   {
    "endings": [
@@ -779925,7 +779925,7 @@
      "gramcode": "NF"
     }
    ],
-   "wiki": "прил ru 1bX;прил ru 1b"
+   "wiki": "прил ru 1bX;прил ru 1b;прил ru 1b(X)"
   },
   {
    "endings": [
@@ -780058,7 +780058,7 @@
      "gramcode": "NF"
     }
    ],
-   "wiki": "прил ru 2*a;прил ru 2a"
+   "wiki": "прил ru 2*a;прил ru 2a;прил ru 2a~"
   },
   {
    "endings": [
@@ -780191,7 +780191,7 @@
      "gramcode": "NF"
     }
    ],
-   "wiki": "прил ru 1a;прил ru 1a?10;прил ru 1a?7;прил ru 1a/c~"
+   "wiki": "прил ru 1a;прил ru 1a?10;прил ru 1a~;прил ru 1a?7;прил ru 1a/c~"
   },
   {
    "endings": [
@@ -780308,7 +780308,7 @@
      "gramcode": "NF"
     }
    ],
-   "wiki": "прил ru 3aX~;прил ru 3a"
+   "wiki": "прил ru 3aX~;прил ru 3a;прил ru 3*aX~"
   },
   {
    "endings": [
@@ -781776,7 +781776,7 @@
      "gramcode": "NF"
     }
    ],
-   "wiki": "прил ru 1*a;прил ru 1a"
+   "wiki": "прил ru 1*a;прил ru 1a;прил ru 1*a/c;прил ru 1*a-"
   },
   {
    "endings": [
@@ -783405,7 +783405,7 @@
      "gramcode": "NF"
     }
    ],
-   "wiki": "прил ru 1bX;прил ru 1b"
+   "wiki": "прил ru 1bX;прил ru 1b(X);прил ru 1b"
   },
   {
    "endings": [
@@ -783540,7 +783540,7 @@
      "gramcode": "NF"
     }
    ],
-   "wiki": "прил ru 1a"
+   "wiki": "прил ru 1a;прил ru 1*a"
   },
   {
    "endings": [
@@ -784942,7 +784942,7 @@
      "gramcode": "NF"
     }
    ],
-   "wiki": "прил ru 1a/c;прил ru 1a'"
+   "wiki": "прил ru 1a';прил ru 1a/c"
   },
   {
    "endings": [
@@ -785218,7 +785218,7 @@
      "gramcode": "NF"
     }
    ],
-   "wiki": "прил ru 1*a((1));прил ru 1*a(1)"
+   "wiki": "прил ru 1*a((1));прил ru 1*a[(1)];прил ru 1*a(1)"
   },
   {
    "endings": [
@@ -787094,7 +787094,8 @@
      "flexia": "О-",
      "gramcode": "NF"
     }
-   ]
+   ],
+   "wiki": "прил ru 1a-;прил ru 1*a—;прил ru 1*a(1)-"
   },
   {
    "endings": [
@@ -787642,7 +787643,8 @@
      "flexia": "НО-",
      "gramcode": "NF"
     }
-   ]
+   ],
+   "wiki": "прил ru 1*a/c'"
   },
   {
    "endings": [
@@ -793520,7 +793522,8 @@
      "flexia": "НО-",
      "gramcode": "NF"
     }
-   ]
+   ],
+   "wiki": "прил ru 1*a/c'"
   },
   {
    "endings": [
@@ -797138,7 +797141,7 @@
      "gramcode": "NF"
     }
    ],
-   "wiki": "прил ru 3bX~;прил ru 3b"
+   "wiki": "прил ru 3bX~;прил ru 3b;прил ru 3b(X)~"
   },
   {
    "endings": [
@@ -797972,7 +797975,8 @@
      "flexia": "КО-",
      "gramcode": "NF"
     }
-   ]
+   ],
+   "wiki": "прил ru 3*a'~"
   },
   {
    "endings": [
@@ -801201,7 +801205,8 @@
      "flexia": "О-",
      "gramcode": "NF"
     }
-   ]
+   ],
+   "wiki": "прил ru 1*a/c'"
   },
   {
    "endings": [
@@ -801711,7 +801716,8 @@
      "flexia": "НО-",
      "gramcode": "NF"
     }
-   ]
+   ],
+   "wiki": "прил ru 1*a/c'"
   },
   {
    "endings": [
@@ -802530,7 +802536,8 @@
      "flexia": "ЬНО-",
      "gramcode": "NF"
     }
-   ]
+   ],
+   "wiki": "прил ru 1*a/c'"
   },
   {
    "endings": [
@@ -804091,7 +804098,8 @@
      "flexia": "ЬКО-",
      "gramcode": "NF"
     }
-   ]
+   ],
+   "wiki": "прил ru 3*a~"
   },
   {
    "endings": [
@@ -806712,7 +806720,8 @@
      "flexia": "О-",
      "gramcode": "NF"
     }
-   ]
+   ],
+   "wiki": "прил ru 1a/c'~"
   },
   {
    "endings": [
@@ -810593,7 +810602,7 @@
      "gramcode": "NF"
     }
    ],
-   "wiki": "прил ru 1*a/c\""
+   "wiki": "прил ru 1*a/c\";прил ru 1*a/c'"
   },
   {
    "endings": [
@@ -813893,7 +813902,8 @@
      "flexia": "КО-",
      "gramcode": "NF"
     }
-   ]
+   ],
+   "wiki": "прил ru 3*a'"
   },
   {
    "endings": [
@@ -822463,7 +822473,8 @@
      "flexia": "ЛО-",
      "gramcode": "NF"
     }
-   ]
+   ],
+   "wiki": "прил ru 1*a/c'"
   },
   {
    "endings": [
@@ -822962,7 +822973,7 @@
      "gramcode": "NF"
     }
    ],
-   "wiki": "прил ru 4b"
+   "wiki": "прил ru п 4bX;прил ru 4b"
   },
   {
    "endings": [
@@ -829655,7 +829666,7 @@
      "gramcode": "NF"
     }
    ],
-   "wiki": "прил ru 1*a((1))"
+   "wiki": "прил ru 1*a[(1)];прил ru 1*a((1))"
   },
   {
    "endings": [
@@ -832047,7 +832058,7 @@
      "gramcode": "NF"
     }
    ],
-   "wiki": "прил ru 1*a(1)"
+   "wiki": "прил ru 1*a(1);прил ru 1*a(1)X"
   },
   {
    "endings": [
@@ -833119,7 +833130,8 @@
      "flexia": "НО-",
      "gramcode": "NF"
     }
-   ]
+   ],
+   "wiki": "прил ru 1*a'~"
   },
   {
    "endings": [
@@ -833831,7 +833843,8 @@
      "flexia": "НО-",
      "gramcode": "NF"
     }
-   ]
+   ],
+   "wiki": "прил ru 1*a(1);прил ru 1*a(2)"
   },
   {
    "endings": [
@@ -835484,7 +835497,8 @@
      "flexia": "НО-",
      "gramcode": "NF"
     }
-   ]
+   ],
+   "wiki": "прил ru 1*a/c'~"
   },
   {
    "endings": [
@@ -835620,7 +835634,8 @@
      "flexia": "О-",
      "gramcode": "NF"
     }
-   ]
+   ],
+   "wiki": "прил ru 1b/c'~"
   },
   {
    "endings": [
@@ -847866,7 +847881,8 @@
      "flexia": "РОСТО-",
      "gramcode": "NF"
     }
-   ]
+   ],
+   "wiki": "прил ru 1b/c'"
   },
   {
    "endings": [
@@ -852741,7 +852757,8 @@
      "flexia": "Е-",
      "gramcode": "NF"
     }
-   ]
+   ],
+   "wiki": "прил ru 2a/c"
   },
   {
    "endings": [
@@ -855019,7 +855036,8 @@
      "flexia": "ЙНО-",
      "gramcode": "NF"
     }
-   ]
+   ],
+   "wiki": "прил ru 1*a/c'"
   },
   {
    "endings": [
@@ -872496,7 +872514,8 @@
      "flexia": "ЕРТВЫ",
      "gramcode": "EV"
     }
-   ]
+   ],
+   "wiki": "прил ru 1a/c'~, е"
   },
   {
    "endings": [
@@ -902030,7 +902049,7 @@
      "prefix": "ПО"
     }
    ],
-   "wiki": "прил ru 1*a"
+   "wiki": "прил ru 1*a;прил ru 1*a~"
   },
   {
    "endings": [
@@ -902467,7 +902486,7 @@
      "prefix": "ПО"
     }
    ],
-   "wiki": "прил ru 1a;прил ru 1*a-"
+   "wiki": "прил ru 1a;прил ru 1*a-;прил ru 1*aX~"
   },
   {
    "endings": [
@@ -907745,7 +907764,7 @@
      "gramcode": "EV"
     }
    ],
-   "wiki": "прил ru 3a"
+   "wiki": "прил ru 3a;прил ru 3*aX~"
   },
   {
    "endings": [
@@ -909184,7 +909203,7 @@
      "gramcode": "EV"
     }
    ],
-   "wiki": "прил ru 1*a-;прил ru 1a"
+   "wiki": "прил ru 1*a-;прил ru 1*aX~;прил ru 1a"
   },
   {
    "endings": [
@@ -1073429,6 +1073448,11 @@
    "user": "guest",
    "start": "12:08, 02 December 2026",
    "last_save": "12:08, 02 December 2026"
+  },
+  {
+   "user": "guest",
+   "start": "12:23, 02 December 2026",
+   "last_save": "12:23, 02 December 2026"
   }
  ],
  "prefix_sets": [

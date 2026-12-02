@@ -8,12 +8,12 @@ no lemma uses it.
 The articles of a lemma are those of its kind: a surname of aot (type grammem `surname`) is compared with the
 surname articles, a model with `name` with the articles of personal names (`proper_type`), other nouns with the
 other noun articles, adjectives and verbs with theirs. A template is written in the canonical form: `{{сущ-ru|..|м 1a}}`
-gives `сущ ru m ina 1a` (м, мо, ж, жо, с, со); the marks that are not a part of the declension type are dropped
+gives `сущ ru m ina 1a` (м, мо, ж, жо, с, со), `{{прил-ru|украи́нский|3aX~}}` gives `прил ru 3aX~`; the marks that are not a part of the declension type are dropped
 (`÷`, `Р2`, `П2`), the symbols that cp1251 lacks (MorphWizard reads morphs.json in cp1251) are written in ASCII:
 `①` -> `(1)`, `′` -> `'`. A noun template whose animacy contradicts the model (the accusative plural of the model
 is the nominative or the genitive) or whose gender the model lacks, an indeclinable template (`0`) of a declined model, a verb template whose aspect
-(`СВ`) contradicts the tense of the model (the present or the future), a template without the index (`прил-ru`,
-`Фам ru`: the index is a parameter) are not written, nor is a template of fewer than `--min-lemmas` lemmas (of half of the lemmas of a model of less than 6 lemmas);
+(`СВ`) contradicts the tense of the model (the present or the future), a template without the index (`Фам ru` has no
+parameters, the template chooses the declension by the ending) are not written, nor is a template of fewer than `--min-lemmas` lemmas (of half of the lemmas of a model of less than 6 lemmas);
 they are in the report with the reason. A template of a lemma that contradicts the model is taken for
 a homonym if another template of the lemma fits (`метр` the unit and `метр` the master); the lemmas with no fitting
 template are kept in `flexia_wiki_contradictions.tsv` (lemma, pos, model, reason, template): the candidates for the decisions on animacy,
@@ -42,6 +42,12 @@ def canonical(morpho: dict):
         if not words or words[0] not in GENDERS:
             return None
         template = "сущ ru " + GENDERS[words[0]] + " " + " ".join(words[1:])
+    elif template == "прил-ru":
+        # `{{прил-ru|украи́нский|3aX~}}`: the index is the second parameter
+        index = (morpho.get("alternate") or {}).get("index") or morpho.get("info", {}).get("2", "")
+        if not index.strip():
+            return None
+        template = "прил ru " + index.strip()
     template = unicodedata.normalize("NFD", template)
     template = "".join(ASCII.get(ch, ch) for ch in template if not unicodedata.combining(ch))
     template = unicodedata.normalize("NFC", template)
