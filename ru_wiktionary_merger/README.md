@@ -129,7 +129,7 @@ The Lua module of `прил-ru` (4253 articles) builds the comparative and the s
 (`степень=`, `srt-sg-m=`) they get the mark `module`, and `compare_with_aot.py` does not count them as a difference if
 aot does not have them. Errors of the articles: `степень=1` in `прил-ru` is shown as `1` (`взаимозависимый`, a
 warning, no comparative), `{{{основа1}}}` instead of the short masculine form (107 articles, a warning). Not an error: `степень` of `хороший`
-gives `лучший` as the comparative, aot has it as the superlative (`convention` in `compare_decisions.tsv`).
+gives `лучший` as the comparative, aot has it as the superlative (`convention` in `compare_decisions.json`).
 
 ### Verbs
 The sections of the table: `Настоящее время`, `Будущее время`, `Настоящее/будущее время` (`npst-sg-1` ...
@@ -231,10 +231,10 @@ results are in `result/compare/`:
 - `pairs.tsv`: the differences of each pair;
 - `only_wiki.tsv`, `only_aot.tsv`: unmatched lemmas, for a Wiktionary lemma the aot lemmas sharing its forms;
 - `type_grammems.tsv`: differences of `$type_grm`;
-- `accepted.tsv`: the pairs with a decision in `compare_decisions.tsv`, they are not in the groups.
+- `accepted.tsv`: the pairs with a decision in `compare_decisions.json`, they are not in the groups.
 
-`compare_decisions.tsv` is the list of reviewed differences (tab separated: `lemma`, `pos`, `reason`, `differences`
-as in `pairs.tsv`, an optional `comment` on what exactly is wrong, `wiktionary_fix`: what to change in the Wiktionary
+`compare_decisions.json` is the list of reviewed differences (a JSON list of objects, `indent=4`, read and
+written by `decisions.py`: `lemma`, `pos`, `reason`, `differences` as in `pairs.tsv`, an optional `comment` on what exactly is wrong, `wiktionary_fix`: what to change in the Wiktionary
 article for a `wiki_error`, `wiktionary_status`: set by hand when the article is edited or patrolled). A decision holds for these exact differences, if they change, the pair comes up again.
 The grammem `arch` is removed before the comparison, so a form added to aot as obsolete is not a difference.
 The patronymics of aot (`patr`: `Абакарович` in the paradigm of `Абакар`) are not compared, Wiktionary gives them
@@ -569,7 +569,7 @@ homographs (`голуби` is a noun, `выволочь` an infinitive, `выв�
 `пополоскай`). Kept: Flibusta prefers aot (60: `всунь` 69 against `всуни` 0, `восполни`, `высиди`), errors of
 Wiktionary (23: `вклинй`, `впялйся` with й after a consonant, `вороши` for `наворошить`, `раскрутись` for
 `раскутиться`), no clear majority (56), no form in Flibusta (244), homographs only (3). The kept pairs whose only
-difference is the imperative are in `compare_decisions.tsv` (54 wiki_error, 169 wiki_doubtful). The comparison:
+difference is the imperative are in `compare_decisions.json` (54 wiki_error, 169 wiki_doubtful). The comparison:
 `V act imp: different` 1243 -> 1010.
 
 ## Past passive participles of Wiktionary only
@@ -609,7 +609,7 @@ verbs, 1116 forms (`result/aot_participles_removed.tsv`): Wiktionary gives the v
 the form in another article (26: `концентрированный`), the table hides it (185: `маскированный`, `листованный`), the
 corpus has the participle (54: `отёсанный` 1618, `нафаршированный`; 26 with one or two uses: `болтанные яичницы`, `был
 матерно отлаян`), a transitive use (27: `отбурить скважину`, `щепать лучину`), doubtful (14: `воскликнуть`,
-`рапортовать`). The kept pairs of both halves whose only difference is the participle are in `compare_decisions.tsv`
+`рапортовать`). The kept pairs of both halves whose only difference is the participle are in `compare_decisions.json`
 (132 wiki_no_form, 307 wiki_doubtful, 7 wiki_error). The comparison: `PARTICIPLE pass past: only aot` 365 -> 200, `only
 wiki` 454 -> 140 (the accepted pairs included), equal verb pairs 26379 -> 26398.
 
@@ -628,7 +628,7 @@ article (`правейший кадет`, `правейший меньшевик
 `зеркальнейший`, `хозяйственнейший`, `добровольнейший`, `фиолетовейший`, `рыхлейший`. Kept: the frequency >= 5 (485:
 `милейший` 23620), the contexts show the superlative (24: `первобытный, животнейший ужас`, `озорнейший гоголевский
 рассказ`, `родственнейшею из душ`). 249 kept pairs whose only difference is the superlative are in
-`compare_decisions.tsv` (wiki_no_form). The comparison: `A superl: only aot` 521 -> 259, equal adjective pairs 15999 ->
+`compare_decisions.json` (wiki_no_form). The comparison: `A superl: only aot` 521 -> 259, equal adjective pairs 15999 ->
 16006.
 
 ## Present passive participles of Wiktionary only
@@ -647,7 +647,7 @@ verbs (68 decisions; ПОДЁРГИВАТЬ has two imperfective aot homonyms), 
 fewer than two participle uses (27), other words (20: the verb `лицезреем`, Ukrainian `кажемо`, nouns `трясом`, misprints
 `невередимым`), errors of speech of intransitive verbs (24, Claude: `стекаемой жидкостью`, `не иссякаемый голод`,
 `срабатываемых ловушек`, `простаиваемых квартир`). The skipped pairs whose only difference is the participle are in
-`compare_decisions.tsv` (172 wiki_doubtful, 23 wiki_error). The comparison: `PARTICIPLE pass pres: only wiki` 343 ->
+`compare_decisions.json` (172 wiki_doubtful, 23 wiki_error). The comparison: `PARTICIPLE pass pres: only wiki` 343 ->
 101, equal verb pairs 26398 -> 26421.
 
 ## Comparatives of aot restored
@@ -665,7 +665,7 @@ restore all of them, 4956 forms with their gramcodes and stress from the diction
 `"Термит" стал еще ракетнее`, `червивее`, `фарфоровее`). FREQ.tsv: the lowercase counts (`ddc_freq_lower.py`) of the
 comparatives without `по-`; a form of another word of aot is not counted. 5059 adjectives stay without a comparative,
 6 had two old adjectives. The canon of `test_lem/test/Russian/test.txt` has the comparative of РАКЕТНЫЙ again. 1118
-restored pairs whose only difference is the comparative are in `compare_decisions.tsv` (wiki_no_form). The comparison:
+restored pairs whose only difference is the comparative are in `compare_decisions.json` (wiki_no_form). The comparison:
 equal adjective pairs 16006 -> 14887, `A compar: only aot` 1738.
 
 ## Short forms of aot restored
@@ -683,7 +683,7 @@ their 378 short forms back with the gramcodes and stress of the dictionary befor
 (`внучат`, `мотострелков` 3402, `бомбов`), names (`айвов`, the German `ist` 19586), broken words. A form with a fleeting
 vowel shortens the stem of the paradigm (`суконен` of `сукон|ный`); the first run of `restore_aot_comparatives.py`
 lost `недороже` this way, it was added. 75 restored pairs whose only difference is the short forms are in
-`compare_decisions.tsv` (wiki_no_form). The comparison: equal adjective pairs 14887 -> 14810.
+`compare_decisions.json` (wiki_no_form). The comparison: equal adjective pairs 14887 -> 14810.
 
 ## Past passive participles of aot restored
 ```
@@ -784,10 +784,18 @@ least two contexts:
   молвить`, `стали организоваться коммуны`, `стал преобразовать Элладу`, `перестал усовершенствовать`; the modal frames
   are perfective and were not counted: `надо будет дочитать`, `во что бы то ни стало воссоединиться`, `для начала
   уделить`.
-22 `wiki_error` fixes of `compare_decisions.tsv` were removed (none was sent: `дезинформировать: {{гл ru 2a}} →
+22 `wiki_error` fixes of `compare_decisions.json` were removed (none was sent: `дезинформировать: {{гл ru 2a}} →
 {{гл ru 2aСВ}}, убрать |2в=1` would spoil a right article); `легализоваться` (imperf in Wiktionary) got the fix
 `добавить |2в=1`. The others are kept: the perfective verbs whose frames are modal, the verbs without the gerund
 (`стенографировать`, `патентовать`), one context (`координировав`). Equal verb pairs 26552 -> 26576.
+The gerund test misses the perfective of the verbs in -ироваться/-ировать: the perfective shows in the past, which
+does not show the aspect by its form (`фрагмент хромосомы дублировался, хромосома стала больше`), and the gerund in
+-вшись is rare. So the past of the 16 verbs kept imperfective was read: `дублироваться` (the example above) and
+`асфальтировать` (`ее вновь асфальтировали, были выровнены тротуары`, `к деревне подвели газ, асфальтировали улицы`)
+are biaspectual, the `wiki_error` fix of `дублироваться` was removed; the others are imperfective in the past: a
+process (`сосредоточенно стенографировал`, `калибровал снаряжение`), a state (`коррелировала с`), the general fact
+(`портреты гравировал Эмиль Жиру`, `когда я патентовал изобретения`). `асфальтировав` of Wiktionary has no use in
+the corpus and is not added.
 
 ## Animacy of nouns
 ```
@@ -890,7 +898,7 @@ checks it is there) and the corpus evidence:
   particle and the conjunction ЛИ, so the first name ЛИ of aot is removed by Mapost too.
 - Не: the Chinese and Burmese surname (as ДЮМА, `маршал Не Жунчжэнь` 116, `генерал Не Вин`, `генерала Не` 257);
   and the communes Не of Italy and France (as АБА, the model of aot for indeclinable toponyms: `N mas,sg,0`,
-  Wiktionary has no number, `compare_decisions.tsv`, convention). The first difference of the agreement on Chekhov
+  Wiktionary has no number, `compare_decisions.json`, convention). The first difference of the agreement on Chekhov
   (`не`, 2950 tokens): 31.11% -> 29.20%.
 The indeclinable homonyms of frequent words are added without a corpus check (the user decided 2026-12-02), the
 corpus counts are only a comment; the letter names are not added (2026-12-01).
@@ -944,7 +952,7 @@ dictionary built from Wiktionary only (`result/mrd` of `export_slf.py`: the part
 the personal names have `name`) analyze the word forms of a fixed text with the same lemmatizer (TestLem, without
 Mapost). The text is `agreement/chekhov_forms.tsv`: 21 stories of Chekhov from az.lib.ru, 154519 tokens, 27099 word
 forms (`agreement/make_chekhov_forms.py` makes it from the pages; the notes of the edition are cut). A word form is
-`equal`, `explained` (the differing lemmas have decisions in `compare_decisions.tsv`), `aot_more`, `wiki_more`,
+`equal`, `explained` (the differing lemmas have decisions in `compare_decisions.json`), `aot_more`, `wiki_more`,
 `mixed`, `only_aot`, `only_wiki` (the other dictionary predicts it) or `unknown`; the grammems that Wiktionary never
 has (`арх`, `вопр`, `указат`, `безл`, the type grammems but the animacy, the aspect, the transitivity and `фам`) are
 dropped. Each run appends a line to `chekhov_metrics.tsv`: the share of the differing tokens and word forms; the

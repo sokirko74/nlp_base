@@ -19,15 +19,15 @@ comparative have them in Wiktionary, the others do not mention them.
 The comparative and the short forms that the Lua module of `прил-ru` builds for every adjective (the mark `module`
 of `form_marks` in adjectives.jsonl: `гиперзвуковее`, `кружковы`) are not a difference if aot does not have them:
 they are not a decision of the editor.
-The file compare_decisions.tsv keeps the differences that were reviewed and accepted: such a pair goes to accepted.tsv,
+The file compare_decisions.json keeps the differences that were reviewed and accepted: such a pair goes to accepted.tsv,
 not to the groups. A decision holds for the exact differences only, so a pair that changes comes up again.
 """
 import argparse
-import csv
 import json
 import os
 from collections import Counter, defaultdict
 from typing import Dict, FrozenSet, List, Optional, Set, Tuple
+from decisions import DECISIONS_PATH, read_decisions
 
 AOT_FOLDER = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "Russian")
 
@@ -226,13 +226,11 @@ def best_pairs(wiki: TDictionary, aot: TDictionary, wiki_indices: List[int], aot
     return result
 
 
-def read_decisions(path: str) -> Dict[Tuple[str, str, str], str]:
+def read_decision_keys(path: str) -> Dict[Tuple[str, str, str], str]:
     """
     :return: (lemma, POS group, differences) -> the reason of the decision
     """
-    with open(path) as inp:
-        rows = csv.DictReader(inp, delimiter="\t", quoting=csv.QUOTE_NONE)
-        return {(row["lemma"], row["pos"], row["differences"]): row["reason"] for row in rows}
+    return {(row["lemma"], row["pos"], row["differences"]): row["reason"] for row in read_decisions(path)}
 
 
 def main():
@@ -242,8 +240,7 @@ def main():
     parser.add_argument("--jsonl-folder", default="result", help="the generated paradigms, for the templates")
     parser.add_argument("--output-folder", default="result/compare")
     parser.add_argument("--examples", type=int, default=10)
-    parser.add_argument("--decisions", default=os.path.join(os.path.dirname(os.path.abspath(__file__)),
-                                                            "compare_decisions.tsv"))
+    parser.add_argument("--decisions", default=DECISIONS_PATH)
     args = parser.parse_args()
     os.makedirs(args.output_folder, exist_ok=True)
 
@@ -252,7 +249,7 @@ def main():
     aot = TDictionary(args.aot_folder, gramtab)
     templates = wiki_templates(args.jsonl_folder)
     module = module_forms(args.jsonl_folder)
-    decisions = read_decisions(args.decisions)
+    decisions = read_decision_keys(args.decisions)
     used_decisions = set()
 
     stats = Counter()

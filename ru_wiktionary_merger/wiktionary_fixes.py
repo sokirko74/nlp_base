@@ -1,6 +1,6 @@
 """
 Fills the columns `wiktionary_fix` (what to change in the Wiktionary article) and `wiktionary_status` (edited, patrolled:
-set by hand) of `compare_decisions.tsv` for the decisions `wiki_error`; a fix already given is kept.
+set by hand) of `compare_decisions.json` for the decisions `wiki_error`; a fix already given is kept.
 
 The fixes are derived from the template of the article (`tmp/articles.jsonl`) and the comment of the decision:
 - the aspect of a verb (`verb_aspects.tsv`): the template with or without `СВ` (`гл ru 4c-т-сяСВ` -> `гл ru 4c-т-ся`,
@@ -13,12 +13,11 @@ Decisions whose Wiktionary form is the participle that aot has as a separate adj
 not errors of Wiktionary: their reason becomes `aot_adjective`.
 """
 import argparse
-import csv
 import json
 import re
 from collections import Counter, defaultdict
+from decisions import COLUMNS, DECISIONS_PATH, read_decisions, write_decisions
 
-COLUMNS = ["lemma", "pos", "reason", "differences", "comment", "wiktionary_fix", "wiktionary_status"]
 IMPERATIVE_VARIANTS = {"ь", "и", "г"}
 
 
@@ -55,8 +54,7 @@ def with_variant(template: str, variant: str) -> str:
 
 def main():
     articles, templates = read_templates(args.articles)
-    with open(args.decisions) as inp:
-        rows = list(csv.DictReader(inp, delimiter="\t", quoting=csv.QUOTE_NONE))
+    rows = read_decisions(args.decisions)
     counts = Counter()
     for row in rows:
         for column in COLUMNS:
@@ -125,16 +123,13 @@ def main():
         else:
             counts["fix"] += 1
         row["wiktionary_fix"] = fix
-    with open(args.decisions, "w") as outp:
-        outp.write("\t".join(COLUMNS) + "\n")
-        for row in rows:
-            outp.write("\t".join(row[c] for c in COLUMNS) + "\n")
+    write_decisions(rows, args.decisions)
     print(dict(counts))
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument("--decisions", default="compare_decisions.tsv")
+    parser.add_argument("--decisions", default=DECISIONS_PATH)
     parser.add_argument("--articles", default="tmp/articles.jsonl")
     args = parser.parse_args()
     main()

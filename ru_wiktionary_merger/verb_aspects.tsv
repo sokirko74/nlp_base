@@ -283,7 +283,7 @@ lemma	wiktionary	aot	flibusta inf	frame	ger	decision	reason
 АССИГНОВАТЬСЯ	imperf,perf	imperf	4	1	0	keep	rechecked with the full corpus 2026-11-30: no evidence
 АССИСТИРОВАТЬ	imperf,perf	imperf	1058	184	0	imperf,perf	rechecked 2026-12-02 by contexts (was: flibusta agrees with aot): дважды ассистировав, ассистировав Тевесу
 АССОЦИИРОВАТЬСЯ	imperf,perf	imperf	790	379	2	imperf,perf	rechecked 2026-12-02 by contexts (was: flibusta agrees with aot): ассоциировавшись с ЕС, прочно ассоциировавшись со словом
-АСФАЛЬТИРОВАТЬ	imperf,perf	imperf	42	3	0	keep	flibusta agrees with aot (a wiki_error)
+АСФАЛЬТИРОВАТЬ	imperf,perf	imperf	42	3	0	imperf,perf	rechecked 2026-12-02 by the past tense: the past is perfective: «Ее вновь асфальтировали, были выровнены тротуары», «к деревне подвели газ, асфальтировали улицы», «все асфальтировали, оборудовали вертолетную площадку»
 АСФАЛЬТИРОВАТЬСЯ	imperf,perf	imperf	6	2	0	keep	rechecked with the full corpus 2026-11-30: contexts: the aot aspect or too few
 АУТЕНТИФИЦИРОВАТЬ	imperf,perf	imperf	44	0	1	keep	rechecked with the full corpus 2026-11-30: no evidence
 АУТЕНТИФИЦИРОВАТЬСЯ	imperf,perf	imperf	24	3	0	keep	rechecked with the full corpus 2026-11-30: contexts: the aot aspect or too few
@@ -307,7 +307,7 @@ lemma	wiktionary	aot	flibusta inf	frame	ger	decision	reason
 ДИСЦИПЛИНИРОВАТЬСЯ	imperf,perf	imperf	73	0	0	keep	rechecked with the full corpus 2026-11-30: no evidence
 ДИФФЕРЕНЦИРОВАТЬСЯ	imperf,perf	imperf	501	55	3	imperf,perf	rechecked with the full corpus 2026-11-30: contexts: начала дифференцироваться; однажды дифференцировавшись
 ДРАМАТИЗИРОВАТЬ	imperf,perf	imperf	647	41	0	imperf,perf	rechecked 2026-12-02 by contexts (was: flibusta agrees with aot): предельно драматизировав ситуацию
-ДУБЛИРОВАТЬСЯ	imperf,perf	imperf	86	33	0	keep	flibusta agrees with aot (a wiki_error)
+ДУБЛИРОВАТЬСЯ	imperf,perf	imperf	86	33	0	imperf,perf	rechecked 2026-12-02 by the past tense: the past is perfective: «фрагмент хромосомы дублировался, хромосома стала больше» (the user's example); no gerund, the gerund test misses the perfective of -ироваться
 ЕВРОПЕИЗИРОВАТЬ	imperf,perf	imperf	236	0	5	imperf,perf	rechecked with the full corpus 2026-11-30: contexts: европеизировав её; aot imperf
 ИДЕАЛИЗИРОВАТЬ	imperf,perf	imperf	433	23	2	imperf,perf	rechecked 2026-12-02 by contexts (was: flibusta agrees with aot): идеализировав Сергея, возвеличив и идеализировав
 ИЗОЛИРОВАТЬСЯ	imperf,perf	imperf	169	6	17	imperf,perf	начала изолироваться; полностью изолировавшись

@@ -14,7 +14,7 @@ obsolete forms (`арх`), the interrogative and demonstrative words (`вопр`
 verbs (`безл`); the patronymics (`отч`) and the composite forms (`композ`) are not compared, of the type grammems only the animacy, the aspect, the transitivity and `фам` are compared (aot has `кач`,
 `дфст`, `лок` that Wiktionary does not give). A word form is:
 - `equal`: the same readings;
-- `explained`: different readings, every lemma of the differing ones has a decision in `compare_decisions.tsv`
+- `explained`: different readings, every lemma of the differing ones has a decision in `compare_decisions.json`
   (a convention, a form missing in Wiktionary, an error of Wiktionary);
 - `differ`: other different readings (`aot_more`: the readings of Wiktionary are a part of those of aot,
   `wiki_more`: the reverse, `mixed`);
@@ -30,6 +30,7 @@ import os
 import shutil
 import subprocess
 from collections import Counter, defaultdict
+from decisions import DECISIONS_PATH, read_decisions
 
 RML = os.environ.get("RML", os.path.expanduser("~/proj/RML"))
 BUILD = os.path.join(RML, "build/Source/nlp_base")
@@ -103,7 +104,7 @@ def main():
     aot = lemmatize(forms_path, os.path.join(work, "aot.lem"), args.aot_folder)
     wiki = lemmatize(forms_path, os.path.join(work, "wiki.lem"), wiki_folder)
     decided = set()
-    for row in csv.DictReader(open(args.decisions), delimiter="\t"):
+    for row in read_decisions(args.decisions):
         decided.add((row["lemma"].replace("Ё", "Е"), row["pos"]))
 
     tokens, types = Counter(), Counter()
@@ -167,7 +168,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--text", default="agreement/chekhov_forms.tsv", help="word forms with frequencies")
     parser.add_argument("--aot-folder", default=None, help="the binary aot dictionary, default: that of RML")
-    parser.add_argument("--decisions", default="compare_decisions.tsv")
+    parser.add_argument("--decisions", default=DECISIONS_PATH)
     parser.add_argument("--metrics", default="chekhov_metrics.tsv")
     parser.add_argument("--work", default="tmp/agreement")
     args = parser.parse_args()
