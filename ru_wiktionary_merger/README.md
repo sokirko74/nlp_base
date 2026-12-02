@@ -891,3 +891,15 @@ The 1491 lemmas with no fitting template are kept in `flexia_wiki_contradictions
 template): animacy 670 (`шпингалет`, `манекен`, `двояшка`), gender 404 (`кабуки`: `n` in Wiktionary, `mas` in aot),
 aspect 288 (`дезинформировать`, `позеленить`), indeclinable 129; they are the candidates for the next decisions.
 `result/flexia_wiki.tsv` gives for each model the written templates and the others with the number of lemmas.
+
+## Prefixed lemmas
+```
+python set_prefixed_models.py --input ../data/Russian/morphs.json --output ../data/Russian/morphs.json
+slf_convert --to-mrd --slf empty.slf --mwz ../data/Russian/project.mwz --user guest
+```
+A lemma of aot may have a prefix set (`АДАПТАЦИЯ` with `РЕ` is `реадаптация`, 60 lemmas). `реадаптация` and
+`дезактивизация` were singularia tantum (`sing_tant`, the model of `агропромхимия`), Wiktionary gives them the plural
+(`сущ ru f ina 7a`), the corpus has `реадаптаций`, `реадаптациям`, `реадаптациями`; they take the flexia model, the
+accent model and the type grammems of `адаптация`, `активизация`. Other prefixed lemmas lack forms of the lemma
+without prefixes too: the adjectives (`псевдоабдоминальный`, `безаварийный`) lack the short forms and the comparatives,
+which is right for relative adjectives; the nouns `ультраакустика` and `вневедомственность` are to be checked.
