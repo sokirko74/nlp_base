@@ -871,7 +871,7 @@ slf_convert --to-mrd --slf empty.slf --mwz ../data/Russian/project.mwz --user gu
 ```
 The field `wiki` of a flexia model (`CFlexiaModel::m_WiktionaryMorphTemplate`, the templates separated by `;`) lists
 the Wiktionary inflection templates of the lemmas of the model; the template contains the index of Zaliznyak, a model
-has no stress, so the templates that differ by the stress letter are all listed: the model 32 (`взгляд`) has
+has no stress, so the templates that differ by the stress letter are all listed: the model of `взгляд` has
 `сущ ru m ina 1a;сущ ru m ina 1b;сущ ru m ina 1c;...`. `MorphoWizard::pack` keeps a model with `wiki` even if no
 lemma uses it and joins the templates of equal models. The templates are canonical (`{{сущ-ru|..|м 1a}}` is written
 `сущ ru m ina 1a`), in cp1251 (`①` is `(1)`), with at least 3 lemmas (half of the lemmas of a model of less than 6);
@@ -879,8 +879,14 @@ lemma uses it and joins the templates of equal models. The templates are canonic
 the template chooses the declension by the ending and the page shows no table, it is not written. A template that contradicts the model (the
 animacy of a noun, the gender, an indeclinable template of a declined model, the aspect of a verb against the present
 or the future of the model) is taken for a homonym if another template of the lemma fits (`метр` the unit and `метр`
-the master, `заходить` imperfective and perfective). Result: 2611 of 3433 used models got `wiki`, they have 98% of
-the nouns, 97% of the adjectives and 98% of the verbs; the indeclinable words, pronouns and numerals have no index.
+the master, `заходить` imperfective and perfective). The unchangeable words get the template of their part of speech, without an index (`conj ru`, `adv ru`, `prep ru`,
+`part ru`, `interj ru`, `predic ru`, `intro ru`), the pronouns and numerals their templates (`мест ru п1a`,
+`мест ru кто`, `числ ru п 1a`, `числ ru дцать`, `падежи ru 1`). Result: 2705 of 3433 used models got `wiki`, they
+have 98% of the nouns, 97% of the adjectives and 98% of the verbs, all models of conjunctions, prepositions,
+particles and interjections.
+The dictionary was then packed (`slf_convert --pack --mwz ../data/Russian/project.mwz`): the flexia models 4519 -> 3439
+(the unused ones left by the previous steps, the models with `wiki` are kept), the accent models 2539 -> 2137, the
+paradigms are the same; the numbers of the models changed, `flexia_wiki_contradictions.tsv` was written again.
 The 1491 lemmas with no fitting template are kept in `flexia_wiki_contradictions.tsv` (lemma, pos, model, reason,
 template): animacy 670 (`шпингалет`, `манекен`, `двояшка`), gender 404 (`кабуки`: `n` in Wiktionary, `mas` in aot),
 aspect 288 (`дезинформировать`, `позеленить`), indeclinable 129; they are the candidates for the next decisions.

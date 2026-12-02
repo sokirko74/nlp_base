@@ -4,6 +4,7 @@
 //      adds all paradigms of the slf file to the dictionary of the project, an absent mrd file is created empty,
 //      the gramtab (gramtab.json) is read from the folder of the project
 //   slf_convert --to-slf --mwz folder/project.mwz --slf paradigms.slf
+//   slf_convert --pack --mwz folder/project.mwz
 //      writes all paradigms of the dictionary
 
 #include "../morph_wizard/wizard.h"
@@ -19,7 +20,9 @@ void initArgParser(int argc, const char** argv, ArgumentParser& parser) {
     parser.AddOption("--help");
     parser.AddOption("--to-mrd", "add paradigms from the slf file to the dictionary");
     parser.AddOption("--to-slf", "write all paradigms of the dictionary to the slf file");
-    parser.AddArgument("--slf", "slf file");
+    parser.AddOption("--pack", "pack the dictionary: remove unused flexia and accent models (a flexia model with a "
+                                "Wiktionary template is kept) and join equal ones");
+    parser.AddArgument("--slf", "slf file (for --to-mrd and --to-slf)", true);
     parser.AddArgument("--mwz", "project file of MorphWizard (project.mwz)");
     parser.AddArgument("--user", "user name for the session", true);
     parser.Parse(argc, argv);
@@ -90,8 +93,12 @@ static void mrd_to_slf(MorphoWizard& wizard, const std::string& slf_path) {
 int main(int argc, const char* argv[]) {
     ArgumentParser args;
     initArgParser(argc, argv, args);
-    if (args.Exists("to-mrd") == args.Exists("to-slf")) {
-        std::cerr << "specify one of --to-mrd and --to-slf\n";
+    if (args.Exists("to-mrd") + args.Exists("to-slf") + args.Exists("pack") != 1) {
+        std::cerr << "specify one of --to-mrd, --to-slf and --pack\n";
+        return 1;
+    }
+    if (!args.Exists("pack") && !args.Exists("slf")) {
+        std::cerr << "--slf is required for --to-mrd and --to-slf\n";
         return 1;
     }
     try {
@@ -105,6 +112,14 @@ int main(int argc, const char* argv[]) {
         if (args.Exists("to-mrd")) {
             slf_to_mrd(wizard, args.Retrieve("slf"));
             wizard.save_mrd();
+        }
+        else if (args.Exists("pack")) {
+            size_t flexia_count = wizard.m_FlexiaModels.size();
+            size_t accent_count = wizard.m_AccentModels.size();
+            wizard.pack();
+            wizard.save_mrd();
+            std::cerr << "flexia models " << flexia_count << " -> " << wizard.m_FlexiaModels.size()
+                << ", accent models " << accent_count << " -> " << wizard.m_AccentModels.size() << "\n";
         }
         else {
             mrd_to_slf(wizard, args.Retrieve("slf"));

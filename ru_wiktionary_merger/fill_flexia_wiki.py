@@ -5,7 +5,9 @@ of Zaliznyak (`сущ ru m ina 1a`). A flexia model has no stress, so the templa
 are all listed (`сущ ru m ina 1a;сущ ru m ina 1b;сущ ru m ina 1c`). MorphoWizard::pack keeps a model with `wiki` even if
 no lemma uses it.
 
-The articles of a lemma are those of its kind: a surname of aot (type grammem `surname`) is compared with the
+The unchangeable words get the template of their part of speech (`conj ru`, `adv ru`, `prep ru`: no index, the
+template says what the model describes), the pronouns and numerals their templates with an index (`мест ru 1a-н`,
+`числ ru п 1a`). The articles of a lemma are those of its kind: a surname of aot (type grammem `surname`) is compared with the
 surname articles, a model with `name` with the articles of personal names (`proper_type`), other nouns with the
 other noun articles, adjectives and verbs with theirs. A template is written in the canonical form: `{{сущ-ru|..|м 1a}}`
 gives `сущ ru m ina 1a` (м, мо, ж, жо, с, со), `{{прил-ru|украи́нский|3aX~}}` gives `прил ru 3aX~`; the marks that are not a part of the declension type are dropped
@@ -30,8 +32,17 @@ PERSONAL_NAME_TYPES = {"личное имя", "личное", "имя", "лич�
 ASCII = {"①": "(1)", "②": "(2)", "③": "(3)", "➀": "(1)", "➁": "(2)", "′": "'", "₂": "2", "−": "-"}
 TEMPLATE_GENDERS = {"m": {"mas"}, "f": {"fem"}, "n": {"neu"}, "mf": {"mas", "fem"}}
 # the templates whose index is a parameter that was not resolved
-BARE_TEMPLATES = {"Фам ru", "Фам", "прил-ru", "гл-ru", "сущ-ru", "сущ ru"}
-SOURCES = {"N": ["nouns", "surnames"], "A": ["adjectives"], "V": ["verbs"], "INFINITIVE": ["verbs"]}
+BARE_TEMPLATES = {"Фам ru", "Фам", "прил-ru", "гл-ru", "сущ-ru", "сущ ru", "мест ru", "числ ru"}
+SOURCES = {"N": ["nouns", "surnames"], "A": ["adjectives"], "V": ["verbs"], "INFINITIVE": ["verbs"],
+           "ADV": ["other"], "PRED": ["other"], "INT": ["other"], "PREP": ["other"], "PARTICLE": ["other"],
+           "CONJ": ["other"], "INP": ["other"], "PRON": ["other"], "PA": ["other", "adjectives"], "NUM": ["other"],
+           "ORD_NUM": ["adjectives", "other"], "ADJ_SHORT": ["adjectives"]}
+# the templates of the parts of speech that are not inflected or have their own tables: the template of an
+# unchangeable word has no index (`conj ru`), it says what the model describes; `мест ru 1a-н`, `числ ru п 1a` have one
+POS_TEMPLATES = {"ADV": ("adv ru",), "PRED": ("predic ru",), "INT": ("interj ru", "onomatop ru"),
+                 "PREP": ("prep ru",), "PARTICLE": ("part ru",), "CONJ": ("conj ru",), "INP": ("intro ru",),
+                 "PRON": ("мест ru", "падежи ru"), "PA": ("мест ru", "прил ru"),
+                 "NUM": ("числ ru", "числ-", "падежи ru"), "ORD_NUM": ("прил ru", "числ ru"), "ADJ_SHORT": ("прил ru",)}
 
 
 def canonical(morpho: dict):
@@ -70,7 +81,7 @@ def main():
             for line in open(f"result/{source}.jsonl"):
                 article = json.loads(line)
                 template = canonical(article["morpho"])
-                if template:
+                if template and (pos not in POS_TEMPLATES or template.startswith(POS_TEMPLATES[pos])):
                     key = (article["title"].upper().replace("Ё", "Е"), pos)
                     kind = "surname" if source == "surnames" else \
                         "name" if article["morpho"].get("proper_type") in PERSONAL_NAME_TYPES else "other"
