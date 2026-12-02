@@ -10,7 +10,8 @@ both paradigms, pairs with the same differences make a group: e.g. aot has the s
 Lemmas with no pair are linked with the paradigms of the other dictionary by their forms: `лемма -> лемма2`.
 Each part of a word (key `n` of a lemma) is compared as a separate paradigm, since a part corresponds to an article
 of Wiktionary: воскресенье is the second part of воскресение in aot.
-The grammem `arch` is removed before the comparison: Wiktionary has no such mark, and a form accepted into aot
+The patronymics of aot are not compared: they are forms of a masculine name in aot and separate articles in
+Wiktionary. The grammem `arch` is removed before the comparison: Wiktionary has no such mark, and a form accepted into aot
 as obsolete (`Абрамскою`) must not come up as a difference again. An obsolete form of aot that Wiktionary does not
 give (`вспомня`, see mark_arch_gerunds.py) is not a difference either. The comparatives with `по-` of aot
 (`покраснее`) are not a difference if the Wiktionary article gives none: only 306 of 2843 adjectives with a
@@ -73,7 +74,9 @@ class TDictionary:
     def lines(self, index: int, arch_only: bool = False) -> Set[Line]:
         """
         the forms with grammems, without `arch`; `arch_only`: only the forms marked as `arch`;
-        the composite forms of aot (`ракетно-`, `compos`) are skipped: Wiktionary has no such forms
+        the composite forms of aot (`ракетно-`, `compos`) are skipped: Wiktionary has no such forms; the
+        patronymics (`patr`) are skipped: aot gives them in the paradigm of a masculine name (`Абакар`, `Абакарович`),
+        Wiktionary in separate articles (`{{собств.|тип=отчество}}`)
         """
         lemma = self.lemmas[index]
         endings = self.flexia_models[lemma["f"]]["endings"]
@@ -84,7 +87,7 @@ class TDictionary:
             codes = ending["gramcode"]
             for i in range(0, len(codes), 2):
                 pos, grammems = self.gramtab[codes[i:i + 2]]
-                if "compos" in grammems.split(","):
+                if "compos" in grammems.split(",") or "patr" in grammems.split(","):
                     continue
                 if arch_only and "arch" not in grammems.split(","):
                     continue

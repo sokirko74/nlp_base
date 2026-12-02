@@ -34,7 +34,10 @@ python extract_from_dump.py --articles     # articles only
 ```
 Works with the cache (builds it first if it is missing, `--rebuild-cache` reads the dump again). Writes
 `tmp/articles.jsonl`: the inflection template of the morphological section of each article with its parameters
-(`morpho`), the morpheme segmentation (`segments`), proper names and obscene words are marked; homonyms (several
+(`morpho`), the morpheme segmentation (`segments`), proper names and obscene words are marked, the kind of a proper name is `morpho.proper_type`: the parameter `тип` of
+`{{собств.|тип=личное имя}}` (`личное имя` 21235 articles, `отчество` 264), or `личное имя` with
+`proper_type_source: definition` if the template has no `тип` (`{{собств.}}`, the text `Имя собственное.`) and the
+first definition is `мужское имя` / `женское имя` (1022: `Абрам`, `Августа`); homonyms (several
 morphological sections on one page) give separate articles with a `homonym` label taken from the section header
 (`I`, `II`, ...). `tmp/template_redirects.jsonl` gives the template a redirect points to: the part of speech of an
 article is found by the name of its template.
@@ -206,7 +209,9 @@ equal paradigm of another article is written once (`хуяка 1` with a masculi
 transitivity of verbs are in `$type_grm`. The forms are named as in aot: the non-past of a perfective verb is the
 future, a biaspectual verb has both, a surname is one paradigm of both genders (`N mas,fem,pl,nom` for the plural),
 an indeclinable word is one form (`N mas,0`, `A 0,anim,inanim`), a pronoun-adjective is `PA`, an ordinal numeral is
-`ORD_NUM`. The comparatives of adverbs are not exported, in aot they are forms of adjectives. Stress marks are lost.
+`ORD_NUM`. The forms of a personal name (`proper_type`) get the grammem `name` as in aot (`N fem,name,sg,nom`,
+the vocative `Маш` is `N fem,name,sg,voc,conv`), but not an indeclinable name of the common gender: the gramtab has
+no such code. The comparatives of adverbs are not exported, in aot they are forms of adjectives. Stress marks are lost.
 
 The slf file is loaded into a dictionary of MorphWizard (`result/mrd/`: `project.mwz`, `gramtab.json` of aot.ru,
 `morphs.json`) by the C++ utility `slf_convert` of nlp_base (`--to-slf` writes a dictionary back to slf). The dictionary
@@ -232,6 +237,8 @@ results are in `result/compare/`:
 as in `pairs.tsv`, an optional `comment` on what exactly is wrong, `wiktionary_fix`: what to change in the Wiktionary
 article for a `wiki_error`, `wiktionary_status`: set by hand when the article is edited or patrolled). A decision holds for these exact differences, if they change, the pair comes up again.
 The grammem `arch` is removed before the comparison, so a form added to aot as obsolete is not a difference.
+The patronymics of aot (`patr`: `Абакарович` in the paradigm of `Абакар`) are not compared, Wiktionary gives them
+in separate articles. With `name` and without the patronymics the equal noun pairs went from 70134 to 71656.
 The comparatives with `по-` of aot (`покраснее`, `A compar,2`) are not a difference if the Wiktionary article gives none
 of them: only 306 of 2843 adjectives with a comparative have them, the other articles do not mention them; the form is
 normative (a softened comparative, it is formed of any synthetic one), aot is kept.

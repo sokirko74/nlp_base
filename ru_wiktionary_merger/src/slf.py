@@ -214,6 +214,7 @@ def noun_paradigm(article: dict) -> Tuple[Optional[TParadigm], str]:
     forms = article["generated_forms"]
     if indeclinable and all_forms_equal({name: values for name, values in forms.items() if name in USUAL_CASES}):
         paradigm.add(form_values(next(iter(forms.values())))[:1], f"N {gender},0")
+        mark_personal_name(paradigm, morpho)
         return paradigm, ""
 
     has_plural = any(name.split("-")[1].startswith("pl") for name in forms if "-" in name)
@@ -245,7 +246,36 @@ def noun_paradigm(article: dict) -> Tuple[Optional[TParadigm], str]:
         # a feminine form is spelled as the usual one and differs by the stress only: `в двери́`
         usual = forms.get("prp-sg") if gender == "mas" else None
         add_second_case(paradigm, locative, usual, f"N {gender},sg,prp,2")
+    mark_personal_name(paradigm, morpho)
     return paradigm, ""
+
+
+# `{{собств.|тип=личное имя}}`
+PERSONAL_NAME_TYPES = {"личное имя", "личное", "имя", "личное имя, фамилия"}
+
+
+def mark_personal_name(paradigm: TParadigm, morpho: dict) -> None:
+    """
+    The forms of a personal name (`Маша`: `{{собств.|тип=личное имя}}`) get the grammem `name`, as in aot
+    (`N fem,name,sg,nom`); the vocative of a name is `conv` in aot (`Маш`: `N fem,name,sg,voc,conv`). The gramtab of
+    aot has `name` for the masculine, the feminine and the common gender only, not for the indeclinable words of
+    the common gender, the second cases and the plurale tantum.
+    """
+    if morpho.get("proper_type") not in PERSONAL_NAME_TYPES:
+        return
+    lines = []
+    for form, annotation in paradigm.lines:
+        pos, _, grammems = annotation.partition(" ")
+        grammems = grammems.split(",")
+        common_indeclinable = "mas" in grammems and "fem" in grammems and "0" in grammems
+        if pos == "N" and ("mas" in grammems or "fem" in grammems) and "2" not in grammems \
+                and not common_indeclinable:
+            grammems.append("name")
+            if "voc" in grammems and "conv" not in grammems:
+                grammems.append("conv")
+            annotation = pos + " " + ",".join(grammems)
+        lines.append((form, annotation))
+    paradigm.lines = lines
 
 
 def add_second_case(paradigm: TParadigm, second_forms: List[str], usual_forms, annotation: str) -> None:

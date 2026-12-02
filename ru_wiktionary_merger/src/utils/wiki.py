@@ -184,6 +184,12 @@ def parse_morpho_section(morpho_section: Section) -> Union[dict, None]:
         segments = {}
     # the part of speech of a table given in the article (`{{падежи ru 1|nom=он|...}}`) is in the next template
     morpho["section_templates"] = [clean_template_name(t.name) for t in templates if t.nesting_level == 1]
+    # `{{собств.|тип=личное имя}}`: the kind of a proper name (`личное имя`, `отчество`, `фамилия`, `топоним`)
+    for t in templates:
+        if t.nesting_level == 1 and clean_template_name(t.name) == "собств.":
+            kind = t.get_arg("тип")
+            if kind is not None:
+                morpho["proper_type"] = re.sub(r"\[\[(?:[^]|]*\|)?([^]]*)\]\]", r"\1", kind.value).strip()
     return {
         "morpho": morpho,
         "segments": segments
@@ -224,6 +230,8 @@ def parse_ru_section(wiki_section: Section) -> List[dict]:
             # find the level 2 section containing this morphological section
             owners = [sec for sec in homonyms if sec.span[0] <= morpho_section.span[0] < sec.span[1]]
             parsed["homonym"] = homonym_label(owners[0], index) if owners else str(index)
+        # the number of the morphological section, `extract_from_dump.py` finds its definitions by it
+        parsed["morpho_index"] = index
         result.append(parsed)
     return result
 

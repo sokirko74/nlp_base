@@ -48,6 +48,23 @@ def keep_morpho_sections(text: str) -> str:
     return "\n".join(result)
 
 
+MORPHO_HEADER = re.compile(r"^=+\s*" + MORPHO_SECTION + r"\s*=+\s*$", re.M)
+# the first definition of a personal name: `# мужское имя`, `# женское [[имя]] греческого происхождения`
+NAME_DEFINITION = re.compile(r"^#\s*(?:\{\{[^}]*\}\}\s*)?(?:мужское|женское)\s+(?:\[\[)?имя\b", re.M)
+
+
+def name_by_definition(text: str, morpho_index: int) -> bool:
+    """
+    Whether the first definition after the morphological section number `morpho_index` (from 1) is a personal name.
+    """
+    starts = [m.end() for m in MORPHO_HEADER.finditer(text)]
+    if morpho_index > len(starts):
+        return False
+    end = starts[morpho_index] if morpho_index < len(starts) else len(text)
+    definitions = [line for line in text[starts[morpho_index - 1]:end].splitlines() if re.match(r"#\s*[^#:*\s]", line)]
+    return bool(definitions) and bool(NAME_DEFINITION.match(definitions[0]))
+
+
 def process_article(page: dict) -> List[dict]:
     """
     Parses the Russian section of an article; homonyms give several results.
@@ -65,6 +82,12 @@ def process_article(page: dict) -> List[dict]:
         parsed_wiki_data["is_proper"] = page["is_proper"]
         parsed_wiki_data["is_obscene"] = page["is_obscene"]
         parsed_wiki_data["has_homonyms"] = page["has_homonyms"]
+        morpho_index = parsed_wiki_data.pop("morpho_index")
+        # `{{собств.}}` without `тип=` or the text `Имя собственное.`: a personal name by the first definition
+        if page["is_proper"] and not parsed_wiki_data["morpho"].get("proper_type") \
+                and name_by_definition(page["text"], morpho_index):
+            parsed_wiki_data["morpho"]["proper_type"] = "личное имя"
+            parsed_wiki_data["morpho"]["proper_type_source"] = "definition"
         if str(parsed_wiki_data["morpho"].get("template", "")).startswith("прич ru"):
             # the definition is not in the morphological section, it is looked for in the whole text
             add_participle_of(parsed_wiki_data["morpho"], page["text"])
