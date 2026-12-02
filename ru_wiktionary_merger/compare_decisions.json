@@ -1122,7 +1122,7 @@
         "differences": "N 2,gen,mas,sg: -ОВ / 0",
         "comment": "",
         "wiktionary_fix": "блин: убрать второй родительный (партитив) -ов из таблицы",
-        "wiktionary_status": "отправлено, ожидает патрулирования"
+        "wiktionary_status": "отправлено"
     },
     {
         "lemma": "БОБРИК",
@@ -1563,7 +1563,7 @@
         "differences": "V 1p,act,fut,pl: 0 / -УЕМСЯ | V 1p,act,fut,sg: 0 / -УЮСЬ | V 2p,act,fut,pl: 0 / -УЕТЕСЬ | V 2p,act,fut,sg: 0 / -УЕШЬСЯ | V 3p,act,fut,pl: 0 / -УЮТСЯ | V 3p,act,fut,sg: 0 / -УЕТСЯ",
         "comment": "the aspect imperf of the template; Flibusta contexts: imperf,perf (verb_aspects.tsv)",
         "wiktionary_fix": "дезориентироваться: добавить |2в=1",
-        "wiktionary_status": "отправлено 2026-11-29, ожидает патрулирования"
+        "wiktionary_status": "отправлено"
     },
     {
         "lemma": "ДЕИДЕОЛОГИЗИРОВАТЬ",
@@ -1608,7 +1608,7 @@
         "differences": "V 1p,act,fut,pl: 0 / -УЕМСЯ | V 1p,act,fut,sg: 0 / -УЮСЬ | V 2p,act,fut,pl: 0 / -УЕТЕСЬ | V 2p,act,fut,sg: 0 / -УЕШЬСЯ | V 3p,act,fut,pl: 0 / -УЮТСЯ | V 3p,act,fut,sg: 0 / -УЕТСЯ",
         "comment": "the aspect imperf of the template; Flibusta contexts: imperf,perf (verb_aspects.tsv)",
         "wiktionary_fix": "демаскироваться: добавить |2в=1",
-        "wiktionary_status": "отправлено 2026-11-29, ожидает патрулирования"
+        "wiktionary_status": "отправлено"
     },
     {
         "lemma": "ДЕМОРАЛИЗОВАТЬ",
@@ -1617,7 +1617,7 @@
         "differences": "V 1p,act,fut,pl: 0 / -УЕМ | V 1p,act,fut,sg: 0 / -УЮ | V 2p,act,fut,pl: 0 / -УЕТЕ | V 2p,act,fut,sg: 0 / -УЕШЬ | V 3p,act,fut,pl: 0 / -УЮТ | V 3p,act,fut,sg: 0 / -УЕТ",
         "comment": "the aspect imperf of the template; Flibusta contexts: imperf,perf (verb_aspects.tsv)",
         "wiktionary_fix": "деморализовать: добавить |2в=1",
-        "wiktionary_status": "отправлено 2026-11-29, ожидает патрулирования"
+        "wiktionary_status": "отправлено"
     },
     {
         "lemma": "ДЕМОРАЛИЗОВАТЬСЯ",
@@ -1680,7 +1680,7 @@
         "differences": "V 1p,act,fut,pl: 0 / -УЕМ | V 1p,act,fut,sg: 0 / -УЮ | V 2p,act,fut,pl: 0 / -УЕТЕ | V 2p,act,fut,sg: 0 / -УЕШЬ | V 3p,act,fut,pl: 0 / -УЮТ | V 3p,act,fut,sg: 0 / -УЕТ",
         "comment": "the aspect imperf of the template; Flibusta contexts: imperf,perf (verb_aspects.tsv)",
         "wiktionary_fix": "дискриминировать: добавить |2в=1",
-        "wiktionary_status": "отправлено 2026-11-29, ожидает патрулирования"
+        "wiktionary_status": "отправлено"
     },
     {
         "lemma": "ДИСЛОЦИРОВАТЬСЯ",
@@ -1689,7 +1689,7 @@
         "differences": "V 1p,act,fut,pl: 0 / -УЕМСЯ | V 1p,act,fut,sg: 0 / -УЮСЬ | V 2p,act,fut,pl: 0 / -УЕТЕСЬ | V 2p,act,fut,sg: 0 / -УЕШЬСЯ | V 3p,act,fut,pl: 0 / -УЮТСЯ | V 3p,act,fut,sg: 0 / -УЕТСЯ",
         "comment": "the aspect imperf of the template; Flibusta contexts: imperf,perf (verb_aspects.tsv)",
         "wiktionary_fix": "дислоцироваться: добавить |2в=1",
-        "wiktionary_status": "отправлено 2026-11-29, ожидает патрулирования"
+        "wiktionary_status": "отправлено"
     },
     {
         "lemma": "ДОГМАТИЗИРОВАТЬ",
@@ -2238,7 +2238,7 @@
         "differences": "V 1p,act,fut,pl: 0 / -ЕМ | V 1p,act,fut,sg: 0 / -Ю | V 2p,act,fut,pl: 0 / -ЕТЕ | V 2p,act,fut,sg: 0 / -ЕШЬ | V 3p,act,fut,pl: 0 / -ЮТ | V 3p,act,fut,sg: 0 / -ЕТ",
         "comment": "a random sample of 25 uses: ~11 perfective (извини, я перерешала; вы всё перерешали без меня; перерешал все задачки), 4 imperfective (решать и перерешать; перерешая), ~10 unclear (поздно перерешать); the perfective is frequent in both senses: to decide again (as перерешить) and to solve all problems; aot imperf,perf",
         "wiktionary_fix": "перерешать: добавить |2в=1 (разг. в знач. сов. вида: «извини, я перерешала»); добавить омоним «перерешать II», {{гл ru 1aСВ}}, «решить все или многие задачи» (перерешав все задачи из учебника арифметики)",
-        "wiktionary_status": ""
+        "wiktionary_status": "пока не трогаю, слишком сложно"
     },
     {
         "lemma": "ПЕРКУТИРОВАТЬ",
@@ -2814,7 +2814,7 @@
         "differences": "V 1p,act,fut,pl: 0 / -УЕМ | V 1p,act,fut,sg: 0 / -УЮ | V 2p,act,fut,pl: 0 / -УЕТЕ | V 2p,act,fut,sg: 0 / -УЕШЬ | V 3p,act,fut,pl: 0 / -УЮТ | V 3p,act,fut,sg: 0 / -УЕТ",
         "comment": "the aspect imperf of the template; Flibusta contexts: imperf,perf (verb_aspects.tsv)",
         "wiktionary_fix": "титуловать: добавить |2в=1",
-        "wiktionary_status": ""
+        "wiktionary_status": "отправлено"
     },
     {
         "lemma": "ТОНИРОВАТЬ",
@@ -2868,7 +2868,7 @@
         "differences": "V 1p,act,fut,pl: 0 / -УЕМСЯ | V 1p,act,fut,sg: 0 / -УЮСЬ | V 2p,act,fut,pl: 0 / -УЕТЕСЬ | V 2p,act,fut,sg: 0 / -УЕШЬСЯ | V 3p,act,fut,pl: 0 / -УЮТСЯ | V 3p,act,fut,sg: 0 / -УЕТСЯ",
         "comment": "the aspect imperf of the template; Flibusta contexts: imperf,perf (verb_aspects.tsv)",
         "wiktionary_fix": "украинизироваться: добавить |2в=1",
-        "wiktionary_status": ""
+        "wiktionary_status": "отправлено"
     },
     {
         "lemma": "ФАШИЗИРОВАТЬСЯ",
@@ -2895,7 +2895,7 @@
         "differences": "V 1p,act,fut,pl: 0 / -УЕМ | V 1p,act,fut,sg: 0 / -УЮ | V 2p,act,fut,pl: 0 / -УЕТЕ | V 2p,act,fut,sg: 0 / -УЕШЬ | V 3p,act,fut,pl: 0 / -УЮТ | V 3p,act,fut,sg: 0 / -УЕТ",
         "comment": "the aspect imperf of the template; Flibusta contexts: imperf,perf (verb_aspects.tsv)",
         "wiktionary_fix": "финансировать: добавить |2в=1",
-        "wiktionary_status": ""
+        "wiktionary_status": "отправлено"
     },
     {
         "lemma": "ФЛОТИРОВАТЬ",
@@ -3057,7 +3057,7 @@
         "differences": "V 1p,act,fut,pl: -УЕМСЯ / 0 | V 1p,act,fut,sg: -УЮСЬ / 0 | V 2p,act,fut,pl: -УЕТЕСЬ / 0 | V 2p,act,fut,sg: -УЕШЬСЯ / 0 | V 3p,act,fut,pl: -УЮТСЯ / 0 | V 3p,act,fut,sg: -УЕТСЯ / 0",
         "comment": "the aspect imperf,perf of the template; Flibusta: imperf (verb_aspects.tsv)",
         "wiktionary_fix": "гарантироваться: убрать |2в=1",
-        "wiktionary_status": ""
+        "wiktionary_status": "отправлено"
     },
     {
         "lemma": "ДЕМОКРАТИЗИРОВАТЬСЯ",
