@@ -903,3 +903,21 @@ A lemma of aot may have a prefix set (`АДАПТАЦИЯ` with `РЕ` is `ре�
 accent model and the type grammems of `адаптация`, `активизация`. Other prefixed lemmas lack forms of the lemma
 without prefixes too: the adjectives (`псевдоабдоминальный`, `безаварийный`) lack the short forms and the comparatives,
 which is right for relative adjectives; the nouns `ультраакустика` and `вневедомственность` are to be checked.
+
+## Agreement on a text
+```
+python measure_agreement.py
+```
+How fast the differences go down: the dictionary of aot (`Dicts/Morph/Russian`, rebuild `BinDicts` first) and a
+dictionary built from Wiktionary only (`result/mrd` of `export_slf.py`: the participles are in the paradigms of verbs,
+the personal names have `name`) analyze the word forms of a fixed text with the same lemmatizer (TestLem, without
+Mapost). The text is `agreement/chekhov_forms.tsv`: 21 stories of Chekhov from az.lib.ru, 154519 tokens, 27099 word
+forms (`agreement/make_chekhov_forms.py` makes it from the pages; the notes of the edition are cut). A word form is
+`equal`, `explained` (the differing lemmas have decisions in `compare_decisions.tsv`), `aot_more`, `wiki_more`,
+`mixed`, `only_aot`, `only_wiki` (the other dictionary predicts it) or `unknown`; the grammems that Wiktionary never
+has (`арх`, `вопр`, `указат`, `безл`, the type grammems but the animacy, the aspect, the transitivity and `фам`) are
+dropped. Each run appends a line to `agreement/metrics.tsv`: the share of the differing tokens and word forms; the
+differing forms are in `result/agreement_chekhov_forms.tsv`. The baseline (2026-12-02): 31.11% of the tokens and
+18.99% of the forms differ; `equal` 56.95% of the tokens, `explained` 10.85% (и, он, а, я: letters, conventions),
+`wiki_more` 17.75% (не, на, она: the proper names and abbreviations of Wiktionary), `mixed` 7.35% (что, как, все),
+`aot_more` 4.96% (это, из, нее), `only_aot` 0.79%, `only_wiki` 0.26%, `unknown` 1.09%.
