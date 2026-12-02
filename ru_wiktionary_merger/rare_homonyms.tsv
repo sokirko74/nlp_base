@@ -5,3 +5,5 @@ lemma	model	pos	type_grammems	stress	frequent	comment
 НО	ДЮМА	N	anim,surname	0	НО НО СОЮЗ	the Korean surname: «Но Му» 307 in the corpus (президент Но Му Хён, импичмент президента Но); Wiktionary Но (Фам ru неизм)
 ИЛИ	МИССИСИПИ	N	inanim,loc	1	ИЛИ ИЛИ СОЮЗ	the river: «река/реки/долина Или» 1406 in the corpus (В долине реки Или, недалеко от Алма-Аты); also the town Ely (собор в Или); Wiktionary Или III (сущ ru f ina 0)
 ЛИ	ДЮМА	N	anim,surname	0	ЛИ ЛИ ЧАСТ	the Chinese, Korean, English surname: «Брюс Ли» 2010, «генерал Ли» 3180, «Ли Куан Ю» 1154, «мистер/миссис/госпожа… Ли» 5351 in the corpus; Wiktionary Ли (Фам ru неизм)
+НЕ	ДЮМА	N	anim,surname	0	НЕ НЕ ЧАСТ	the Chinese and Burmese surname: «Не Жунчжэнь» 116, «маршал/генерал… Не» 257 in the corpus (генерал Не Вин, генерал Не Ши Чэн); Wiktionary Не 2 (Фам ru неизм); the communes Не 1 (Italy, France) are not in the corpus
+НЕ	АБА	N	inanim,sing_tant,loc	0	НЕ НЕ ЧАСТ	the communes Не in Italy and France (Wiktionary Не 1, сущ ru m ina 0); an indeclinable homonym of a frequent word, added without a corpus check (the user decided 2026-12-02)

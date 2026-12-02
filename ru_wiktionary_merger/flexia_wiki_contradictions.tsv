@@ -791,7 +791,6 @@ lemma	pos	model	reason	template
 СКУРИВАТЬ	INFINITIVE	1715	aspect	гл ru 1aСВ
 СМЯКАТЬ	INFINITIVE	1617	aspect	гл ru 1aСВ
 ГАЗИРОВАТЬ	INFINITIVE	2551	aspect	гл ru 2a
-ДЕЗИНФОРМИРОВАТЬ	INFINITIVE	3309	aspect	гл ru 2a
 ДЕЗОРГАНИЗОВАТЬ	INFINITIVE	3309	aspect	гл ru 2a
 ДЕКЛАМИРОВАТЬ	INFINITIVE	2551	aspect	гл ru 2a
 ДЕЦЕНТРАЛИЗОВАТЬ	INFINITIVE	3309	aspect	гл ru 2a
@@ -802,10 +801,7 @@ lemma	pos	model	reason	template
 ЗАПИРОВАТЬ	INFINITIVE	2564	aspect	гл ru 2a
 ЗАРИФМОВАТЬ	INFINITIVE	2551	aspect	гл ru 2a
 ЗАТОРГОВАТЬ	INFINITIVE	2551	aspect	гл ru 2a
-ИММИГРИРОВАТЬ	INFINITIVE	2564	aspect	гл ru 2a
 ИНДИВИДУАЛИЗИРОВАТЬ	INFINITIVE	3309	aspect	гл ru 2a
-ИНКРУСТИРОВАТЬ	INFINITIVE	2551	aspect	гл ru 2a
-ИНСПИРИРОВАТЬ	INFINITIVE	3309	aspect	гл ru 2a
 ИНСТРУКТИРОВАТЬ	INFINITIVE	2551	aspect	гл ru 2a
 ИНТЕРПОЛИРОВАТЬ	INFINITIVE	3309	aspect	гл ru 2a
 ИСХОДАТАЙСТВОВАТЬ	INFINITIVE	2551	aspect	гл ru 2a
@@ -825,7 +821,6 @@ lemma	pos	model	reason	template
 ПОПРИСУТСТВОВАТЬ	INFINITIVE	2564	aspect	гл ru 2a
 ПОУМСТВОВАТЬ	INFINITIVE	2564	aspect	гл ru 2a
 ПОХОДАТАЙСТВОВАТЬ	INFINITIVE	2564	aspect	гл ru 2a
-ПРЕОБРАЗОВАТЬ	INFINITIVE	3309	aspect	гл ru 2a
 ПРОГАЛОПИРОВАТЬ	INFINITIVE	2564	aspect	гл ru 2a
 ПРОИНВЕНТАРИЗИРОВАТЬ	INFINITIVE	2551	aspect	гл ru 2a
 РАЗБЛОКИРОВАТЬ	INFINITIVE	3309	aspect	гл ru 2a
@@ -837,15 +832,11 @@ lemma	pos	model	reason	template
 СКОНФИГУРИРОВАТЬ	INFINITIVE	2551	aspect	гл ru 2a
 СПОНТИРОВАТЬ	INFINITIVE	2564	aspect	гл ru 2a
 СТРОБИРОВАТЬ	INFINITIVE	3309	aspect	гл ru 2a
-УСОВЕРШЕНСТВОВАТЬ	INFINITIVE	3309	aspect	гл ru 2a
 ФЕРМЕНТИРОВАТЬ	INFINITIVE	2551	aspect	гл ru 2a
 ДЕЗОРГАНИЗОВАТЬСЯ	INFINITIVE	707	aspect	гл ru 2a-ся
-ДЕМОБИЛИЗОВАТЬСЯ	INFINITIVE	707	aspect	гл ru 2a-ся
 ЗАИЗОЛИРОВАТЬСЯ	INFINITIVE	707	aspect	гл ru 2a-ся
 ЗАПАКОВАТЬСЯ	INFINITIVE	707	aspect	гл ru 2a-ся
-ЛЕГАЛИЗОВАТЬСЯ	INFINITIVE	707	aspect	гл ru 2a-ся
 МИНОВАТЬСЯ	INFINITIVE	707	aspect	гл ru 2a-ся
-ОРГАНИЗОВАТЬСЯ	INFINITIVE	707	aspect	гл ru 2a-ся
 ОШЛАКОВАТЬСЯ	INFINITIVE	707	aspect	гл ru 2a-ся
 ПЕРЕОРГАНИЗОВАТЬСЯ	INFINITIVE	707	aspect	гл ru 2a-ся
 СООБРАЗОВАТЬСЯ	INFINITIVE	707	aspect	гл ru 2a-ся
@@ -865,7 +856,6 @@ lemma	pos	model	reason	template
 ЗНАХАРИТЬ	INFINITIVE	2573	aspect	гл ru 4a-и
 УДОСТОИТЬСЯ	INFINITIVE	2660	aspect	гл ru 4a-и-ся
 ЦИКЛИТЬСЯ	INFINITIVE	193	aspect	гл ru 4a-и-сяСВ
-МОЛВИТЬ	INFINITIVE	2562	aspect	гл ru 4a-л-и
 СХИМИТЬСЯ	INFINITIVE	185	aspect	гл ru 4a-л-и-сяСВ
 ПРОСТАВИТЬ	INFINITIVE	2603	aspect	гл ru 4a-л-ь
 СДОБИТЬСЯ	INFINITIVE	185	aspect	гл ru 4a-л-ь-сяСВ

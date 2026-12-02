@@ -21,7 +21,7 @@ verbs (`безл`); the patronymics (`отч`) and the composite forms (`ком�
 - `only_aot`, `only_wiki`: the word is in one dictionary only (the other predicts it);
 - `unknown`: neither has it.
 The main number is the share of the differing tokens (`differ` + `only_aot` + `only_wiki`) of all tokens; the same by
-word forms. A line is appended to `agreement/metrics.tsv`, the differing forms are in `result/agreement_<text>.tsv`.
+word forms. A line is appended to `chekhov_metrics.tsv`, the differing forms are in `result/agreement_<text>.tsv`.
 """
 import argparse
 import csv
@@ -168,7 +168,7 @@ if __name__ == "__main__":
     parser.add_argument("--text", default="agreement/chekhov_forms.tsv", help="word forms with frequencies")
     parser.add_argument("--aot-folder", default=None, help="the binary aot dictionary, default: that of RML")
     parser.add_argument("--decisions", default="compare_decisions.tsv")
-    parser.add_argument("--metrics", default="agreement/metrics.tsv")
+    parser.add_argument("--metrics", default="chekhov_metrics.tsv")
     parser.add_argument("--work", default="tmp/agreement")
     args = parser.parse_args()
     main()

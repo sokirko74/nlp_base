@@ -764,6 +764,31 @@ Kept: the modal frames of perfectives (`надо будет походатайс
 the impersonal `будет несдобровать`, the imperfective gerund `задорясь`, the broken `счас-тлив` for ТЛИТЬ, and 270
 verbs with no evidence. Equal verb pairs 26522 -> 26537.
 
+## Aspect of verbs: the decisions without contexts, rechecked
+```
+python set_verb_aspects.py --input ../data/Russian/morphs.json --output ../data/Russian/morphs.json \
+    --decisions <the rechecked rows> --report result/verb_aspects_changed3.tsv
+```
+116 verbs of `verb_aspects.tsv` were kept as aot with the reason `flibusta agrees with aot` by the tests of the small
+corpus alone, their contexts were not read, and their Wiktionary articles got a `wiki_error` fix (`ассоциироваться:
+убрать |2в=1`). With the full corpus the gerunds (where Wiktionary gives the perfective and aot not) and the frames
+(where Wiktionary gives the imperfective and aot not) were read. 31 verbs are biaspectual (`imperf,perf`), with at
+least two contexts:
+- the perfective of 21 (aot had imperf): `ассоциировавшись с ЕС`, `заранее акционировав`, `дважды ассистировав`,
+  `окончательно дестабилизировавшись`, `предварительно информировав охранку`, `манкировав занятиями`,
+  `рекомендовавшись анархистом`, `содействовав победе`, `саботировав подписание`, `использовавшись в Дарданелльской
+  операции`; the gerunds of duration are imperfective and were not counted: `царствовав 80 лет`, `в течение века
+  сопутствовав`, `долго скандировав`, `периодически провоцировав`;
+- the imperfective of 10 (aot had perf): `стали легализоваться`, `продолжали дезинформировать`, `начали
+  демобилизоваться`, `продолжали иммигрировать`, `стал инкрустировать`, `стал инспирировать слухи`, `продолжал
+  молвить`, `стали организоваться коммуны`, `стал преобразовать Элладу`, `перестал усовершенствовать`; the modal frames
+  are perfective and were not counted: `надо будет дочитать`, `во что бы то ни стало воссоединиться`, `для начала
+  уделить`.
+22 `wiki_error` fixes of `compare_decisions.tsv` were removed (none was sent: `дезинформировать: {{гл ru 2a}} →
+{{гл ru 2aСВ}}, убрать |2в=1` would spoil a right article); `легализоваться` (imperf in Wiktionary) got the fix
+`добавить |2в=1`. The others are kept: the perfective verbs whose frames are modal, the verbs without the gerund
+(`стенографировать`, `патентовать`), one context (`координировав`). Equal verb pairs 26552 -> 26576.
+
 ## Animacy of nouns
 ```
 python set_noun_animacy.py --input ../data/Russian/morphs.json --output ../data/Russian/morphs.json
@@ -863,6 +888,12 @@ checks it is there) and the corpus evidence:
   both the conjunction and the particle ИЛИ.
 - Ли: the surname (as ДЮМА, `Брюс Ли` 2010, `генерал Ли` 3180, `Ли Куан Ю` 1154); StatData gives 100000 to the
   particle and the conjunction ЛИ, so the first name ЛИ of aot is removed by Mapost too.
+- Не: the Chinese and Burmese surname (as ДЮМА, `маршал Не Жунчжэнь` 116, `генерал Не Вин`, `генерала Не` 257);
+  and the communes Не of Italy and France (as АБА, the model of aot for indeclinable toponyms: `N mas,sg,0`,
+  Wiktionary has no number, `compare_decisions.tsv`, convention). The first difference of the agreement on Chekhov
+  (`не`, 2950 tokens): 31.11% -> 29.20%.
+The indeclinable homonyms of frequent words are added without a corpus check (the user decided 2026-12-02), the
+corpus counts are only a comment; the letter names are not added (2026-12-01).
 
 ## Wiktionary templates of flexia models
 ```
@@ -916,7 +947,7 @@ forms (`agreement/make_chekhov_forms.py` makes it from the pages; the notes of t
 `equal`, `explained` (the differing lemmas have decisions in `compare_decisions.tsv`), `aot_more`, `wiki_more`,
 `mixed`, `only_aot`, `only_wiki` (the other dictionary predicts it) or `unknown`; the grammems that Wiktionary never
 has (`арх`, `вопр`, `указат`, `безл`, the type grammems but the animacy, the aspect, the transitivity and `фам`) are
-dropped. Each run appends a line to `agreement/metrics.tsv`: the share of the differing tokens and word forms; the
+dropped. Each run appends a line to `chekhov_metrics.tsv`: the share of the differing tokens and word forms; the
 differing forms are in `result/agreement_chekhov_forms.tsv`. The baseline (2026-12-02): 31.11% of the tokens and
 18.99% of the forms differ; `equal` 56.95% of the tokens, `explained` 10.85% (и, он, а, я: letters, conventions),
 `wiki_more` 17.75% (не, на, она: the proper names and abbreviations of Wiktionary), `mixed` 7.35% (что, как, все),
