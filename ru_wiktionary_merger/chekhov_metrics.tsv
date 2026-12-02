@@ -1,3 +1,4 @@
 date	commit	text	tokens	forms	differ_tokens	differ_forms	equal_tokens	explained_tokens	aot_more_tokens	wiki_more_tokens	mixed_tokens	only_aot_tokens	only_wiki_tokens	unknown_tokens	equal_forms	explained_forms	aot_more_forms	wiki_more_forms	mixed_forms	only_aot_forms	only_wiki_forms	unknown_forms
 2026-12-02	0fa2efe	chekhov_forms	154519	27099	31.11%	18.99%	87999	16766	7667	27430	11359	1221	399	1678	21259	119	1144	2651	885	275	191	575
 2026-12-02	7593e45	chekhov_forms	154519	27099	29.20%	18.99%	87999	19716	7667	24480	11359	1221	399	1678	21259	120	1144	2650	885	275	191	575
+2026-12-02	b2a3bc2	chekhov_forms	154519	27099	29.20%	18.99%	88001	19714	7667	24480	11359	1221	399	1678	21260	119	1144	2650	885	275	191	575
