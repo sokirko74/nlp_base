@@ -27,7 +27,7 @@ def main():
     stat_lines = set()
     for line in open(args.stat_data):
         parts = line.split()
-        if len(parts) >= 4 and parts[-1] == "100000":
+        if len(parts) >= 4 and parts[-1].isdigit() and int(parts[-1]) >= 100000:
             stat_lines.add(" ".join(parts[:-1]))
 
     def pos(lemma) -> str:

@@ -475,7 +475,8 @@ def other_paradigms(article: dict) -> Tuple[List[TParadigm], str]:
                 annotations.append(other)
     paradigms = []
     for annotation in annotations:
-        paradigm = TParadigm()
+        # an abbreviation noun of Wiktionary has no animacy, aot gives the abbreviations `inanim` (`КБ`, `МВФ`)
+        paradigm = TParadigm("inanim" if annotation.startswith("N ") and ",abbr" in annotation else "")
         paradigm.add(forms["inv"], annotation)
         if annotation == "PRED pres" and forms.get("comp"):
             paradigm.add(forms["comp"], "PRED compar,pres")

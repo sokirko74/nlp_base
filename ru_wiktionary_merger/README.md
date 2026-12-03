@@ -910,6 +910,13 @@ corpus counts are only a comment; the letter names are not added (2026-12-01).
   (the silk fabric, the people дамара, as АВЕНЮ; the StatData line `ДАМА ДАМА С од,` gives 100000 to the animate
   `дама` only, both have the lemma ДАМА), `изо` (`кружок изо`), `обо` (a heap of stones, as АВИЗО), the river `Зале`
   (as ААРЕ). Chekhov: 28.93% -> 28.52%.
+- The abbreviations of Wiktionary that are homonyms of frequent words (the user decided 2026-12-03): НА, ПО, ТО, СО, ДО,
+  ВО, БОГ, ПРИ, ПРО, ОБ, НАД, АХ, КО, СТО, ТА, СПИ, ЗИМ (as КБ: `N mas,abbr,0`, inanim), КТО (feminine, as БД), with
+  the surnames На, Во (as ДЮМА) and the noun ко (as АВИЗО). `export_slf.py` gives the abbreviation nouns of Wiktionary
+  `inanim`, as aot does. Where `StatData.txt` already had a group of weights (`до`, `то`, `при`), all its weights were
+  multiplied by 100000, so the old ratios hold (synan removes 1:1000, the note ДО stays 1:10000) and the new
+  abbreviation is 1:100000; a homonym with the same lemma and part of speech is told by its grammems (`БОГ БОГ С ед,`).
+  `add_rare_homonyms.py` accepts the weights >= 100000. Chekhov: 28.52% -> 27.87%.
 
 ## Wiktionary templates of flexia models
 ```
