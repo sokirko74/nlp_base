@@ -904,6 +904,12 @@ checks it is there) and the corpus evidence:
   (`не`, 2950 tokens): 31.11% -> 29.20%.
 The indeclinable homonyms of frequent words are added without a corpus check (the user decided 2026-12-02), the
 corpus counts are only a comment; the letter names are not added (2026-12-01).
+- The indeclinable nouns of Wiktionary in the differing forms of Chekhov (2026-12-03): `они` (the Japanese demons, as
+  АГУТИ and АГЛИ), `ли` (the Chinese measure, the Confucian ritual, as АВИЗО), the names `Руки` (as АЙРИС), `Буду`,
+  `Боли` (as ВИЗАВИ), `Купи` (as МОНСЕРРАТ, the only indeclinable masculine name of aot without patronymics), `дама`
+  (the silk fabric, the people дамара, as АВЕНЮ; the StatData line `ДАМА ДАМА С од,` gives 100000 to the animate
+  `дама` only, both have the lemma ДАМА), `изо` (`кружок изо`), `обо` (a heap of stones, as АВИЗО), the river `Зале`
+  (as ААРЕ). Chekhov: 28.93% -> 28.52%.
 
 ## Wiktionary templates of flexia models
 ```

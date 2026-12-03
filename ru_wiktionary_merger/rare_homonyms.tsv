@@ -9,3 +9,14 @@ lemma	model	pos	type_grammems	stress	frequent	comment
 НЕ	АБА	N	inanim,sing_tant,loc	0	НЕ НЕ ЧАСТ	the communes Не in Italy and France (Wiktionary Не 1, сущ ru m ina 0); an indeclinable homonym of a frequent word, added without a corpus check (the user decided 2026-12-02)
 ИЛИ	ДЮМА	N	anim,surname	1	ИЛИ ИЛИ СОЮЗ	the surname Или (Wiktionary Или I, сущ ru m a 0: «Его фамилия Или»); an indeclinable homonym of a frequent word, added without a corpus check
 ИЛИ	АБА	N	inanim,sing_tant,loc	1	ИЛИ ИЛИ СОЮЗ	the settlement Или (Wiktionary Или II, сущ ru m ina 0); the town Ely of England is also Или in the corpus (собор в Или)
+ОНИ	АГУТИ	N	anim	1	ОНИ ОНИ МС	the demons of Japanese mythology (Wiktionary они 2, сущ ru m a 0); indeclinable homonyms of frequent words are added without a corpus check
+ОНИ	АГЛИ	N	inanim	1	ОНИ ОНИ МС	они, the inanimate homonym of Wiktionary (сущ ru m ina 0)
+ЛИ	АВИЗО	N	inanim	255	ЛИ ЛИ ЧАСТ	the Chinese measure of length and the Confucian notion of ritual (Wiktionary ли II, III, сущ ru n ina 0)
+РУКИ	АЙРИС	N	anim	255	РУКИ РУКА С	the Japanese female name Руки (Wiktionary, сущ ru f a 0)
+БУДУ	ВИЗАВИ	N	anim	255	БУДУ БЫТЬ Г	the male and female name Буду (Wiktionary, сущ ru m a 0)
+БОЛИ	ВИЗАВИ	N	anim	255	БОЛИ БОЛЕТЬ Г	the male and female name Боли (Wiktionary, сущ ru m a 0)
+КУПИ	МОНСЕРРАТ	N	anim,sing_tant	255	КУПИ КУПИТЬ Г	the male name Купи (Wiktionary, сущ ru m a 0); МОНСЕРРАТ is the only indeclinable masculine name of aot without patronymics
+ДАМА	АВЕНЮ	N	inanim	0	ДАМА ДАМА С од,	the silk fabric дама́ and the people дамара (Wiktionary дама I, II, сущ ru f ina 0); the StatData line gives 100000 to the animate ДАМА (lady) only
+ИЗО	АВИЗО	N	inanim	0	ИЗО ИЗО ПРЕДЛ	изо́, an obsolete short for изобразительное искусство («кружок изо»; Wiktionary изо 2, сущ ru n ina 0)
+ЗАЛЕ	ААРЕ	N	inanim,loc	1	ЗАЛЕ ЗАЛ С	the river За́ле in Germany (Wiktionary, сущ ru f ina 0)
+ОБО	АВИЗО	N	inanim	0	ОБО ОБО ПРЕДЛ	обо́, a ritual heap of stones in Asia (Wiktionary обо 2, сущ ru n ina 0)
