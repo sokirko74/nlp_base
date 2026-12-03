@@ -917,6 +917,9 @@ corpus counts are only a comment; the letter names are not added (2026-12-01).
   multiplied by 100000, so the old ratios hold (synan removes 1:1000, the note ДО stays 1:10000) and the new
   abbreviation is 1:100000; a homonym with the same lemma and part of speech is told by its grammems (`БОГ БОГ С ед,`).
   `add_rare_homonyms.py` accepts the weights >= 100000. Chekhov: 28.52% -> 27.87%.
+- The obsolete short forms `о́на`, `о́но`, `о́ны` of ОНЫЙ (Wiktionary `srt`), added by `add_manual_words.py`; ОНА, ОНО МС
+  get the weight 100000. All rare words and forms of Wiktionary that are homonyms of frequent ones are added this way
+  (the user decided 2026-12-03), until a contextual disambiguation replaces the crutch.
 
 ## Wiktionary templates of flexia models
 ```
@@ -975,3 +978,14 @@ differing forms are in `result/agreement_chekhov_forms.tsv`. The baseline (2026-
 18.99% of the forms differ; `equal` 56.95% of the tokens, `explained` 10.85% (и, он, а, я: letters, conventions),
 `wiki_more` 17.75% (не, на, она: the proper names and abbreviations of Wiktionary), `mixed` 7.35% (что, как, все),
 `aot_more` 4.96% (это, из, нее), `only_aot` 0.79%, `only_wiki` 0.26%, `unknown` 1.09%.
+The second number is the difference after the choice of one reading (`differ_tokens_after_choice`): an ideal
+disambiguation chooses the right reading, the dictionaries agree on it if they have a common reading, so a form
+differs only if it is in one dictionary or has no common reading (the rare homonyms, `По` the surname, do not count);
+the forms are in `result/agreement_chekhov_forms_after_choice.tsv`. On 2026-12-03 it was 3.43% against 27.07% of all
+readings: the real differences of a text are a few frequent words and conventions.
+
+The pronoun-adjectives of Wiktionary: `такой`, `какой`, `каждый`, `другой`, `всякий`, `любой`, `иной`, `некоторый`,
+`самый`, `данный` and 13 others have the declension template of an adjective (`{{прил ru 3b}}`), but the article says
+the part of speech in its text: `Местоименное прилагательное`, `Местоимение, определительное`. `extract_from_dump.py`
+marks them (`morpho.pronoun_adjective`, 23 articles), `export_slf.py` writes them as `PA`, as aot does. Chekhov:
+27.07% -> 26.40%, after the choice 3.43% -> 2.64%.

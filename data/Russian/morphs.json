@@ -662942,6 +662942,354 @@
     }
    ],
    "wiki": "гл ru 4a-л-и"
+  },
+  {
+   "endings": [
+    {
+     "flexia": "ЫЙ",
+     "gramcode": "Jj"
+    },
+    {
+     "flexia": "ОГО",
+     "gramcode": "Jk"
+    },
+    {
+     "flexia": "ОМУ",
+     "gramcode": "Jl"
+    },
+    {
+     "flexia": "ЫЙ",
+     "gramcode": "Jm"
+    },
+    {
+     "flexia": "ОГО",
+     "gramcode": "Jn"
+    },
+    {
+     "flexia": "ЫМ",
+     "gramcode": "Jo"
+    },
+    {
+     "flexia": "ОМ",
+     "gramcode": "Jp"
+    },
+    {
+     "flexia": "АЯ",
+     "gramcode": "Jq"
+    },
+    {
+     "flexia": "ОЙ",
+     "gramcode": "Jr"
+    },
+    {
+     "flexia": "ОЙ",
+     "gramcode": "Js"
+    },
+    {
+     "flexia": "УЮ",
+     "gramcode": "Jt"
+    },
+    {
+     "flexia": "ОЙ",
+     "gramcode": "Ju"
+    },
+    {
+     "flexia": "ОЙ",
+     "gramcode": "Jv"
+    },
+    {
+     "flexia": "ОЕ",
+     "gramcode": "Jw"
+    },
+    {
+     "flexia": "ОГО",
+     "gramcode": "Jx"
+    },
+    {
+     "flexia": "ОМУ",
+     "gramcode": "Jy"
+    },
+    {
+     "flexia": "ОЕ",
+     "gramcode": "Jz"
+    },
+    {
+     "flexia": "ЫМ",
+     "gramcode": "KA"
+    },
+    {
+     "flexia": "ОМ",
+     "gramcode": "KB"
+    },
+    {
+     "flexia": "ЫЕ",
+     "gramcode": "KC"
+    },
+    {
+     "flexia": "ЫХ",
+     "gramcode": "KD"
+    },
+    {
+     "flexia": "ЫМ",
+     "gramcode": "KE"
+    },
+    {
+     "flexia": "ЫЕ",
+     "gramcode": "KF"
+    },
+    {
+     "flexia": "ЫХ",
+     "gramcode": "KG"
+    },
+    {
+     "flexia": "ЫМИ",
+     "gramcode": "KH"
+    },
+    {
+     "flexia": "ЫХ",
+     "gramcode": "KI"
+    },
+    {
+     "flexia": "А",
+     "gramcode": "Jq"
+    }
+   ]
+  },
+  {
+   "endings": [
+    {
+     "flexia": "ЫЙ",
+     "gramcode": "Jj"
+    },
+    {
+     "flexia": "ОГО",
+     "gramcode": "Jk"
+    },
+    {
+     "flexia": "ОМУ",
+     "gramcode": "Jl"
+    },
+    {
+     "flexia": "ЫЙ",
+     "gramcode": "Jm"
+    },
+    {
+     "flexia": "ОГО",
+     "gramcode": "Jn"
+    },
+    {
+     "flexia": "ЫМ",
+     "gramcode": "Jo"
+    },
+    {
+     "flexia": "ОМ",
+     "gramcode": "Jp"
+    },
+    {
+     "flexia": "АЯ",
+     "gramcode": "Jq"
+    },
+    {
+     "flexia": "ОЙ",
+     "gramcode": "Jr"
+    },
+    {
+     "flexia": "ОЙ",
+     "gramcode": "Js"
+    },
+    {
+     "flexia": "УЮ",
+     "gramcode": "Jt"
+    },
+    {
+     "flexia": "ОЙ",
+     "gramcode": "Ju"
+    },
+    {
+     "flexia": "ОЙ",
+     "gramcode": "Jv"
+    },
+    {
+     "flexia": "ОЕ",
+     "gramcode": "Jw"
+    },
+    {
+     "flexia": "ОГО",
+     "gramcode": "Jx"
+    },
+    {
+     "flexia": "ОМУ",
+     "gramcode": "Jy"
+    },
+    {
+     "flexia": "ОЕ",
+     "gramcode": "Jz"
+    },
+    {
+     "flexia": "ЫМ",
+     "gramcode": "KA"
+    },
+    {
+     "flexia": "ОМ",
+     "gramcode": "KB"
+    },
+    {
+     "flexia": "ЫЕ",
+     "gramcode": "KC"
+    },
+    {
+     "flexia": "ЫХ",
+     "gramcode": "KD"
+    },
+    {
+     "flexia": "ЫМ",
+     "gramcode": "KE"
+    },
+    {
+     "flexia": "ЫЕ",
+     "gramcode": "KF"
+    },
+    {
+     "flexia": "ЫХ",
+     "gramcode": "KG"
+    },
+    {
+     "flexia": "ЫМИ",
+     "gramcode": "KH"
+    },
+    {
+     "flexia": "ЫХ",
+     "gramcode": "KI"
+    },
+    {
+     "flexia": "А",
+     "gramcode": "Jq"
+    },
+    {
+     "flexia": "О",
+     "gramcode": "Jw"
+    }
+   ]
+  },
+  {
+   "endings": [
+    {
+     "flexia": "ЫЙ",
+     "gramcode": "Jj"
+    },
+    {
+     "flexia": "ОГО",
+     "gramcode": "Jk"
+    },
+    {
+     "flexia": "ОМУ",
+     "gramcode": "Jl"
+    },
+    {
+     "flexia": "ЫЙ",
+     "gramcode": "Jm"
+    },
+    {
+     "flexia": "ОГО",
+     "gramcode": "Jn"
+    },
+    {
+     "flexia": "ЫМ",
+     "gramcode": "Jo"
+    },
+    {
+     "flexia": "ОМ",
+     "gramcode": "Jp"
+    },
+    {
+     "flexia": "АЯ",
+     "gramcode": "Jq"
+    },
+    {
+     "flexia": "ОЙ",
+     "gramcode": "Jr"
+    },
+    {
+     "flexia": "ОЙ",
+     "gramcode": "Js"
+    },
+    {
+     "flexia": "УЮ",
+     "gramcode": "Jt"
+    },
+    {
+     "flexia": "ОЙ",
+     "gramcode": "Ju"
+    },
+    {
+     "flexia": "ОЙ",
+     "gramcode": "Jv"
+    },
+    {
+     "flexia": "ОЕ",
+     "gramcode": "Jw"
+    },
+    {
+     "flexia": "ОГО",
+     "gramcode": "Jx"
+    },
+    {
+     "flexia": "ОМУ",
+     "gramcode": "Jy"
+    },
+    {
+     "flexia": "ОЕ",
+     "gramcode": "Jz"
+    },
+    {
+     "flexia": "ЫМ",
+     "gramcode": "KA"
+    },
+    {
+     "flexia": "ОМ",
+     "gramcode": "KB"
+    },
+    {
+     "flexia": "ЫЕ",
+     "gramcode": "KC"
+    },
+    {
+     "flexia": "ЫХ",
+     "gramcode": "KD"
+    },
+    {
+     "flexia": "ЫМ",
+     "gramcode": "KE"
+    },
+    {
+     "flexia": "ЫЕ",
+     "gramcode": "KF"
+    },
+    {
+     "flexia": "ЫХ",
+     "gramcode": "KG"
+    },
+    {
+     "flexia": "ЫМИ",
+     "gramcode": "KH"
+    },
+    {
+     "flexia": "ЫХ",
+     "gramcode": "KI"
+    },
+    {
+     "flexia": "А",
+     "gramcode": "Jq"
+    },
+    {
+     "flexia": "О",
+     "gramcode": "Jw"
+    },
+    {
+     "flexia": "Ы",
+     "gramcode": "KC"
+    }
+   ]
   }
  ],
  "accent_models": [
@@ -781950,6 +782298,96 @@
    2,
    1,
    1
+  ],
+  [
+   1,
+   2,
+   2,
+   1,
+   2,
+   1,
+   1,
+   2,
+   1,
+   1,
+   2,
+   1,
+   1,
+   2,
+   2,
+   2,
+   2,
+   1,
+   1,
+   2,
+   1,
+   1,
+   2,
+   1,
+   2,
+   1,
+   1
+  ],
+  [
+   1,
+   2,
+   2,
+   1,
+   2,
+   1,
+   1,
+   2,
+   1,
+   1,
+   2,
+   1,
+   1,
+   2,
+   2,
+   2,
+   2,
+   1,
+   1,
+   2,
+   1,
+   1,
+   2,
+   1,
+   2,
+   1,
+   1,
+   1
+  ],
+  [
+   1,
+   2,
+   2,
+   1,
+   2,
+   1,
+   1,
+   2,
+   1,
+   1,
+   2,
+   1,
+   1,
+   2,
+   2,
+   2,
+   2,
+   1,
+   1,
+   2,
+   1,
+   1,
+   2,
+   1,
+   2,
+   1,
+   1,
+   1,
+   1
   ]
  ],
  "sessions": [
@@ -784197,6 +784635,16 @@
    "user": "guest",
    "start": "12:08, 03 December 2026",
    "last_save": "12:08, 03 December 2026"
+  },
+  {
+   "user": "wiktionary",
+   "start": "12:22, 03 December 2026",
+   "last_save": "12:22, 03 December 2026"
+  },
+  {
+   "user": "guest",
+   "start": "12:22, 03 December 2026",
+   "last_save": "12:22, 03 December 2026"
   }
  ],
  "prefix_sets": [
@@ -1981211,8 +1981659,8 @@
   },
   {
    "l": "ОНЫЙ",
-   "f": 660,
-   "a": 425,
+   "f": 3446,
+   "a": 2143,
    "s": 1
   },
   {

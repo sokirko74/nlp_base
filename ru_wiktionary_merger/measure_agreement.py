@@ -21,7 +21,11 @@ verbs (`безл`); the patronymics (`отч`) and the composite forms (`ком�
 - `only_aot`, `only_wiki`: the word is in one dictionary only (the other predicts it);
 - `unknown`: neither has it.
 The main number is the share of the differing tokens (`differ` + `only_aot` + `only_wiki`) of all tokens; the same by
-word forms. A line is appended to `chekhov_metrics.tsv`, the differing forms are in `result/agreement_<text>.tsv`.
+word forms. The second number is the difference after the choice of one reading: an ideal disambiguation chooses the
+right reading, it is the same in both dictionaries if they have a common reading, so a word form differs after the
+choice only if it is in one dictionary only or its readings have nothing in common (`только` ADV in Wiktionary and
+PARTICLE in aot); a rare homonym (`По` the surname) does not count there. The forms are in
+`result/agreement_<text>_after_choice.tsv`. A line is appended to `chekhov_metrics.tsv`, the differing forms are in `result/agreement_<text>.tsv`.
 """
 import argparse
 import csv
@@ -108,7 +112,8 @@ def main():
         decided.add((row["lemma"].replace("Ё", "Е"), row["pos"]))
 
     tokens, types = Counter(), Counter()
-    differing = []
+    choice_tokens = choice_types = 0
+    differing, differing_choice = [], []
     for form, count in forms:
         (a_readings, a_found), (w_readings, w_found) = aot.get(form, (set(), False)), wiki.get(form, (set(), False))
         if not a_found and not w_found:
@@ -131,6 +136,11 @@ def main():
                 kind = "mixed"
         tokens[kind] += count
         types[kind] += 1
+        # an ideal disambiguation chooses one reading: the dictionaries differ if they have no common reading
+        if kind in ("only_aot", "only_wiki") or kind in ("aot_more", "wiki_more", "mixed") and not a_readings & w_readings:
+            choice_tokens += count
+            choice_types += 1
+            differing_choice.append((count, form, kind))
         if kind not in ("equal", "unknown"):
             def show(readings):
                 grouped = defaultdict(list)
@@ -143,23 +153,32 @@ def main():
     total_tokens, total_types = sum(tokens.values()), sum(types.values())
     token_share = sum(tokens[k] for k in differ_kinds) / total_tokens
     type_share = sum(types[k] for k in differ_kinds) / total_types
+    choice_token_share, choice_type_share = choice_tokens / total_tokens, choice_types / total_types
     name = os.path.splitext(os.path.basename(args.text))[0]
     commit = subprocess.run(["git", "rev-parse", "--short", "HEAD"], capture_output=True, text=True).stdout.strip()
     new_file = not os.path.exists(args.metrics)
     with open(args.metrics, "a") as outp:
         columns = ["equal", "explained"] + list(differ_kinds) + ["unknown"]
         if new_file:
-            outp.write("date\tcommit\ttext\ttokens\tforms\tdiffer_tokens\tdiffer_forms\t" +
+            outp.write("date\tcommit\ttext\ttokens\tforms\tdiffer_tokens\tdiffer_forms\t"
+                       "differ_tokens_after_choice\tdiffer_forms_after_choice\t" +
                        "\t".join(f"{c}_tokens" for c in columns) + "\t" + "\t".join(f"{c}_forms" for c in columns) + "\n")
         outp.write("\t".join([datetime.date.today().isoformat(), commit, name, str(total_tokens), str(total_types),
-                              f"{100 * token_share:.2f}%", f"{100 * type_share:.2f}%"] +
+                              f"{100 * token_share:.2f}%", f"{100 * type_share:.2f}%",
+                              f"{100 * choice_token_share:.2f}%", f"{100 * choice_type_share:.2f}%"] +
                              [str(tokens[c]) for c in columns] + [str(types[c]) for c in columns]) + "\n")
     with open(f"result/agreement_{name}.tsv", "w") as outp:
         outp.write("count\tform\tkind\tonly aot\tonly wiki\n")
         for row in sorted(differing, key=lambda r: -r[0]):
             outp.write("\t".join(map(str, row)) + "\n")
+    with open(f"result/agreement_{name}_after_choice.tsv", "w") as outp:
+        outp.write("count\tform\tkind\tonly aot\tonly wiki\n")
+        rows = {row[1]: row for row in differing}
+        for count, form, kind in sorted(differing_choice, key=lambda r: -r[0]):
+            outp.write("\t".join(map(str, rows[form])) + "\n")
     print(f"{name}: {total_tokens} tokens, {total_types} forms; differing tokens {100 * token_share:.2f}%, "
-          f"forms {100 * type_share:.2f}%")
+          f"forms {100 * type_share:.2f}%; after the choice of one reading: tokens {100 * choice_token_share:.2f}%, "
+          f"forms {100 * choice_type_share:.2f}%")
     for kind in ("equal", "explained") + differ_kinds + ("unknown",):
         print(f"  {kind}\t{tokens[kind]}\t{100 * tokens[kind] / total_tokens:.2f}%\t{types[kind]} forms")
 

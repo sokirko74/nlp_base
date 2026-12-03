@@ -164,6 +164,9 @@ def main_morpho_template(morpho_section: Section) -> Union[Template, None]:
     return main
 
 
+PRONOUN_HEADER = re.compile(r"[Мм]естоимени[ея]|[Мм]естоим[её]нное прилагательное")
+
+
 def parse_morpho_section(morpho_section: Section) -> Union[dict, None]:
     """
     Extracts the morphological template and morpheme segmentation from
@@ -184,6 +187,10 @@ def parse_morpho_section(morpho_section: Section) -> Union[dict, None]:
         segments = {}
     # the part of speech of a table given in the article (`{{падежи ru 1|nom=он|...}}`) is in the next template
     morpho["section_templates"] = [clean_template_name(t.name) for t in templates if t.nesting_level == 1]
+    # `{{прил ru 3b}}` of `такой`, `каждый`, `другой` gives the declension, the text says the part of speech:
+    # `Местоименное прилагательное`, `Местоимение, определительное`
+    if str(morpho.get("template", "")).startswith("прил") and PRONOUN_HEADER.search(str(morpho_section)):
+        morpho["pronoun_adjective"] = True
     # `{{собств.|тип=личное имя}}`: the kind of a proper name (`личное имя`, `отчество`, `фамилия`, `топоним`)
     for t in templates:
         if t.nesting_level == 1 and clean_template_name(t.name) == "собств.":

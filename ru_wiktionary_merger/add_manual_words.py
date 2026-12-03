@@ -15,6 +15,9 @@ Words and forms added to aot by hand, after a look at the Flibusta corpus.
   ВСЯКИЙ (`всяк норовит`, `всяк сюда входящий`: 87% of 200 contexts) and of the pronoun-adjective ВСЯКИЙ (`всяк
   человек`, `всяк сверчок знай свой шесток`: 13%). `всяка`, `всяки` of Wiktionary are not added: in the corpus they are
   folk full forms (`всяка тварь`, `всяки травки`).
+  The obsolete short forms `о́на`, `о́но`, `о́ны` of the pronoun-adjective ОНЫЙ (Wiktionary `мест ru п 1a`, `srt`); they
+  are homonyms of the most frequent pronouns, `StatData.txt` gives ОНА and ОНО МС the weight 100000, so Mapost removes
+  them (`Rule_DeleteRareHomonyms`).
 
 The result should be saved by `slf_convert --to-mrd` with an empty slf file.
 """
@@ -27,7 +30,8 @@ from collections import Counter
 NEW_LEMMAS = [("БЫВШИЙ", "ВЕДУЩИЙ", "N", None), ("БЫВШАЯ", "ВЕДУЩАЯ", "N", None), ("ДО", "РЕ", "N", None),
               ("КАКА", "БЯКА", "N", {"inanim"})]
 # (lemma, its part of speech, the new form, the existing form whose gramcode is taken, the stressed vowel from the end)
-NEW_FORMS = [("ВСЯКИЙ", "PRON", "ВСЯК", "ВСЯКИЙ", 0), ("ВСЯКИЙ", "PA", "ВСЯК", "ВСЯКИЙ", 0)]
+NEW_FORMS = [("ВСЯКИЙ", "PRON", "ВСЯК", "ВСЯКИЙ", 0), ("ВСЯКИЙ", "PA", "ВСЯК", "ВСЯКИЙ", 0),
+             ("ОНЫЙ", "PA", "ОНА", "ОНАЯ", 1), ("ОНЫЙ", "PA", "ОНО", "ОНОЕ", 1), ("ОНЫЙ", "PA", "ОНЫ", "ОНЫЕ", 1)]
 
 
 def main():

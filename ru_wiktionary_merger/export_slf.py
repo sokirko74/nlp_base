@@ -19,7 +19,8 @@ def article_paradigms(source: str, article: dict):
         paradigm, reason = noun_paradigm(article)
         return [paradigm] if paradigm else [], reason
     if source == "adjectives":
-        return [adjective_paradigm(article)], ""
+        # the article calls the word a pronoun (`такой`, `каждый`): a pronoun-adjective of aot
+        return [adjective_paradigm(article, "PA" if article["morpho"].get("pronoun_adjective") else "A")], ""
     if source == "verbs":
         paradigm, reason = verb_paradigm(article)
         return [paradigm] if paradigm else [], reason
