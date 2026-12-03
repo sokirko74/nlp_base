@@ -1002,3 +1002,11 @@ Since 2026-12-03 a word that one dictionary predicts is compared by its readings
 surname `Лаевский` of aot is among the predicted readings of Wiktionary, so it does not differ after the choice; it is
 `only_aot` only if the readings differ. After the choice: 2.26% -> 1.92% (the earlier lines of `chekhov_metrics.tsv`
 used the older definition).
+
+Names and patronymics: a patronymic of aot is a form of the name (`Ивановны`: ИВАН, `отч,жр,рд,ед`; `Иваныч`:
+`разг,отч`), Wiktionary has it as a lemma (ИВАНОВНА, ИВАНЫЧ); `measure_agreement.py` gives the patronymic of aot the
+lemma of the nominative patronymic of the paradigm with the longest common prefix (`Ё` is `Е`: ФЁДОР, `Фёдоровна`).
+The first definition of a personal name is found in more forms (`extract_from_dump.py`): `# [[женское имя]]`
+(`Ольга`), `# Распространённое мужское имя` (`Анисим`), `# мужское и женское имя`, `# {{гипокор.|ru|Василий}}`
+(`Вася`): 21797 names instead of 20370. Chekhov: 25.97% -> 25.53%, after the choice 1.92% -> 1.44%. Left: `Андреич`,
+`Мойсеич` (no article in Wiktionary), `Вася` (Wiktionary: also Василиса, of both genders).

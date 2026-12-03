@@ -50,7 +50,10 @@ def keep_morpho_sections(text: str) -> str:
 
 MORPHO_HEADER = re.compile(r"^=+\s*" + MORPHO_SECTION + r"\s*=+\s*$", re.M)
 # the first definition of a personal name: `# мужское имя`, `# женское [[имя]] греческого происхождения`
-NAME_DEFINITION = re.compile(r"^#\s*(?:\{\{[^}]*\}\}\s*)?(?:мужское|женское)\s+(?:\[\[)?имя\b", re.M)
+# also `# [[женское имя]]`, `# Распространённое мужское имя`, `# мужское и женское имя`, and the hypocoristic names
+# `# {{гипокор.|ru|Василий}}` (`Вася`)
+NAME_DEFINITION = re.compile(r"^#\s*(?:\{\{[^}]*\}\}\s*)?(?:\[\[)?(?:[А-Яа-яЁё]+\s+){0,2}(?:мужское|женское)\s+(?:\[\[)?имя\b"
+                             r"|^#\s*\{\{(?:гипокор|уменьш|ласк|уничиж)\.?\|ru\|", re.M)
 
 
 def name_by_definition(text: str, morpho_index: int) -> bool:

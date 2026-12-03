@@ -11,7 +11,9 @@ The text is a list of word forms with their frequencies (`agreement/chekhov_form
 README), lowercase, the case does not change the result of the lemmatizer. A reading is a lemma, a part of speech and
 the grammems of a form; `ё` is `е`; the grammems that the dictionary of Wiktionary never has are dropped: the
 obsolete forms (`арх`), the interrogative and demonstrative words (`вопр`, `указат`: `как`, `так`), the impersonal
-verbs (`безл`); the patronymics (`отч`) and the composite forms (`композ`) are not compared, of the type grammems only the animacy, the aspect, the transitivity and `фам` are compared (aot has `кач`,
+verbs (`безл`); the composite forms (`композ`) are not compared, a patronymic of aot (a form of the name: `Ивановны` of ИВАН) gets
+the lemma of the nominative patronymic of the paradigm with the longest common prefix (ИВАНОВНА, `Иваныча`: ИВАНЫЧ),
+as in Wiktionary, of the type grammems only the animacy, the aspect, the transitivity and `фам` are compared (aot has `кач`,
 `дфст`, `лок` that Wiktionary does not give). A word form is:
 - `equal`: the same readings;
 - `explained`: different readings, every lemma of the differing ones has a decision in `compare_decisions.json`
@@ -31,6 +33,7 @@ PARTICLE in aot); a rare homonym (`По` the surname) does not count there. The 
 import argparse
 import csv
 import datetime
+import json
 import os
 import shutil
 import subprocess
@@ -67,7 +70,35 @@ def build_wiki_dictionary(folder: str):
     return binary
 
 
-def lemmatize(forms_path: str, out_path: str, morph_folder=None):
+def patronymic_lemmas(morphs_path: str, gramtab_path: str):
+    """
+    aot gives a patronymic as a form of the name (`Ивановны`: ИВАН, `отч,жр,рд,ед`), Wiktionary as a lemma
+    (ИВАНОВНА). name lemma -> the nominative singular patronymics of its paradigm (`ИВАНОВИЧ`, `ИВАНЫЧ`, `ИВАНОВНА`).
+    """
+    data = json.load(open(morphs_path))
+    codes = json.load(open(gramtab_path))["gramcodes"]
+    flexia = data["flexia_models"]
+    nominative = {}
+    for model_no, model in enumerate(flexia):
+        endings = [e["flexia"] for e in model["endings"]
+                   if {"patr", "nom", "sg"} <= set(codes[e["gramcode"][:2]]["g"])]
+        if endings:
+            nominative[model_no] = endings
+    result = defaultdict(set)
+    for lemma in data["lemmas"]:
+        if lemma["f"] in nominative and "n" not in lemma:
+            endings = flexia[lemma["f"]]["endings"]
+            base = lemma["l"][:len(lemma["l"]) - len(endings[0]["flexia"])]
+            result[lemma["l"].replace("Ё", "Е")].update((base + ending).replace("Ё", "Е") for ending in nominative[lemma["f"]])
+    return result
+
+
+def patronymic_lemma(form: str, candidates) -> str:
+    """the nominative patronymic with the longest common prefix: `ИВАНЫЧА` -> ИВАНЫЧ, `ИВАНОВНЫ` -> ИВАНОВНА"""
+    return max(sorted(candidates), key=lambda c: len(os.path.commonprefix([c, form])))
+
+
+def lemmatize(forms_path: str, out_path: str, morph_folder=None, patronymics=None):
     command = [os.path.join(BUILD, "test_lem/TestLem"), "--input", forms_path, "--output", out_path,
                "--language", "Russian", "--echo", "--no-ids", "--sort"]
     if morph_folder:
@@ -91,9 +122,20 @@ def lemmatize(forms_path: str, out_path: str, morph_folder=None):
         kept_type = {g for g in type_grammems.split(",") if g in KEPT_TYPE_GRAMMEMS}
         for grammems in form_grammems.split(";"):
             grammems = set(grammems.split(",")) - DROPPED_GRAMMEMS
-            if "отч" in grammems or "композ" in grammems:
+            if "композ" in grammems:
                 continue
-            readings.add((lemma.replace("Ё", "Е"), pos, frozenset(grammems | kept_type)))
+            reading_lemma = lemma
+            if "отч" in grammems:
+                # the patronymic of aot is a lemma of its own, as in Wiktionary
+                name = lemma.replace("Ё", "Е")
+                if not patronymics or name not in patronymics:
+                    continue
+                reading_lemma = patronymic_lemma(word.upper().replace("Ё", "Е"), patronymics[name])
+                grammems -= {"отч", "разг"}
+                kept_type_here = kept_type - {"фам"}
+                readings.add((reading_lemma.replace("Ё", "Е"), pos, frozenset(grammems | kept_type_here)))
+                continue
+            readings.add((reading_lemma.replace("Ё", "Е"), pos, frozenset(grammems | kept_type)))
         result[word] = (readings, found or sign == "+")
     return result
 
@@ -106,7 +148,8 @@ def main():
     with open(forms_path, "w") as outp:
         outp.write("\n".join(form for form, _ in forms) + "\n")
     wiki_folder = build_wiki_dictionary(work)
-    aot = lemmatize(forms_path, os.path.join(work, "aot.lem"), args.aot_folder)
+    patronymics = patronymic_lemmas(args.aot_morphs, args.gramtab)
+    aot = lemmatize(forms_path, os.path.join(work, "aot.lem"), args.aot_folder, patronymics)
     wiki = lemmatize(forms_path, os.path.join(work, "wiki.lem"), wiki_folder)
     decided = set()
     for row in read_decisions(args.decisions):
@@ -192,6 +235,8 @@ if __name__ == "__main__":
     parser.add_argument("--text", default="agreement/chekhov_forms.tsv", help="word forms with frequencies")
     parser.add_argument("--aot-folder", default=None, help="the binary aot dictionary, default: that of RML")
     parser.add_argument("--decisions", default=DECISIONS_PATH)
+    parser.add_argument("--aot-morphs", default="../data/Russian/morphs.json", help="the patronymics of aot")
+    parser.add_argument("--gramtab", default="../data/Russian/gramtab.json")
     parser.add_argument("--metrics", default="chekhov_metrics.tsv")
     parser.add_argument("--work", default="tmp/agreement")
     args = parser.parse_args()
