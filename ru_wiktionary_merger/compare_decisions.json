@@ -26143,5 +26143,23 @@
         "comment": "the aspect imperf of the template; the corpus has both: «стали легализоваться», «начало легализоваться» (imperf) and 98 gerunds «легализовавшись» (perf), verb_aspects.tsv",
         "wiktionary_fix": "легализоваться: добавить |2в=1",
         "wiktionary_status": ""
+    },
+    {
+        "lemma": "ИЛИ",
+        "pos": "N",
+        "reason": "convention",
+        "differences": "N 0,mas: - / 0 | N 0,mas,sg: 0 / -",
+        "comment": "the settlement Или (Wiktionary Или II) is added as a rare homonym (rare_homonyms.tsv) with the model of aot for indeclinable toponyms (АБА: N mas,sg,0, sing_tant); Wiktionary writes N 0,mas without the number",
+        "wiktionary_fix": "",
+        "wiktionary_status": ""
+    },
+    {
+        "lemma": "ИЛИ",
+        "pos": "N",
+        "reason": "convention",
+        "differences": "N 0,fem,mas: 0 / - | N 0,mas: - / 0",
+        "comment": "the surname Или (Wiktionary Или I, сущ ru m a 0) is added as a rare homonym with the model of aot for indeclinable surnames (ДЮМА: N mas,fem,0, one paradigm of both genders); Wiktionary gives the masculine only",
+        "wiktionary_fix": "",
+        "wiktionary_status": ""
     }
 ]

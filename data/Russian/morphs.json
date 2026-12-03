@@ -784152,6 +784152,16 @@
    "user": "guest",
    "start": "21:38, 02 December 2026",
    "last_save": "21:38, 02 December 2026"
+  },
+  {
+   "user": "wiktionary",
+   "start": "11:32, 03 December 2026",
+   "last_save": "11:32, 03 December 2026"
+  },
+  {
+   "user": "guest",
+   "start": "11:32, 03 December 2026",
+   "last_save": "11:32, 03 December 2026"
   }
  ],
  "prefix_sets": [
@@ -1439915,6 +1439925,20 @@
    "a": 16,
    "s": 421,
    "t": "MF"
+  },
+  {
+   "l": "ИЛИ",
+   "f": 32,
+   "a": 16,
+   "s": 440,
+   "t": "MH"
+  },
+  {
+   "l": "ИЛИ",
+   "f": 22,
+   "a": 16,
+   "s": 440,
+   "t": "MI"
   },
   {
    "l": "ИЛИАДИ",

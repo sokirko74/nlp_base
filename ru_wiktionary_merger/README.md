@@ -894,6 +894,8 @@ checks it is there) and the corpus evidence:
   `президент Но Му Хён`, `Но Му` 307); StatData gives 100000 to both the conjunction and the interjection НО.
 - Или: the river (as МИССИСИПИ, `в долине реки Или` 1406; also the town Ely, `собор в Или`); StatData gives 100000 to
   both the conjunction and the particle ИЛИ.
+  Then the surname Или (as ДЮМА) and the settlement Или (as АБА) of Wiktionary, by the rule for indeclinable homonyms
+  (`или`, 419 tokens of Chekhov).
 - Ли: the surname (as ДЮМА, `Брюс Ли` 2010, `генерал Ли` 3180, `Ли Куан Ю` 1154); StatData gives 100000 to the
   particle and the conjunction ЛИ, so the first name ЛИ of aot is removed by Mapost too.
 - Не: the Chinese and Burmese surname (as ДЮМА, `маршал Не Жунчжэнь` 116, `генерал Не Вин`, `генерала Не` 257);
