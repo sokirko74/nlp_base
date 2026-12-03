@@ -304,13 +304,28 @@ def noun_table(expanded: str) -> Tuple[Dict[str, List[Form]], List[str]]:
     """
     forms: Dict[str, List[Form]] = {}
     problems = []
+    # a table written by hand (`человек`): the case is in a `td` cell, the plural has several columns (`обычное`,
+    # `причисл.`: `пять челове́к`, `устар./шутл.`: `челове́ки`); the obsolete columns are skipped
+    plural_columns = None
     for row in wiki_table_rows(expanded):
         headers = [clean_text(content) for tag, content in row if tag == "th"]
         cells = [content for tag, content in row if tag == "td"]
         case = next((NOUN_CASES[h] for h in headers if h in NOUN_CASES), None)
+        if not case and cells and clean_text(cells[0]) in NOUN_CASES:
+            case = NOUN_CASES[clean_text(cells[0])]
+            cells = cells[1:]
+        if not case and not cells and any("причисл" in h or "обычное" in h for h in headers):
+            plural_columns = [not ("устар" in h or "шутл" in h) for h in headers]
         if not case or not cells:
             continue
-        for number, cell in zip(NOUN_NUMBERS, cells):
+        numbers = list(NOUN_NUMBERS)
+        if plural_columns and len(cells) == 1 + len(plural_columns):
+            numbers = ["sg"] + ["pl" if keep else None for keep in plural_columns]
+        for number, cell in zip(numbers, cells):
+            if number is None:
+                continue
+            # the superscript marks of a hand-written table: `лю́ди{{^|△}}`
+            cell = re.sub(r"\{\{\^\|[^{}]*\}\}", "", cell)
             if case in ("loc", "prt"):
                 cell = re.sub(r"\([^()]*\)|''", " ", cell)
                 words = [w for w in re.split(r"[\s,;/]+|&nbsp;|&#160;", clean_text(cell))

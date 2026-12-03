@@ -18,6 +18,7 @@ Words and forms added to aot by hand, after a look at the Flibusta corpus.
   The obsolete short forms `о́на`, `о́но`, `о́ны` of the pronoun-adjective ОНЫЙ (Wiktionary `мест ru п 1a`, `srt`); they
   are homonyms of the most frequent pronouns, `StatData.txt` gives ОНА and ОНО МС the weight 100000, so Mapost removes
   them (`Rule_DeleteRareHomonyms`).
+  The vocative `челове́че` of ЧЕЛОВЕК (`N mas,sg,voc`: `Что ты, человече?`), from the table of the Wiktionary article.
 
 The result should be saved by `slf_convert --to-mrd` with an empty slf file.
 """
@@ -29,9 +30,11 @@ from collections import Counter
 # (new lemma, the model lemma, the part of speech of the model, the type grammems of the model or None)
 NEW_LEMMAS = [("БЫВШИЙ", "ВЕДУЩИЙ", "N", None), ("БЫВШАЯ", "ВЕДУЩАЯ", "N", None), ("ДО", "РЕ", "N", None),
               ("КАКА", "БЯКА", "N", {"inanim"})]
-# (lemma, its part of speech, the new form, the existing form whose gramcode is taken, the stressed vowel from the end)
+# (lemma, its part of speech, the new form, the existing form whose gramcode is taken or `=` and the gramcode,
+# the stressed vowel from the end)
 NEW_FORMS = [("ВСЯКИЙ", "PRON", "ВСЯК", "ВСЯКИЙ", 0), ("ВСЯКИЙ", "PA", "ВСЯК", "ВСЯКИЙ", 0),
-             ("ОНЫЙ", "PA", "ОНА", "ОНАЯ", 1), ("ОНЫЙ", "PA", "ОНО", "ОНОЕ", 1), ("ОНЫЙ", "PA", "ОНЫ", "ОНЫЕ", 1)]
+             ("ОНЫЙ", "PA", "ОНА", "ОНАЯ", 1), ("ОНЫЙ", "PA", "ОНО", "ОНОЕ", 1), ("ОНЫЙ", "PA", "ОНЫ", "ОНЫЕ", 1),
+             ("ЧЕЛОВЕК", "N", "ЧЕЛОВЕЧЕ", "=AI", 1)]
 
 
 def main():
@@ -77,7 +80,9 @@ def main():
             continue
         if not form.startswith(base):
             raise ValueError(f"{form} does not continue the stem {base}")
-        gramcode = next(e["gramcode"] for e in endings if base + e["flexia"] == model_form)
+        # `=AI`: the gramcode itself, when the lemma has no form with it (the vocative `челове́че`)
+        gramcode = model_form[1:] if model_form.startswith("=") else \
+            next(e["gramcode"] for e in endings if base + e["flexia"] == model_form)
         new_endings = endings + [{"flexia": form[len(base):], "gramcode": gramcode}]
         new_model = {"endings": new_endings}
         if new_model in flexia:

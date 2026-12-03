@@ -15,6 +15,7 @@ from src.surnames import guess_surname_template
 from src.utils.etc import determine_pos, basic_json_read, read_redirects, replace_redirect, clean_string, \
     remove_comments, clean_stem_markup
 from src.verbs import decline_participle, is_participle_shape, participle_form_name
+from src.utils.wiki import HAND_TABLE_TEMPLATE
 
 PAGE_NAME = re.compile(r"\{\{\s*(?:subst:)?PAGENAME\s*\}\}")
 # the forms of the rendered tables with these marks are not generated, see `generate_adjective_forms`
@@ -75,7 +76,11 @@ class TWiktionary:
         используются`, `несклоняемое`) are stored in `morpho.rendered_grammems`. The forms marked with `*` are
         dropped, as for adjectives; the marks are kept in `form_marks`.
         """
-        record = self.expanded.get((article["id"], article.get("homonym")))
+        if article["morpho"].get("template") == HAND_TABLE_TEMPLATE:
+            # the table written by hand in the article (`человек`), it is wiki text as the expanded templates
+            record = {"expanded": article["morpho"]["table"]}
+        else:
+            record = self.expanded.get((article["id"], article.get("homonym")))
         if not record:
             return None, "шаблон не раскрыт (нет в expanded.jsonl)", []
         if "error" in record:

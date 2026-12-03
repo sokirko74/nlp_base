@@ -18,12 +18,13 @@ verbs (`безл`); the patronymics (`отч`) and the composite forms (`ком�
   (a convention, a form missing in Wiktionary, an error of Wiktionary);
 - `differ`: other different readings (`aot_more`: the readings of Wiktionary are a part of those of aot,
   `wiki_more`: the reverse, `mixed`);
-- `only_aot`, `only_wiki`: the word is in one dictionary only (the other predicts it);
+- `only_aot`, `only_wiki`: the word is in one dictionary only (the other predicts it) and the readings differ; a
+  predicted word with the same readings is `equal` (since 2026-12-03, `Лаевский`);
 - `unknown`: neither has it.
 The main number is the share of the differing tokens (`differ` + `only_aot` + `only_wiki`) of all tokens; the same by
 word forms. The second number is the difference after the choice of one reading: an ideal disambiguation chooses the
 right reading, it is the same in both dictionaries if they have a common reading, so a word form differs after the
-choice only if it is in one dictionary only or its readings have nothing in common (`только` ADV in Wiktionary and
+choice only if its readings (found or predicted) have nothing in common (`только` ADV in Wiktionary and
 PARTICLE in aot); a rare homonym (`По` the surname) does not count there. The forms are in
 `result/agreement_<text>_after_choice.tsv`. A line is appended to `chekhov_metrics.tsv`, the differing forms are in `result/agreement_<text>.tsv`.
 """
@@ -116,18 +117,21 @@ def main():
     differing, differing_choice = [], []
     for form, count in forms:
         (a_readings, a_found), (w_readings, w_found) = aot.get(form, (set(), False)), wiki.get(form, (set(), False))
+        # a word that one dictionary predicts is compared by its readings too (`Лаевский`: the surname of aot and
+        # the predicted adjective of Wiktionary are the same reading); `only_aot`, `only_wiki` are the words with
+        # different readings that one dictionary does not know
         if not a_found and not w_found:
             kind = "unknown"
-        elif not w_found:
-            kind = "only_aot"
-        elif not a_found:
-            kind = "only_wiki"
         elif a_readings == w_readings:
             kind = "equal"
         else:
             lemmas = {(lemma, POS_GROUP.get(pos, pos)) for lemma, pos, _ in a_readings ^ w_readings}
             if lemmas <= decided:
                 kind = "explained"
+            elif not w_found:
+                kind = "only_aot"
+            elif not a_found:
+                kind = "only_wiki"
             elif w_readings < a_readings:
                 kind = "aot_more"
             elif a_readings < w_readings:
@@ -137,7 +141,7 @@ def main():
         tokens[kind] += count
         types[kind] += 1
         # an ideal disambiguation chooses one reading: the dictionaries differ if they have no common reading
-        if kind in ("only_aot", "only_wiki") or kind in ("aot_more", "wiki_more", "mixed") and not a_readings & w_readings:
+        if kind in ("only_aot", "only_wiki", "aot_more", "wiki_more", "mixed") and not a_readings & w_readings:
             choice_tokens += count
             choice_types += 1
             differing_choice.append((count, form, kind))

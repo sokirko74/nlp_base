@@ -989,3 +989,16 @@ The pronoun-adjectives of Wiktionary: `такой`, `какой`, `каждый`
 the part of speech in its text: `Местоименное прилагательное`, `Местоимение, определительное`. `extract_from_dump.py`
 marks them (`morpho.pronoun_adjective`, 23 articles), `export_slf.py` writes them as `PA`, as aot does. Chekhov:
 27.07% -> 26.40%, after the choice 3.43% -> 2.64%.
+
+`человек` has no inflection template (they are in comments), its declension is a wiki table written by hand, with
+three plural columns: `обычное` (`люди`), `причисл.` (`пять челове́к`, `челове́кам`), `устар./шутл.` (`челове́ки`).
+`extract_from_dump.py` keeps such a table (`template: сущ-таблица`, `morpho.table`; it is the only article),
+`noun_table` reads the case of a `td` cell, the columns but the obsolete ones and drops the marks `{{^|△}}`. The
+paradigm is that of aot; aot got the vocative `челове́че` of the table (`add_manual_words.py`). `люди` of Wiktionary is
+also a separate lemma, aot has it in ЧЕЛОВЕК (`compare_decisions.json`, convention). Chekhov: 26.40% -> 26.03%, after
+the choice 2.64% -> 2.26%.
+
+Since 2026-12-03 a word that one dictionary predicts is compared by its readings too (the user's proposal): the
+surname `Лаевский` of aot is among the predicted readings of Wiktionary, so it does not differ after the choice; it is
+`only_aot` only if the readings differ. After the choice: 2.26% -> 1.92% (the earlier lines of `chekhov_metrics.tsv`
+used the older definition).

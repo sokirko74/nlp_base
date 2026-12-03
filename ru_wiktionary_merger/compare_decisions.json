@@ -26161,5 +26161,14 @@
         "comment": "the surname Или (Wiktionary Или I, сущ ru m a 0) is added as a rare homonym with the model of aot for indeclinable surnames (ДЮМА: N mas,fem,0, one paradigm of both genders); Wiktionary gives the masculine only",
         "wiktionary_fix": "",
         "wiktionary_status": ""
+    },
+    {
+        "lemma": "ЛЮДИ",
+        "pos": "N",
+        "reason": "convention",
+        "differences": "N: only wiki",
+        "comment": "aot gives люди, людей, людям, людьми, людях as the plural of ЧЕЛОВЕК (suppletive), the article человек of Wiktionary too (the column обычное of its table); Wiktionary has also the article люди (сущ ru m a-люди) and the letter name люди; not added",
+        "wiktionary_fix": "",
+        "wiktionary_status": ""
     }
 ]

@@ -32,7 +32,7 @@ PERSONAL_NAME_TYPES = {"личное имя", "личное", "имя", "лич�
 ASCII = {"①": "(1)", "②": "(2)", "③": "(3)", "➀": "(1)", "➁": "(2)", "′": "'", "₂": "2", "−": "-"}
 TEMPLATE_GENDERS = {"m": {"mas"}, "f": {"fem"}, "n": {"neu"}, "mf": {"mas", "fem"}}
 # the templates whose index is a parameter that was not resolved
-BARE_TEMPLATES = {"Фам ru", "Фам", "прил-ru", "гл-ru", "сущ-ru", "сущ ru", "мест ru", "числ ru"}
+BARE_TEMPLATES = {"Фам ru", "Фам", "прил-ru", "гл-ru", "сущ-ru", "сущ ru", "мест ru", "числ ru", "сущ-таблица"}
 SOURCES = {"N": ["nouns", "surnames"], "A": ["adjectives"], "V": ["verbs"], "INFINITIVE": ["verbs"],
            "ADV": ["other"], "PRED": ["other"], "INT": ["other"], "PREP": ["other"], "PARTICLE": ["other"],
            "CONJ": ["other"], "INP": ["other"], "PRON": ["other"], "PA": ["other", "adjectives"], "NUM": ["other"],

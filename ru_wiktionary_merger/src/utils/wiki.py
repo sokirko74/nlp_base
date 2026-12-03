@@ -164,6 +164,9 @@ def main_morpho_template(morpho_section: Section) -> Union[Template, None]:
     return main
 
 
+HAND_TABLE_TEMPLATE = "сущ-таблица"
+HAND_TABLE_NOUN = re.compile(r"\[\[существительное\|Существительное\]\]")
+INFLECTION_TEMPLATE = re.compile(r"\{\{(сущ|прил|гл|мест|числ|Фам|падежи)[ -]ru")
 PRONOUN_HEADER = re.compile(r"[Мм]естоимени[ея]|[Мм]естоим[её]нное прилагательное")
 
 
@@ -187,6 +190,12 @@ def parse_morpho_section(morpho_section: Section) -> Union[dict, None]:
         segments = {}
     # the part of speech of a table given in the article (`{{падежи ru 1|nom=он|...}}`) is in the next template
     morpho["section_templates"] = [clean_template_name(t.name) for t in templates if t.nesting_level == 1]
+    # `человек`: no inflection template (the templates are in comments), the declension is a wiki table written by
+    # hand; the table and the line `Существительное, одушевлённое, мужской род` are kept for `generate_wordforms.py`
+    text = re.sub(r"<!--.*?-->", "", str(morpho_section), flags=re.S)
+    if "{|" in text and HAND_TABLE_NOUN.search(text) and not INFLECTION_TEMPLATE.search(text):
+        morpho["template"] = HAND_TABLE_TEMPLATE
+        morpho["table"] = text
     # `{{прил ru 3b}}` of `такой`, `каждый`, `другой` gives the declension, the text says the part of speech:
     # `Местоименное прилагательное`, `Местоимение, определительное`
     if str(morpho.get("template", "")).startswith("прил") and PRONOUN_HEADER.search(str(morpho_section)):
