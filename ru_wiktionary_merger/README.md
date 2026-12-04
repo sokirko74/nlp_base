@@ -1137,6 +1137,6 @@ one animacy in Wiktionary. The user decided (2026-12-04) to follow Wiktionary: t
 `anim,inanim` (МИКРОБ, БАЦИЛЛА, АНАЭРОБ, ЛИЦО, ТУЗ, ЧЛЕН), 13 lemmas of `add_wiki_lemmas.py` with both accusatives
 (МАЙНЕР, ФРЕНД, НОУНЕЙМ) got the type `anim,inanim`; `export_slf.py` gives such a noun `$type_grm = anim,inanim`
 (`src.slf.double_animacy`). Not changed: ОРЁЛ (aot has ОРЁЛ `anim` and ОРЕЛ `inanim`), the lemmas of one animacy in
-aot (СОБАКА, СПИКЕР, СПОЙЛЕР, РИККЕТСИЯ: candidates). No new gramcodes: the accusative of a noun has no animacy.
+aot (СПИКЕР, СПОЙЛЕР, РИККЕТСИЯ: candidates). СОБАКА (`жо//ж`: the sign `@`, `замените в адресах все собаки на точки`) got the inanimate accusative `собаки` and the type `anim,inanim` (`ADD_INANIMATE`, the user decided 2026-12-04): it was the rest of the growth of the metric after the choice (0.87% -> 0.90%). No new gramcodes: the accusative of a noun has no animacy.
 The agreement of an adjective with such a noun (`RusGramTab::GleicheGenderNumberCase`) ignores the animacy, it took
 `inanim` before (`вижу этих бактерий` failed).

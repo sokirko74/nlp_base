@@ -7,7 +7,9 @@ decided 2026-12-04 to follow Wiktionary:
   becomes one lemma `anim,inanim`: the animate lemma gets the accusatives of the inanimate one with their stress, the
   inanimate lemma is removed; only the words of a Wiktionary article with double animacy are merged, the other
   735 pairs of aot are homonyms (БОЕВИК the film and the fighter: two articles in Wiktionary) or not confirmed;
-- a lemma with both accusatives already (МАЙНЕР of `add_wiki_lemmas.py`, `anim`) gets the type `anim,inanim`.
+- a lemma with both accusatives already (МАЙНЕР of `add_wiki_lemmas.py`, `anim`) gets the type `anim,inanim`;
+- an animate lemma of `ADD_INANIMATE` (decided by the user) gets the inanimate accusative, equal to the nominative,
+  and the type `anim,inanim`: СОБАКА, the sign `@` (`замените в адресах все собаки на точки`).
 The endings are appended at the end of a model: `slf_convert --pack` sorts them.
     python merge_double_animacy.py --input ../data/Russian/morphs.json --output ../data/Russian/morphs.json
     slf_convert --pack --mwz ../data/Russian/project.mwz
@@ -20,6 +22,8 @@ from collections import defaultdict
 from src.slf import double_animacy
 
 PROPER = {"name", "surname", "geo", "patr", "org"}
+# animate in aot, both in Wiktionary: the inanimate accusative is added (the user decided 2026-12-04)
+ADD_INANIMATE = {"СОБАКА"}
 
 
 def main():
@@ -93,6 +97,33 @@ def main():
             a["t"] = both
             removed.add(pair[1])
             report.append((word, "merged", index))
+        elif word in ADD_INANIMATE and [animacy(lemma) for lemma in lemmas] == ["anim"]:
+            lemma = lemmas[0]
+            model = [dict(e) for e in flexia[lemma["f"]]["endings"]]
+            stress = list(accents[lemma["a"]]) if lemma["a"] < len(accents) else None
+            present = {(e["flexia"], e["gramcode"]) for e in model}
+            for e in list(model):
+                g = grammems(e["gramcode"])
+                if "acc" not in g:
+                    continue
+                # the inanimate accusative is the nominative in the plural and in the masculine singular of the 2nd
+                # declension; `собаку`, `мужчину` (-а/-я) do not depend on the animacy
+                if "sg" in g and not ("mas" in g and not lemma["l"].endswith(("А", "Я"))):
+                    continue
+                need = (g & {"sg", "pl", "mas", "fem", "neu"}) | {"nom"}
+                for k, nom in enumerate(list(model)):
+                    if need <= grammems(nom["gramcode"]) and (nom["flexia"], e["gramcode"]) not in present:
+                        model.append({"flexia": nom["flexia"], "gramcode": e["gramcode"]})
+                        present.add((nom["flexia"], e["gramcode"]))
+                        if stress is not None:
+                            stress.append(stress[k])
+            flexia.append({"endings": model})
+            lemma["f"] = len(flexia) - 1
+            if stress is not None:
+                accents.append(stress)
+                lemma["a"] = len(accents) - 1
+            lemma["t"] = both
+            report.append((word, "inanimate accusative added", index))
         else:
             for lemma in lemmas:
                 if animacy(lemma) in ("anim", "inanim") and has_both_accusatives(lemma):
@@ -112,7 +143,8 @@ def main():
             outp.write("\t".join(row) + "\n")
     for row in report:
         print("\t".join(row))
-    print(f"{sum(1 for r in report if r[1] == 'merged')} merged, "
+    print(f"{sum(1 for r in report if r[1] == 'inanimate accusative added')} got the inanimate accusative, "
+          f"{sum(1 for r in report if r[1] == 'merged')} merged, "
           f"{sum(1 for r in report if r[1] == 'anim,inanim')} got anim,inanim, {len(removed)} lemmas removed")
 
 
