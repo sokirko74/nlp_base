@@ -29,6 +29,7 @@ TEMPLATE_CALL = re.compile(r"\{\{\s*((?:гл|сущ|прил) ru[^|}]*)((?:\|[^{
 FULL_MARK = ": заменить шаблон на\n"
 BROKEN_FORM = re.compile(r"[бвгджзклмнпрстфхцчшщ]й")
 # `добавить |2в=1`, `добавить |НП=1`, `|2в= → |2в=1`
+REMOVED_PARAMETER = re.compile(r"снять\s*\|([^=|\s]+)")
 PARAMETER_FIX = re.compile(r"(?:добавить|→)\s*\|([^=|\s]+)\s*=\s*([^\s,;()|]*)")
 
 
@@ -71,6 +72,9 @@ def full_call(name: str, parameters: str, fix: str) -> str:
             params = [(k, value if k == key else v) for k, v in params]
         else:
             params.append((key, value))
+    # `снять |безличный=1`: the parameter is removed
+    removed = {m.group(1) for m in REMOVED_PARAMETER.finditer(fix)}
+    params = [(k, v) for k, v in params if k not in removed]
     lines = [f"|{k}={v}" if k else f"|{v}" for k, v in params]
     return "{{" + name + ("\n" + "\n".join(lines) if lines else "") + "\n}}"
 
@@ -89,6 +93,7 @@ def main():
     # the fixes `проверить: ...` are checked too, but not written
     rows = [r for r in all_rows if r["reason"] == "wiki_error"
             and ("→ {{" in r["wiktionary_fix"] or FULL_MARK in r["wiktionary_fix"]
+                 or REMOVED_PARAMETER.search(r["wiktionary_fix"])
                  or PARAMETER_FIX.search(r["wiktionary_fix"]))]
     titles = {r["lemma"].lower() for r in rows}
     pages = {}

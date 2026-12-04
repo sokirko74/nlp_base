@@ -359,7 +359,29 @@ def verb_paradigm(article: dict) -> Tuple[Optional[TParadigm], str]:
             else:
                 paradigm.add(values, [f"PARTICIPLE {tense},{voice},{grammems}"
                                       for grammems in adjective_grammems(adjective_name)])
+    if article.get("impersonal"):
+        make_impersonal(paradigm)
     return paradigm, ""
+
+
+# the article says `безличный` (`хотеться`): the forms of aot for impersonal verbs, without person, gender, number
+IMPERSONAL_FORMS = {"INFINITIVE act": "INFINITIVE impers", "V act,pres,3p,sg": "V impers,pres",
+                    "V act,fut,3p,sg": "V impers,fut", "V act,past,neu,sg": "V impers,past"}
+
+
+def make_impersonal(paradigm: TParadigm) -> None:
+    """
+    An impersonal verb has the infinitive, the third person singular of the present or the future and the neuter
+    of the past, written as in aot (`хочется`: `V impers,pres`, `хотелось`: `V impers,past`); the other personal forms
+    are dropped, the participles and gerunds are kept.
+    """
+    lines = []
+    for form, annotation in paradigm.lines:
+        if annotation in IMPERSONAL_FORMS:
+            lines.append((form, IMPERSONAL_FORMS[annotation]))
+        elif not annotation.startswith(("V ", "INFINITIVE ")):
+            lines.append((form, annotation))
+    paradigm.lines = lines
 
 
 def surname_paradigm(article: dict) -> TParadigm:

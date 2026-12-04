@@ -1,0 +1,32 @@
+# the verbs that Wiktionary calls impersonal (`|безличный=1`) and aot does not; convert: the personal lemma of aot becomes impersonal (no personal forms in the corpus); personal: a personal verb with an impersonal meaning (`дует из окна`, `его рвало`), its forms are the personal ones (`рвало` is the neuter of the past), no impersonal homonym is added (the user decided 2026-12-04); the evidence: Wiktionary has a personal article too, or the corpus has personal forms (the plural, the feminine of the past, the 3rd person plural)
+lemma	action	evidence
+ВЕТРЕТЬ	convert	personal forms 41 in the corpus (ветрела, ветреем), few
+КУШАТЬСЯ	convert	personal forms 24
+ПУРЖИТЬ	convert	personal forms 19
+РАЗВЕДРИТЬСЯ	convert	personal forms 33
+СНЕЖИТЬ	convert	personal forms 28
+ТОШНИТЬСЯ	convert	personal forms 31
+ЗАБЛАГОРАССУДИТЬСЯ	convert	personal forms 17
+ПОЛОМИТЬ	convert	personal forms 7
+РАЗЪЯСНИВАТЬСЯ	convert	personal forms 3
+СЕРЕТЬСЯ	convert	personal forms 9
+СЕРИТЬСЯ	convert	personal forms 9
+СКВОЗИТЬ	personal	personal forms 29883: «в его словах сквозила ирония»; Wiktionary has the impersonal article only
+ЗАСАДНИТЬ	personal	personal forms 309: «рана засаднила», «содранные костяшки засаднили»
+ВОЗДАТЬСЯ	personal	personal forms 65: «за мертвого вождя вам воздадутся почести»
+ПРИСПИЧИТЬ	personal	personal forms 111: «такая нужда приспичила»
+СТЕМНЕТЬ	personal	personal forms 126: «борода его стемнела», «зала стемнела»
+НЕДОСТАВАТЬ	personal	personal forms 67: «нашлись те две сотни, что недоставали»
+ТЕМНЕТЬСЯ	personal	personal forms 62: «на горизонте темнелась полоса»
+ВЬЮЖИТЬ	personal	personal forms 76
+ВЫРВАТЬ	personal	Wiktionary: вырвать I (personal) and II (impersonal: его вырвало)
+ЗАДАВАТЬСЯ	personal	Wiktionary: задаваться I, III (personal) and II (impersonal)
+ИСПОЛНИТЬСЯ	personal	Wiktionary: исполниться 1, 3 (personal) and 2 (impersonal)
+ПОКАЧИВАТЬ	personal	Wiktionary: покачивать 1 (personal) and 2 (impersonal: его покачивало)
+ПОСТРЕЛИВАТЬ	personal	Wiktionary: постреливать 1 (personal) and 2 (impersonal)
+ПОШАТЫВАТЬ	personal	Wiktionary: пошатывать 1 (personal) and 2 (impersonal: его пошатывало)
+ПРОЯСНЕТЬ	personal	Wiktionary: прояснеть 1 (impersonal) and 2 (personal)
+РВАТЬ	personal	Wiktionary: рвать 1 (personal) and 2 (impersonal: его рвало)
+СВЕЗТИ	personal	Wiktionary: свезти I (personal) and II (impersonal: ему свезло)
+СДАВАТЬСЯ	personal	Wiktionary: сдаваться I (personal) and II (impersonal: сдаётся мне)
+СПЕШИТЬСЯ	personal	Wiktionary: спе́шиться (personal, perfective) and спеши́ться (impersonal, imperfective: не спешится)

@@ -26206,5 +26206,320 @@
         "comment": "intransitive in Wiktionary; «служить литургию, молебен, панихиду» (9833 in the corpus) is a direct object: Wiktionary lacks the transitive meaning; not sent (verb_transitivity.tsv)",
         "wiktionary_fix": "",
         "wiktionary_status": ""
+    },
+    {
+        "lemma": "ВОТ",
+        "pos": "PRED",
+        "reason": "convention",
+        "differences": "PRED: one dictionary only",
+        "comment": "вот: aot classifies it as a predicative and a particle, Wiktionary as an adverb and a parenthetical word; two classifications of one function word (aot: предикатив (вот дом, вот и всё))",
+        "wiktionary_fix": "",
+        "wiktionary_status": ""
+    },
+    {
+        "lemma": "ВОТ",
+        "pos": "PARTICLE",
+        "reason": "convention",
+        "differences": "PARTICLE: one dictionary only",
+        "comment": "вот: aot classifies it as a predicative and a particle, Wiktionary as an adverb and a parenthetical word; two classifications of one function word (aot: частица)",
+        "wiktionary_fix": "",
+        "wiktionary_status": ""
+    },
+    {
+        "lemma": "ВОТ",
+        "pos": "INP",
+        "reason": "convention",
+        "differences": "INP: one dictionary only",
+        "comment": "вот: aot classifies it as a predicative and a particle, Wiktionary as an adverb and a parenthetical word; two classifications of one function word (Wiktionary: вводное слово)",
+        "wiktionary_fix": "",
+        "wiktionary_status": ""
+    },
+    {
+        "lemma": "ВОТ",
+        "pos": "ADV",
+        "reason": "convention",
+        "differences": "ADV: one dictionary only",
+        "comment": "вот: aot classifies it as a predicative and a particle, Wiktionary as an adverb and a parenthetical word; two classifications of one function word (Wiktionary: наречие)",
+        "wiktionary_fix": "",
+        "wiktionary_status": ""
+    },
+    {
+        "lemma": "СКВОЗИТЬ",
+        "pos": "V",
+        "reason": "wiki_error",
+        "differences": "impersonal: aot personal / wiki impersonal",
+        "comment": "the article is impersonal (|безличный=1: сквозит из окна), but the verb is personal: the corpus has 29883 personal forms (в его словах сквозила ирония, сквозили); the impersonal сквозит is a meaning of the personal verb, as дует из окна (impersonal_verbs.tsv)",
+        "wiktionary_fix": "сквозить: заменить шаблон на\n{{гл ru 4b-т\n|основа=сквоз\n|слоги={{по-слогам|сквози́ть}}\n|НП=1\n|соотв=\n|основа1=сквож\n}}\n({{гл ru 4b}} → {{гл ru 4b-т|основа1=сквож}}; снять |безличный=1 — глагол личный (в его словах сквозила ирония, сквозь щели сквозил свет: 29883 личных формы в корпусе), у личного глагола есть 1 л. сквожу́; «сквозит из окна» — безличное значение личного глагола, его помечают {{безл.|ru}} в толковании, как у «дуть»)",
+        "wiktionary_status": ""
+    },
+    {
+        "lemma": "ФАРТИТЬ",
+        "pos": "V",
+        "reason": "wiki_error",
+        "differences": "impersonal: aot impersonal / wiki personal",
+        "comment": "impersonal in aot, personal in Wiktionary; the personal forms (the plural, the feminine of the past, the 1st and 3rd person) have 3 uses in the corpus",
+        "wiktionary_fix": "фартить: заменить шаблон на\n{{гл ru 4b-т\n|основа=фарт\n|основа1=фарч\n|слоги={{по-слогам|фар|ти́ть}}\n|НП=1\n|соотв={{без ссылок|приставочные типа}} подфарти́ть, пофарти́ть\n|дореф=\n|безличный=1\n}}\n(добавить |безличный=1)",
+        "wiktionary_status": ""
+    },
+    {
+        "lemma": "СМЕРКНУТЬСЯ",
+        "pos": "V",
+        "reason": "wiki_doubtful",
+        "differences": "impersonal: aot impersonal / wiki personal",
+        "comment": "impersonal in aot, personal in Wiktionary; the personal forms have 21 uses in the corpus, to be read (руки холоднели is personal)",
+        "wiktionary_fix": "",
+        "wiktionary_status": ""
+    },
+    {
+        "lemma": "БРЕДИТЬСЯ",
+        "pos": "V",
+        "reason": "wiki_doubtful",
+        "differences": "impersonal: aot impersonal / wiki personal",
+        "comment": "impersonal in aot, personal in Wiktionary; the personal forms have 23 uses in the corpus, to be read (руки холоднели is personal)",
+        "wiktionary_fix": "",
+        "wiktionary_status": ""
+    },
+    {
+        "lemma": "НЕДОСТАТЬ",
+        "pos": "V",
+        "reason": "wiki_doubtful",
+        "differences": "impersonal: aot impersonal / wiki personal",
+        "comment": "impersonal in aot, personal in Wiktionary; the personal forms have 16 uses in the corpus, to be read (руки холоднели is personal)",
+        "wiktionary_fix": "",
+        "wiktionary_status": ""
+    },
+    {
+        "lemma": "РАЗВЕДРИТЬ",
+        "pos": "V",
+        "reason": "wiki_error",
+        "differences": "impersonal: aot impersonal / wiki personal",
+        "comment": "impersonal in aot, personal in Wiktionary; the personal forms (the plural, the feminine of the past, the 1st and 3rd person) have 1 uses in the corpus",
+        "wiktionary_fix": "разведрить: заменить шаблон на\n{{гл ru 4a-иСВ\n|основа=разве́др\n|слоги={{по-слогам|разве́дрить}}\n|2в=\n|НП=\n|соотв=\n|безличный=1\n}}\n(добавить |безличный=1)",
+        "wiktionary_status": ""
+    },
+    {
+        "lemma": "РАСПОГОДИТЬСЯ",
+        "pos": "V",
+        "reason": "wiki_doubtful",
+        "differences": "impersonal: aot impersonal / wiki personal",
+        "comment": "impersonal in aot, personal in Wiktionary; the personal forms have 29 uses in the corpus, to be read (руки холоднели is personal)",
+        "wiktionary_fix": "",
+        "wiktionary_status": ""
+    },
+    {
+        "lemma": "НАВОЛАКИВАТЬ",
+        "pos": "V",
+        "reason": "wiki_doubtful",
+        "differences": "impersonal: aot impersonal / wiki personal",
+        "comment": "impersonal in aot, personal in Wiktionary; the personal forms have 20 uses in the corpus, to be read (руки холоднели is personal)",
+        "wiktionary_fix": "",
+        "wiktionary_status": ""
+    },
+    {
+        "lemma": "ОБОДНЯТЬ",
+        "pos": "V",
+        "reason": "wiki_error",
+        "differences": "impersonal: aot impersonal / wiki personal",
+        "comment": "impersonal in aot, personal in Wiktionary; the personal forms (the plural, the feminine of the past, the 1st and 3rd person) have 1 uses in the corpus",
+        "wiktionary_fix": "ободнять: заменить шаблон на\n{{гл ru 1aСВ\n|основа=ободня́\n|слоги={{по-слогам|о|.|бо|дня́ть}}\n|соотв=ободневать\n|безличный=1\n|НП=1\n}}\n(добавить |безличный=1)",
+        "wiktionary_status": ""
+    },
+    {
+        "lemma": "ХОЛОДНЕТЬ",
+        "pos": "V",
+        "reason": "wiki_doubtful",
+        "differences": "impersonal: aot impersonal / wiki personal",
+        "comment": "impersonal in aot, personal in Wiktionary; the personal forms have 35 uses in the corpus, to be read (руки холоднели is personal)",
+        "wiktionary_fix": "",
+        "wiktionary_status": ""
+    },
+    {
+        "lemma": "ЖЕЛАТЬСЯ",
+        "pos": "V",
+        "reason": "wiki_doubtful",
+        "differences": "impersonal: aot impersonal / wiki personal",
+        "comment": "impersonal in aot, personal in Wiktionary; the personal forms have 32 uses in the corpus, to be read (руки холоднели is personal)",
+        "wiktionary_fix": "",
+        "wiktionary_status": ""
+    },
+    {
+        "lemma": "ИКНУТЬСЯ",
+        "pos": "V",
+        "reason": "wiki_doubtful",
+        "differences": "impersonal: aot impersonal / wiki personal",
+        "comment": "impersonal in aot, personal in Wiktionary; the personal forms have 43 uses in the corpus, to be read (руки холоднели is personal)",
+        "wiktionary_fix": "",
+        "wiktionary_status": ""
+    },
+    {
+        "lemma": "ДРЕМАТЬСЯ",
+        "pos": "V",
+        "reason": "wiki_error",
+        "differences": "impersonal: aot impersonal / wiki personal",
+        "comment": "impersonal in aot, personal in Wiktionary; the personal forms (the plural, the feminine of the past, the 1st and 3rd person) have 0 uses in the corpus",
+        "wiktionary_fix": "дрематься: заменить шаблон на\n{{гл ru 6c-л-ся\n|основа=дрем\n|основа1=дрем\n|основа2=дре́м\n|слоги={{по-слогам|дрема́ться}}\n|НП=1\n|безличный=1\n}}\n(добавить |безличный=1)",
+        "wiktionary_status": ""
+    },
+    {
+        "lemma": "ВЫЯСНЕТЬ",
+        "pos": "V",
+        "reason": "wiki_error",
+        "differences": "impersonal: aot impersonal / wiki personal",
+        "comment": "impersonal in aot, personal in Wiktionary; the personal forms (the plural, the feminine of the past, the 1st and 3rd person) have 3 uses in the corpus",
+        "wiktionary_fix": "выяснеть: заменить шаблон на\n{{гл ru 1aСВ\n|основа=вы́ясне\n|основа1=\n|слоги={{по-слогам|вы́яснеть}}\n|НП=1\n|соотв=\n|безличный=1\n}}\n(добавить |безличный=1)",
+        "wiktionary_status": ""
+    },
+    {
+        "lemma": "ВЫЯСНИВАТЬ",
+        "pos": "V",
+        "reason": "wiki_error",
+        "differences": "impersonal: aot impersonal / wiki personal",
+        "comment": "impersonal in aot, personal in Wiktionary; the personal forms (the plural, the feminine of the past, the 1st and 3rd person) have 0 uses in the corpus",
+        "wiktionary_fix": "выяснивать: заменить шаблон на\n{{гл ru 1a\n|основа=выя́снива\n|основа1=\n|слоги={{по-слогам|выя́снивать}}\n|НП=\n|соотв=\n|безличный=1\n}}\n(добавить |безличный=1)",
+        "wiktionary_status": ""
+    },
+    {
+        "lemma": "ВСПЛАКНУТЬСЯ",
+        "pos": "V",
+        "reason": "wiki_error",
+        "differences": "impersonal: aot impersonal / wiki personal",
+        "comment": "impersonal in aot, personal in Wiktionary; the personal forms (the plural, the feminine of the past, the 1st and 3rd person) have 1 uses in the corpus",
+        "wiktionary_fix": "всплакнуться: заменить шаблон на\n{{гл ru 3b-сяСВ\n|основа=всплакн\n|основа1=всплакн\n|слоги={{по-слогам|всплакну́ться}}\n|НП=\n|соотв=\n|безличный=1\n}}\n(добавить |безличный=1)",
+        "wiktionary_status": ""
+    },
+    {
+        "lemma": "ВЫВЕДРИВАТЬ",
+        "pos": "V",
+        "reason": "wiki_error",
+        "differences": "impersonal: aot impersonal / wiki personal",
+        "comment": "impersonal in aot, personal in Wiktionary; the personal forms (the plural, the feminine of the past, the 1st and 3rd person) have 0 uses in the corpus",
+        "wiktionary_fix": "выведривать: заменить шаблон на\n{{гл ru 1a\n|основа=выве́дрива\n|основа1=\n|слоги={{по-слогам|выве́дривать}}\n|НП=\n|соотв=\n|безличный=1\n}}\n(добавить |безличный=1)",
+        "wiktionary_status": ""
+    },
+    {
+        "lemma": "ФОРТУНИТЬ",
+        "pos": "V",
+        "reason": "wiki_error",
+        "differences": "impersonal: aot impersonal / wiki personal",
+        "comment": "impersonal in aot, personal in Wiktionary; the personal forms (the plural, the feminine of the past, the 1st and 3rd person) have 0 uses in the corpus",
+        "wiktionary_fix": "фортунить: заменить шаблон на\n{{гл ru 4a-ь\n|основа=форту́н\n|основа1=\n|слоги={{по-слогам|форту́нить}}\n|НП=1\n|соотв=\n|безличный=1\n}}\n(добавить |безличный=1)",
+        "wiktionary_status": ""
+    },
+    {
+        "lemma": "СИДЕТЬСЯ",
+        "pos": "V",
+        "reason": "wiki_error",
+        "differences": "impersonal: aot impersonal / wiki personal",
+        "comment": "impersonal in aot, personal in Wiktionary; the personal forms (the plural, the feminine of the past, the 1st and 3rd person) have 6 uses in the corpus",
+        "wiktionary_fix": "сидеться: заменить шаблон на\n{{гл ru 5b-т-ся\n|основа=сид\n|основа1=сиж\n|слоги={{по-слогам|си|де́ть|ся}}\n|безличный=1\n|соотв=\n}}\n(добавить |безличный=1)",
+        "wiktionary_status": ""
+    },
+    {
+        "lemma": "ПОВИДНЕТЬ",
+        "pos": "V",
+        "reason": "wiki_error",
+        "differences": "impersonal: aot impersonal / wiki personal",
+        "comment": "impersonal in aot, personal in Wiktionary; the personal forms (the plural, the feminine of the past, the 1st and 3rd person) have 0 uses in the corpus",
+        "wiktionary_fix": "повиднеть: заменить шаблон на\n{{гл ru 1aСВ\n|основа=повидне́\n|основа1=\n|слоги={{по-слогам|повидне́ть}}\n|НП=\n|соотв=\n|безличный=1\n}}\n(добавить |безличный=1)",
+        "wiktionary_status": ""
+    },
+    {
+        "lemma": "ПОХОЛОДНЕТЬ",
+        "pos": "V",
+        "reason": "wiki_error",
+        "differences": "impersonal: aot impersonal / wiki personal",
+        "comment": "impersonal in aot, personal in Wiktionary; the personal forms (the plural, the feminine of the past, the 1st and 3rd person) have 5 uses in the corpus",
+        "wiktionary_fix": "похолоднеть: заменить шаблон на\n{{гл ru 1aСВ\n|основа=похолодне́\n|основа1=\n|слоги={{по-слогам|похолодне́ть}}\n|НП=1\n|соотв=холодне́ть\n|безличный=1\n}}\n(добавить |безличный=1)",
+        "wiktionary_status": ""
+    },
+    {
+        "lemma": "СВЕЧЕРЕТЬ",
+        "pos": "V",
+        "reason": "wiki_error",
+        "differences": "impersonal: aot impersonal / wiki personal",
+        "comment": "impersonal in aot, personal in Wiktionary; the personal forms (the plural, the feminine of the past, the 1st and 3rd person) have 10 uses in the corpus",
+        "wiktionary_fix": "свечереть: заменить шаблон на\n{{гл ru 1aСВ\n|основа=свечере́\n|основа1=\n|слоги={{по-слогам|све|че|ре́ть}}\n|НП=1\n|соотв=вечере́ть\n|безличный=1\n}}\n(добавить |безличный=1)",
+        "wiktionary_status": ""
+    },
+    {
+        "lemma": "ЖАЖДАТЬСЯ",
+        "pos": "V",
+        "reason": "wiki_doubtful",
+        "differences": "impersonal: aot impersonal / wiki personal",
+        "comment": "impersonal in aot, personal in Wiktionary; the personal forms have 15 uses in the corpus, to be read (руки холоднели is personal)",
+        "wiktionary_fix": "",
+        "wiktionary_status": ""
+    },
+    {
+        "lemma": "РАЗВЕДРИВАТЬ",
+        "pos": "V",
+        "reason": "wiki_error",
+        "differences": "impersonal: aot impersonal / wiki personal",
+        "comment": "impersonal in aot, personal in Wiktionary; the personal forms (the plural, the feminine of the past, the 1st and 3rd person) have 1 uses in the corpus",
+        "wiktionary_fix": "разведривать: заменить шаблон на\n{{гл ru 1a\n|основа=разве́дрива\n|основа1=\n|слоги={{по слогам|разве́дривать}}\n|НП=\n|соотв=\n|безличный=1\n}}\n(добавить |безличный=1)",
+        "wiktionary_status": ""
+    },
+    {
+        "lemma": "ЗАНЕНАСТИТЬСЯ",
+        "pos": "V",
+        "reason": "wiki_doubtful",
+        "differences": "impersonal: aot impersonal / wiki personal",
+        "comment": "impersonal in aot, personal in Wiktionary; the personal forms have 11 uses in the corpus, to be read (руки холоднели is personal)",
+        "wiktionary_fix": "",
+        "wiktionary_status": ""
+    },
+    {
+        "lemma": "НЕДОМОГАТЬСЯ",
+        "pos": "V",
+        "reason": "wiki_error",
+        "differences": "impersonal: aot impersonal / wiki personal",
+        "comment": "impersonal in aot, personal in Wiktionary; the personal forms (the plural, the feminine of the past, the 1st and 3rd person) have 7 uses in the corpus",
+        "wiktionary_fix": "недомогаться: заменить шаблон на\n{{гл ru 1a-ся\n|слоги={{по-слогам|недомога́ться}}\n|основа=недомога́\n|основа1=\n|основа2=\n|безличный=1\n}}\n(добавить |безличный=1)",
+        "wiktionary_status": ""
+    },
+    {
+        "lemma": "ЗАПРИТЧИТЬСЯ",
+        "pos": "V",
+        "reason": "wiki_error",
+        "differences": "impersonal: aot impersonal / wiki personal",
+        "comment": "impersonal in aot, personal in Wiktionary; the personal forms (the plural, the feminine of the past, the 1st and 3rd person) have 0 uses in the corpus",
+        "wiktionary_fix": "запритчиться: заменить шаблон на\n{{гл ru 4a-ш-сяСВ\n|основа=запри́тч\n|слоги={{по слогам|запри́тчиться}}\n|НП=1\n|соотв=\n|безличный=1\n}}\n(добавить |безличный=1)",
+        "wiktionary_status": ""
+    },
+    {
+        "lemma": "ПОЗНАБЛИВАТЬ",
+        "pos": "V",
+        "reason": "wiki_error",
+        "differences": "impersonal: aot impersonal / wiki personal",
+        "comment": "impersonal in aot, personal in Wiktionary; the personal forms (the plural, the feminine of the past, the 1st and 3rd person) have 3 uses in the corpus",
+        "wiktionary_fix": "познабливать: заменить шаблон на\n{{гл ru 1a\n|слоги={{по-слогам|по|зна́|бли|вать}}\n|основа=позна́блива\n|основа1=\n|основа2=\n|безличный=1\n}}\n(добавить |безличный=1)",
+        "wiktionary_status": ""
+    },
+    {
+        "lemma": "ПОЛАМЫВАТЬ",
+        "pos": "V",
+        "reason": "wiki_doubtful",
+        "differences": "impersonal: aot impersonal / wiki personal",
+        "comment": "impersonal in aot, personal in Wiktionary; the personal forms have 28 uses in the corpus, to be read (руки холоднели is personal)",
+        "wiktionary_fix": "",
+        "wiktionary_status": ""
+    },
+    {
+        "lemma": "ПОТАШНИВАТЬ",
+        "pos": "V",
+        "reason": "wiki_error",
+        "differences": "impersonal: aot impersonal / wiki personal",
+        "comment": "impersonal in aot, personal in Wiktionary; the personal forms (the plural, the feminine of the past, the 1st and 3rd person) have 1 uses in the corpus",
+        "wiktionary_fix": "поташнивать: заменить шаблон на\n{{гл ru 1a\n|слоги={{по-слогам|по|та́ш|ни|вать}}\n|основа=пота́шнива\n|основа1=\n|основа2=\n|безличный=1\n}}\n(добавить |безличный=1)",
+        "wiktionary_status": ""
+    },
+    {
+        "lemma": "ПОДХОЛАЖИВАТЬ",
+        "pos": "V",
+        "reason": "wiki_error",
+        "differences": "impersonal: aot impersonal / wiki personal",
+        "comment": "impersonal in aot, personal in Wiktionary; the personal forms (the plural, the feminine of the past, the 1st and 3rd person) have 1 uses in the corpus",
+        "wiktionary_fix": "подхолаживать: заменить шаблон на\n{{гл ru 1a\n|основа=подхола́жива\n|основа1=\n|слоги={{по слогам|подхола́живать}}\n|НП=\n|соотв=\n|безличный=1\n}}\n(добавить |безличный=1)",
+        "wiktionary_status": ""
     }
 ]

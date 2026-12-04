@@ -14,7 +14,8 @@ obsolete forms (`арх`), the interrogative and demonstrative words (`вопр`
 verbs (`безл`); the composite forms (`композ`) are not compared, a patronymic of aot (a form of the name: `Ивановны` of ИВАН) gets
 the lemma of the nominative patronymic of the paradigm with the longest common prefix (ИВАНОВНА, `Иваныча`: ИВАНЫЧ),
 as in Wiktionary, of the type grammems only the animacy, the aspect, the transitivity and `фам` are compared (aot has `кач`,
-`дфст`, `лок` that Wiktionary does not give). A word form is:
+`дфст`, `лок` that Wiktionary does not give). The transitivity of the impersonal verbs of aot (`хотелось`: `безл`) is
+not compared, aot gives it inconsistently. A word form is:
 - `equal`: the same readings;
 - `explained`: different readings, every lemma of the differing ones has a decision in `compare_decisions.json`
   (a convention, a form missing in Wiktionary, an error of Wiktionary);
@@ -98,6 +99,18 @@ def patronymic_lemma(form: str, candidates) -> str:
     return max(sorted(candidates), key=lambda c: len(os.path.commonprefix([c, form])))
 
 
+# the impersonal verbs (`хотелось`: `безл,нс,прш`): `export_slf.py` writes the verbs that Wiktionary calls
+# `безличный` as aot does; aot gives the transitivity of impersonal verbs inconsistently (ХОТЕТЬСЯ none,
+# ЗАХОТЕТЬСЯ `нп`), so it is not compared for the verbs that aot marks `безл`
+IMPERSONAL = set()
+IMPERSONAL_DROPPED = {"нп", "пе"}
+
+
+def normalize_impersonal(readings):
+    return {(lemma, pos, frozenset(grammems - IMPERSONAL_DROPPED) if lemma in IMPERSONAL and pos == "Г" else grammems)
+            for lemma, pos, grammems in readings}
+
+
 def lemmatize(forms_path: str, out_path: str, morph_folder=None, patronymics=None):
     command = [os.path.join(BUILD, "test_lem/TestLem"), "--input", forms_path, "--output", out_path,
                "--language", "Russian", "--echo", "--no-ids", "--sort"]
@@ -121,6 +134,8 @@ def lemmatize(forms_path: str, out_path: str, morph_folder=None, patronymics=Non
         readings, found = result[word]
         kept_type = {g for g in type_grammems.split(",") if g in KEPT_TYPE_GRAMMEMS}
         for grammems in form_grammems.split(";"):
+            if "безл" in grammems.split(","):
+                IMPERSONAL.add(lemma.replace("Ё", "Е"))
             grammems = set(grammems.split(",")) - DROPPED_GRAMMEMS
             if "композ" in grammems:
                 continue
@@ -151,6 +166,8 @@ def main():
     patronymics = patronymic_lemmas(args.aot_morphs, args.gramtab)
     aot = lemmatize(forms_path, os.path.join(work, "aot.lem"), args.aot_folder, patronymics)
     wiki = lemmatize(forms_path, os.path.join(work, "wiki.lem"), wiki_folder)
+    aot = {form: (normalize_impersonal(readings), found) for form, (readings, found) in aot.items()}
+    wiki = {form: (normalize_impersonal(readings), found) for form, (readings, found) in wiki.items()}
     decided = set()
     for row in read_decisions(args.decisions):
         decided.add((row["lemma"].replace("Ё", "Е"), row["pos"]))

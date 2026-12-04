@@ -1048,3 +1048,39 @@ objects. The first six verbs:
 The decisions on the type grammems have the differences `type: <aot> / <wiki>`: they match no pair of
 `pairs.tsv` (the type grammems are compared in `type_grammems.tsv`) and do not accept other differences of the pair.
 Chekhov: 25.53% -> 25.37%, after the choice 1.44% -> 1.28%.
+
+The impersonal verbs: the article says `безличный` (`хотеться`: «Глагол, несовершенный вид, непереходный,
+безличный»), `generate_wordforms.py` marks it (`impersonal`), and `export_slf.py` writes such a verb (147) as aot
+does: `INFINITIVE impers`, `V impers,pres` / `V impers,fut` (`хочется`), `V impers,past` (`хотелось`), the other
+personal forms are dropped. aot gives the transitivity of impersonal verbs inconsistently (ХОТЕТЬСЯ none,
+ЗАХОТЕТЬСЯ `нп`), `measure_agreement.py` does not compare it for them. Now visible: the verbs impersonal in one
+dictionary only, in both directions: in aot only `вечереть`, `мечтаться`, `поламывать`; in Wiktionary only
+`стемнеть`, `недоставать`, `приспичить`. `вот`: aot has a predicative and a particle, Wiktionary
+an adverb and a parenthetical word, a convention in `compare_decisions.json` for the four parts of speech. Chekhov:
+25.37% -> 25.11%, after the choice 1.28% -> 1.03%; equal verb pairs 26577 -> 26610.
+
+## Impersonal verbs
+```
+python set_impersonal_verbs.py --input ../data/Russian/morphs.json --output ../data/Russian/morphs.json
+slf_convert --to-mrd --slf empty.slf --mwz ../data/Russian/project.mwz --user guest
+```
+Wiktionary calls 147 verbs impersonal (`|безличный=1`), 34 of them are personal in aot. The decisions are in
+`impersonal_verbs.tsv` (the user decided 2026-12-04 to follow Wiktionary): the impersonal lemma of aot has the
+infinitive `INFINITIVE impers`, the 3rd person singular `V impers,pres` / `V impers,fut`, the neuter of the past
+`V impers,past`, the forms and the stress of the impersonal article, the aspect as the type grammems.
+- converted (11): the personal lemma becomes impersonal, the corpus has almost no personal forms (the plural, the
+  feminine of the past, the 3rd person plural): `пуржить`, `снежить`, `тошниться`, `заблагорассудиться`;
+- personal (19): a personal verb with an impersonal meaning (`дует из окна`, `его рвало`, `сдаётся мне`) keeps the
+  personal lemma only: its impersonal uses are forms of the personal paradigm (`рвало` is the neuter of the past), an
+  impersonal homonym would repeat them with another gramcode (added and taken back 2026-12-04, the user decided);
+  the evidence: Wiktionary has a personal article too (`рвать` 1 and 2, `сдаваться` I and II, `спешиться`), or the
+  corpus has personal forms (`в его словах сквозила ирония` 29883, `рана засаднила`, `борода стемнела`);
+- `везти`, `повезти`, `хватать`, `хватить` have both lemmas in aot already.
+`сквозить` is a `wiki_error`: the article is impersonal (`|безличный=1`), the verb is personal; the fix removes the
+parameter and adds the alternated stem of `сквожу́` (`{{гл ru 4b-т|основа1=сквож}}`), the impersonal meaning is
+marked `{{безл.|ru}}` in the definition, as in `дуть`.
+The other way, 43 verbs are impersonal in aot only; the personal forms were counted in the corpus: up to 10 uses
+(19 verbs: `свечереть`, `недомогаться`, `сидеться`, `познабливать`, `дрематься`) are `wiki_error`
+`добавить |безличный=1`, written as whole templates by `check_wiktionary_fixes.py --write`; 11-49 uses are
+`wiki_doubtful` (`холоднеть`: `руки холоднели` is personal); 50 and more (`мниться` 1475: `мнились призраки`,
+`надлежать`, `мечтаться`, `вечереть`) are personal too, aot lacks the personal lemma (not decided yet).
