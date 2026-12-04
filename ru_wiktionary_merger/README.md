@@ -267,6 +267,14 @@ gave `загоро́ду́сь`, the variant `СВ` takes the alternated stem fr
 (`находиться`, `рассердиться`), the fix of `загородиться`, `отгородиться` swaps them. 2026-12-04: 108 of 112 fixes are
 right; `апаш` was written with the template of the adjective homonym, `гравировка` has a misprint `основа1=грвиро́вок`
 too; `заклиниться` (the imperative) is to be checked.
+`python check_wiktionary_fixes.py --write` writes the fix of a decision not sent yet as the whole new template, with
+all parameters of the article, one per line, ready to be pasted into the article (the user asked for it 2026-12-04):
+`загородиться: заменить шаблон на` + the template + the short fix in parentheses; the fixes of a parameter
+(`добавить |2в=1`, `добавить |НП=1`) too. 126 fixes are written so, 147 of 150 checked give the forms of aot (left:
+`выпучиться`, `распределитель` above, `здравствовать` lacks `здрасте`, a colloquial form of aot).
+A form of the expanded table with `й` after a consonant is broken: `{{гл ru 4a-сяСВ}}` without the mark of the
+imperative gave `закли́нйся`; the fix of `заклиниться` is `{{гл ru 4a-ь-сяСВ}}` (`закли́нься`, as the article has
+now). The stress marks are removed before the comparison, the breve of `й` is kept.
 
 ## The plural of nouns with sing_tant
 ```

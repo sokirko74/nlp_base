@@ -7,7 +7,12 @@ every form for a noun (the animacy: `тягач`, accusative `тягачи`), fo
 alternated stem from `основа1` and the stressed one from `основа2`, `4c-т-ся` the other way round, so renaming the
 template alone gives `загоро́ду́сь`.
 
-The report is `result/wiktionary_fixes_check.tsv`: lemma, status (`ok`, `missing`, `no template`), the forms of aot
+Also the fixes of a parameter (`добавить |2в=1`, `добавить |НП=1`) are checked. With `--write` the fix of a decision
+not sent yet becomes the whole new template with all parameters of the article, one per line, ready to be pasted
+(`загородиться: заменить шаблон на {{гл ru 4c-т-сяСВ |основа=... }}`), the short fix stays in parentheses.
+
+A form with `й` after a consonant is broken (`закли́нйся`: `{{гл ru 4a-сяСВ}}` without the mark of the imperative
+`-ь`). The report is `result/wiktionary_fixes_check.tsv`: lemma, status (`ok`, `missing`, `broken`, `no template`), the forms of aot
 missing in the expanded table, the new call.
 """
 import argparse
@@ -15,22 +20,76 @@ import json
 import re
 import unicodedata
 
-from decisions import read_decisions
+from decisions import read_decisions, write_decisions
 from compare_with_aot import TDictionary, read_gramtab, AOT_FOLDER
 
 TEMPLATE_CALL = re.compile(r"\{\{\s*((?:гл|сущ|прил) ru[^|}]*)((?:\|[^{}]*(?:\{\{[^{}]*\}\}[^{}]*)*)*)\}\}", re.S)
 
 
+FULL_MARK = ": заменить шаблон на\n"
+BROKEN_FORM = re.compile(r"[бвгджзклмнпрстфхцчшщ]й")
+# `добавить |2в=1`, `добавить |НП=1`, `|2в= → |2в=1`
+PARAMETER_FIX = re.compile(r"(?:добавить|→)\s*\|([^=|\s]+)\s*=\s*([^\s,;()|]*)")
+
+
+def split_parameters(text: str):
+    """`|основа=загород |слоги={{по-слогам|за|го}}` -> [(основа, загород), (слоги, {{по-слогам|за|го}})]"""
+    parts, depth, current = [], 0, ""
+    for i, ch in enumerate(text):
+        if text.startswith("{{", i):
+            depth += 1
+        elif text.startswith("}}", i) and depth:
+            depth -= 1
+        if ch == "|" and depth == 0:
+            parts.append(current)
+            current = ""
+        else:
+            current += ch
+    parts.append(current)
+    result = []
+    for part in parts[1:]:
+        key, sep, value = part.partition("=")
+        result.append((key.strip(), value.strip()) if sep else ("", part.strip()))
+    return result
+
+
+def full_call(name: str, parameters: str, fix: str) -> str:
+    """
+    The template of the article after the fix, with all its parameters, one per line as in the articles: the name
+    of the template from `→ {{...}}`, the parameters of the fix (in its template or `добавить |2в=1`) replace or
+    are added to those of the article.
+    """
+    params = split_parameters(parameters)
+    new = re.search(r"→ \{\{([^}|]*)((?:\|[^}]*)?)\}\}", fix)
+    changes = []
+    if new:
+        name = new.group(1).strip()
+        changes += [(k, v) for k, v in split_parameters(new.group(2)) if k]
+    changes += [(m.group(1), m.group(2)) for m in PARAMETER_FIX.finditer(fix)]
+    for key, value in changes:
+        if any(k == key for k, _ in params):
+            params = [(k, value if k == key else v) for k, v in params]
+        else:
+            params.append((key, value))
+    lines = [f"|{k}={v}" if k else f"|{v}" for k, v in params]
+    return "{{" + name + ("\n" + "\n".join(lines) if lines else "") + "\n}}"
+
+
 def plain(text: str) -> str:
+    # only the stress marks are removed: the breve of `й` stays
     text = unicodedata.normalize("NFD", text)
-    return unicodedata.normalize("NFC", "".join(ch for ch in text if not unicodedata.combining(ch))).replace("ё", "е")
+    return unicodedata.normalize("NFC", "".join(ch for ch in text if ch not in "\u0301\u0300")).replace("ё", "е")
 
 
 def main():
     from wikitextprocessor import Wtp
     from expand_morpho import DB_PATH
     wtp = Wtp(db_path=DB_PATH, lang_code="ru", project="wiktionary")
-    rows = [r for r in read_decisions() if r["reason"] == "wiki_error" and "→ {{" in r["wiktionary_fix"]]
+    all_rows = read_decisions()
+    # the fixes `проверить: ...` are checked too, but not written
+    rows = [r for r in all_rows if r["reason"] == "wiki_error"
+            and ("→ {{" in r["wiktionary_fix"] or FULL_MARK in r["wiktionary_fix"]
+                 or PARAMETER_FIX.search(r["wiktionary_fix"]))]
     titles = {r["lemma"].lower() for r in rows}
     pages = {}
     for line in open("tmp/cache/pages.jsonl"):
@@ -54,26 +113,39 @@ def main():
         outp.write("lemma\tstatus\tmissing forms of aot\tnew call\n")
         for row in rows:
             title = row["lemma"].lower()
-            new_template = re.search(r"→ \{\{([^}]*)\}\}", row["wiktionary_fix"]).group(1).strip()
-            match = TEMPLATE_CALL.search(pages.get(title, ""))
-            if not match:
-                outp.write(f"{row['lemma']}\tno template\t\t\n")
-                continue
-            # a fix with its own parameters (`{{гл ru 4c-т-сяСВ|основа=загород|основа1=загорож|основа2=загоро́д}}`)
-            # replaces them, otherwise the parameters of the article are kept
-            call = "{{" + (new_template if "|" in new_template else new_template + match.group(2)) + "}}"
+            fix = row["wiktionary_fix"]
+            if FULL_MARK in fix:
+                call = fix.split(FULL_MARK, 1)[1].rsplit("\n(", 1)[0]
+            else:
+                match = TEMPLATE_CALL.search(pages.get(title, ""))
+                if not match:
+                    outp.write(f"{row['lemma']}\tno template\t\t\n")
+                    continue
+                call = full_call(match.group(1).strip(), match.group(2), fix)
+                if args.write and not row["wiktionary_status"] and not fix.startswith("проверить"):
+                    # the whole template, ready to be pasted; the short fix stays as a note
+                    short = fix.split(": ", 1)[1] if fix.startswith(title + ": ") else fix
+                    row["wiktionary_fix"] = f"{title}{FULL_MARK}{call}\n({short})"
             wtp.start_page(title)
             expanded = plain(re.sub(r"<[^>]+>", " ", wtp.expand(call, timeout=60))).lower()
             words = set(re.findall(r"[а-я-]+", expanded))
             missing = sorted(plain(f) for f in aot_forms.get(title.replace("ё", "е"), set()) if plain(f) not in words)
-            status = "ok" if not missing else "missing"
+            # a broken form of the template: `й` after a consonant (`закли́нйся` of `{{гл ru 4a-сяСВ}}` without the mark
+            # of the imperative; the mark `-ь` gives `закли́нься`)
+            broken = sorted(w for w in words if BROKEN_FORM.search(w))
+            status = "broken" if broken else "ok" if not missing else "missing"
+            missing = broken + missing
             flat_call = re.sub(r"\s+", " ", call)
             outp.write(f"{row['lemma']}\t{status}\t{', '.join(missing)}\t{flat_call}\n")
             print(row["lemma"], status, ", ".join(missing[:6]))
+    if args.write:
+        write_decisions(all_rows)
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--report", default="result/wiktionary_fixes_check.tsv")
+    parser.add_argument("--write", action="store_true",
+                        help="write the whole new template into `wiktionary_fix` of the decisions not sent yet")
     args = parser.parse_args()
     main()
