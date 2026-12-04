@@ -53,7 +53,11 @@ def main():
     parser.add_argument("--input-folder", default="result")
     parser.add_argument("--output", default="result/wiktionary.slf")
     parser.add_argument("--failures", default="result/slf_failures.tsv")
+    parser.add_argument("--stress", action="store_true", help="keep the stress (`сло'вом`), for new lemmas of aot")
     args = parser.parse_args()
+    if args.stress:
+        import src.slf
+        src.slf.KEEP_STRESS = True
     counts = Counter()
     # equal paradigms of different articles are written once: `хуяка 1` with a masculine template gives `хуяк`
     written = set()

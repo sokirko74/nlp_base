@@ -59,6 +59,9 @@ PERSONAL_PRONOUNS: Dict[str, str] = {
 }
 
 FORM_PATTERN = re.compile(r"^[а-яё]+(-[а-яё]+)*$")
+STRESSED_FORM_PATTERN = re.compile(r"^'?[а-яё][а-яё']*(-'?[а-яё][а-яё']*)*$")
+# `export_slf.py --stress`: the forms keep the stress (`сло'вом`), the slf of new lemmas for aot
+KEEP_STRESS = False
 
 
 def clean_form(form: str) -> Optional[str]:
@@ -67,6 +70,17 @@ def clean_form(form: str) -> Optional[str]:
     (an analytic form `ни о ком`, a form with digits or Latin letters).
     """
     form = normalize("NFD", form.replace("|", "").strip().lower())
+    if KEEP_STRESS:
+        # the stress of MorphWizard: an apostrophe after the stressed vowel (`сло'вом`)
+        form = normalize("NFC", re.sub("\u0300", "", form).replace("\u0301", "'"))
+        # MorphWizard allows one stress: a doubled mark is one, of several (`му'син-пу'шкин`) the last is kept
+        form = re.sub("'+", "'", form)
+        # a stress mark after a consonant is a misprint of Wiktionary (`гипометаморфи́зм` written `...из́м`): removed
+        form = re.sub("(?<![аеёиоуыэюя])'", "", form)
+        if form.count("'") > 1:
+            last = form.rindex("'")
+            form = form[:last].replace("'", "") + form[last:]
+        return form if STRESSED_FORM_PATTERN.match(form) else None
     form = normalize("NFC", re.sub("[̀́]", "", form))
     return form if FORM_PATTERN.match(form) else None
 

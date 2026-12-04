@@ -1084,3 +1084,35 @@ The other way, 43 verbs are impersonal in aot only; the personal forms were coun
 `добавить |безличный=1`, written as whole templates by `check_wiktionary_fixes.py --write`; 11-49 uses are
 `wiki_doubtful` (`холоднеть`: `руки холоднели` is personal); 50 and more (`мниться` 1475: `мнились призраки`,
 `надлежать`, `мечтаться`, `вечереть`) are personal too, aot lacks the personal lemma (not decided yet).
+
+## New lemmas of Wiktionary
+```
+python export_slf.py --stress --output result/wiktionary_stress.slf
+cp ../data/Russian/morphs.json tmp/morphs_before_new_lemmas.json
+python add_wiki_lemmas.py --aot tmp/morphs_before_new_lemmas.json
+slf_convert --to-mrd --slf result/new_lemmas.slf --mwz ../data/Russian/project.mwz --user guest
+slf_convert --pack --mwz ../data/Russian/project.mwz
+python rare_flexia_lemmas.py --before tmp/morphs_before_new_lemmas.json
+cp tmp/morphs_before_new_lemmas.json ../data/Russian/morphs.json
+python add_wiki_lemmas.py --aot tmp/morphs_before_new_lemmas.json --exclude result/rare_flexia_lemmas.tsv
+slf_convert --to-mrd --slf result/new_lemmas.slf ...; slf_convert --pack ...
+python fill_flexia_wiki.py --input ../data/Russian/morphs.json --output ../data/Russian/morphs.json
+slf_convert --to-mrd --slf empty.slf --mwz ../data/Russian/project.mwz --user guest
+```
+The lemmas of Wiktionary that aot lacks (the spelling and the group of the part of speech), with the stress of
+Wiktionary (`export_slf.py --stress`). Not added (`result/new_lemmas.tsv`): a form among the 10000 most frequent word
+forms of Flibusta (770), a form of a lemma of aot (12107: `пятью` and `горой` the adverbs, `потерпевший` the noun,
+`расположенный` the adjective changed the analysis of the tests), a one-letter lemma (27), a lemma of a new flexia
+model of fewer than 10 lemmas (1584 lemmas of 1250 models, the user decided 2026-12-04). The paradigms follow the
+conventions of aot, otherwise they made new models differing by one ending: the full adjectives get the form of the
+first part of a compound (`абгазно-`, `A compos`), the inclusive imperative (`-мте`, `-мтесь`) is `arch`. Added
+98960 lemmas, 26 new flexia models (each of at least 10 lemmas).
+
+MorphWizard does not sort the endings of a flexia model: a model is equal to another only with the same endings in the
+same order, so aot had 373 models repeating the endings of another one in another order before, the new lemmas added
+309 more (to be studied).
+
+The new lemma `го` (the interjection) broke `Павла I-го`: Mapost `ILeDefLe` (`iPhone-а`) lemmatized `го` and replaced
+the numeral of `Cifrdef`; now it skips numerals. `Cifrdef` worked by chance before: in `rus_numerals.cpp` the Roman
+number of 400 was `I` (`CD` in the wrong field) and that of 18 `XIII`; now a Roman number with an ending is ordinal,
+`ОДИН` gets all genders only without an ending (`1`, not `1-го`).
