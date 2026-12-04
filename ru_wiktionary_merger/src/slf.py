@@ -234,14 +234,15 @@ def noun_paradigm(article: dict) -> Tuple[Optional[TParadigm], str]:
     gender = rendered["gender"] or next((GENDERS[w] for w in words if w in GENDERS), None)
     animacy = ("anim" if rendered["animate"] else "inanim") if rendered["animate"] is not None else \
         "anim" if "a" in words else "inanim" if "ina" in words else ""
-    if double_animacy(morpho):
-        animacy = BOTH_ANIMACY
     # `pt=1` of the article: plurale tantum (`чары`, `чувяки`), the line under the table does not always say it
     plural_only = rendered["plural_only"] or "pt" in words or bool(morpho["info"].get("pt", "").strip())
     singular_only = not plural_only and (rendered["singular_only"] or bool(morpho["info"].get("st", "").strip()))
     indeclinable = rendered["indeclinable"] or any(w.startswith("0") for w in words)
     if plural_only:
         gender = "pl"
+    # the gramtab has no type `anim,inanim,sing_tant` (`бобёр 2`, the fur): a singulare tantum keeps one animacy
+    if double_animacy(morpho) and not singular_only:
+        animacy = BOTH_ANIMACY
     if gender is None:
         return None, "род не указан"
     paradigm = TParadigm(",".join(filter(None, [animacy, "sing_tant" if singular_only else ""])))
