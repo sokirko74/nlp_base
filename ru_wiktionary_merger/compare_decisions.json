@@ -3371,7 +3371,7 @@
         "reason": "wiki_error",
         "differences": "ADV_PARTICIPLE act,pres: -ДЯСЬ / 0 | PARTICIPLE acc,act,anim,fem,inanim,pres,sg: -ДЯЩУЮСЯ / 0 | PARTICIPLE acc,act,anim,inanim,neu,pres,sg: -ДЯЩЕЕСЯ / 0 | PARTICIPLE acc,act,anim,mas,pres,sg: -ДЯЩЕГОСЯ / 0 | PARTICIPLE acc,act,anim,pl,pres: -ДЯЩИХСЯ / 0 | PARTICIPLE acc,act,inanim,mas,pres,sg: -ДЯЩИЙСЯ / 0 | PARTICIPLE acc,act,inanim,pl,pres: -ДЯЩИЕСЯ / 0 | PARTICIPLE act,anim,dat,fem,inanim,pres,sg: -ДЯЩЕЙСЯ / 0 | PARTICIPLE act,anim,dat,inanim,mas,pres,sg: -ДЯЩЕМУСЯ / 0 | PARTICIPLE act,anim,dat,inanim,neu,pres,sg: -ДЯЩЕМУСЯ / 0 | PARTICIPLE act,anim,dat,inanim,pl,pres: -ДЯЩИМСЯ / 0 | PARTICIPLE act,anim,fem,gen,inanim,pres,sg: -ДЯЩЕЙСЯ / 0 | PARTICIPLE act,anim,fem,inanim,ins,pres,sg: -ДЯЩЕЙСЯ -ДЯЩЕЮСЯ / 0 | PARTICIPLE act,anim,fem,inanim,nom,pres,sg: -ДЯЩАЯСЯ / 0 | PARTICIPLE act,anim,fem,inanim,pres,prp,sg: -ДЯЩЕЙСЯ / 0 | PARTICIPLE act,anim,gen,inanim,mas,pres,sg: -ДЯЩЕГОСЯ / 0 | PARTICIPLE act,anim,gen,inanim,neu,pres,sg: -ДЯЩЕГОСЯ / 0 | PARTICIPLE act,anim,gen,inanim,pl,pres: -ДЯЩИХСЯ / 0 | PARTICIPLE act,anim,inanim,ins,mas,pres,sg: -ДЯЩИМСЯ / 0 | PARTICIPLE act,anim,inanim,ins,neu,pres,sg: -ДЯЩИМСЯ / 0 | PARTICIPLE act,anim,inanim,ins,pl,pres: -ДЯЩИМИСЯ / 0 | PARTICIPLE act,anim,inanim,mas,nom,pres,sg: -ДЯЩИЙСЯ / 0 | PARTICIPLE act,anim,inanim,mas,pres,prp,sg: -ДЯЩЕМСЯ / 0 | PARTICIPLE act,anim,inanim,neu,nom,pres,sg: -ДЯЩЕЕСЯ / 0 | PARTICIPLE act,anim,inanim,neu,pres,prp,sg: -ДЯЩЕМСЯ / 0 | PARTICIPLE act,anim,inanim,nom,pl,pres: -ДЯЩИЕСЯ / 0 | PARTICIPLE act,anim,inanim,pl,pres,prp: -ДЯЩИХСЯ / 0 | V 1p,act,fut,pl: 0 / -ДИМСЯ | V 1p,act,fut,sg: 0 / -ЖУСЬ | V 1p,act,pl,pres: -ДИМСЯ / 0 | V 1p,act,pres,sg: -ЖУСЬ / 0 | V 2p,act,fut,pl: 0 / -ДИТЕСЬ | V 2p,act,fut,sg: 0 / -ДИШЬСЯ | V 2p,act,pl,pres: -ДИТЕСЬ / 0 | V 2p,act,pres,sg: -ДИШЬСЯ / 0 | V 3p,act,fut,pl: 0 / -ДЯТСЯ | V 3p,act,fut,sg: 0 / -ДИТСЯ | V 3p,act,pl,pres: -ДЯТСЯ / 0 | V 3p,act,pres,sg: -ДИТСЯ / 0",
         "comment": "the aspect imperf of the template; Flibusta: perf (verb_aspects.tsv)",
-        "wiktionary_fix": "загородиться: {{гл ru 4c-т-ся}} → {{гл ru 4c-т-сяСВ}}",
+        "wiktionary_fix": "загородиться: {{гл ru 4c-т-ся|основа=загород|основа1=загоро́д|основа2=загорож}} → {{гл ru 4c-т-сяСВ|основа=загород|основа1=загорож|основа2=загоро́д}} (у варианта СВ основа1 — с чередованием, основа2 — ударная; иначе загоро́ду́сь)",
         "wiktionary_status": ""
     },
     {
@@ -3415,8 +3415,8 @@
         "pos": "V",
         "reason": "wiki_error",
         "differences": "ADV_PARTICIPLE act,pres: -ЯСЬ / 0 | PARTICIPLE acc,act,anim,fem,inanim,pres,sg: -ЯЩУЮСЯ / 0 | PARTICIPLE acc,act,anim,inanim,neu,pres,sg: -ЯЩЕЕСЯ / 0 | PARTICIPLE acc,act,anim,mas,pres,sg: -ЯЩЕГОСЯ / 0 | PARTICIPLE acc,act,anim,pl,pres: -ЯЩИХСЯ / 0 | PARTICIPLE acc,act,inanim,mas,pres,sg: -ЯЩИЙСЯ / 0 | PARTICIPLE acc,act,inanim,pl,pres: -ЯЩИЕСЯ / 0 | PARTICIPLE act,anim,dat,fem,inanim,pres,sg: -ЯЩЕЙСЯ / 0 | PARTICIPLE act,anim,dat,inanim,mas,pres,sg: -ЯЩЕМУСЯ / 0 | PARTICIPLE act,anim,dat,inanim,neu,pres,sg: -ЯЩЕМУСЯ / 0 | PARTICIPLE act,anim,dat,inanim,pl,pres: -ЯЩИМСЯ / 0 | PARTICIPLE act,anim,fem,gen,inanim,pres,sg: -ЯЩЕЙСЯ / 0 | PARTICIPLE act,anim,fem,inanim,ins,pres,sg: -ЯЩЕЙСЯ -ЯЩЕЮСЯ / 0 | PARTICIPLE act,anim,fem,inanim,nom,pres,sg: -ЯЩАЯСЯ / 0 | PARTICIPLE act,anim,fem,inanim,pres,prp,sg: -ЯЩЕЙСЯ / 0 | PARTICIPLE act,anim,gen,inanim,mas,pres,sg: -ЯЩЕГОСЯ / 0 | PARTICIPLE act,anim,gen,inanim,neu,pres,sg: -ЯЩЕГОСЯ / 0 | PARTICIPLE act,anim,gen,inanim,pl,pres: -ЯЩИХСЯ / 0 | PARTICIPLE act,anim,inanim,ins,mas,pres,sg: -ЯЩИМСЯ / 0 | PARTICIPLE act,anim,inanim,ins,neu,pres,sg: -ЯЩИМСЯ / 0 | PARTICIPLE act,anim,inanim,ins,pl,pres: -ЯЩИМИСЯ / 0 | PARTICIPLE act,anim,inanim,mas,nom,pres,sg: -ЯЩИЙСЯ / 0 | PARTICIPLE act,anim,inanim,mas,pres,prp,sg: -ЯЩЕМСЯ / 0 | PARTICIPLE act,anim,inanim,neu,nom,pres,sg: -ЯЩЕЕСЯ / 0 | PARTICIPLE act,anim,inanim,neu,pres,prp,sg: -ЯЩЕМСЯ / 0 | PARTICIPLE act,anim,inanim,nom,pl,pres: -ЯЩИЕСЯ / 0 | PARTICIPLE act,anim,inanim,pl,pres,prp: -ЯЩИХСЯ / 0 | V 1p,act,fut,pl: 0 / -ИМСЯ | V 1p,act,fut,sg: 0 / -ЮСЬ | V 1p,act,pl,pres: -ИМСЯ / 0 | V 1p,act,pres,sg: -ЮСЬ / 0 | V 2p,act,fut,pl: 0 / -ИТЕСЬ | V 2p,act,fut,sg: 0 / -ИШЬСЯ | V 2p,act,pl,pres: -ИТЕСЬ / 0 | V 2p,act,pres,sg: -ИШЬСЯ / 0 | V 3p,act,fut,pl: 0 / -ЯТСЯ | V 3p,act,fut,sg: 0 / -ИТСЯ | V 3p,act,pl,pres: -ЯТСЯ / 0 | V 3p,act,pres,sg: -ИТСЯ / 0",
-        "comment": "the aspect imperf of the template; Flibusta: perf (verb_aspects.tsv)",
-        "wiktionary_fix": "заклиниться: {{гл ru 4a-ся}} → {{гл ru 4a-сяСВ}}",
+        "comment": "the aspect imperf of the template; Flibusta: perf (verb_aspects.tsv); check_wiktionary_fixes.py: the imperative заклинься of aot is not the заклинись of the template, check it before sending",
+        "wiktionary_fix": "проверить: заклиниться: {{гл ru 4a-ся}} → {{гл ru 4a-сяСВ}}",
         "wiktionary_status": ""
     },
     {
@@ -3668,7 +3668,7 @@
         "reason": "wiki_error",
         "differences": "ADV_PARTICIPLE act,pres: -ДЯСЬ / 0 | PARTICIPLE acc,act,anim,fem,inanim,pres,sg: -ДЯЩУЮСЯ / 0 | PARTICIPLE acc,act,anim,inanim,neu,pres,sg: -ДЯЩЕЕСЯ / 0 | PARTICIPLE acc,act,anim,mas,pres,sg: -ДЯЩЕГОСЯ / 0 | PARTICIPLE acc,act,anim,pl,pres: -ДЯЩИХСЯ / 0 | PARTICIPLE acc,act,inanim,mas,pres,sg: -ДЯЩИЙСЯ / 0 | PARTICIPLE acc,act,inanim,pl,pres: -ДЯЩИЕСЯ / 0 | PARTICIPLE act,anim,dat,fem,inanim,pres,sg: -ДЯЩЕЙСЯ / 0 | PARTICIPLE act,anim,dat,inanim,mas,pres,sg: -ДЯЩЕМУСЯ / 0 | PARTICIPLE act,anim,dat,inanim,neu,pres,sg: -ДЯЩЕМУСЯ / 0 | PARTICIPLE act,anim,dat,inanim,pl,pres: -ДЯЩИМСЯ / 0 | PARTICIPLE act,anim,fem,gen,inanim,pres,sg: -ДЯЩЕЙСЯ / 0 | PARTICIPLE act,anim,fem,inanim,ins,pres,sg: -ДЯЩЕЙСЯ -ДЯЩЕЮСЯ / 0 | PARTICIPLE act,anim,fem,inanim,nom,pres,sg: -ДЯЩАЯСЯ / 0 | PARTICIPLE act,anim,fem,inanim,pres,prp,sg: -ДЯЩЕЙСЯ / 0 | PARTICIPLE act,anim,gen,inanim,mas,pres,sg: -ДЯЩЕГОСЯ / 0 | PARTICIPLE act,anim,gen,inanim,neu,pres,sg: -ДЯЩЕГОСЯ / 0 | PARTICIPLE act,anim,gen,inanim,pl,pres: -ДЯЩИХСЯ / 0 | PARTICIPLE act,anim,inanim,ins,mas,pres,sg: -ДЯЩИМСЯ / 0 | PARTICIPLE act,anim,inanim,ins,neu,pres,sg: -ДЯЩИМСЯ / 0 | PARTICIPLE act,anim,inanim,ins,pl,pres: -ДЯЩИМИСЯ / 0 | PARTICIPLE act,anim,inanim,mas,nom,pres,sg: -ДЯЩИЙСЯ / 0 | PARTICIPLE act,anim,inanim,mas,pres,prp,sg: -ДЯЩЕМСЯ / 0 | PARTICIPLE act,anim,inanim,neu,nom,pres,sg: -ДЯЩЕЕСЯ / 0 | PARTICIPLE act,anim,inanim,neu,pres,prp,sg: -ДЯЩЕМСЯ / 0 | PARTICIPLE act,anim,inanim,nom,pl,pres: -ДЯЩИЕСЯ / 0 | PARTICIPLE act,anim,inanim,pl,pres,prp: -ДЯЩИХСЯ / 0 | V 1p,act,fut,pl: 0 / -ДИМСЯ | V 1p,act,fut,sg: 0 / -ЖУСЬ | V 1p,act,pl,pres: -ДИМСЯ / 0 | V 1p,act,pres,sg: -ЖУСЬ / 0 | V 2p,act,fut,pl: 0 / -ДИТЕСЬ | V 2p,act,fut,sg: 0 / -ДИШЬСЯ | V 2p,act,pl,pres: -ДИТЕСЬ / 0 | V 2p,act,pres,sg: -ДИШЬСЯ / 0 | V 3p,act,fut,pl: 0 / -ДЯТСЯ | V 3p,act,fut,sg: 0 / -ДИТСЯ | V 3p,act,pl,pres: -ДЯТСЯ / 0 | V 3p,act,pres,sg: -ДИТСЯ / 0",
         "comment": "the aspect imperf of the template; Flibusta: perf (verb_aspects.tsv)",
-        "wiktionary_fix": "отгородиться: {{гл ru 4c-т-ся}} → {{гл ru 4c-т-сяСВ}}",
+        "wiktionary_fix": "отгородиться: {{гл ru 4c-т-ся|основа=отгород|основа1=отгоро́д|основа2=отгорож}} → {{гл ru 4c-т-сяСВ|основа=отгород|основа1=отгорож|основа2=отгоро́д}} (у варианта СВ основа1 — с чередованием, основа2 — ударная; иначе отгоро́ду́сь)",
         "wiktionary_status": ""
     },
     {
@@ -4648,7 +4648,7 @@
         "pos": "V",
         "reason": "wiki_error",
         "differences": "V 2p,act,imp,sg: -ЬСЯ / -ИСЬ",
-        "comment": "the imperative выпучься of Wiktionary against выпучись of aot, flibusta: the form of aot (imperatives.tsv)",
+        "comment": "the imperative выпучься of Wiktionary against выпучись of aot, flibusta: the form of aot (imperatives.tsv); check_wiktionary_fixes.py: the template gives the plural выпучитесь, aot has выпучьтесь (aot is not consistent)",
         "wiktionary_fix": "выпучиться: {{гл ru 4a-ш-сяСВ}} → {{гл ru 4a-ш-и-сяСВ}} (повелительное выпучись)",
         "wiktionary_status": ""
     },
@@ -25079,7 +25079,7 @@
         "reason": "wiki_error",
         "differences": "N acc,fem,pl: -ВИРОВОК / -АВИРОВКИ | N fem,gen,pl: -ВИРОВОК / -АВИРОВОК",
         "comment": "the animacy of the template; corpus: на/про/через/за + the genitive plural 0, the nominative plural 12 (на гравировки рун); aot agrees with the corpus (noun_animacy.tsv)",
-        "wiktionary_fix": "гравировка: {{сущ ru f a 3*a}} → {{сущ ru f ina 3*a}} (неодушевлённое)",
+        "wiktionary_fix": "гравировка: {{сущ ru f a 3*a}} → {{сущ ru f ina 3*a}} (неодушевлённое); и опечатка: |основа1=грвиро́вок → |основа1=гравиро́вок",
         "wiktionary_status": ""
     },
     {
@@ -25141,7 +25141,7 @@
         "pos": "N",
         "reason": "wiki_error",
         "differences": "N acc,mas,pl: -ЕЙ / -И | N acc,mas,sg: -Я / -Ь | N mas,nom,pl: -Я / -И",
-        "comment": "the animacy of the template; corpus: на/про/через/за + the genitive plural 1, the nominative plural 45 (через распределители МГБ); aot agrees with the corpus (noun_animacy.tsv)",
+        "comment": "the animacy of the template; corpus: на/про/через/за + the genitive plural 1, the nominative plural 45 (через распределители МГБ); aot agrees with the corpus (noun_animacy.tsv); check_wiktionary_fixes.py: the nominative plural распределителя́ (①) of the template is another difference, the animacy fix is right",
         "wiktionary_fix": "распределитель: {{сущ ru m a 2c(1)}} → {{сущ ru m ina 2c(1)}} (неодушевлённое)",
         "wiktionary_status": ""
     },
@@ -25223,7 +25223,7 @@
         "reason": "wiki_error",
         "differences": "N acc,mas,pl: -И / -ЕЙ | N acc,mas,sg: - / -А",
         "comment": "the animacy of the template; corpus: на/про/через/за + the genitive plural 9, the nominative plural 0 (набеги на апашей); aot agrees with the corpus (noun_animacy.tsv)",
-        "wiktionary_fix": "апаш: {{сущ ru m ina 4a прил ru 0}} → {{сущ ru m a 4a прил ru 0}} (одушевлённое)",
+        "wiktionary_fix": "апаш (существительное): {{сущ ru m ina 4a}} → {{сущ ru m a 4a}} (одушевлённое)",
         "wiktionary_status": ""
     },
     {
@@ -26168,6 +26168,42 @@
         "reason": "convention",
         "differences": "N: only wiki",
         "comment": "aot gives люди, людей, людям, людьми, людях as the plural of ЧЕЛОВЕК (suppletive), the article человек of Wiktionary too (the column обычное of its table); Wiktionary has also the article люди (сущ ru m a-люди) and the letter name люди; not added",
+        "wiktionary_fix": "",
+        "wiktionary_status": ""
+    },
+    {
+        "lemma": "ПАХНУТЬ",
+        "pos": "V",
+        "reason": "wiki_error",
+        "differences": "type: intrans / trans",
+        "comment": "transitive in Wiktionary; no direct object in 18 contexts (пахло духами, пахнет похлебкой), no passive participle (verb_transitivity.tsv); the past пахла / пахнула is another question",
+        "wiktionary_fix": "пахнуть: добавить |НП=1 (непереходный: нет прямого дополнения и страдательных причастий)",
+        "wiktionary_status": ""
+    },
+    {
+        "lemma": "ЗДРАВСТВОВАТЬ",
+        "pos": "V",
+        "reason": "wiki_error",
+        "differences": "type: intrans / trans",
+        "comment": "transitive in Wiktionary, with passive participles (здравствуемый); no direct object in 18 contexts (да здравствует король), no passive participle in the corpus (verb_transitivity.tsv)",
+        "wiktionary_fix": "здравствовать: добавить |НП=1 (непереходный: нет прямого дополнения и страдательных причастий)",
+        "wiktionary_status": ""
+    },
+    {
+        "lemma": "БЕЖАТЬ",
+        "pos": "V",
+        "reason": "wiki_doubtful",
+        "differences": "type: intrans / trans",
+        "comment": "transitive in Wiktionary; «бежать марафон, кросс, дистанцию» (1004) is the accusative of distance, no passive participle; not sent (verb_transitivity.tsv)",
+        "wiktionary_fix": "",
+        "wiktionary_status": ""
+    },
+    {
+        "lemma": "СЛУЖИТЬ",
+        "pos": "V",
+        "reason": "wiki_doubtful",
+        "differences": "type: trans / intrans",
+        "comment": "intransitive in Wiktionary; «служить литургию, молебен, панихиду» (9833 in the corpus) is a direct object: Wiktionary lacks the transitive meaning; not sent (verb_transitivity.tsv)",
         "wiktionary_fix": "",
         "wiktionary_status": ""
     }

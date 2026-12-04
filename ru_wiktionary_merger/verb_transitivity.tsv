@@ -1,0 +1,8 @@
+# the verbs whose transitivity differs in aot and Wiktionary; tests in the corpus: the passive participles (`крикнутое слово`) and the direct object in the accusative without a preposition (`отвечать урок`), read in contexts; the quoted speech (`крикнуть ура`), the accusative of time or distance (`бежать марафон`) are not objects
+lemma	aot	wiktionary	decision	evidence
+КРИКНУТЬ	intrans	trans	trans	the passive participle, about 10 contexts: «лозунги, крикнутые на тысячах митингов», «грязное слово, крикнутое соседкой», «на вяло крикнутое оскорбление»
+ОТВЕЧАТЬ	intrans	trans	trans	«отвечать урок» 889 («вызвала отвечать урок», «отказался отвечать урок»), the passive participle «отвечаемые уроки», «редко отвечаемые вопросы»
+ПАХНУТЬ	intrans	trans	intrans	no object in 18 contexts («пахло духами», «пахнет похлебкой»), no passive participle («пахнутый» are «рас-пахнутый» broken by a hyphen): a wiki_error
+ЗДРАВСТВОВАТЬ	intrans	trans	intrans	no object in 18 contexts («да здравствует король», «здравствуйте»), no passive participle: a wiki_error
+БЕЖАТЬ	intrans	trans	intrans	«бежать марафон, кросс, дистанцию» 1004 is the accusative of distance, no passive participle; wiki_doubtful, not sent
+СЛУЖИТЬ	trans	intrans	trans	«служить литургию, молебен, панихиду» 9833: Wiktionary lacks the transitive meaning; wiki_doubtful, not sent

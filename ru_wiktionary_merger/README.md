@@ -258,6 +258,16 @@ has `|2в=1`: `мобилизовать`), the imperative (the variant `-ь`, `-
 with a passive participle (`добавить |НП=1`: `стекать`), otherwise `проверить: ...`. The template names are checked
 against the templates of the dump; edit one article and look at the preview before the next ones of the same kind.
 
+`python check_wiktionary_fixes.py` checks the fixes that change the inflection template: the template of the article
+with its parameters (or the parameters of the fix) gets the new name and is expanded with `wikitextprocessor`, as the
+page would be rendered after the edit; the expanded table must have every personal form and imperative of aot for a
+verb, every form for a noun (`result/wiktionary_fixes_check.tsv`; the obsolete forms and the inclusive imperative
+`-емте` are not asked). Renaming the template alone is not always enough: `{{гл ru 4c-т-ся}}` → `{{гл ru 4c-т-сяСВ}}`
+gave `загоро́ду́сь`, the variant `СВ` takes the alternated stem from `основа1` and the stressed one from `основа2`
+(`находиться`, `рассердиться`), the fix of `загородиться`, `отгородиться` swaps them. 2026-12-04: 108 of 112 fixes are
+right; `апаш` was written with the template of the adjective homonym, `гравировка` has a misprint `основа1=грвиро́вок`
+too; `заклиниться` (the imperative) is to be checked.
+
 ## The plural of nouns with sing_tant
 ```
 python add_sing_tant_plurals.py --input ../data/Russian/morphs.json --output ../data/Russian/morphs.json
@@ -1010,3 +1020,23 @@ The first definition of a personal name is found in more forms (`extract_from_du
 (`Ольга`), `# Распространённое мужское имя` (`Анисим`), `# мужское и женское имя`, `# {{гипокор.|ru|Василий}}`
 (`Вася`): 21797 names instead of 20370. Chekhov: 25.97% -> 25.53%, after the choice 1.92% -> 1.44%. Left: `Андреич`,
 `Мойсеич` (no article in Wiktionary), `Вася` (Wiktionary: also Василиса, of both genders).
+
+## Transitivity of verbs
+```
+python set_verb_transitivity.py --input ../data/Russian/morphs.json --output ../data/Russian/morphs.json
+slf_convert --to-mrd --slf empty.slf --mwz ../data/Russian/project.mwz --user guest
+```
+The transitivity of a verb (the type grammems `trans`, `intrans`) differs in aot and Wiktionary in 138 word forms of
+Chekhov (501 tokens), in both directions. The decisions are in `verb_transitivity.tsv`, by two corpus tests read in
+contexts: the passive participles (`крикнутое слово`) and the direct object in the accusative without a preposition
+(`отвечать урок`); the quoted speech (`крикнуть ура`), the accusative of time or distance (`бежать марафон`) are not
+objects. The first six verbs:
+- `крикнуть`, `отвечать` are transitive as in Wiktionary (`лозунги, крикнутые на митингах`, `грязное слово, крикнутое
+  соседкой`; `отвечать урок` 889, `отвечаемые уроки`), aot is changed;
+- `пахнуть`, `здравствовать` are intransitive (no object in 18 contexts, no passive participle): `wiki_error`
+  `добавить |НП=1` in `compare_decisions.json`;
+- `бежать` (`бежать марафон` 1004: the accusative of distance) and `служить` (`служить литургию, молебен` 9833: a
+  direct object, Wiktionary lacks the meaning) are `wiki_doubtful`, not sent.
+The decisions on the type grammems have the differences `type: <aot> / <wiki>`: they match no pair of
+`pairs.tsv` (the type grammems are compared in `type_grammems.tsv`) and do not accept other differences of the pair.
+Chekhov: 25.53% -> 25.37%, after the choice 1.44% -> 1.28%.
