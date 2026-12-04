@@ -1122,3 +1122,21 @@ The new lemma `го` (the interjection) broke `Павла I-го`: Mapost `ILeDe
 the numeral of `Cifrdef`; now it skips numerals. `Cifrdef` worked by chance before: in `rus_numerals.cpp` the Roman
 number of 400 was `I` (`CD` in the wrong field) and that of 18 `XIII`; now a Roman number with an ending is ordinal,
 `ОДИН` gets all genders only without an ending (`1`, not `1-го`).
+
+## Double animacy
+```
+python merge_double_animacy.py --input ../data/Russian/morphs.json --output ../data/Russian/morphs.json
+slf_convert --pack --mwz ../data/Russian/project.mwz
+```
+The index of Zaliznyak gives both animacies in 64 Wiktionary nouns (`микроб`: `мо//м, 1a`, `бацилла`: `ж//жо 1a`,
+`спойлер`: `м 1a//мо 1a`, `лицо`: `с 5d//со 5d`): both accusatives are right (`выделили микробов` and `микробы`).
+aot had two ways: 735 pairs of lemmas `anim` + `inanim` with the same forms apart from the accusative, and one lemma
+with the type `anim,inanim` and both accusatives (БАКТЕРИЯ, about 16 lemmas). Of the 735 pairs Wiktionary confirms
+27 by one article of double animacy; 322 are homonyms with two articles (БОЕВИК the film and the fighter), 323 have
+one animacy in Wiktionary. The user decided (2026-12-04) to follow Wiktionary: the 27 pairs became one lemma
+`anim,inanim` (МИКРОБ, БАЦИЛЛА, АНАЭРОБ, ЛИЦО, ТУЗ, ЧЛЕН), 13 lemmas of `add_wiki_lemmas.py` with both accusatives
+(МАЙНЕР, ФРЕНД, НОУНЕЙМ) got the type `anim,inanim`; `export_slf.py` gives such a noun `$type_grm = anim,inanim`
+(`src.slf.double_animacy`). Not changed: ОРЁЛ (aot has ОРЁЛ `anim` and ОРЕЛ `inanim`), the lemmas of one animacy in
+aot (СОБАКА, СПИКЕР, СПОЙЛЕР, РИККЕТСИЯ: candidates). No new gramcodes: the accusative of a noun has no animacy.
+The agreement of an adjective with such a noun (`RusGramTab::GleicheGenderNumberCase`) ignores the animacy, it took
+`inanim` before (`вижу этих бактерий` failed).

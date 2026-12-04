@@ -204,6 +204,24 @@ def all_forms_equal(forms: Dict[str, List[str]]) -> bool:
 USUAL_CASES = {f"{case}-{number}" for case in ("nom", "gen", "dat", "acc", "ins", "prp") for number in ("sg", "pl")}
 
 
+# a gender with `о` is animate: `мо//м`, `ж//жо`, `м 1a//мо 1a` (спойлер), `с 5d//со 5d` (лицо), `f ina//a 3*a`
+DOUBLE_ANIMACY_GENDER = re.compile(r"(?<![а-яa-z])(мо|м|жо|ж|со|с)(?![а-яa-z])")
+
+
+def double_animacy(morpho: dict) -> bool:
+    """
+    The index of Zaliznyak gives both animacies (`{{сущ-ru|ма́йнер|мо//м 1a}}`): `майнера` and `майнер` are both
+    the accusative; aot gives such a noun one lemma `anim,inanim` (БАКТЕРИЯ, МИКРОБ, the user decided 2026-12-04).
+    """
+    index = (morpho.get("alternate") or {}).get("index") or morpho.get("info", {}).get("2", "") or ""
+    if "//" not in index:
+        return False
+    if re.search(r"\bina//a\b|\ba//ina\b", index):
+        return True
+    animacies = {gender.endswith("о") for gender in DOUBLE_ANIMACY_GENDER.findall(index)}
+    return animacies == {True, False}
+
+
 def noun_paradigm(article: dict) -> Tuple[Optional[TParadigm], str]:
     """
     Nouns: the grammems are taken from the line under the rendered table (`morpho.rendered_grammems`: gender,
@@ -216,6 +234,8 @@ def noun_paradigm(article: dict) -> Tuple[Optional[TParadigm], str]:
     gender = rendered["gender"] or next((GENDERS[w] for w in words if w in GENDERS), None)
     animacy = ("anim" if rendered["animate"] else "inanim") if rendered["animate"] is not None else \
         "anim" if "a" in words else "inanim" if "ina" in words else ""
+    if double_animacy(morpho):
+        animacy = BOTH_ANIMACY
     # `pt=1` of the article: plurale tantum (`чары`, `чувяки`), the line under the table does not always say it
     plural_only = rendered["plural_only"] or "pt" in words or bool(morpho["info"].get("pt", "").strip())
     singular_only = not plural_only and (rendered["singular_only"] or bool(morpho["info"].get("st", "").strip()))

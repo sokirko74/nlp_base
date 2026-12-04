@@ -475,6 +475,10 @@ grammems_mask_t CRusGramTab::GleicheGenderNumberCase(const char* common_gram_cod
 		// нет сведений об одушевленности
 		return Gleiche(GenderNumberCaseRussian, gram_code_noun, gram_code_adj);
 	else
+		if ((GetLine(GramcodeToLineIndex(common_gram_code_noun))->m_Grammems & rAllAnimative) == rAllAnimative)
+			// двойная одушевленность (БАКТЕРИЯ, МИКРОБ): "вижу этих бактерий" и "вижу эти бактерии"
+			return Gleiche(GenderNumberCaseRussian, gram_code_noun, gram_code_adj);
+		else
 		if ((GetLine(GramcodeToLineIndex(common_gram_code_noun))->m_Grammems & _QM(rNonAnimative)) > 0)
 			// неодушевленный
 			return Gleiche(GenderNumberCaseNotAnimRussian, gram_code_noun, gram_code_adj);
