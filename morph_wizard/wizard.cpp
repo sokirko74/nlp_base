@@ -1102,7 +1102,7 @@ AGAIN:
 
 void MorphoWizard::pack() {
     std::map<int, int> OldFlexiaModelsToNewFlexiaModels;
-    std::map<int, int> OldAccentModelsToNewAccentModels;
+    std::map<uint32_t, int> OldAccentModelsToNewAccentModels; // (accent model << 16) + flexia model
     std::map<int, int> OldPrefixSetsToNewPrefixSets;
 
     if (HasMeter()) {
@@ -1113,17 +1113,26 @@ void MorphoWizard::pack() {
     {
         LOGD << "finding all used flexia and accent models";
         std::set<uint16_t> UsedFlexiaModels;
-        std::set<uint16_t> UsedAccentModels;
+        // an accent model with the flexia model it is used with: the accents are permuted as the endings are sorted
+        std::set<std::pair<uint16_t, uint16_t>> UsedAccentModels;
         std::set<uint16_t> UsedPrefixSets;
         for (lemma_iterator_t lemm_it = m_LemmaToParadigm.begin(); lemm_it != m_LemmaToParadigm.end(); lemm_it++) {
             UsedFlexiaModels.insert(lemm_it->second.m_FlexiaModelNo);
-            UsedAccentModels.insert(lemm_it->second.m_AccentModelNo);
+            UsedAccentModels.insert({ lemm_it->second.m_AccentModelNo, lemm_it->second.m_FlexiaModelNo });
             for (const auto& part : lemm_it->second.m_NextParts) {
                 UsedFlexiaModels.insert(part.m_FlexiaModelNo);
-                UsedAccentModels.insert(part.m_AccentModelNo);
+                UsedAccentModels.insert({ part.m_AccentModelNo, part.m_FlexiaModelNo });
             }
             UsedPrefixSets.insert(lemm_it->second.m_PrefixSetNo);
         };
+
+        LOGD << "sorting the endings of flexia models";
+        // the order of parse_slf (the scripts that edit morphs.json add endings at the end): the models that
+        // differ only by the order of the endings become equal and are merged below
+        std::vector<std::vector<size_t>> orders(m_FlexiaModels.size());
+        for (size_t i = 0; i < m_FlexiaModels.size(); i++) {
+            orders[i] = m_FlexiaModels[i].SortByGramtab(m_pGramTab);
+        }
 
 
         LOGD << "creating new flexia models without unused items";
@@ -1152,13 +1161,25 @@ void MorphoWizard::pack() {
             }
         m_FlexiaModels = NewParadigms;
 
-        LOGD << "creating new accent models without unused items";
+        LOGD << "creating new accent models without unused items, in the order of the sorted endings";
         std::vector<CAccentModel> NewAccentModels;
-        for (size_t k = 0; k < m_AccentModels.size(); k++)
-            if (UsedAccentModels.find((uint16_t)k) != UsedAccentModels.end()) {
-                NewAccentModels.push_back(m_AccentModels[k]);
-                OldAccentModelsToNewAccentModels[(int)k] = (int)NewAccentModels.size() - 1;
+        std::map<std::vector<BYTE>, uint16_t> AccentModelIndex;
+        for (const auto& [AccentModelNo, FlexiaModelNo] : UsedAccentModels) {
+            if (AccentModelNo == UnknownAccentModelNo) continue;
+            CAccentModel AccentModel = m_AccentModels[AccentModelNo];
+            AccentModel.Permute(orders[FlexiaModelNo]);
+            auto it = AccentModelIndex.find(AccentModel.m_Accents);
+            uint16_t NewNo;
+            if (it == AccentModelIndex.end()) {
+                NewNo = (uint16_t)NewAccentModels.size();
+                NewAccentModels.push_back(AccentModel);
+                AccentModelIndex[AccentModel.m_Accents] = NewNo;
             }
+            else {
+                NewNo = it->second;
+            }
+            OldAccentModelsToNewAccentModels[((uint32_t)AccentModelNo << 16) + FlexiaModelNo] = NewNo;
+        }
         m_AccentModels = NewAccentModels;
 
         LOGD << "creating new prefix sets";
@@ -1179,13 +1200,13 @@ void MorphoWizard::pack() {
         std::map<int, int>::const_iterator flex_it = OldFlexiaModelsToNewFlexiaModels.find(lemm_it->second.m_FlexiaModelNo);
         assert(flex_it != OldFlexiaModelsToNewFlexiaModels.end());
 
-        auto new_accent_model_no = [&](uint16_t AccentModelNo) -> uint16_t {
+        auto new_accent_model_no = [&](uint16_t AccentModelNo, uint16_t FlexiaModelNo) -> uint16_t {
             if (AccentModelNo == UnknownAccentModelNo) return AccentModelNo;
-            std::map<int, int>::const_iterator accent_it = OldAccentModelsToNewAccentModels.find(AccentModelNo);
+            auto accent_it = OldAccentModelsToNewAccentModels.find(((uint32_t)AccentModelNo << 16) + FlexiaModelNo);
             assert(accent_it != OldAccentModelsToNewAccentModels.end());
             return accent_it->second;
         };
-        uint16_t AccentModelNo = new_accent_model_no(lemm_it->second.m_AccentModelNo);
+        uint16_t AccentModelNo = new_accent_model_no(lemm_it->second.m_AccentModelNo, lemm_it->second.m_FlexiaModelNo);
 
         uint16_t PrefixSetNo = lemm_it->second.m_PrefixSetNo;
         if (PrefixSetNo != UnknownPrefixSetNo) {
@@ -1203,7 +1224,7 @@ void MorphoWizard::pack() {
             PrefixSetNo);
         for (const auto& part : lemm_it->second.m_NextParts) {
             NewInfo.m_NextParts.push_back({ (uint16_t)OldFlexiaModelsToNewFlexiaModels[part.m_FlexiaModelNo],
-                new_accent_model_no(part.m_AccentModelNo) });
+                new_accent_model_no(part.m_AccentModelNo, part.m_FlexiaModelNo) });
         }
 
         NewLemmaToParadigm.insert(std::make_pair(lemm_it->first, NewInfo));

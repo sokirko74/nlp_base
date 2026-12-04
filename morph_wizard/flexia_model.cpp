@@ -1,5 +1,6 @@
 #include <algorithm>
 #include "flexia_model.h"
+#include "nlp_base/agramtab/agramtab.h"
 #include "../common/util_classes.h"
 
 const char FlexModelCommDelim[] = "q//q";
@@ -161,3 +162,30 @@ CFlexiaModel& CFlexiaModel::FromString(const std::string& s) {
     return *this;
 }
 
+
+
+std::vector<size_t> CFlexiaModel::SortByGramtab(const CAgramtab* gramtab, const std::vector<BYTE>* accents) {
+    std::vector<size_t> order(m_Flexia.size());
+    for (size_t i = 0; i < order.size(); i++) order[i] = i;
+    if (order.size() < 2) return order;
+    if (accents && accents->size() != m_Flexia.size()) accents = nullptr;
+    std::vector<size_t> lines(m_Flexia.size());
+    for (size_t i = 0; i < m_Flexia.size(); i++)
+        lines[i] = gramtab->GetSourceLineNo(m_Flexia[i].m_Gramcode.c_str());
+    // the lemma stays the first
+    std::stable_sort(order.begin() + 1, order.end(), [&](size_t a, size_t b) {
+        if (lines[a] != lines[b]) return lines[a] < lines[b];
+        const CMorphForm& x = m_Flexia[a];
+        const CMorphForm& y = m_Flexia[b];
+        int c = x.m_FlexiaStr.compare(y.m_FlexiaStr);
+        if (c != 0) return c < 0;
+        c = x.m_PrefixStr.compare(y.m_PrefixStr);
+        if (c != 0) return c < 0;
+        return accents && (*accents)[a] < (*accents)[b];
+    });
+    std::vector<CMorphForm> sorted;
+    sorted.reserve(m_Flexia.size());
+    for (auto i : order) sorted.push_back(m_Flexia[i]);
+    m_Flexia = sorted;
+    return order;
+}

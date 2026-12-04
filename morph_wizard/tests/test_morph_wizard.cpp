@@ -121,6 +121,68 @@ TEST_CASE("pack_keeps_wiktionary_models") {
 	CHECK("сущ ru m ina 1a;сущ ru m ina 1b;сущ ru m ina 1c" == copy.m_WiktionaryMorphTemplate);
 }
 
+TEST_CASE("pack_sorts_endings") {
+	auto path = fs::path(TEST_FOLDER) / "Russian1" / "project.mwz";
+	MorphoWizard wizard;
+	wizard.load_wizard(path.string(), "guest", false, false, false);
+	int error_line;
+	// parse_slf sorts: the lemma first, then by the gramtab line, the ending
+	wizard.add_lemma_to_dict("ко'т N sg\nкоты' N pl\nкота' N sg", "", "", error_line);
+	auto w = wizard.find_lemm("КОТ", false);
+	REQUIRE(1 == w.size());
+	CParadigmInfo kot = w[0]->second;
+	const CFlexiaModel sorted = wizard.m_FlexiaModels[kot.m_FlexiaModelNo];
+	const CAccentModel accents = wizard.m_AccentModels[kot.m_AccentModelNo];
+	REQUIRE(3 == sorted.m_Flexia.size());
+	CFlexiaModel copy = sorted;
+	CHECK(std::vector<size_t>({ 0, 1, 2 }) == copy.SortByGramtab(wizard.m_pGramTab));
+
+	// a script appended the endings in another order: the same model, the accents in the same order as the endings
+	CFlexiaModel unsorted = sorted;
+	std::swap(unsorted.m_Flexia[1], unsorted.m_Flexia[2]);
+	CAccentModel unsorted_accents = accents;
+	std::swap(unsorted_accents.m_Accents[1], unsorted_accents.m_Accents[2]);
+	unsorted_accents.m_Accents[0] = 7; // differs from the accent model of КОТ until it is permuted back
+	wizard.m_FlexiaModels.push_back(unsorted);
+	wizard.m_AccentModels.push_back(unsorted_accents);
+	CParadigmInfo kit((uint16_t)wizard.m_FlexiaModels.size() - 1, (uint16_t)wizard.m_AccentModels.size() - 1,
+		kot.m_SessionNo, kot.m_AuxAccent, "", UnknownPrefixSetNo);
+	wizard.m_LemmaToParadigm.insert({ "КИТ", kit });
+
+	wizard.pack();
+	auto k1 = wizard.find_lemm("КОТ", false)[0]->second;
+	auto k2 = wizard.find_lemm("КИТ", false)[0]->second;
+	CHECK(k1.m_FlexiaModelNo == k2.m_FlexiaModelNo);
+	CHECK(sorted == wizard.m_FlexiaModels[k2.m_FlexiaModelNo]);
+	auto expected = accents;
+	expected.m_Accents[0] = 7;
+	CHECK(expected == wizard.m_AccentModels[k2.m_AccentModelNo]);
+	CHECK(accents == wizard.m_AccentModels[k1.m_AccentModelNo]);
+}
+
+// The endings of every flexia model of the dictionaries are in the order of parse_slf (SortByGramtab): a script
+// that edits morphs.json can append an ending at the end, `slf_convert --pack` sorts the models again.
+TEST_CASE("dictionaries_are_sorted") {
+	for (std::string language : { "Russian", "German", "English" }) {
+		auto path = fs::path(TEST_FOLDER) / ".." / ".." / "data" / language / "project.mwz";
+		MorphoWizard wizard;
+		wizard.load_wizard(path.string(), "guest", false, false, false);
+		size_t unsorted = 0;
+		for (size_t i = 0; i < wizard.m_FlexiaModels.size(); i++) {
+			CFlexiaModel copy = wizard.m_FlexiaModels[i];
+			auto order = copy.SortByGramtab(wizard.m_pGramTab);
+			if (!std::is_sorted(order.begin(), order.end())) {
+				if (unsorted < 5) {
+					MESSAGE(language << ": the flexia model " << i << " is not sorted, run slf_convert --pack");
+				}
+				unsorted++;
+			}
+		}
+		INFO(language);
+		CHECK(0 == unsorted);
+	}
+}
+
 TEST_CASE("slf_parts") {
 	auto path = fs::path(TEST_FOLDER) / "Russian1" / "project.mwz";
 	MorphoWizard wizard;

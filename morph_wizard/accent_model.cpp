@@ -24,3 +24,12 @@ CAccentModel& CAccentModel::FromString(const std::string& s) {
     return *this;
 
 }
+
+
+void CAccentModel::Permute(const std::vector<size_t>& order) {
+    if (order.size() != m_Accents.size()) return;
+    std::vector<BYTE> accents;
+    accents.reserve(order.size());
+    for (auto i : order) accents.push_back(m_Accents[i]);
+    m_Accents = accents;
+}

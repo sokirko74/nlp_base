@@ -1,50 +1,10 @@
+#include <tuple>
 #include "nlp_base/agramtab/agramtab.h"
 #include "flexia_model.h"
 #include "accent_model.h"
 #include "paradigm_consts.h"
 #include "paradigm_info.h"
 #include "nlp_base/common/util_classes.h"
-
-struct AncodeLess
-{
-    const CAgramtab* m_pGramTab;
-    
-    AncodeLess(const CAgramtab* pGramTab) {
-        m_pGramTab = pGramTab;
-    }
-
-    bool operator()(const std::string& s1, const std::string& s2) const {
-        return m_pGramTab->GetSourceLineNo(s1.c_str()) < m_pGramTab->GetSourceLineNo(s2.c_str());
-    }
-
-
-};
-
-
-
-struct CSlfLineByAncode {
-    std::string m_Form;
-    BYTE m_AccentByte;
-    std::string m_Prefix;
-};
-
-
-
-//----------------------------------------------------------------------------
-// при добавлении парадигмы производится сортировка сначала по граммемам, 
-//		при совпадающих граммемах - по формам,
-//		при совпадающих формах - по ударениям
-// изменено Кецарисом [12/Apr/2004]
-//----------------------------------------------------------------------------
-struct CSlfLineByAncodeLess {
-    bool operator()(const CSlfLineByAncode& s1, const CSlfLineByAncode& s2) const {
-        int c = s1.m_Form.compare(s2.m_Form);
-        if (c != 0) return c < 0;
-        c = s1.m_Prefix.compare(s2.m_Prefix);
-        if (c != 0) return c < 0;
-        return s1.m_AccentByte < s2.m_AccentByte;
-    }
-};
 
 static BYTE get_accented_vowels_index(std::string& form, BYTE& aux_accent_offset) {
     BYTE result_offset = UnknownAccent;
@@ -89,15 +49,22 @@ static BYTE get_accented_vowels_index(std::string& form, BYTE& aux_accent_offset
 }
 
 
-typedef std::set<CSlfLineByAncode, CSlfLineByAncodeLess> SlfLineSet;
-typedef std::map<std::string, SlfLineSet, AncodeLess> Gramcode2SlfLineMap;
+struct CSlfLine {
+    std::string m_Gramcode;
+    std::string m_Form;
+    BYTE m_AccentByte;
+    std::string m_Prefix;
+    bool operator<(const CSlfLine& x) const {
+        return std::tie(m_Gramcode, m_Form, m_Prefix, m_AccentByte) < std::tie(x.m_Gramcode, x.m_Form, x.m_Prefix, x.m_AccentByte);
+    }
+};
 
 void parse_slf(const CAgramtab* gramtab, const std::string& s, std::string& lemm, CFlexiaModel& FlexiaModel, CAccentModel& AccentModel, BYTE& aux_accent_offset, int& line_no_err)  {
-    AncodeLess ancode_less(gramtab);
     StringTokenizer lines(s.c_str(), "\r\n");
 
     std::string lemm_gramcode;
-    Gramcode2SlfLineMap Paradigm(ancode_less);
+    std::vector<CSlfLine> Paradigm;
+    std::set<CSlfLine> uniq;
     size_t CommonLeftPartSize = lemm.size();
     BYTE LemmaAccentByte;
     aux_accent_offset = UnknownAccent;
@@ -172,16 +139,9 @@ void parse_slf(const CAgramtab* gramtab, const std::string& s, std::string& lemm
             CommonLeftPartSize = form.length();
         }
         else {
-            CSlfLineByAncode Line;
-            Line.m_AccentByte = accent;
-            Line.m_Form = form;
-            Line.m_Prefix = Prefix;
-
-            SlfLineSet slfset;
-            slfset.insert(Line);
-            std::pair<Gramcode2SlfLineMap::iterator, bool> p = Paradigm.insert(std::make_pair(gramcode, slfset));
-            if (!p.second) {
-                p.first->second.insert(Line);
+            CSlfLine Line{ gramcode, form, accent, Prefix };
+            if (uniq.insert(Line).second) {
+                Paradigm.push_back(Line);
             }
 
             //  calculating the common left part  of  all wordforms
@@ -211,15 +171,13 @@ void parse_slf(const CAgramtab* gramtab, const std::string& s, std::string& lemm
     FlexiaModel.m_Flexia.push_back(CMorphForm(lemm_gramcode, lemm.substr(CommonLeftPartSize), ""));
     AccentModel.m_Accents.push_back(LemmaAccentByte);
 
-    //  adding the rest paradigm ordered by ancode
-    for (auto& [gramcode, slf_set]: Paradigm) {
-        for (auto& l : slf_set) {
-            std::string flexia = l.m_Form.substr(CommonLeftPartSize);
-            FlexiaModel.m_Flexia.push_back(CMorphForm(gramcode, flexia, l.m_Prefix));
-            AccentModel.m_Accents.push_back(l.m_AccentByte);
-        }
-    };
-
+    for (auto& l : Paradigm) {
+        FlexiaModel.m_Flexia.push_back(CMorphForm(l.m_Gramcode, l.m_Form.substr(CommonLeftPartSize), l.m_Prefix));
+        AccentModel.m_Accents.push_back(l.m_AccentByte);
+    }
+    // the lemma first, the other forms by the gramcode lines of gramtab.json, the endings, the prefixes, the accents
+    std::vector<size_t> order = FlexiaModel.SortByGramtab(gramtab, &AccentModel.m_Accents);
+    AccentModel.Permute(order);
 }
 
 // Parses a word that can consist of several parts separated by empty lines, the flexias of all parts are relative

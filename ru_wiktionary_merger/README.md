@@ -1108,9 +1108,15 @@ conventions of aot, otherwise they made new models differing by one ending: the 
 first part of a compound (`абгазно-`, `A compos`), the inclusive imperative (`-мте`, `-мтесь`) is `arch`. Added
 98960 lemmas, 26 new flexia models (each of at least 10 lemmas).
 
-MorphWizard does not sort the endings of a flexia model: a model is equal to another only with the same endings in the
-same order, so aot had 373 models repeating the endings of another one in another order before, the new lemmas added
-309 more (to be studied).
+## The order of the endings of a flexia model
+A model is equal to another only with the same endings in the same order. The order is that of `parse_slf` since 2004
+(`CFlexiaModel::SortByGramtab`): the lemma first, then by the line of the gramcode in `gramtab.json`, the ending, the
+prefix, the accent. The scripts of this folder that edit `morphs.json` directly appended the endings at the end (since
+2026-11-12: the obsolete gerunds, `-мте`, `ракетно-`, the short forms), so 919 Russian models were unsorted and 380 of
+them repeated another model. Now `slf_convert --pack` sorts all models (and permutes their accent models), the equal
+ones are merged: Russian 3791 -> 3411 flexia models, 2548 -> 2508 accent models; German 1319 -> 1239; the forms of
+every lemma are the same. **After a script that edits `morphs.json`, run `slf_convert --pack`**: the test
+`dictionaries_are_sorted` of `MorpWizardTest` fails if a model of a dictionary is not sorted.
 
 The new lemma `го` (the interjection) broke `Павла I-го`: Mapost `ILeDefLe` (`iPhone-а`) lemmatized `го` and replaced
 the numeral of `Cifrdef`; now it skips numerals. `Cifrdef` worked by chance before: in `rus_numerals.cpp` the Roman

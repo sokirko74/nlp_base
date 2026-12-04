@@ -15,5 +15,7 @@ struct CAccentModel
 	};
 	CAccentModel& FromJson(const rapidjson::Value& inj);
 	CAccentModel& FromString(const std::string& s);
+	// the accents in the new order of the endings (CFlexiaModel::SortByGramtab): the old index of each position
+	void Permute(const std::vector<size_t>& order);
 };
 
