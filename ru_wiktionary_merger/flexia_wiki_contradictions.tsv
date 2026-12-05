@@ -20,7 +20,7 @@ lemma	pos	model	reason	template
 ОНДАТРА	N	42	animacy	сущ ru f a 1a
 ПАСТВА	N	42	animacy	сущ ru f a 1a
 ПИРОСОМА	N	42	animacy	сущ ru f a 1a
-ПРИБЛУДА	N	3457	animacy	сущ ru f a 1a
+ПРИБЛУДА	N	3353	animacy	сущ ru f a 1a
 ПСИНА	N	42	animacy	сущ ru f a 1a
 ПУЛЯРДА	N	42	animacy	сущ ru f a 1a
 САЛЬМОНЕЛЛА	N	42	animacy	сущ ru f a 1a
@@ -38,7 +38,6 @@ lemma	pos	model	reason	template
 ЭРЗЯ	N	366	animacy	сущ ru f a 2a(2)
 РЕБЯТНЯ	N	231	animacy	сущ ru f a 2b
 АСТРАХАНКА	N	7	animacy	сущ ru f a 3*a
-БАБОЧКА	N	8	animacy	сущ ru f a 3*a
 БАГРЯНКА	N	7	animacy	сущ ru f a 3*a
 БАЛАБОШКА	N	8	animacy	сущ ru f a 3*a
 ВАРШАВЯНКА	N	7	animacy	сущ ru f a 3*a
@@ -114,7 +113,6 @@ lemma	pos	model	reason	template
 НАВЬ	N	9	animacy	сущ ru f a 8a
 НЕЧИСТЬ	N	9	animacy	сущ ru f a 8a
 ЯВЬ	N	9	animacy	сущ ru f a 8a
-СЕЛЬДЬ	N	9	animacy	сущ ru f a 8e
 КРИВАЯ	N	230	animacy	сущ ru f ina (п 1b)
 АНГОРА	N	40	animacy	сущ ru f ina 1a
 БЫЧИНА	N	10	animacy	сущ ru f ina 1a
@@ -235,10 +233,10 @@ lemma	pos	model	reason	template
 ШИШКА	N	83	animacy	сущ ru f ina 3*a
 ШПАНКА	N	28	animacy	сущ ru f ina 3*a
 ШТАФИРКА	N	209	animacy	сущ ru f ina 3*a
-БОДЯГА	N	248	animacy	сущ ru f ina 3a
+БОДЯГА	N	3414	animacy	сущ ru f ina 3a
 ПРИСУХА	N	248	animacy	сущ ru f ina 3a
 РАСКОРЯКА	N	233	animacy	сущ ru f ina 3a
-СОБАКА	N	248	animacy	сущ ru f ina 3a
+СОБАКА	N	3414	animacy	сущ ru f ina 3a
 ТОЛСТУХА	N	248	animacy	сущ ru f ina 3a
 ФАЛАНГА	N	248	animacy	сущ ru f ina 3a
 ЩУКА	N	248	animacy	сущ ru f ina 3a
@@ -400,7 +398,6 @@ lemma	pos	model	reason	template
 СПАСАТЕЛЬ	N	57	animacy	сущ ru m a 2a
 ТОЛКАТЕЛЬ	N	57	animacy	сущ ru m a 2a
 ТОЛКОВАТЕЛЬ	N	57	animacy	сущ ru m a 2a
-ШВАЛЬ	N	9	animacy	сущ ru m a 2a
 ЩИТОДЕРЖАТЕЛЬ	N	57	animacy	сущ ru m a 2a
 ЗУБАРЬ	N	57	animacy	сущ ru m a 2b
 РАСПРЕДЕЛИТЕЛЬ	N	57	animacy	сущ ru m a 2c(1)
@@ -481,10 +478,10 @@ lemma	pos	model	reason	template
 ПРЕБЕНДАРИЙ	N	53	animacy	сущ ru m a 7a
 УНИТАРИЙ	N	53	animacy	сущ ru m a 7a
 ЦЕССИОНАРИЙ	N	53	animacy	сущ ru m a 7a
-МУДАЧИНА	N	3457	animacy	сущ ru m a <ж 1a>
-ПИДОРМОТИНА	N	3457	animacy	сущ ru m a <ж 1a>
-ПРИБЛУДА	N	3457	animacy	сущ ru m a <ж 1a>
-ПСЯРА	N	3457	animacy	сущ ru m a <ж 1a>
+МУДАЧИНА	N	3353	animacy	сущ ru m a <ж 1a>
+ПИДОРМОТИНА	N	3353	animacy	сущ ru m a <ж 1a>
+ПРИБЛУДА	N	3353	animacy	сущ ru m a <ж 1a>
+ПСЯРА	N	3353	animacy	сущ ru m a <ж 1a>
 ДВУГЛАСНЫЙ	N	164	animacy	сущ ru m a <п 1a>
 ЗУБНОЙ	N	97	animacy	сущ ru m a <п 1b>
 ШПИОНИЩЕ	N	145	animacy	сущ ru m a <с 4a[(1)]>
@@ -582,11 +579,11 @@ lemma	pos	model	reason	template
 ШРОПШИР	N	39	animacy	сущ ru m ina 1a
 ЭКЗОТ	N	39	animacy	сущ ru m ina 1a
 ЭМИТЕНТ	N	39	animacy	сущ ru m ina 1a
-ТУЗ	N	39	animacy	сущ ru m ina 1a // 1b
+ТУЗ	N	3420	animacy	сущ ru m ina 1a // 1b
 ЖИВОТ	N	39	animacy	сущ ru m ina 1b
 ПЛАКУН	N	39	animacy	сущ ru m ina 1b
 СТОЛП	N	39	animacy	сущ ru m ina 1b
-ТУЗ	N	39	animacy	сущ ru m ina 1b
+ТУЗ	N	3420	animacy	сущ ru m ina 1b
 ЧИН	N	39	animacy	сущ ru m ina 1c
 ТЕНОР	N	68	animacy	сущ ru m ina 1c(1)
 ЛАПОТЬ	N	966	animacy	сущ ru m ina 2*e
@@ -695,7 +692,7 @@ lemma	pos	model	reason	template
 СТРАШИЛО	N	309	animacy	сущ ru n ina 1a
 ХУИЛО	N	2676	animacy	сущ ru n ina 1a
 ЧУЧЕЛО	N	309	animacy	сущ ru n ina 1a
-ЛИЦО	N	309	animacy	сущ ru n ina 5d//со 5d
+ЛИЦО	N	1091	animacy	сущ ru n ina 5d//со 5d
 ПРИВИДЕНИЕ	N	1293	animacy	сущ ru n ina 7a
 ЗЕМНОВОДНОЕ	N	743	animacy	сущ ru n ina одуш. <п 1a>
 ПЕТЬСЯ	INFINITIVE	1186	aspect	гл ru 12b^-сяСВ
@@ -820,22 +817,22 @@ lemma	pos	model	reason	template
 СКУРИВАТЬ	INFINITIVE	1715	aspect	гл ru 1aСВ
 СМЯКАТЬ	INFINITIVE	1617	aspect	гл ru 1aСВ
 ГАЗИРОВАТЬ	INFINITIVE	2551	aspect	гл ru 2a
-ДЕЗОРГАНИЗОВАТЬ	INFINITIVE	3309	aspect	гл ru 2a
+ДЕЗОРГАНИЗОВАТЬ	INFINITIVE	3263	aspect	гл ru 2a
 ДЕКЛАМИРОВАТЬ	INFINITIVE	2551	aspect	гл ru 2a
-ДЕЦЕНТРАЛИЗОВАТЬ	INFINITIVE	3309	aspect	гл ru 2a
+ДЕЦЕНТРАЛИЗОВАТЬ	INFINITIVE	3263	aspect	гл ru 2a
 ДИФФУНДИРОВАТЬ	INFINITIVE	2564	aspect	гл ru 2a
-ДИФФУНДИРОВАТЬ	INFINITIVE	3270	aspect	гл ru 2a
+ДИФФУНДИРОВАТЬ	INFINITIVE	3236	aspect	гл ru 2a
 ЗАИЗОЛИРОВАТЬ	INFINITIVE	2551	aspect	гл ru 2a
 ЗАИНВЕНТАРИЗИРОВАТЬ	INFINITIVE	2551	aspect	гл ru 2a
 ЗАПИРОВАТЬ	INFINITIVE	2564	aspect	гл ru 2a
 ЗАРИФМОВАТЬ	INFINITIVE	2551	aspect	гл ru 2a
 ЗАТОРГОВАТЬ	INFINITIVE	2551	aspect	гл ru 2a
-ИНДИВИДУАЛИЗИРОВАТЬ	INFINITIVE	3309	aspect	гл ru 2a
+ИНДИВИДУАЛИЗИРОВАТЬ	INFINITIVE	3263	aspect	гл ru 2a
 ИНСТРУКТИРОВАТЬ	INFINITIVE	2551	aspect	гл ru 2a
-ИНТЕРПОЛИРОВАТЬ	INFINITIVE	3309	aspect	гл ru 2a
+ИНТЕРПОЛИРОВАТЬ	INFINITIVE	3263	aspect	гл ru 2a
 ИСХОДАТАЙСТВОВАТЬ	INFINITIVE	2551	aspect	гл ru 2a
 КОММУТИРОВАТЬ	INFINITIVE	2551	aspect	гл ru 2a
-КОРРЕГИРОВАТЬ	INFINITIVE	3309	aspect	гл ru 2a
+КОРРЕГИРОВАТЬ	INFINITIVE	3263	aspect	гл ru 2a
 НЕСДОБРОВАТЬ	INFINITIVE	2564	aspect	гл ru 2a
 ОТЪЮСТИРОВАТЬ	INFINITIVE	2551	aspect	гл ru 2a
 ПЕРЕАДМИНИСТРИРОВАТЬ	INFINITIVE	2564	aspect	гл ru 2a
@@ -844,7 +841,7 @@ lemma	pos	model	reason	template
 ПЕРЕОРГАНИЗОВАТЬ	INFINITIVE	2551	aspect	гл ru 2a
 ПИКИРОВАТЬ	INFINITIVE	1849	aspect	гл ru 2a
 ПИКИРОВАТЬ	INFINITIVE	2177	aspect	гл ru 2a
-ПОЛИМЕРИЗОВАТЬ	INFINITIVE	3309	aspect	гл ru 2a
+ПОЛИМЕРИЗОВАТЬ	INFINITIVE	3263	aspect	гл ru 2a
 ПОМАССИРОВАТЬ	INFINITIVE	2551	aspect	гл ru 2a
 ПОПИРОВАТЬ	INFINITIVE	2177	aspect	гл ru 2a
 ПОПРИСУТСТВОВАТЬ	INFINITIVE	2564	aspect	гл ru 2a
@@ -852,15 +849,15 @@ lemma	pos	model	reason	template
 ПОХОДАТАЙСТВОВАТЬ	INFINITIVE	2564	aspect	гл ru 2a
 ПРОГАЛОПИРОВАТЬ	INFINITIVE	2564	aspect	гл ru 2a
 ПРОИНВЕНТАРИЗИРОВАТЬ	INFINITIVE	2551	aspect	гл ru 2a
-РАЗБЛОКИРОВАТЬ	INFINITIVE	3309	aspect	гл ru 2a
-РАСКОНСЕРВИРОВАТЬ	INFINITIVE	3309	aspect	гл ru 2a
+РАЗБЛОКИРОВАТЬ	INFINITIVE	3263	aspect	гл ru 2a
+РАСКОНСЕРВИРОВАТЬ	INFINITIVE	3263	aspect	гл ru 2a
 РЕЙДИРОВАТЬ	INFINITIVE	2551	aspect	гл ru 2a
 РЕЙДИРОВАТЬ	INFINITIVE	2564	aspect	гл ru 2a
 СИНТЕЗИРОВАТЬ	INFINITIVE	2551	aspect	гл ru 2a
 СКАЛЬКИРОВАТЬ	INFINITIVE	2551	aspect	гл ru 2a
 СКОНФИГУРИРОВАТЬ	INFINITIVE	2551	aspect	гл ru 2a
 СПОНТИРОВАТЬ	INFINITIVE	2564	aspect	гл ru 2a
-СТРОБИРОВАТЬ	INFINITIVE	3309	aspect	гл ru 2a
+СТРОБИРОВАТЬ	INFINITIVE	3263	aspect	гл ru 2a
 ФЕРМЕНТИРОВАТЬ	INFINITIVE	2551	aspect	гл ru 2a
 ДЕЗОРГАНИЗОВАТЬСЯ	INFINITIVE	707	aspect	гл ru 2a-ся
 ЗАИЗОЛИРОВАТЬСЯ	INFINITIVE	707	aspect	гл ru 2a-ся
@@ -974,19 +971,47 @@ lemma	pos	model	reason	template
 ВВЯЗАТЬ	INFINITIVE	1617	aspect	гл ru 6cСВ
 РАЗОБРАТЬ	INFINITIVE	1977	aspect	гл ru 6°*b/c^
 ВЫРАСТИ	INFINITIVE	2147	aspect	гл ru 7a^
-ПОВЫРАСТИ	INFINITIVE	3754	aspect	гл ru 7a^
+ПОВЫРАСТИ	INFINITIVE	2147	aspect	гл ru 7a^
 ПОДВЫРАСТИ	INFINITIVE	2147	aspect	гл ru 7a^
 ИССЕЧЬСЯ	INFINITIVE	2556	aspect	гл ru 8b/b-ся
+АБИДАТ	N	35	gender	сущ ru f a 0
+АВИС	N	35	gender	сущ ru f a 0
 АГА	N	101	gender	сущ ru f a 0
+АЗАУХАН	N	35	gender	сущ ru f a 0
+АЙШЕТ	N	35	gender	сущ ru f a 0
+АЛИМАТ	N	35	gender	сущ ru f a 0
+АЛИСОН	N	35	gender	сущ ru f a 0
+АЛУ	N	45	gender	сущ ru f a 0
 АЛЬПАГА	N	17	gender	сущ ru f a 0
 АЛЬПАГА	N	110	gender	сущ ru f a 0
+АМИНАТ	N	35	gender	сущ ru f a 0
+АМИНЕТ	N	35	gender	сущ ru f a 0
+АНИСАТ	N	35	gender	сущ ru f a 0
+АНЬЕС	N	35	gender	сущ ru f a 0
+АРУЖАН	N	35	gender	сущ ru f a 0
+АСЕТ	N	35	gender	сущ ru f a 0
+АСИАТ	N	35	gender	сущ ru f a 0
+АСИЯТ	N	35	gender	сущ ru f a 0
+АШУ	N	45	gender	сущ ru f a 0
 ВАМП	N	39	gender	сущ ru f a 0
+ГАБИБАТ	N	35	gender	сущ ru f a 0
+ГАБИДАТ	N	35	gender	сущ ru f a 0
 ГНУ	N	110	gender	сущ ru f a 0
+ДЕНИЗ	N	35	gender	сущ ru f a 0
+ДЖАМИЛАТ	N	35	gender	сущ ru f a 0
+ДИБАХАН	N	35	gender	сущ ru f a 0
+ЗЕЙНАБ	N	35	gender	сущ ru f a 0
 КОИПУ	N	22	gender	сущ ru f a 0
 КОКЕТ	N	39	gender	сущ ru f a 0
 КОМИ	N	110	gender	сущ ru f a 0
+ЛЯЙСАН	N	35	gender	сущ ru f a 0
+МАРЯН	N	35	gender	сущ ru f a 0
+НИНО	N	127	gender	сущ ru f a 0
 НОГГАНО	N	110	gender	сущ ru f a 0
 ПРОФИ	N	95	gender	сущ ru f a 0
+РАЙХАН	N	35	gender	сущ ru f a 0
+УМАЙСАТ	N	35	gender	сущ ru f a 0
+ЭДИТ	N	35	gender	сущ ru f a 0
 АБАЗМИРЗА	N	486	gender	сущ ru f a 1a
 АБАЛА	N	486	gender	сущ ru f a 1a
 АБАСМИРЗА	N	486	gender	сущ ru f a 1a
@@ -1294,35 +1319,35 @@ lemma	pos	model	reason	template
 ГОРГА	N	1388	gender	сущ ru f a 3b
 ДАДАККА	N	1388	gender	сущ ru f a 3b
 МУРЗАККА	N	1388	gender	сущ ru f a 3b
-АБАДЖА	N	3460	gender	сущ ru f a 4a
+АБАДЖА	N	3356	gender	сущ ru f a 4a
 АНДРЮША	N	54	gender	сущ ru f a 4a
 АРКАША	N	54	gender	сущ ru f a 4a
-ВИРАКОЧА	N	3460	gender	сущ ru f a 4a
+ВИРАКОЧА	N	3356	gender	сущ ru f a 4a
 ГОША	N	54	gender	сущ ru f a 4a
 ЗВЕРИЩА	N	419	gender	сущ ru f a 4a
-ЗУЛЬХАДЖА	N	3460	gender	сущ ru f a 4a
-КОН-ТИКСИ-ВИРАКОЧА	N	3460	gender	сущ ru f a 4a
-КУКША	N	3460	gender	сущ ru f a 4a
+ЗУЛЬХАДЖА	N	3356	gender	сущ ru f a 4a
+КОН-ТИКСИ-ВИРАКОЧА	N	3356	gender	сущ ru f a 4a
+КУКША	N	3356	gender	сущ ru f a 4a
 ЛЕША	N	54	gender	сущ ru f a 4a
-ЛЯША	N	3460	gender	сущ ru f a 4a
+ЛЯША	N	3356	gender	сущ ru f a 4a
 МАГАРАДЖА	N	997	gender	сущ ru f a 4a
-МАМЫЩА	N	3460	gender	сущ ru f a 4a
+МАМЫЩА	N	3356	gender	сущ ru f a 4a
 МАХАРАДЖА	N	419	gender	сущ ru f a 4a
 ПАВЛУША	N	419	gender	сущ ru f a 4a
 ПАПАША	N	419	gender	сущ ru f a 4a
 ПАША	N	54	gender	сущ ru f a 4a
 РАДЖА	N	1331	gender	сущ ru f a 4a
-ТАБИША	N	3460	gender	сущ ru f a 4a
+ТАБИША	N	3356	gender	сущ ru f a 4a
 ТОША	N	54	gender	сущ ru f a 4a
-ХАБАША	N	3460	gender	сущ ru f a 4a
-ХАЗЕША	N	3460	gender	сущ ru f a 4a
-ХАКЯША	N	3460	gender	сущ ru f a 4a
-ХАМАША	N	3460	gender	сущ ru f a 4a
-ХАНАША	N	3460	gender	сущ ru f a 4a
-ХАПАЧА	N	3460	gender	сущ ru f a 4a
-ХИЧА	N	3460	gender	сущ ru f a 4a
+ХАБАША	N	3356	gender	сущ ru f a 4a
+ХАЗЕША	N	3356	gender	сущ ru f a 4a
+ХАКЯША	N	3356	gender	сущ ru f a 4a
+ХАМАША	N	3356	gender	сущ ru f a 4a
+ХАНАША	N	3356	gender	сущ ru f a 4a
+ХАПАЧА	N	3356	gender	сущ ru f a 4a
+ХИЧА	N	3356	gender	сущ ru f a 4a
 ЧИНУША	N	419	gender	сущ ru f a 4a
-ШУПАША	N	3460	gender	сущ ru f a 4a
+ШУПАША	N	3356	gender	сущ ru f a 4a
 ЯША	N	54	gender	сущ ru f a 4a
 ПАША	N	54	gender	сущ ru f a 4b
 ХОДЖА	N	1510	gender	сущ ru f a 4b
@@ -1359,32 +1384,32 @@ lemma	pos	model	reason	template
 ФОТОБЬЕННАЛЕ	N	17	gender	сущ ru f ina 0
 ФЬЮЖЕН	N	17	gender	сущ ru f ina 0
 АЙОВА	N	22	gender	сущ ru f ina 1a
-БАРДАЧИНА	N	3457	gender	сущ ru f ina 1a
+БАРДАЧИНА	N	3353	gender	сущ ru f ina 1a
 ГОЛОСИНА	N	615	gender	сущ ru f ina 1a
 ГОРБИНА	N	615	gender	сущ ru f ina 1a
 ДОЖДИНА	N	615	gender	сущ ru f ina 1a
 ДОМИНА	N	615	gender	сущ ru f ina 1a
-ДУАЛА	N	3457	gender	сущ ru f ina 1a
-ДЫМИНА	N	3457	gender	сущ ru f ina 1a
-ЕЛДАЧИНА	N	3457	gender	сущ ru f ina 1a
+ДУАЛА	N	3353	gender	сущ ru f ina 1a
+ДЫМИНА	N	3353	gender	сущ ru f ina 1a
+ЕЛДАЧИНА	N	3353	gender	сущ ru f ina 1a
 КАЛИМБА	N	110	gender	сущ ru f ina 1a
 КИРПИЧИНА	N	615	gender	сущ ru f ina 1a
 ЛБИНА	N	615	gender	сущ ru f ina 1a
-МАСУДА	N	3457	gender	сущ ru f ina 1a
-МИСИМА	N	3457	gender	сущ ru f ina 1a
+МАСУДА	N	3353	gender	сущ ru f ina 1a
+МИСИМА	N	3353	gender	сущ ru f ina 1a
 НАФТА	N	1358	gender	сущ ru f ina 1a
-НОСЯРА	N	3457	gender	сущ ru f ina 1a
-ОМУРА	N	3457	gender	сущ ru f ina 1a
+НОСЯРА	N	3353	gender	сущ ru f ina 1a
+ОМУРА	N	3353	gender	сущ ru f ina 1a
 ОСТРОВИНА	N	615	gender	сущ ru f ina 1a
 ПОЛЛИТРА	N	1244	gender	сущ ru f ina 1a
-ПРИБЛУДА	N	3457	gender	сущ ru f ina 1a
+ПРИБЛУДА	N	3353	gender	сущ ru f ina 1a
 РАНЕПА	N	1358	gender	сущ ru f ina 1a
 САЙМА	N	95	gender	сущ ru f ina 1a
 СТВОЛИНА	N	615	gender	сущ ru f ina 1a
 СУГРОБИНА	N	615	gender	сущ ru f ina 1a
-ТАМУРА	N	3457	gender	сущ ru f ina 1a
-ТУЗЛА	N	3457	gender	сущ ru f ina 1a
-ХАМУРА	N	3457	gender	сущ ru f ina 1a
+ТАМУРА	N	3353	gender	сущ ru f ina 1a
+ТУЗЛА	N	3353	gender	сущ ru f ina 1a
+ХАМУРА	N	3353	gender	сущ ru f ina 1a
 АБА	N	22	gender	сущ ru f ina 1b
 ШАСЛА	N	110	gender	сущ ru f ina 1b
 АРАМИЛЬ	N	56	gender	сущ ru f ina 2a
@@ -1440,7 +1465,7 @@ lemma	pos	model	reason	template
 АУРЕЛЬ	N	116	gender	сущ ru m a 2a
 ВЫХУХОЛЬ	N	237	gender	сущ ru m a 2a
 МАНУЭЛЬ	N	116	gender	сущ ru m a 2a
-ШВАЛЬ	N	237	gender	сущ ru m a 2a
+ШВАЛЬ	N	3416	gender	сущ ru m a 2a
 ЭМАНУЭЛЬ	N	116	gender	сущ ru m a 2a
 ПРУСАК	N	19	gender	сущ ru m a 3b
 ДЖЕЙ	N	106	gender	сущ ru m a 6a
@@ -1640,124 +1665,10 @@ lemma	pos	model	reason	template
 САРАЮШКО	N	144	gender	сущ ru n ina 3*a(1)
 ПОЖАРИЩЕ	N	145	gender	сущ ru n ina 4a
 ТОПОРИЩЕ	N	145	gender	сущ ru n ina 4a
-АБИДАТ	N	35	indeclinable	сущ ru f a 0
-АВИС	N	35	indeclinable	сущ ru f a 0
-АЗАУХАН	N	35	indeclinable	сущ ru f a 0
-АЙШЕТ	N	35	indeclinable	сущ ru f a 0
-АЛИМАТ	N	35	indeclinable	сущ ru f a 0
-АЛИСОН	N	35	indeclinable	сущ ru f a 0
-АЛУ	N	45	indeclinable	сущ ru f a 0
-АМИНАТ	N	35	indeclinable	сущ ru f a 0
-АМИНЕТ	N	35	indeclinable	сущ ru f a 0
-АНИСАТ	N	35	indeclinable	сущ ru f a 0
-АНЬЕС	N	35	indeclinable	сущ ru f a 0
-АРУЖАН	N	35	indeclinable	сущ ru f a 0
-АСЕТ	N	35	indeclinable	сущ ru f a 0
-АСИАТ	N	35	indeclinable	сущ ru f a 0
-АСИЯТ	N	35	indeclinable	сущ ru f a 0
-АШУ	N	45	indeclinable	сущ ru f a 0
-ГАБИБАТ	N	35	indeclinable	сущ ru f a 0
-ГАБИДАТ	N	35	indeclinable	сущ ru f a 0
-ДЕНИЗ	N	35	indeclinable	сущ ru f a 0
-ДЖАМИЛАТ	N	35	indeclinable	сущ ru f a 0
-ДИБАХАН	N	35	indeclinable	сущ ru f a 0
-ЗЕЙНАБ	N	35	indeclinable	сущ ru f a 0
-ЛЯЙСАН	N	35	indeclinable	сущ ru f a 0
-МАРЯН	N	35	indeclinable	сущ ru f a 0
-НИНО	N	127	indeclinable	сущ ru f a 0
-РАЙХАН	N	35	indeclinable	сущ ru f a 0
-УМАЙСАТ	N	35	indeclinable	сущ ru f a 0
-ЭДИТ	N	35	indeclinable	сущ ru f a 0
-ЭЛИ	N	45	indeclinable	сущ ru f a 0
-АБДУ	N	45	indeclinable	сущ ru m a 0
-АБИ	N	45	indeclinable	сущ ru m a 0
-АБУ	N	45	indeclinable	сущ ru m a 0
-АГАВЕРДИ	N	45	indeclinable	сущ ru m a 0
-АДУ	N	45	indeclinable	сущ ru m a 0
-АКИ	N	45	indeclinable	сущ ru m a 0
-АЛИ	N	45	indeclinable	сущ ru m a 0
-АЛИВЕРДИ	N	45	indeclinable	сущ ru m a 0
-АЛО	N	127	indeclinable	сущ ru m a 0
-АЛЫ	N	45	indeclinable	сущ ru m a 0
-АМАНДУРДЫ	N	45	indeclinable	сущ ru m a 0
-АНДРО	N	127	indeclinable	сущ ru m a 0
-АНРИ	N	45	indeclinable	сущ ru m a 0
-АСКЕРБИ	N	45	indeclinable	сущ ru m a 0
-БОББИ	N	45	indeclinable	сущ ru m a 0
-БОБО	N	127	indeclinable	сущ ru m a 0
-БУРАТИНО	N	127	indeclinable	сущ ru m a 0
-ВАНО	N	127	indeclinable	сущ ru m a 0
-ВЕЛИ	N	45	indeclinable	сущ ru m a 0
-ВИЛЛИ	N	45	indeclinable	сущ ru m a 0
-ГАДЖИ	N	45	indeclinable	сущ ru m a 0
-ГВИДО	N	127	indeclinable	сущ ru m a 0
-ГЕНРИ	N	45	indeclinable	сущ ru m a 0
-ГЕОРГИ	N	45	indeclinable	сущ ru m a 0
 ГНЕДКО	N	512	indeclinable	сущ ru m a 0
-ГОГИ	N	45	indeclinable	сущ ru m a 0
-ГРЕГОРИ	N	45	indeclinable	сущ ru m a 0
-ГУСТАВО	N	127	indeclinable	сущ ru m a 0
-ДЖАКОМО	N	127	indeclinable	сущ ru m a 0
-ДЖО	N	127	indeclinable	сущ ru m a 0
-ДЖОННИ	N	45	indeclinable	сущ ru m a 0
-ДЖОРДАНО	N	127	indeclinable	сущ ru m a 0
-ДЖОРДЖО	N	127	indeclinable	сущ ru m a 0
-ДЖУЗЕППЕ	N	127	indeclinable	сущ ru m a 0
-ДИЕГО	N	127	indeclinable	сущ ru m a 0
-ДМИТРО	N	127	indeclinable	сущ ru m a 0
-ЕЖИ	N	45	indeclinable	сущ ru m a 0
 ЗАМКОМАНДУЮЩЕГО	N	1714	indeclinable	сущ ru m a 0
-ЗАУРБИ	N	45	indeclinable	сущ ru m a 0
-ИМРЕ	N	127	indeclinable	сущ ru m a 0
-ИРЖИ	N	45	indeclinable	сущ ru m a 0
-КОФИ	N	45	indeclinable	сущ ru m a 0
-КСАВЬЕ	N	127	indeclinable	сущ ru m a 0
-ЛАРРИ	N	45	indeclinable	сущ ru m a 0
-ЛАСЛО	N	127	indeclinable	сущ ru m a 0
-ЛЕО	N	127	indeclinable	сущ ru m a 0
-ЛИ	N	45	indeclinable	сущ ru m a 0
-ЛУИ	N	45	indeclinable	сущ ru m a 0
-ЛУИДЖИ	N	45	indeclinable	сущ ru m a 0
-МАРИО	N	127	indeclinable	сущ ru m a 0
-МАРКО	N	127	indeclinable	сущ ru m a 0
-МАРТИ	N	45	indeclinable	сущ ru m a 0
-МУХАРБИ	N	45	indeclinable	сущ ru m a 0
-МЭННИ	N	45	indeclinable	сущ ru m a 0
-МЭТЬЮ	N	127	indeclinable	сущ ru m a 0
-НАБИ	N	45	indeclinable	сущ ru m a 0
-НИКОЛЯ	N	45	indeclinable	сущ ru m a 0
-ОТТО	N	127	indeclinable	сущ ru m a 0
-ПАВЛО	N	127	indeclinable	сущ ru m a 0
-РЕНЕ	N	127	indeclinable	сущ ru m a 0
-РИСТО	N	127	indeclinable	сущ ru m a 0
-РОННИ	N	45	indeclinable	сущ ru m a 0
-СИЛЬВИО	N	127	indeclinable	сущ ru m a 0
-ТИМОТИ	N	45	indeclinable	сущ ru m a 0
-ТОЙВО	N	127	indeclinable	сущ ru m a 0
-ТОММИ	N	45	indeclinable	сущ ru m a 0
-ТЬЕРРИ	N	45	indeclinable	сущ ru m a 0
-УЭСЛИ	N	45	indeclinable	сущ ru m a 0
-ФАБИО	N	127	indeclinable	сущ ru m a 0
-ФЕРНАНДО	N	127	indeclinable	сущ ru m a 0
-ФРАНСУА	N	45	indeclinable	сущ ru m a 0
-ФРЕДДИ	N	45	indeclinable	сущ ru m a 0
-ХАНИ	N	45	indeclinable	сущ ru m a 0
-ХАРУКИ	N	45	indeclinable	сущ ru m a 0
-ХАТУ	N	45	indeclinable	сущ ru m a 0
-ХАУА	N	45	indeclinable	сущ ru m a 0
-ХЬЮГО	N	127	indeclinable	сущ ru m a 0
-ШАМСИ	N	45	indeclinable	сущ ru m a 0
-ШЕЛЛИ	N	45	indeclinable	сущ ru m a 0
-ЭДДИ	N	45	indeclinable	сущ ru m a 0
-ЭДУАРДО	N	127	indeclinable	сущ ru m a 0
-ЭЛИ	N	45	indeclinable	сущ ru m a 0
-ЭМОМАЛИ	N	45	indeclinable	сущ ru m a 0
-ЭНДРЮ	N	45	indeclinable	сущ ru m a 0
-ЭНРИКО	N	127	indeclinable	сущ ru m a 0
-ЭШЛИ	N	45	indeclinable	сущ ru m a 0
 АФАР	N	24	indeclinable	сущ ru m ina 0
 ВАН	N	24	indeclinable	сущ ru m ina 0
-ЛАУРИ	N	45	indeclinable	сущ ru m ina 0
 ФИНЬШАМПАНЬ	N	56	indeclinable	сущ ru m ina 0
 ВНУКОВО	N	43	indeclinable	сущ ru n ina 0
 ДОРОГОМИЛОВО	N	43	indeclinable	сущ ru n ina 0

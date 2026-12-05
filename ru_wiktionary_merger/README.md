@@ -1140,3 +1140,18 @@ one animacy in Wiktionary. The user decided (2026-12-04) to follow Wiktionary: t
 aot (СПИКЕР, СПОЙЛЕР, РИККЕТСИЯ: candidates). СОБАКА (`жо//ж`: the sign `@`, `замените в адресах все собаки на точки`) got the inanimate accusative `собаки` and the type `anim,inanim` (`ADD_INANIMATE`, the user decided 2026-12-04): it was the rest of the growth of the metric after the choice (0.87% -> 0.90%). No new gramcodes: the accusative of a noun has no animacy.
 The agreement of an adjective with such a noun (`RusGramTab::GleicheGenderNumberCase`) ignores the animacy, it took
 `inanim` before (`вижу этих бактерий` failed).
+
+## Flexia models without a Wiktionary template
+711 models (4703 lemmas) had no `wiki`, mostly proper names and abbreviations that Wiktionary lacks.
+- `{{нет}}` in `wiki` (by hand, `fill_flexia_wiki.py` keeps it) with `comments`: Wiktionary has no template of the
+  model. Model of АГРОХИМСТАНЦИЯ, АБЕССОМАЛИЯ (468 lemmas, `inanim,sing_tant,org`): `сущ ru f ina 7a` with `st=1`
+  without the obsolete instrumental in -ею; the template has `ins-sg2={{{основа}}}ею` hard-coded, none of 7637
+  articles of 7a lacks -ею: the template is worth adding to Wiktionary.
+- The indeclinable names with patronymics (АБАСАЛИ, `Абасалиевич`, 456 lemmas; ААВО, 275): `сущ ru m a 0`; the
+  patronymics are not counted in the declension and the gender of an indeclinable template (the letter of a declined
+  template is the declension: `сущ ru f a 1a |род=муж` of Абдулла, Иона). A template written before is kept if
+  nothing is found now (pack merges the templates of equal models).
+- The organizations in -монтаж (АГРОМОНТАЖ, 163 lemmas) had the colloquial forms `-монтажем` and `-монтажов`:
+  removed, `монтажем` 52 against `монтажом` 3684 in the corpus («нам не приходит в голову сказать „монтажем“»),
+  `монтажов` once against `монтажей` 132, Wiktionary `монтажо́м` (4b); the analogy is ДЕМОНТАЖ (4a, `демонта́жем` 871,
+  right in aot). The lemmas joined the model of МОНТАЖ (4b). Now 706 models (3500 lemmas) have no `wiki`.

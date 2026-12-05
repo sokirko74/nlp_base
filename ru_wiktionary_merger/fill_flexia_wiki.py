@@ -16,7 +16,8 @@ gives `сущ ru m ina 1a` (м, мо, ж, жо, с, со), `{{прил-ru|укр
 is the nominative or the genitive) or whose gender the model lacks, an indeclinable template (`0`) of a declined model, a verb template whose aspect
 (`СВ`) contradicts the tense of the model (the present or the future), a template without the index (`Фам ru` has no
 parameters, the template chooses the declension by the ending) are not written, nor is a template of fewer than `--min-lemmas` lemmas (of half of the lemmas of a model of less than 6 lemmas);
-they are in the report with the reason. A template of a lemma that contradicts the model is taken for
+they are in the report with the reason. A template written before is kept if no template is found now. A model with `wiki` = `{{нет}}` (written by hand: Wiktionary has no such
+template, the field `comments` says what template is missing) is not changed. A template of a lemma that contradicts the model is taken for
 a homonym if another template of the lemma fits (`метр` the unit and `метр` the master); the lemmas with no fitting
 template are kept in `flexia_wiki_contradictions.tsv` (lemma, pos, model, reason, template): the candidates for the decisions on animacy,
 gender and aspect.
@@ -31,6 +32,8 @@ GENDERS = {"м": "m ina", "мо": "m a", "ж": "f ina", "жо": "f a", "с": "n 
 PERSONAL_NAME_TYPES = {"личное имя", "личное", "имя", "личное имя, фамилия"}
 ASCII = {"①": "(1)", "②": "(2)", "③": "(3)", "➀": "(1)", "➁": "(2)", "′": "'", "₂": "2", "−": "-"}
 TEMPLATE_GENDERS = {"m": {"mas"}, "f": {"fem"}, "n": {"neu"}, "mf": {"mas", "fem"}}
+# written by hand: Wiktionary has no template of the model (`comments` says which one is missing)
+NO_TEMPLATE = "{{нет}}"
 # the templates whose index is a parameter that was not resolved
 BARE_TEMPLATES = {"Фам ru", "Фам", "прил-ru", "гл-ru", "сущ-ru", "сущ ru", "мест ru", "числ ru", "сущ-таблица"}
 SOURCES = {"N": ["nouns", "surnames"], "A": ["adjectives"], "V": ["verbs"], "INFINITIVE": ["verbs"],
@@ -100,6 +103,9 @@ def main():
     report, contradictions = [], []
     for model in models:
         endings = flexia[model]["endings"]
+        if flexia[model].get("wiki", "").startswith(NO_TEMPLATE):
+            report.append((str(model), "", str(len(by_model[model])), flexia[model]["wiki"], "by hand"))
+            continue
         pos = codes[endings[0]["gramcode"][:2]]["p"]
         has_name = any("name" in grammems(e["gramcode"][:2]) for e in endings)
 
@@ -112,8 +118,14 @@ def main():
             acc, nom, gen = ending("acc", "pl"), ending("nom", "pl"), ending("gen", "pl")
             if acc is not None and nom != gen:
                 animacy = "a" if acc == gen else "ina" if acc == nom else None
-        declined = len({e["flexia"] for e in endings}) > 1
+        # the patronymics of a name are not its declension: АБАСАЛИ is indeclinable (`сущ ru m a 0`), АБАСАЛИЕВИЧ is not
+        declined = len({e["flexia"] for e in endings if "patr" not in grammems(e["gramcode"][:2])}) > 1
         genders = {g for e in endings for g in grammems(e["gramcode"][:2]) if g in ("mas", "fem", "neu")}
+        # the gender of an indeclinable template (`сущ ru m a 0`) is the gender of the word, the patronymics of a name
+        # are not counted (АБАСАЛИ, `Абасалиевна`); the letter of a declined template is the declension: `сущ ru f a
+        # 1a |род=муж` of the masculine names in -а (Абдулла, Иона)
+        name_genders = {g for e in endings if "patr" not in grammems(e["gramcode"][:2])
+                        for g in grammems(e["gramcode"][:2]) if g in ("mas", "fem", "neu")}
         # the aspect of a verb model: the present is imperfective, the future perfective (both: biaspectual)
         tenses = {g for e in endings if codes[e["gramcode"][:2]]["p"] == "V" for g in grammems(e["gramcode"][:2])
                   if g in ("pres", "fut")}
@@ -122,8 +134,9 @@ def main():
             noun = words[:2] == ["сущ", "ru"]
             if animacy and noun and len(words) > 3 and words[3] in ("a", "ina") and words[3] != animacy:
                 return "animacy"
-            if noun and len(words) > 2 and words[2] in TEMPLATE_GENDERS and genders \
-                    and not TEMPLATE_GENDERS[words[2]] <= genders:
+            model_genders = name_genders if words[-1].startswith("0") else genders
+            if noun and len(words) > 2 and words[2] in TEMPLATE_GENDERS and model_genders \
+                    and not TEMPLATE_GENDERS[words[2]] <= model_genders:
                 return "gender"
             if noun and declined and words[-1].startswith("0"):
                 return "indeclinable"
@@ -153,9 +166,12 @@ def main():
                 rejected.append(f"{template} ({count})")
             else:
                 written.append(template)
-        flexia[model].pop("wiki", None)
+        # a template found before (pack merges the templates of equal models) is kept if nothing is found now
         if written:
             flexia[model]["wiki"] = ";".join(written)
+        elif flexia[model].get("wiki"):
+            written = flexia[model]["wiki"].split(";")
+            rejected.insert(0, "kept")
         report.append((str(model), pos, str(len(by_model[model])), ";".join(written), ", ".join(rejected[:20])))
     with open(args.output, "w") as outp:
         json.dump(data, outp, ensure_ascii=False)
