@@ -1,3 +1,4 @@
+#include "nlp_base/agramtab/RusGramTab.h"
 // ==========  This file is under  LGPL, the GNU Lesser General Public License
 // ==========  Dialing Lemmatizer (www.aot.ru)
 // ==========  Copyright by Alexey Sokirko
@@ -416,6 +417,34 @@ bool CLemmatizer::CheckAbbreviation(std::string InputWordStr,std::vector<CAutomA
 	return true;
 };
 
+bool CLemmatizer::IsProperNamePrediction(uint32_t LemmaInfoNo, uint16_t ItemNo) const
+{
+	const CLemmaInfo& I = m_LemmaInfos[LemmaInfoNo].m_LemmaInfo;
+	const CMorphForm& F = m_FlexiaModels[I.m_FlexiaModelNo].m_Flexia[ItemNo];
+	grammems_mask_t g = m_pGramTab->GetAllGrammems(F.m_Gramcode.c_str());
+	std::string common = I.GetCommonAncodeCopy();
+	if (!common.empty())
+		g |= m_pGramTab->GetAllGrammems(common.c_str());
+	return (g & (_QM(rName) | _QM(rSurName))) != 0 && (g & _QM(rPatronymic)) == 0;
+}
+
+void CLemmatizer::AddProperNamePrediction(const std::vector<CPredictTuple>& res,
+	std::vector<CAutomAnnotationInner>& FindResults) const
+{
+	for (const auto& a : FindResults)
+		if (IsProperNamePrediction(a.m_LemmaInfoNo, a.m_ItemNo))
+			return;
+	int best = -1;
+	for (int j = 0; j < (int)res.size(); j++) {
+		if (!IsProperNamePrediction(res[j].m_LemmaInfoNo, res[j].m_ItemNo)) continue;
+		int freq = m_Predict.m_ModelFreq[m_LemmaInfos[res[j].m_LemmaInfoNo].m_LemmaInfo.m_FlexiaModelNo];
+		if (best == -1 || freq > m_Predict.m_ModelFreq[m_LemmaInfos[res[best].m_LemmaInfoNo].m_LemmaInfo.m_FlexiaModelNo])
+			best = j;
+	}
+	if (best != -1)
+		FindResults.push_back(ConvertPredictTupleToAnnot(res[best]));
+}
+
 void CLemmatizer::PredictByDataBase(std::string InputWordStr,  std::vector<CAutomAnnotationInner>& FindResults,bool is_cap) const  
 {
 
@@ -449,6 +478,13 @@ void CLemmatizer::PredictByDataBase(std::string InputWordStr,  std::vector<CAuto
 
 		FindResults.push_back(ConvertPredictTupleToAnnot(res[j]));
 	}
+
+	// An unknown word with a capital letter is often a proper name (`Дамблдор`, `Эгвейн`, `Лешка`), but the most
+	// frequent prediction of a noun is an inanimate common noun: the most frequent prediction of the same suffix that
+	// is a personal name or a surname (animate in aot) is added. A shorter suffix is not tried: it gives the names
+	// of other declensions (`Лешка`: ЛЕШК) and the surnames of the organizations (PredictTestRussian: `Кузбассинформ`)
+	if (is_cap && m_pGramTab != nullptr && GetLanguage() == morphRussian)
+		AddProperNamePrediction(res, FindResults);
 
 	if	(		(has_nps[0] == -1) // no noun
 			||	( is_cap && (GetLanguage() != morphGerman)) // or can be a proper noun (except German, where all nouns are written uppercase)

@@ -1155,3 +1155,20 @@ The agreement of an adjective with such a noun (`RusGramTab::GleicheGenderNumber
   removed, `монтажем` 52 against `монтажом` 3684 in the corpus («нам не приходит в голову сказать „монтажем“»),
   `монтажов` once against `монтажей` 132, Wiktionary `монтажо́м` (4b); the analogy is ДЕМОНТАЖ (4a, `демонта́жем` 871,
   right in aot). The lemmas joined the model of МОНТАЖ (4b). Now 706 models (3500 lemmas) have no `wiki`.
+
+## The frequent words of Wiktionary, the prediction
+- `add_wiki_lemmas.py` has no filter of the 10000 most frequent forms of Flibusta any more (2026-12-05): it left out
+  the frequent words that aot lacks; the filter of aot homonyms keeps out the homonyms of frequent words. Added 18
+  lemmas (`орк`, `эльфийка`, `хрень`, `дроу`, `наконец-то`, `нет-нет`, the abbreviations ЛА, СС) and the
+  interjections `а-а-а`, `да-да`, `м-да`, `э-э`, `э-э-э` (`result/frequent_interjections.slf`), no new flexia model.
+- `measure_prediction.py`: the prediction on a random sample of the forms of Wiktionary that aot lacks (exact 48%, the
+  lemma and the part of speech 80%), with `--gold agreement/prediction_gold.tsv` on the 50 most frequent forms of
+  Flibusta that aot lacks, annotated by hand (`skip`: the fragments of words broken by a soft hyphen, `нибудь`).
+- `measure_prediction_context.py`: these 50 forms in a context of the corpus (two words to the left and to the
+  right, `agreement/prediction_contexts.tsv`), without Mapost (TestLem) and with Mapost (TestMapost): precision of
+  the pairs (lemma, part of speech), recall, F1. Before the rule of proper names: 0.29/0.40/0.34 and 0.36/0.40/0.38;
+  with it 0.31/0.42/0.36 and 0.38/0.42/0.40.
+- The rule (`CLemmatizer::AddProperNamePrediction`): an unknown word with a capital letter gets the most frequent
+  prediction of the same suffix that is a personal name or a surname (`Дамблдор`, `Дюваль`: ФИО «Арлен Дюваль»).
+  A shorter suffix gave wrong lemmas (`Лешка`: ЛЕШК) and surnames of organizations (PredictTestRussian: 0.664
+  without the rule, 0.653 with it, the threshold is 0.65).

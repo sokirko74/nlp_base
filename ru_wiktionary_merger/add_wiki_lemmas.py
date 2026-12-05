@@ -1,10 +1,11 @@
 """
 The lemmas of Wiktionary that aot does not have (no lemma of aot with this spelling and part of speech), if no form of
-the paradigm is among the most frequent word forms of the corpus (`--top`, 10000: the homonyms of frequent words,
-`белый` the substantive, `сегодня` the noun, are left out), nor a form of a lemma of aot (`пятью` the adverb,
+the paradigm is a form of a lemma of aot (`пятью` the adverb,
 `горой` the adverb, `потерпевший` the noun, `расположенный` the adjective: the homonyms of aot forms change the
 analysis of the texts of the tests, 12107 lemmas, decision `aot homonym`); one-letter lemmas are left out (the letters are not added,
-2026-12-01). The paradigms are those of `export_slf.py --stress` (`result/wiktionary_stress.slf`: the stress is an
+2026-12-01). There was a filter of the 10000 most frequent forms of Flibusta against the homonyms of frequent words
+(`белый` the substantive), removed 2026-12-05: the filter of aot homonyms does it, and the frequent filter left out
+the frequent words that aot lacks (`орк`, `эльфийка`, `хрень`, `м-да`). The paradigms are those of `export_slf.py --stress` (`result/wiktionary_stress.slf`: the stress is an
 apostrophe after the stressed vowel, as in the slf of MorphWizard, `$type_grm` the type grammems). The result is an slf
 file to be added to aot:
     python export_slf.py --stress --output result/wiktionary_stress.slf
@@ -46,13 +47,6 @@ def aot_conventions(lines: list) -> list:
 
 
 def main():
-    top = set()
-    for line in open(args.frequencies):
-        word = line.split("\t")[0]
-        if re.fullmatch(r"[а-яё-]+", word) and word != "-":
-            top.add(word.replace("ё", "е"))
-            if len(top) >= args.top:
-                break
     data = json.load(open(args.aot))
     codes = json.load(open(args.gramtab))["gramcodes"]
     aot, aot_forms = set(), set()
@@ -70,7 +64,7 @@ def main():
             excluded.add((lemma.replace("Ё", "Е"), GROUP.get(pos, pos)))
     counts = Counter()
     with open(args.output, "w") as outp, open(args.report, "w") as report:
-        report.write("lemma\tpos\tdecision\tfrequent forms\n")
+        report.write("lemma\tpos\tdecision\taot homonyms\n")
         for block in open(args.input).read().split("=====\n"):
             lines = [line for line in block.split("\n") if line and not line.startswith(("//", "$"))]
             if not lines:
@@ -80,13 +74,11 @@ def main():
             key = (plain(lemma).upper(), group)
             if key in aot:
                 continue
-            frequent = sorted({plain(line.split(" ")[0]) for line in lines} & top)
+            frequent = []
             if len(plain(lemma)) <= 1:
                 decision = "one letter"
             elif key in excluded:
                 decision = "rare flexia model"
-            elif frequent:
-                decision = "frequent form"
             elif homonyms := sorted({plain(line.split(" ")[0]).upper() for line in lines if " compos" not in line}
                                     & aot_forms):
                 decision = "aot homonym"
@@ -108,8 +100,6 @@ if __name__ == "__main__":
     parser.add_argument("--report", default="result/new_lemmas.tsv")
     parser.add_argument("--aot", default="../data/Russian/morphs.json")
     parser.add_argument("--gramtab", default="../data/Russian/gramtab.json")
-    parser.add_argument("--frequencies", default="/home/sokirko/data/flibusta/wordfreq.tsv")
     parser.add_argument("--exclude", help="the lemmas not to add, `result/rare_flexia_lemmas.tsv`")
-    parser.add_argument("--top", type=int, default=10000)
     args = parser.parse_args()
     main()
