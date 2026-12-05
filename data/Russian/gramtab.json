@@ -7449,6 +7449,44 @@
                 "compos"
             ],
             "f": 0
+        },
+        "NG": {
+            "p": "PRON",
+            "g": [
+                "neu",
+                "sg",
+                "nom",
+                "conv"
+            ],
+            "f": 0
+        },
+        "NH": {
+            "p": "PRON",
+            "g": [
+                "neu",
+                "sg",
+                "gen",
+                "conv"
+            ],
+            "f": 0
+        },
+        "NI": {
+            "p": "PRON",
+            "g": [
+                "neu",
+                "sg",
+                "acc",
+                "conv"
+            ],
+            "f": 0
+        },
+        "NJ": {
+            "p": "ADV",
+            "g": [
+                "interrog",
+                "conv"
+            ],
+            "f": 0
         }
     },
     "inanim_indecl_noun": "MM",

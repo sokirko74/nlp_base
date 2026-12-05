@@ -91,7 +91,6 @@ void CMorphanHolder::LoadMorphology(MorphLanguageEnum langua, std::string custom
     m_CurrentLanguage = langua;
     LoadOnlyLemmatizer(langua, custom_folder);
     LoadOnlyGramtab(langua, custom_folder);
-    m_pLemmatizer->SetGramTab(m_pGramTab);
 }
 
 DwordVector CMorphanHolder::_GetLemmaIds(bool bNorm, std::string& word_str, bool capital, bool bUsePrediction) const {
@@ -579,6 +578,5 @@ const CMorphanHolder& GlobalLoadMorphHolder(MorphLanguageEnum l, bool only_gramt
         return h;
     }
     h.LoadOnlyLemmatizer(l, custom_directory);
-    h.m_pLemmatizer->SetGramTab(h.m_pGramTab);
     return  h;
 }

@@ -1168,12 +1168,25 @@ The agreement of an adjective with such a noun (`RusGramTab::GleicheGenderNumber
   right, `agreement/prediction_contexts.tsv`), without Mapost (TestLem) and with Mapost (TestMapost): precision of
   the pairs (lemma, part of speech), recall, F1. Before the rule of proper names: 0.29/0.40/0.34 and 0.36/0.40/0.38;
   with it 0.31/0.42/0.36 and 0.38/0.42/0.40.
-- The rule (`CLemmatizer::AddProperNamePrediction`): an unknown word with a capital letter gets the most frequent
-  prediction of the same suffix that is a personal name or a surname (`Дамблдор`, `Дюваль`: ФИО «Арлен Дюваль»).
-  A shorter suffix gave wrong lemmas (`Лешка`: ЛЕШК) and surnames of organizations (PredictTestRussian: 0.664
-  without the rule, 0.653 with it, the threshold is 0.65).
+- The rule of proper names: an unknown word with a capital letter gets the most frequent prediction of the same
+  suffix that is a personal name or a surname (`Дамблдор`, `Дюваль`: ФИО «Арлен Дюваль»). It was first in the
+  lemmatizer (PredictTestRussian 0.664 -> 0.653, the threshold is 0.65), now the lemmatizer only finds the name
+  (`CLemmatizer::PredictProperName`) and Mapost decides in the context (`Rule_PredictProperNames`, before
+  Rule_Fio): not the first word of a sentence, not a word written in lowercase elsewhere in the text, not a word in
+  capitals. PredictTestRussian is 0.664 again, the prediction in context with Mapost is the same (0.39/0.44/0.42).
+  A shorter suffix gave wrong lemmas (`Лешка`: ЛЕШК) and surnames of organizations.
 - The filter of aot homonyms lets a personal name pass if its forms are only forms of names, surnames and patronymics
   of aot (2026-12-05, `added, name homonym`): `Лёшка` was left out by `Лёшек` and the Polish name ЛЕШЕК. Added 350
   names (Хамида, Ивонн, Мстислава, Антипа); 13 more would give new flexia models (ЖЕНЁК, САШОК, СТАСЯ) and are
   excluded (`result/excluded_lemmas.tsv` = `rare_flexia_lemmas.tsv` + these). Prediction in context: 0.32/0.44/0.37
   without Mapost, 0.39/0.44/0.42 with it.
+
+## чё, нафиг, КПП
+`чё` (`че`) is a colloquial form of ЧТО (Wiktionary: `{{мест ru|основа=чё|тип=вопр}}`, «чего, что»): the pronoun
+ЧТО has the forms `чё` of the nominative, genitive and accusative (`для чё`, `чё ты боишься`) and the interrogative
+adverb ЧТО has `чё` (`чё молчишь`), with the grammem `разг` (the new gramcodes NG, NH, NI, NJ of gramtab.json): the
+lemma stays ЧТО for the syntax and the dictionaries, and the generation of a form (seman, GenerateNewForm) takes `что`
+(the variants of a gramcode are sorted alphabetically, `Ё` before `Т`, the `разг` codes are the last lines of
+gramtab). The adverb ЧТО has a model of its own (`-то/-ё`), the model of ГДЕ, КУДА is not changed. The lemma ЧЁ of
+Wiktionary (a pronoun-adjective) is removed. НАФИГ (an adverb, no Wiktionary article) and КПП (an indeclinable
+masculine abbreviation) are added (`result/manual_frequent_words.slf`).

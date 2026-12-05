@@ -23,15 +23,12 @@ class CAgramtab;
 
 class CLemmatizer : public CMorphDict {
     bool m_bEnablePrediction;
-    // the gramtab of the language (CMorphanHolder sets it): the prediction of a proper name needs the grammems
-    const CAgramtab* m_pGramTab = nullptr;
     void predict_hyphen_word(std::string& wordform, bool capital, std::vector<CFormInfo>& Result) const;
 
     bool LemmatizeWord(std::string& InputWordStr, const bool cap, const bool predict,
         std::vector<CAutomAnnotationInner>& results, bool bGetLemmaInfos) const;
     void PredictByDataBase(std::string InputWordStr, std::vector<CAutomAnnotationInner>& results, bool is_cap) const;
-    bool IsProperNamePrediction(uint32_t LemmaInfoNo, uint16_t ItemNo) const;
-    void AddProperNamePrediction(const std::vector<CPredictTuple>& res, std::vector<CAutomAnnotationInner>& results) const;
+    bool IsProperNamePrediction(const CAgramtab* gramtab, uint32_t LemmaInfoNo, uint16_t ItemNo) const;
 
 
 protected:
@@ -63,7 +60,9 @@ public:
     bool m_bAllowRussianJo;
 
     CLemmatizer(MorphLanguageEnum Language);
-    void SetGramTab(const CAgramtab* gramtab) { m_pGramTab = gramtab; }
+    // the prediction of an unknown word as a personal name or a surname: the most frequent one of the prediction
+    // base with the same suffix (`Дамблдор`, `Дюваль`); Mapost (Rule_PredictProperNames) calls it in the context
+    bool PredictProperName(const CAgramtab* gramtab, std::string word, std::vector<CFormInfo>& result) const;
     virtual ~CLemmatizer();
 
     MorphLanguageEnum GetLanguage() const { return m_pFormAutomat->m_Language; };
