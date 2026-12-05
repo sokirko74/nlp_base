@@ -1172,3 +1172,8 @@ The agreement of an adjective with such a noun (`RusGramTab::GleicheGenderNumber
   prediction of the same suffix that is a personal name or a surname (`Дамблдор`, `Дюваль`: ФИО «Арлен Дюваль»).
   A shorter suffix gave wrong lemmas (`Лешка`: ЛЕШК) and surnames of organizations (PredictTestRussian: 0.664
   without the rule, 0.653 with it, the threshold is 0.65).
+- The filter of aot homonyms lets a personal name pass if its forms are only forms of names, surnames and patronymics
+  of aot (2026-12-05, `added, name homonym`): `Лёшка` was left out by `Лёшек` and the Polish name ЛЕШЕК. Added 350
+  names (Хамида, Ивонн, Мстислава, Антипа); 13 more would give new flexia models (ЖЕНЁК, САШОК, СТАСЯ) and are
+  excluded (`result/excluded_lemmas.tsv` = `rare_flexia_lemmas.tsv` + these). Prediction in context: 0.32/0.44/0.37
+  without Mapost, 0.39/0.44/0.42 with it.

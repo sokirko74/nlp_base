@@ -2,7 +2,9 @@
 The lemmas of Wiktionary that aot does not have (no lemma of aot with this spelling and part of speech), if no form of
 the paradigm is a form of a lemma of aot (`пятью` the adverb,
 `горой` the adverb, `потерпевший` the noun, `расположенный` the adjective: the homonyms of aot forms change the
-analysis of the texts of the tests, 12107 lemmas, decision `aot homonym`); one-letter lemmas are left out (the letters are not added,
+analysis of the texts of the tests, 12107 lemmas, decision `aot homonym`), except a personal name whose forms are
+only forms of names, surnames and patronymics of aot (`Лёшка`: `Лёшек` and the Polish name ЛЕШЕК, 788 lemmas,
+2026-12-05, decision `added, name homonym`); one-letter lemmas are left out (the letters are not added,
 2026-12-01). There was a filter of the 10000 most frequent forms of Flibusta against the homonyms of frequent words
 (`белый` the substantive), removed 2026-12-05: the filter of aot homonyms does it, and the frequent filter left out
 the frequent words that aot lacks (`орк`, `эльфийка`, `хрень`, `м-да`). The paradigms are those of `export_slf.py --stress` (`result/wiktionary_stress.slf`: the stress is an
@@ -46,14 +48,29 @@ def aot_conventions(lines: list) -> list:
     return result
 
 
+PROPER = {"name", "surname", "patr"}
+
+
+def is_name(lines) -> bool:
+    """a personal name: the forms have the grammem `name` (`лёшка N mas,name,sg,nom`)"""
+    return "name" in lines[0].split(" ")[-1].split(",")
+
+
 def main():
     data = json.load(open(args.aot))
     codes = json.load(open(args.gramtab))["gramcodes"]
     aot, aot_forms = set(), set()
+    # the forms of aot that are not forms of a name, a surname or a patronymic
+    common_forms = set()
     for lemma in data["lemmas"]:
         endings = data["flexia_models"][lemma["f"]]["endings"]
         stem = lemma["l"][:len(lemma["l"]) - len(endings[0]["flexia"])]
-        aot_forms.update((e.get("prefix", "") + stem + e["flexia"]).replace("Ё", "Е") for e in endings)
+        type_grammems = set(codes[lemma["t"]]["g"]) if lemma.get("t") else set()
+        for e in endings:
+            form = (e.get("prefix", "") + stem + e["flexia"]).replace("Ё", "Е")
+            aot_forms.add(form)
+            if not (set(codes[e["gramcode"]]["g"]) | type_grammems) & PROPER:
+                common_forms.add(form)
         pos = codes[data["flexia_models"][lemma["f"]]["endings"][0]["gramcode"][:2]]["p"]
         aot.add((lemma["l"].replace("Ё", "Е"), GROUP.get(pos, pos)))
     # `rare_flexia_lemmas.py`: the lemmas of the new flexia models of fewer than 10 lemmas
@@ -79,12 +96,13 @@ def main():
                 decision = "one letter"
             elif key in excluded:
                 decision = "rare flexia model"
-            elif homonyms := sorted({plain(line.split(" ")[0]).upper() for line in lines if " compos" not in line}
-                                    & aot_forms):
+            elif (homonyms := sorted({plain(line.split(" ")[0]).upper() for line in lines if " compos" not in line}
+                                     & aot_forms)) and not (is_name(lines) and not set(homonyms) & common_forms):
                 decision = "aot homonym"
                 frequent = [h.lower() for h in homonyms]
             else:
-                decision = "added"
+                decision = "added, name homonym" if homonyms else "added"
+                frequent = [h.lower() for h in homonyms]
                 header = [line for line in block.split("\n") if line.startswith(("//", "$"))]
                 outp.write("=====\n" + "\n".join(header + aot_conventions(lines)) + "\n")
             counts[decision] += 1

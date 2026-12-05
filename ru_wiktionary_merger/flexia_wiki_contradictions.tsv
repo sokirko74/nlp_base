@@ -20,7 +20,7 @@ lemma	pos	model	reason	template
 ОНДАТРА	N	42	animacy	сущ ru f a 1a
 ПАСТВА	N	42	animacy	сущ ru f a 1a
 ПИРОСОМА	N	42	animacy	сущ ru f a 1a
-ПРИБЛУДА	N	3353	animacy	сущ ru f a 1a
+ПРИБЛУДА	N	3352	animacy	сущ ru f a 1a
 ПСИНА	N	42	animacy	сущ ru f a 1a
 ПУЛЯРДА	N	42	animacy	сущ ru f a 1a
 САЛЬМОНЕЛЛА	N	42	animacy	сущ ru f a 1a
@@ -163,7 +163,7 @@ lemma	pos	model	reason	template
 ГОЛОВА	N	10	animacy	сущ ru f ina 1f'
 РАЗМАЗНЯ	N	1195	animacy	сущ ru f ina 2*b
 ГУЛЯ	N	652	animacy	сущ ru f ina 2a
-ЛИЛЯ	N	1742	animacy	сущ ru f ina 2a
+ЛИЛЯ	N	1741	animacy	сущ ru f ina 2a
 АЛЕКСАНДРИЙКА	N	82	animacy	сущ ru f ina 3*a
 АНТАГОНИСТКА	N	28	animacy	сущ ru f ina 3*a
 АНТИПКА	N	209	animacy	сущ ru f ina 3*a
@@ -233,10 +233,10 @@ lemma	pos	model	reason	template
 ШИШКА	N	83	animacy	сущ ru f ina 3*a
 ШПАНКА	N	28	animacy	сущ ru f ina 3*a
 ШТАФИРКА	N	209	animacy	сущ ru f ina 3*a
-БОДЯГА	N	3414	animacy	сущ ru f ina 3a
+БОДЯГА	N	3413	animacy	сущ ru f ina 3a
 ПРИСУХА	N	248	animacy	сущ ru f ina 3a
 РАСКОРЯКА	N	233	animacy	сущ ru f ina 3a
-СОБАКА	N	3414	animacy	сущ ru f ina 3a
+СОБАКА	N	3413	animacy	сущ ru f ina 3a
 ТОЛСТУХА	N	248	animacy	сущ ru f ina 3a
 ФАЛАНГА	N	248	animacy	сущ ru f ina 3a
 ЩУКА	N	248	animacy	сущ ru f ina 3a
@@ -265,7 +265,7 @@ lemma	pos	model	reason	template
 ПОМКОМВЗВОДА	N	1276	animacy	сущ ru m a 0
 САКИ	N	165	animacy	сущ ru m a 0
 ОДЕР	N	24	animacy	сущ ru m a 1*b
-АВАТАР	N	1677	animacy	сущ ru m a 1a
+АВАТАР	N	1676	animacy	сущ ru m a 1a
 АВТОМАТИЗАТОР	N	24	animacy	сущ ru m a 1a
 АВТОХТОН	N	24	animacy	сущ ru m a 1a
 АГЕНС	N	24	animacy	сущ ru m a 1a
@@ -478,10 +478,10 @@ lemma	pos	model	reason	template
 ПРЕБЕНДАРИЙ	N	53	animacy	сущ ru m a 7a
 УНИТАРИЙ	N	53	animacy	сущ ru m a 7a
 ЦЕССИОНАРИЙ	N	53	animacy	сущ ru m a 7a
-МУДАЧИНА	N	3353	animacy	сущ ru m a <ж 1a>
-ПИДОРМОТИНА	N	3353	animacy	сущ ru m a <ж 1a>
-ПРИБЛУДА	N	3353	animacy	сущ ru m a <ж 1a>
-ПСЯРА	N	3353	animacy	сущ ru m a <ж 1a>
+МУДАЧИНА	N	3352	animacy	сущ ru m a <ж 1a>
+ПИДОРМОТИНА	N	3352	animacy	сущ ru m a <ж 1a>
+ПРИБЛУДА	N	3352	animacy	сущ ru m a <ж 1a>
+ПСЯРА	N	3352	animacy	сущ ru m a <ж 1a>
 ДВУГЛАСНЫЙ	N	164	animacy	сущ ru m a <п 1a>
 ЗУБНОЙ	N	97	animacy	сущ ru m a <п 1b>
 ШПИОНИЩЕ	N	145	animacy	сущ ru m a <с 4a[(1)]>
@@ -579,11 +579,11 @@ lemma	pos	model	reason	template
 ШРОПШИР	N	39	animacy	сущ ru m ina 1a
 ЭКЗОТ	N	39	animacy	сущ ru m ina 1a
 ЭМИТЕНТ	N	39	animacy	сущ ru m ina 1a
-ТУЗ	N	3420	animacy	сущ ru m ina 1a // 1b
+ТУЗ	N	3419	animacy	сущ ru m ina 1a // 1b
 ЖИВОТ	N	39	animacy	сущ ru m ina 1b
 ПЛАКУН	N	39	animacy	сущ ru m ina 1b
 СТОЛП	N	39	animacy	сущ ru m ina 1b
-ТУЗ	N	3420	animacy	сущ ru m ina 1b
+ТУЗ	N	3419	animacy	сущ ru m ina 1b
 ЧИН	N	39	animacy	сущ ru m ina 1c
 ТЕНОР	N	68	animacy	сущ ru m ina 1c(1)
 ЛАПОТЬ	N	966	animacy	сущ ru m ina 2*e
@@ -690,94 +690,94 @@ lemma	pos	model	reason	template
 ПРЕВОСХОДИТЕЛЬСТВО	N	309	animacy	сущ ru n ina 1a
 СВЕТИЛО	N	309	animacy	сущ ru n ina 1a
 СТРАШИЛО	N	309	animacy	сущ ru n ina 1a
-ХУИЛО	N	2676	animacy	сущ ru n ina 1a
+ХУИЛО	N	2675	animacy	сущ ru n ina 1a
 ЧУЧЕЛО	N	309	animacy	сущ ru n ina 1a
 ЛИЦО	N	1091	animacy	сущ ru n ina 5d//со 5d
 ПРИВИДЕНИЕ	N	1293	animacy	сущ ru n ina 7a
 ЗЕМНОВОДНОЕ	N	743	animacy	сущ ru n ina одуш. <п 1a>
 ПЕТЬСЯ	INFINITIVE	1186	aspect	гл ru 12b^-сяСВ
-ПЕРЕДАВАТЬ	INFINITIVE	2347	aspect	гл ru 13b
+ПЕРЕДАВАТЬ	INFINITIVE	2346	aspect	гл ru 13b
 НАПОДДАВАТЬ	INFINITIVE	491	aspect	гл ru 13bXСВ
-ВЗАЛКАТЬ	INFINITIVE	2552	aspect	гл ru 1a
-ВОЗМЕЧТАТЬ	INFINITIVE	2552	aspect	гл ru 1a
-ВЫБЕГАТЬ	INFINITIVE	1865	aspect	гл ru 1a
-ГОПАТЬ	INFINITIVE	2552	aspect	гл ru 1a
-ДОБЕГАТЬ	INFINITIVE	2552	aspect	гл ru 1a
-ДОГОНЯТЬ	INFINITIVE	1903	aspect	гл ru 1a
-ДОКОВЫЛЯТЬ	INFINITIVE	2552	aspect	гл ru 1a
+ВЗАЛКАТЬ	INFINITIVE	2551	aspect	гл ru 1a
+ВОЗМЕЧТАТЬ	INFINITIVE	2551	aspect	гл ru 1a
+ВЫБЕГАТЬ	INFINITIVE	1864	aspect	гл ru 1a
+ГОПАТЬ	INFINITIVE	2551	aspect	гл ru 1a
+ДОБЕГАТЬ	INFINITIVE	2551	aspect	гл ru 1a
+ДОГОНЯТЬ	INFINITIVE	1902	aspect	гл ru 1a
+ДОКОВЫЛЯТЬ	INFINITIVE	2551	aspect	гл ru 1a
 ДОКУПАТЬ	INFINITIVE	551	aspect	гл ru 1a
-ДОМЕТАТЬ	INFINITIVE	2565	aspect	гл ru 1a
-ДОЧИТАТЬ	INFINITIVE	1865	aspect	гл ru 1a
+ДОМЕТАТЬ	INFINITIVE	2564	aspect	гл ru 1a
+ДОЧИТАТЬ	INFINITIVE	1864	aspect	гл ru 1a
 ЗАБРОСАТЬ	INFINITIVE	551	aspect	гл ru 1a
-ЗАГАВКАТЬ	INFINITIVE	2552	aspect	гл ru 1a
-ЗАЛАЗАТЬ	INFINITIVE	2552	aspect	гл ru 1a
-ЗАЛЕТАТЬ	INFINITIVE	1903	aspect	гл ru 1a
+ЗАГАВКАТЬ	INFINITIVE	2551	aspect	гл ru 1a
+ЗАЛАЗАТЬ	INFINITIVE	2551	aspect	гл ru 1a
+ЗАЛЕТАТЬ	INFINITIVE	1902	aspect	гл ru 1a
 ЗАМЫКАТЬ	INFINITIVE	551	aspect	гл ru 1a
 ЗАТЫРКАТЬ	INFINITIVE	551	aspect	гл ru 1a
-ЗАХРОМАТЬ	INFINITIVE	2552	aspect	гл ru 1a
-ЗАЧЕРНЕТЬ	INFINITIVE	2552	aspect	гл ru 1a
-ИЗЛЕТАТЬ	INFINITIVE	2587	aspect	гл ru 1a
-НАГОНЯТЬ	INFINITIVE	1903	aspect	гл ru 1a
+ЗАХРОМАТЬ	INFINITIVE	2551	aspect	гл ru 1a
+ЗАЧЕРНЕТЬ	INFINITIVE	2551	aspect	гл ru 1a
+ИЗЛЕТАТЬ	INFINITIVE	2586	aspect	гл ru 1a
+НАГОНЯТЬ	INFINITIVE	1902	aspect	гл ru 1a
 НАПОЛЗАТЬ	INFINITIVE	551	aspect	гл ru 1a
-НАТОРЕТЬ	INFINITIVE	2552	aspect	гл ru 1a
-НАФЫРКАТЬ	INFINITIVE	2552	aspect	гл ru 1a
-НЕДОСЫПАТЬ	INFINITIVE	2606	aspect	гл ru 1a
+НАТОРЕТЬ	INFINITIVE	2551	aspect	гл ru 1a
+НАФЫРКАТЬ	INFINITIVE	2551	aspect	гл ru 1a
+НЕДОСЫПАТЬ	INFINITIVE	2605	aspect	гл ru 1a
 ОБПОЛЗАТЬ	INFINITIVE	551	aspect	гл ru 1a
 ОСТРЕКАТЬ	INFINITIVE	551	aspect	гл ru 1a
-ОТГОНЯТЬ	INFINITIVE	2552	aspect	гл ru 1a
-ОТМЕТАТЬ	INFINITIVE	2610	aspect	гл ru 1a
-ОТПАДАТЬ	INFINITIVE	2552	aspect	гл ru 1a
-ПЕРЕЗАБЫВАТЬ	INFINITIVE	2552	aspect	гл ru 1a
-ПЕРЕЗАНИМАТЬ	INFINITIVE	2552	aspect	гл ru 1a
+ОТГОНЯТЬ	INFINITIVE	2551	aspect	гл ru 1a
+ОТМЕТАТЬ	INFINITIVE	2609	aspect	гл ru 1a
+ОТПАДАТЬ	INFINITIVE	2551	aspect	гл ru 1a
+ПЕРЕЗАБЫВАТЬ	INFINITIVE	2551	aspect	гл ru 1a
+ПЕРЕЗАНИМАТЬ	INFINITIVE	2551	aspect	гл ru 1a
 ПЕРЕМЕНЯТЬ	INFINITIVE	551	aspect	гл ru 1a
-ПЕРЕМЕТАТЬ	INFINITIVE	2565	aspect	гл ru 1a
+ПЕРЕМЕТАТЬ	INFINITIVE	2564	aspect	гл ru 1a
 ПОВЕШАТЬ	INFINITIVE	551	aspect	гл ru 1a
-ПОВЫРАСТАТЬ	INFINITIVE	2552	aspect	гл ru 1a
-ПОДНИЗАТЬ	INFINITIVE	2624	aspect	гл ru 1a
-ПОИКАТЬ	INFINITIVE	2552	aspect	гл ru 1a
-ПОМОШЕННИЧАТЬ	INFINITIVE	2552	aspect	гл ru 1a
-ПОРАЗГОВАРИВАТЬ	INFINITIVE	2552	aspect	гл ru 1a
-ПОСПРАШИВАТЬ	INFINITIVE	2552	aspect	гл ru 1a
-ПОСПРОШАТЬ	INFINITIVE	1903	aspect	гл ru 1a
-ПРИМЕТАТЬ	INFINITIVE	2649	aspect	гл ru 1a
-ПРОЗАКЛАДЫВАТЬ	INFINITIVE	2552	aspect	гл ru 1a
-ПРОЛАЗАТЬ	INFINITIVE	2552	aspect	гл ru 1a
-ПРОЛЕТАТЬ	INFINITIVE	2552	aspect	гл ru 1a
-ПРОМЕТАТЬ	INFINITIVE	2649	aspect	гл ru 1a
-ПРОПУСКАТЬ	INFINITIVE	1865	aspect	гл ru 1a
+ПОВЫРАСТАТЬ	INFINITIVE	2551	aspect	гл ru 1a
+ПОДНИЗАТЬ	INFINITIVE	2623	aspect	гл ru 1a
+ПОИКАТЬ	INFINITIVE	2551	aspect	гл ru 1a
+ПОМОШЕННИЧАТЬ	INFINITIVE	2551	aspect	гл ru 1a
+ПОРАЗГОВАРИВАТЬ	INFINITIVE	2551	aspect	гл ru 1a
+ПОСПРАШИВАТЬ	INFINITIVE	2551	aspect	гл ru 1a
+ПОСПРОШАТЬ	INFINITIVE	1902	aspect	гл ru 1a
+ПРИМЕТАТЬ	INFINITIVE	2648	aspect	гл ru 1a
+ПРОЗАКЛАДЫВАТЬ	INFINITIVE	2551	aspect	гл ru 1a
+ПРОЛАЗАТЬ	INFINITIVE	2551	aspect	гл ru 1a
+ПРОЛЕТАТЬ	INFINITIVE	2551	aspect	гл ru 1a
+ПРОМЕТАТЬ	INFINITIVE	2648	aspect	гл ru 1a
+ПРОПУСКАТЬ	INFINITIVE	1864	aspect	гл ru 1a
 СРУБАТЬ	INFINITIVE	551	aspect	гл ru 1a
-УГОНЯТЬ	INFINITIVE	2552	aspect	гл ru 1a
-УМЕТАТЬ	INFINITIVE	2610	aspect	гл ru 1a
+УГОНЯТЬ	INFINITIVE	2551	aspect	гл ru 1a
+УМЕТАТЬ	INFINITIVE	2609	aspect	гл ru 1a
 УМЫКАТЬ	INFINITIVE	551	aspect	гл ru 1a
-ВБУХАТЬСЯ	INFINITIVE	2546	aspect	гл ru 1a-ся
-ВТЯПАТЬСЯ	INFINITIVE	2546	aspect	гл ru 1a-ся
-ВЫМЕТАТЬСЯ	INFINITIVE	1866	aspect	гл ru 1a-ся
-ДОКУПАТЬСЯ	INFINITIVE	2546	aspect	гл ru 1a-ся
-ЗАДЕВАТЬСЯ	INFINITIVE	2546	aspect	гл ru 1a-ся
-ЗАСЛОНЯТЬСЯ	INFINITIVE	2546	aspect	гл ru 1a-ся
-ЗАЧЕРНЕТЬСЯ	INFINITIVE	2546	aspect	гл ru 1a-ся
-ИЗЪЯБЕДНИЧАТЬСЯ	INFINITIVE	2546	aspect	гл ru 1a-ся
-ИСПАЯСНИЧАТЬСЯ	INFINITIVE	2546	aspect	гл ru 1a-ся
-ИСШАРКАТЬСЯ	INFINITIVE	2546	aspect	гл ru 1a-ся
-ОБВЕШАТЬСЯ	INFINITIVE	2546	aspect	гл ru 1a-ся
-ОКАПАТЬСЯ	INFINITIVE	2546	aspect	гл ru 1a-ся
-ОПРОСТАТЬСЯ	INFINITIVE	2546	aspect	гл ru 1a-ся
-ОСТРЕКАТЬСЯ	INFINITIVE	2546	aspect	гл ru 1a-ся
-ОТКУПАТЬСЯ	INFINITIVE	2546	aspect	гл ru 1a-ся
-ОТМЫКАТЬСЯ	INFINITIVE	2546	aspect	гл ru 1a-ся
-ПЕРЕКУПАТЬСЯ	INFINITIVE	2546	aspect	гл ru 1a-ся
-ПЕРЕМЕНЯТЬСЯ	INFINITIVE	2546	aspect	гл ru 1a-ся
-ПЕРЕПУТАТЬСЯ	INFINITIVE	2546	aspect	гл ru 1a-ся
-ПОДСЫПАТЬСЯ	INFINITIVE	2645	aspect	гл ru 1a-ся
-ПОНАВИДАТЬСЯ	INFINITIVE	2546	aspect	гл ru 1a-ся
-ПОШЛЯТЬСЯ	INFINITIVE	2546	aspect	гл ru 1a-ся
-ПРОТЫКАТЬСЯ	INFINITIVE	2546	aspect	гл ru 1a-ся
-РАЗМЫКАТЬСЯ	INFINITIVE	2546	aspect	гл ru 1a-ся
-РАЗЫГРАТЬСЯ	INFINITIVE	2546	aspect	гл ru 1a-ся
-РАСПОЛОСКАТЬСЯ	INFINITIVE	2546	aspect	гл ru 1a-ся
-РАСПЫЛАТЬСЯ	INFINITIVE	2546	aspect	гл ru 1a-ся
-УВАЛЯТЬСЯ	INFINITIVE	2546	aspect	гл ru 1a-ся
-УТИСКАТЬСЯ	INFINITIVE	2546	aspect	гл ru 1a-ся
+ВБУХАТЬСЯ	INFINITIVE	2545	aspect	гл ru 1a-ся
+ВТЯПАТЬСЯ	INFINITIVE	2545	aspect	гл ru 1a-ся
+ВЫМЕТАТЬСЯ	INFINITIVE	1865	aspect	гл ru 1a-ся
+ДОКУПАТЬСЯ	INFINITIVE	2545	aspect	гл ru 1a-ся
+ЗАДЕВАТЬСЯ	INFINITIVE	2545	aspect	гл ru 1a-ся
+ЗАСЛОНЯТЬСЯ	INFINITIVE	2545	aspect	гл ru 1a-ся
+ЗАЧЕРНЕТЬСЯ	INFINITIVE	2545	aspect	гл ru 1a-ся
+ИЗЪЯБЕДНИЧАТЬСЯ	INFINITIVE	2545	aspect	гл ru 1a-ся
+ИСПАЯСНИЧАТЬСЯ	INFINITIVE	2545	aspect	гл ru 1a-ся
+ИСШАРКАТЬСЯ	INFINITIVE	2545	aspect	гл ru 1a-ся
+ОБВЕШАТЬСЯ	INFINITIVE	2545	aspect	гл ru 1a-ся
+ОКАПАТЬСЯ	INFINITIVE	2545	aspect	гл ru 1a-ся
+ОПРОСТАТЬСЯ	INFINITIVE	2545	aspect	гл ru 1a-ся
+ОСТРЕКАТЬСЯ	INFINITIVE	2545	aspect	гл ru 1a-ся
+ОТКУПАТЬСЯ	INFINITIVE	2545	aspect	гл ru 1a-ся
+ОТМЫКАТЬСЯ	INFINITIVE	2545	aspect	гл ru 1a-ся
+ПЕРЕКУПАТЬСЯ	INFINITIVE	2545	aspect	гл ru 1a-ся
+ПЕРЕМЕНЯТЬСЯ	INFINITIVE	2545	aspect	гл ru 1a-ся
+ПЕРЕПУТАТЬСЯ	INFINITIVE	2545	aspect	гл ru 1a-ся
+ПОДСЫПАТЬСЯ	INFINITIVE	2644	aspect	гл ru 1a-ся
+ПОНАВИДАТЬСЯ	INFINITIVE	2545	aspect	гл ru 1a-ся
+ПОШЛЯТЬСЯ	INFINITIVE	2545	aspect	гл ru 1a-ся
+ПРОТЫКАТЬСЯ	INFINITIVE	2545	aspect	гл ru 1a-ся
+РАЗМЫКАТЬСЯ	INFINITIVE	2545	aspect	гл ru 1a-ся
+РАЗЫГРАТЬСЯ	INFINITIVE	2545	aspect	гл ru 1a-ся
+РАСПОЛОСКАТЬСЯ	INFINITIVE	2545	aspect	гл ru 1a-ся
+РАСПЫЛАТЬСЯ	INFINITIVE	2545	aspect	гл ru 1a-ся
+УВАЛЯТЬСЯ	INFINITIVE	2545	aspect	гл ru 1a-ся
+УТИСКАТЬСЯ	INFINITIVE	2545	aspect	гл ru 1a-ся
 ДОКЛИКАТЬСЯ	INFINITIVE	133	aspect	гл ru 1a-сяСВ
 ДОПЛЯСЫВАТЬСЯ	INFINITIVE	133	aspect	гл ru 1a-сяСВ
 ЗАГРОМОЖДАТЬСЯ	INFINITIVE	133	aspect	гл ru 1a-сяСВ
@@ -800,65 +800,65 @@ lemma	pos	model	reason	template
 РАСПАДАТЬСЯ	INFINITIVE	133	aspect	гл ru 1a-сяСВ
 РАСТЫКАТЬСЯ	INFINITIVE	133	aspect	гл ru 1a-сяСВ
 СКУЧИВАТЬСЯ	INFINITIVE	133	aspect	гл ru 1a-сяСВ
-ЗАБУХАТЬ	INFINITIVE	1617	aspect	гл ru 1aСВ
-ЗАПУХАТЬ	INFINITIVE	1617	aspect	гл ru 1aСВ
-ЗАСНИМАТЬ	INFINITIVE	1715	aspect	гл ru 1aСВ
-КРОВОХАРКАТЬ	INFINITIVE	1617	aspect	гл ru 1aСВ
-НАТЫКАТЬ	INFINITIVE	1715	aspect	гл ru 1aСВ
-ОБМЕТАТЬ	INFINITIVE	1715	aspect	гл ru 1aСВ
+ЗАБУХАТЬ	INFINITIVE	1616	aspect	гл ru 1aСВ
+ЗАПУХАТЬ	INFINITIVE	1616	aspect	гл ru 1aСВ
+ЗАСНИМАТЬ	INFINITIVE	1714	aspect	гл ru 1aСВ
+КРОВОХАРКАТЬ	INFINITIVE	1616	aspect	гл ru 1aСВ
+НАТЫКАТЬ	INFINITIVE	1714	aspect	гл ru 1aСВ
+ОБМЕТАТЬ	INFINITIVE	1714	aspect	гл ru 1aСВ
 ОБУТРЕТЬ	INFINITIVE	412	aspect	гл ru 1aСВ
-ПЕРЕКЛИКАТЬ	INFINITIVE	1715	aspect	гл ru 1aСВ
-ПОВАРНИЧАТЬ	INFINITIVE	1617	aspect	гл ru 1aСВ
-ПОВЕСНИЧАТЬ	INFINITIVE	1617	aspect	гл ru 1aСВ
-ПОВЕЩАТЬ	INFINITIVE	1715	aspect	гл ru 1aСВ
-ПОЛУЗАСЫПАТЬ	INFINITIVE	1617	aspect	гл ru 1aСВ
-РЫХЛЕТЬ	INFINITIVE	1617	aspect	гл ru 1aСВ
-САДНЕТЬ	INFINITIVE	1617	aspect	гл ru 1aСВ
-СКУРИВАТЬ	INFINITIVE	1715	aspect	гл ru 1aСВ
-СМЯКАТЬ	INFINITIVE	1617	aspect	гл ru 1aСВ
-ГАЗИРОВАТЬ	INFINITIVE	2551	aspect	гл ru 2a
-ДЕЗОРГАНИЗОВАТЬ	INFINITIVE	3263	aspect	гл ru 2a
-ДЕКЛАМИРОВАТЬ	INFINITIVE	2551	aspect	гл ru 2a
-ДЕЦЕНТРАЛИЗОВАТЬ	INFINITIVE	3263	aspect	гл ru 2a
-ДИФФУНДИРОВАТЬ	INFINITIVE	2564	aspect	гл ru 2a
-ДИФФУНДИРОВАТЬ	INFINITIVE	3236	aspect	гл ru 2a
-ЗАИЗОЛИРОВАТЬ	INFINITIVE	2551	aspect	гл ru 2a
-ЗАИНВЕНТАРИЗИРОВАТЬ	INFINITIVE	2551	aspect	гл ru 2a
-ЗАПИРОВАТЬ	INFINITIVE	2564	aspect	гл ru 2a
-ЗАРИФМОВАТЬ	INFINITIVE	2551	aspect	гл ru 2a
-ЗАТОРГОВАТЬ	INFINITIVE	2551	aspect	гл ru 2a
-ИНДИВИДУАЛИЗИРОВАТЬ	INFINITIVE	3263	aspect	гл ru 2a
-ИНСТРУКТИРОВАТЬ	INFINITIVE	2551	aspect	гл ru 2a
-ИНТЕРПОЛИРОВАТЬ	INFINITIVE	3263	aspect	гл ru 2a
-ИСХОДАТАЙСТВОВАТЬ	INFINITIVE	2551	aspect	гл ru 2a
-КОММУТИРОВАТЬ	INFINITIVE	2551	aspect	гл ru 2a
-КОРРЕГИРОВАТЬ	INFINITIVE	3263	aspect	гл ru 2a
-НЕСДОБРОВАТЬ	INFINITIVE	2564	aspect	гл ru 2a
-ОТЪЮСТИРОВАТЬ	INFINITIVE	2551	aspect	гл ru 2a
-ПЕРЕАДМИНИСТРИРОВАТЬ	INFINITIVE	2564	aspect	гл ru 2a
-ПЕРЕАССИГНОВАТЬ	INFINITIVE	2551	aspect	гл ru 2a
-ПЕРЕДНЕВАТЬ	INFINITIVE	2611	aspect	гл ru 2a
-ПЕРЕОРГАНИЗОВАТЬ	INFINITIVE	2551	aspect	гл ru 2a
-ПИКИРОВАТЬ	INFINITIVE	1849	aspect	гл ru 2a
-ПИКИРОВАТЬ	INFINITIVE	2177	aspect	гл ru 2a
-ПОЛИМЕРИЗОВАТЬ	INFINITIVE	3263	aspect	гл ru 2a
-ПОМАССИРОВАТЬ	INFINITIVE	2551	aspect	гл ru 2a
-ПОПИРОВАТЬ	INFINITIVE	2177	aspect	гл ru 2a
-ПОПРИСУТСТВОВАТЬ	INFINITIVE	2564	aspect	гл ru 2a
-ПОУМСТВОВАТЬ	INFINITIVE	2564	aspect	гл ru 2a
-ПОХОДАТАЙСТВОВАТЬ	INFINITIVE	2564	aspect	гл ru 2a
-ПРОГАЛОПИРОВАТЬ	INFINITIVE	2564	aspect	гл ru 2a
-ПРОИНВЕНТАРИЗИРОВАТЬ	INFINITIVE	2551	aspect	гл ru 2a
-РАЗБЛОКИРОВАТЬ	INFINITIVE	3263	aspect	гл ru 2a
-РАСКОНСЕРВИРОВАТЬ	INFINITIVE	3263	aspect	гл ru 2a
-РЕЙДИРОВАТЬ	INFINITIVE	2551	aspect	гл ru 2a
-РЕЙДИРОВАТЬ	INFINITIVE	2564	aspect	гл ru 2a
-СИНТЕЗИРОВАТЬ	INFINITIVE	2551	aspect	гл ru 2a
-СКАЛЬКИРОВАТЬ	INFINITIVE	2551	aspect	гл ru 2a
-СКОНФИГУРИРОВАТЬ	INFINITIVE	2551	aspect	гл ru 2a
-СПОНТИРОВАТЬ	INFINITIVE	2564	aspect	гл ru 2a
-СТРОБИРОВАТЬ	INFINITIVE	3263	aspect	гл ru 2a
-ФЕРМЕНТИРОВАТЬ	INFINITIVE	2551	aspect	гл ru 2a
+ПЕРЕКЛИКАТЬ	INFINITIVE	1714	aspect	гл ru 1aСВ
+ПОВАРНИЧАТЬ	INFINITIVE	1616	aspect	гл ru 1aСВ
+ПОВЕСНИЧАТЬ	INFINITIVE	1616	aspect	гл ru 1aСВ
+ПОВЕЩАТЬ	INFINITIVE	1714	aspect	гл ru 1aСВ
+ПОЛУЗАСЫПАТЬ	INFINITIVE	1616	aspect	гл ru 1aСВ
+РЫХЛЕТЬ	INFINITIVE	1616	aspect	гл ru 1aСВ
+САДНЕТЬ	INFINITIVE	1616	aspect	гл ru 1aСВ
+СКУРИВАТЬ	INFINITIVE	1714	aspect	гл ru 1aСВ
+СМЯКАТЬ	INFINITIVE	1616	aspect	гл ru 1aСВ
+ГАЗИРОВАТЬ	INFINITIVE	2550	aspect	гл ru 2a
+ДЕЗОРГАНИЗОВАТЬ	INFINITIVE	3262	aspect	гл ru 2a
+ДЕКЛАМИРОВАТЬ	INFINITIVE	2550	aspect	гл ru 2a
+ДЕЦЕНТРАЛИЗОВАТЬ	INFINITIVE	3262	aspect	гл ru 2a
+ДИФФУНДИРОВАТЬ	INFINITIVE	2563	aspect	гл ru 2a
+ДИФФУНДИРОВАТЬ	INFINITIVE	3235	aspect	гл ru 2a
+ЗАИЗОЛИРОВАТЬ	INFINITIVE	2550	aspect	гл ru 2a
+ЗАИНВЕНТАРИЗИРОВАТЬ	INFINITIVE	2550	aspect	гл ru 2a
+ЗАПИРОВАТЬ	INFINITIVE	2563	aspect	гл ru 2a
+ЗАРИФМОВАТЬ	INFINITIVE	2550	aspect	гл ru 2a
+ЗАТОРГОВАТЬ	INFINITIVE	2550	aspect	гл ru 2a
+ИНДИВИДУАЛИЗИРОВАТЬ	INFINITIVE	3262	aspect	гл ru 2a
+ИНСТРУКТИРОВАТЬ	INFINITIVE	2550	aspect	гл ru 2a
+ИНТЕРПОЛИРОВАТЬ	INFINITIVE	3262	aspect	гл ru 2a
+ИСХОДАТАЙСТВОВАТЬ	INFINITIVE	2550	aspect	гл ru 2a
+КОММУТИРОВАТЬ	INFINITIVE	2550	aspect	гл ru 2a
+КОРРЕГИРОВАТЬ	INFINITIVE	3262	aspect	гл ru 2a
+НЕСДОБРОВАТЬ	INFINITIVE	2563	aspect	гл ru 2a
+ОТЪЮСТИРОВАТЬ	INFINITIVE	2550	aspect	гл ru 2a
+ПЕРЕАДМИНИСТРИРОВАТЬ	INFINITIVE	2563	aspect	гл ru 2a
+ПЕРЕАССИГНОВАТЬ	INFINITIVE	2550	aspect	гл ru 2a
+ПЕРЕДНЕВАТЬ	INFINITIVE	2610	aspect	гл ru 2a
+ПЕРЕОРГАНИЗОВАТЬ	INFINITIVE	2550	aspect	гл ru 2a
+ПИКИРОВАТЬ	INFINITIVE	1848	aspect	гл ru 2a
+ПИКИРОВАТЬ	INFINITIVE	2176	aspect	гл ru 2a
+ПОЛИМЕРИЗОВАТЬ	INFINITIVE	3262	aspect	гл ru 2a
+ПОМАССИРОВАТЬ	INFINITIVE	2550	aspect	гл ru 2a
+ПОПИРОВАТЬ	INFINITIVE	2176	aspect	гл ru 2a
+ПОПРИСУТСТВОВАТЬ	INFINITIVE	2563	aspect	гл ru 2a
+ПОУМСТВОВАТЬ	INFINITIVE	2563	aspect	гл ru 2a
+ПОХОДАТАЙСТВОВАТЬ	INFINITIVE	2563	aspect	гл ru 2a
+ПРОГАЛОПИРОВАТЬ	INFINITIVE	2563	aspect	гл ru 2a
+ПРОИНВЕНТАРИЗИРОВАТЬ	INFINITIVE	2550	aspect	гл ru 2a
+РАЗБЛОКИРОВАТЬ	INFINITIVE	3262	aspect	гл ru 2a
+РАСКОНСЕРВИРОВАТЬ	INFINITIVE	3262	aspect	гл ru 2a
+РЕЙДИРОВАТЬ	INFINITIVE	2550	aspect	гл ru 2a
+РЕЙДИРОВАТЬ	INFINITIVE	2563	aspect	гл ru 2a
+СИНТЕЗИРОВАТЬ	INFINITIVE	2550	aspect	гл ru 2a
+СКАЛЬКИРОВАТЬ	INFINITIVE	2550	aspect	гл ru 2a
+СКОНФИГУРИРОВАТЬ	INFINITIVE	2550	aspect	гл ru 2a
+СПОНТИРОВАТЬ	INFINITIVE	2563	aspect	гл ru 2a
+СТРОБИРОВАТЬ	INFINITIVE	3262	aspect	гл ru 2a
+ФЕРМЕНТИРОВАТЬ	INFINITIVE	2550	aspect	гл ru 2a
 ДЕЗОРГАНИЗОВАТЬСЯ	INFINITIVE	707	aspect	гл ru 2a-ся
 ЗАИЗОЛИРОВАТЬСЯ	INFINITIVE	707	aspect	гл ru 2a-ся
 ЗАПАКОВАТЬСЯ	INFINITIVE	707	aspect	гл ru 2a-ся
@@ -875,77 +875,77 @@ lemma	pos	model	reason	template
 ПОЭТИЗИРОВАТЬСЯ	INFINITIVE	87	aspect	гл ru 2a-сяСВ
 ПРОДОВОЛЬСТВОВАТЬСЯ	INFINITIVE	87	aspect	гл ru 2a-сяСВ
 РЕОРГАНИЗОВАТЬСЯ	INFINITIVE	87	aspect	гл ru 2a-сяСВ
-ХРЯСТНУТЬ	INFINITIVE	2661	aspect	гл ru 3a
+ХРЯСТНУТЬ	INFINITIVE	2660	aspect	гл ru 3a
 ДРЯБНУТЬ	INFINITIVE	575	aspect	гл ru 3aСВ
 СКЛИЗНУТЬ	INFINITIVE	355	aspect	гл ru 3bСВ
 ПАРСИТЬ	INFINITIVE	1160	aspect	гл ru 4a((2))
-ЗНАХАРИТЬ	INFINITIVE	2573	aspect	гл ru 4a-и
-УДОСТОИТЬСЯ	INFINITIVE	2660	aspect	гл ru 4a-и-ся
+ЗНАХАРИТЬ	INFINITIVE	2572	aspect	гл ru 4a-и
+УДОСТОИТЬСЯ	INFINITIVE	2659	aspect	гл ru 4a-и-ся
 ЦИКЛИТЬСЯ	INFINITIVE	193	aspect	гл ru 4a-и-сяСВ
 СХИМИТЬСЯ	INFINITIVE	185	aspect	гл ru 4a-л-и-сяСВ
-ПРОСТАВИТЬ	INFINITIVE	2603	aspect	гл ru 4a-л-ь
+ПРОСТАВИТЬ	INFINITIVE	2602	aspect	гл ru 4a-л-ь
 СДОБИТЬСЯ	INFINITIVE	185	aspect	гл ru 4a-л-ь-сяСВ
 СУПИТЬ	INFINITIVE	267	aspect	гл ru 4a-л-ьСВ
 ЗАСТИТЬСЯ	INFINITIVE	272	aspect	гл ru 4a-т-и-сяСВ
-НАВОЗИТЬ	INFINITIVE	2598	aspect	гл ru 4a-т-ь
-ПРОКАЗИТЬ	INFINITIVE	1722	aspect	гл ru 4a-т-ь
-ИСПАКОСТИТЬСЯ	INFINITIVE	2589	aspect	гл ru 4a-т-ь-ся
+НАВОЗИТЬ	INFINITIVE	2597	aspect	гл ru 4a-т-ь
+ПРОКАЗИТЬ	INFINITIVE	1721	aspect	гл ru 4a-т-ь
+ИСПАКОСТИТЬСЯ	INFINITIVE	2588	aspect	гл ru 4a-т-ь-ся
 ДУБАСИТЬСЯ	INFINITIVE	432	aspect	гл ru 4a-т-ь-сяСВ
 КОНФУЗИТЬСЯ	INFINITIVE	294	aspect	гл ru 4a-т-ь-сяСВ
 ОБИХОДИТЬСЯ	INFINITIVE	578	aspect	гл ru 4a-т-ь-сяСВ
-ЗАМАЯЧИТЬ	INFINITIVE	2576	aspect	гл ru 4a-ш-ь
+ЗАМАЯЧИТЬ	INFINITIVE	2575	aspect	гл ru 4a-ш-ь
 УПРУЖИТЬСЯ	INFINITIVE	5	aspect	гл ru 4a-ш-ь-сяСВ
-ПЕРЕВЬЮЧИВАТЬ	INFINITIVE	1715	aspect	гл ru 4a-ш-ьСВ
+ПЕРЕВЬЮЧИВАТЬ	INFINITIVE	1714	aspect	гл ru 4a-ш-ьСВ
 ПОРТНЯЖИТЬ	INFINITIVE	219	aspect	гл ru 4a-ш-ьСВ
 УПРУЖИТЬ	INFINITIVE	4	aspect	гл ru 4a-ш-ьСВ
-ОБМИШУЛИТЬ	INFINITIVE	2607	aspect	гл ru 4a-ь
-ОБМИШУРИТЬ	INFINITIVE	2607	aspect	гл ru 4a-ь
-УТОРИТЬ	INFINITIVE	2553	aspect	гл ru 4a-ь
-ЗАКЛИНИТЬСЯ	INFINITIVE	2574	aspect	гл ru 4a-ь-ся
-НАСПОРИТЬСЯ	INFINITIVE	2604	aspect	гл ru 4a-ь-ся
-ОБМИШУРИТЬСЯ	INFINITIVE	2604	aspect	гл ru 4a-ь-ся
-РАСФУФЫРИТЬСЯ	INFINITIVE	2604	aspect	гл ru 4a-ь-ся
+ОБМИШУЛИТЬ	INFINITIVE	2606	aspect	гл ru 4a-ь
+ОБМИШУРИТЬ	INFINITIVE	2606	aspect	гл ru 4a-ь
+УТОРИТЬ	INFINITIVE	2552	aspect	гл ru 4a-ь
+ЗАКЛИНИТЬСЯ	INFINITIVE	2573	aspect	гл ru 4a-ь-ся
+НАСПОРИТЬСЯ	INFINITIVE	2603	aspect	гл ru 4a-ь-ся
+ОБМИШУРИТЬСЯ	INFINITIVE	2603	aspect	гл ru 4a-ь-ся
+РАСФУФЫРИТЬСЯ	INFINITIVE	2603	aspect	гл ru 4a-ь-ся
 ЗАДОРИТЬСЯ	INFINITIVE	148	aspect	гл ru 4a-ь-сяСВ
 ОБЕЗЬЯНИТЬ	INFINITIVE	170	aspect	гл ru 4a-ьСВ
-ВЗБЕЛЕНИТЬ	INFINITIVE	2553	aspect	гл ru 4b
-ЗАСКОБИТЬ	INFINITIVE	2580	aspect	гл ru 4b
-ПОЗЕЛЕНИТЬ	INFINITIVE	2553	aspect	гл ru 4b
-РАЗМОРИТЬ	INFINITIVE	2553	aspect	гл ru 4b
-СРАВНИТЬ	INFINITIVE	1905	aspect	гл ru 4b
-УДЕЛИТЬ	INFINITIVE	2553	aspect	гл ru 4b
-НАДИВИТЬСЯ	INFINITIVE	2600	aspect	гл ru 4b-л-ся
+ВЗБЕЛЕНИТЬ	INFINITIVE	2552	aspect	гл ru 4b
+ЗАСКОБИТЬ	INFINITIVE	2579	aspect	гл ru 4b
+ПОЗЕЛЕНИТЬ	INFINITIVE	2552	aspect	гл ru 4b
+РАЗМОРИТЬ	INFINITIVE	2552	aspect	гл ru 4b
+СРАВНИТЬ	INFINITIVE	1904	aspect	гл ru 4b
+УДЕЛИТЬ	INFINITIVE	2552	aspect	гл ru 4b
+НАДИВИТЬСЯ	INFINITIVE	2599	aspect	гл ru 4b-л-ся
 СКОБИТЬСЯ	INFINITIVE	319	aspect	гл ru 4b-л-сяСВ
-ВОССОЕДИНИТЬСЯ	INFINITIVE	2558	aspect	гл ru 4b-ся
-ЗАРОИТЬСЯ	INFINITIVE	2558	aspect	гл ru 4b-ся
-УБЛАГОТВОРИТЬСЯ	INFINITIVE	2558	aspect	гл ru 4b-ся
+ВОССОЕДИНИТЬСЯ	INFINITIVE	2557	aspect	гл ru 4b-ся
+ЗАРОИТЬСЯ	INFINITIVE	2557	aspect	гл ru 4b-ся
+УБЛАГОТВОРИТЬСЯ	INFINITIVE	2557	aspect	гл ru 4b-ся
 ВОСТРИТЬСЯ	INFINITIVE	193	aspect	гл ru 4b-сяСВ
-ПОДУСТИТЬ	INFINITIVE	2646	aspect	гл ru 4b-т
+ПОДУСТИТЬ	INFINITIVE	2645	aspect	гл ru 4b-т
 СНАСТИТЬСЯ	INFINITIVE	272	aspect	гл ru 4b-т-сяСВ
-ПОРЕШИТЬ	INFINITIVE	1926	aspect	гл ru 4b-ш
+ПОРЕШИТЬ	INFINITIVE	1925	aspect	гл ru 4b-ш
 ТЛИТЬ	INFINITIVE	289	aspect	гл ru 4bСВ
 ТРУНИТЬ	INFINITIVE	207	aspect	гл ru 4bСВ
-ПОЖЕНИТЬ	INFINITIVE	2255	aspect	гл ru 4c
-ПРИТУЛИТЬ	INFINITIVE	2553	aspect	гл ru 4c
+ПОЖЕНИТЬ	INFINITIVE	2254	aspect	гл ru 4c
+ПРИТУЛИТЬ	INFINITIVE	2552	aspect	гл ru 4c
 ЗАСЛОНИТЬСЯ	INFINITIVE	1297	aspect	гл ru 4c-ся
-ПРИТУЛИТЬСЯ	INFINITIVE	2558	aspect	гл ru 4c-ся
-НАВОЗИТЬ	INFINITIVE	2598	aspect	гл ru 4c-т
+ПРИТУЛИТЬСЯ	INFINITIVE	2557	aspect	гл ru 4c-ся
+НАВОЗИТЬ	INFINITIVE	2597	aspect	гл ru 4c-т
 ОБХОДИТЬ	INFINITIVE	536	aspect	гл ru 4c-т
 ПЕРЕХОДИТЬ	INFINITIVE	550	aspect	гл ru 4c-т
-ПОВОДИТЬ	INFINITIVE	2618	aspect	гл ru 4c-т
+ПОВОДИТЬ	INFINITIVE	2617	aspect	гл ru 4c-т
 ПОДНОСИТЬ	INFINITIVE	1160	aspect	гл ru 4c-т
-ПРОВОЗИТЬ	INFINITIVE	2598	aspect	гл ru 4c-т
+ПРОВОЗИТЬ	INFINITIVE	2597	aspect	гл ru 4c-т
 ПРОНОСИТЬ	INFINITIVE	1160	aspect	гл ru 4c-т
 ДОВОЗИТЬСЯ	INFINITIVE	1291	aspect	гл ru 4c-т-ся
-ЗАГОРОДИТЬСЯ	INFINITIVE	2570	aspect	гл ru 4c-т-ся
-ЗАХОДИТЬСЯ	INFINITIVE	2584	aspect	гл ru 4c-т-ся
-ОБГОРОДИТЬСЯ	INFINITIVE	2570	aspect	гл ru 4c-т-ся
-ОТГОРОДИТЬСЯ	INFINITIVE	2570	aspect	гл ru 4c-т-ся
-ОТНОСИТЬСЯ	INFINITIVE	2602	aspect	гл ru 4c-т-ся
-ОТХОДИТЬСЯ	INFINITIVE	2584	aspect	гл ru 4c-т-ся
-ПЕРЕГОРОДИТЬСЯ	INFINITIVE	2570	aspect	гл ru 4c-т-ся
-ПЕРЕНОСИТЬСЯ	INFINITIVE	2130	aspect	гл ru 4c-т-ся
-ПОВОДИТЬСЯ	INFINITIVE	2584	aspect	гл ru 4c-т-ся
-ПОДНОСИТЬСЯ	INFINITIVE	2602	aspect	гл ru 4c-т-ся
+ЗАГОРОДИТЬСЯ	INFINITIVE	2569	aspect	гл ru 4c-т-ся
+ЗАХОДИТЬСЯ	INFINITIVE	2583	aspect	гл ru 4c-т-ся
+ОБГОРОДИТЬСЯ	INFINITIVE	2569	aspect	гл ru 4c-т-ся
+ОТГОРОДИТЬСЯ	INFINITIVE	2569	aspect	гл ru 4c-т-ся
+ОТНОСИТЬСЯ	INFINITIVE	2601	aspect	гл ru 4c-т-ся
+ОТХОДИТЬСЯ	INFINITIVE	2583	aspect	гл ru 4c-т-ся
+ПЕРЕГОРОДИТЬСЯ	INFINITIVE	2569	aspect	гл ru 4c-т-ся
+ПЕРЕНОСИТЬСЯ	INFINITIVE	2129	aspect	гл ru 4c-т-ся
+ПОВОДИТЬСЯ	INFINITIVE	2583	aspect	гл ru 4c-т-ся
+ПОДНОСИТЬСЯ	INFINITIVE	2601	aspect	гл ru 4c-т-ся
 РАЗВОЗИТЬСЯ	INFINITIVE	1291	aspect	гл ru 4c-т-ся
 ВВОДИТЬСЯ	INFINITIVE	253	aspect	гл ru 4c-т-сяСВ
 ВОЗНОСИТЬСЯ	INFINITIVE	264	aspect	гл ru 4c-т-сяСВ
@@ -964,16 +964,16 @@ lemma	pos	model	reason	template
 ПЕРЕРЕЗАТЬСЯ	INFINITIVE	133	aspect	гл ru 6a-т-сяСВ
 ПРОРЕЗАТЬСЯ	INFINITIVE	133	aspect	гл ru 6a-т-сяСВ
 УРЕЗАТЬСЯ	INFINITIVE	133	aspect	гл ru 6a-т-сяСВ
-ВЫКЛИКАТЬ	INFINITIVE	1715	aspect	гл ru 6a-тСВ
+ВЫКЛИКАТЬ	INFINITIVE	1714	aspect	гл ru 6a-тСВ
 УСЫПАТЬСЯ	INFINITIVE	133	aspect	гл ru 6a^-сяСВ
-СНИЗАТЬ	INFINITIVE	2624	aspect	гл ru 6c
+СНИЗАТЬ	INFINITIVE	2623	aspect	гл ru 6c
 ЗАШЕПТАТЬСЯ	INFINITIVE	797	aspect	гл ru 6c-ся
-ВВЯЗАТЬ	INFINITIVE	1617	aspect	гл ru 6cСВ
-РАЗОБРАТЬ	INFINITIVE	1977	aspect	гл ru 6°*b/c^
-ВЫРАСТИ	INFINITIVE	2147	aspect	гл ru 7a^
-ПОВЫРАСТИ	INFINITIVE	2147	aspect	гл ru 7a^
-ПОДВЫРАСТИ	INFINITIVE	2147	aspect	гл ru 7a^
-ИССЕЧЬСЯ	INFINITIVE	2556	aspect	гл ru 8b/b-ся
+ВВЯЗАТЬ	INFINITIVE	1616	aspect	гл ru 6cСВ
+РАЗОБРАТЬ	INFINITIVE	1976	aspect	гл ru 6°*b/c^
+ВЫРАСТИ	INFINITIVE	2146	aspect	гл ru 7a^
+ПОВЫРАСТИ	INFINITIVE	2146	aspect	гл ru 7a^
+ПОДВЫРАСТИ	INFINITIVE	2146	aspect	гл ru 7a^
+ИССЕЧЬСЯ	INFINITIVE	2555	aspect	гл ru 8b/b-ся
 АБИДАТ	N	35	gender	сущ ru f a 0
 АВИС	N	35	gender	сущ ru f a 0
 АГА	N	101	gender	сущ ru f a 0
@@ -1018,6 +1018,7 @@ lemma	pos	model	reason	template
 АБАЧАРА	N	486	gender	сущ ru f a 1a
 АБУБА	N	486	gender	сущ ru f a 1a
 АНИКИТА	N	486	gender	сущ ru f a 1a
+АНТИПА	N	486	gender	сущ ru f a 1a
 АНТИПАПА	N	10	gender	сущ ru f a 1a
 АСУРА	N	10	gender	сущ ru f a 1a
 БАТМИРЗА	N	486	gender	сущ ru f a 1a
@@ -1029,7 +1030,7 @@ lemma	pos	model	reason	template
 БОНЗА	N	10	gender	сущ ru f a 1a
 БРАТЕЛЛА	N	10	gender	сущ ru f a 1a
 БУБА	N	486	gender	сущ ru f a 1a
-БУДДА	N	1811	gender	сущ ru f a 1a
+БУДДА	N	1810	gender	сущ ru f a 1a
 БЫЧАРА	N	10	gender	сущ ru f a 1a
 БЫЧИНА	N	10	gender	сущ ru f a 1a
 ВОВА	N	486	gender	сущ ru f a 1a
@@ -1063,6 +1064,7 @@ lemma	pos	model	reason	template
 ИУДА	N	10	gender	сущ ru f a 1a
 КАЗАЧИНА	N	10	gender	сущ ru f a 1a
 КИДАГАЗА	N	486	gender	сущ ru f a 1a
+КИРИЛА	N	486	gender	сущ ru f a 1a
 КУЛАЧИНА	N	10	gender	сущ ru f a 1a
 КУПЧИНА	N	10	gender	сущ ru f a 1a
 КУТИЛА	N	10	gender	сущ ru f a 1a
@@ -1103,6 +1105,7 @@ lemma	pos	model	reason	template
 ХАЖБАРА	N	486	gender	сущ ru f a 1a
 ХАЖКАРА	N	486	gender	сущ ru f a 1a
 ХАЖМУСА	N	486	gender	сущ ru f a 1a
+ХАМАТА	N	486	gender	сущ ru f a 1a
 ХАТУТА	N	486	gender	сущ ru f a 1a
 ХАТЫЗА	N	486	gender	сущ ru f a 1a
 ХАШОРА	N	486	gender	сущ ru f a 1a
@@ -1137,27 +1140,27 @@ lemma	pos	model	reason	template
 ТАМАДА	N	10	gender	сущ ru f a 1b?
 ВИЦЕ-СТАРШИНА	N	10	gender	сущ ru f a 1d
 СТАРШИНА	N	10	gender	сущ ru f a 1d
-БОРЯ	N	1741	gender	сущ ru f a 2a
-ВАНЯ	N	1741	gender	сущ ru f a 2a
-ВАСЯ	N	1741	gender	сущ ru f a 2a
-ВИТЯ	N	1741	gender	сущ ru f a 2a
-ВОЛОДЯ	N	1741	gender	сущ ru f a 2a
+БОРЯ	N	1740	gender	сущ ru f a 2a
+ВАНЯ	N	1740	gender	сущ ru f a 2a
+ВАСЯ	N	1740	gender	сущ ru f a 2a
+ВИТЯ	N	1740	gender	сущ ru f a 2a
+ВОЛОДЯ	N	1740	gender	сущ ru f a 2a
 ДЕДУЛЯ	N	675	gender	сущ ru f a 2a
-КОЛЯ	N	1741	gender	сущ ru f a 2a
-КОСТЯ	N	1741	gender	сущ ru f a 2a
-МИТЯ	N	1741	gender	сущ ru f a 2a
+КОЛЯ	N	1740	gender	сущ ru f a 2a
+КОСТЯ	N	1740	gender	сущ ru f a 2a
+МИТЯ	N	1740	gender	сущ ru f a 2a
 ОФЕНЯ	N	221	gender	сущ ru f a 2a
 ПАПАНЯ	N	675	gender	сущ ru f a 2a
 ПАПУЛЯ	N	675	gender	сущ ru f a 2a
 ПАРЯ	N	221	gender	сущ ru f a 2a
-ПЕТЯ	N	1741	gender	сущ ru f a 2a
+ПЕТЯ	N	1740	gender	сущ ru f a 2a
 ПЫНЯ	N	675	gender	сущ ru f a 2a
-РОДЯ	N	1741	gender	сущ ru f a 2a
-ТОЛЯ	N	1741	gender	сущ ru f a 2a
+РОДЯ	N	1740	gender	сущ ru f a 2a
+ТОЛЯ	N	1740	gender	сущ ru f a 2a
 ТЯТУЛЯ	N	675	gender	сущ ru f a 2a
 ТЯТЮЛЯ	N	675	gender	сущ ru f a 2a
-ФЕДЯ	N	1741	gender	сущ ru f a 2a
-ФИЛЯ	N	1741	gender	сущ ru f a 2a
+ФЕДЯ	N	1740	gender	сущ ru f a 2a
+ФИЛЯ	N	1740	gender	сущ ru f a 2a
 БАТЯ	N	221	gender	сущ ru f a 2a(2)
 ГУЛЯ	N	652	gender	сущ ru f a 2a(2)
 ДЯДЯ	N	729	gender	сущ ru f a 2a(2)
@@ -1169,7 +1172,7 @@ lemma	pos	model	reason	template
 АРИСТОКРАТИШКА	N	129	gender	сущ ru f a 3*a
 АРМЯШКА	N	129	gender	сущ ru f a 3*a
 БАТЕНЬКА	N	218	gender	сущ ru f a 3*a
-БАТЬКА	N	1708	gender	сущ ru f a 3*a
+БАТЬКА	N	1707	gender	сущ ru f a 3*a
 БАТЮШКА	N	129	gender	сущ ru f a 3*a
 БЕРДЫШКА	N	129	gender	сущ ru f a 3*a
 БОЖЕНЬКА	N	218	gender	сущ ru f a 3*a
@@ -1319,35 +1322,35 @@ lemma	pos	model	reason	template
 ГОРГА	N	1388	gender	сущ ru f a 3b
 ДАДАККА	N	1388	gender	сущ ru f a 3b
 МУРЗАККА	N	1388	gender	сущ ru f a 3b
-АБАДЖА	N	3356	gender	сущ ru f a 4a
+АБАДЖА	N	3355	gender	сущ ru f a 4a
 АНДРЮША	N	54	gender	сущ ru f a 4a
 АРКАША	N	54	gender	сущ ru f a 4a
-ВИРАКОЧА	N	3356	gender	сущ ru f a 4a
+ВИРАКОЧА	N	3355	gender	сущ ru f a 4a
 ГОША	N	54	gender	сущ ru f a 4a
 ЗВЕРИЩА	N	419	gender	сущ ru f a 4a
-ЗУЛЬХАДЖА	N	3356	gender	сущ ru f a 4a
-КОН-ТИКСИ-ВИРАКОЧА	N	3356	gender	сущ ru f a 4a
-КУКША	N	3356	gender	сущ ru f a 4a
+ЗУЛЬХАДЖА	N	3355	gender	сущ ru f a 4a
+КОН-ТИКСИ-ВИРАКОЧА	N	3355	gender	сущ ru f a 4a
+КУКША	N	3355	gender	сущ ru f a 4a
 ЛЕША	N	54	gender	сущ ru f a 4a
-ЛЯША	N	3356	gender	сущ ru f a 4a
+ЛЯША	N	3355	gender	сущ ru f a 4a
 МАГАРАДЖА	N	997	gender	сущ ru f a 4a
-МАМЫЩА	N	3356	gender	сущ ru f a 4a
+МАМЫЩА	N	3355	gender	сущ ru f a 4a
 МАХАРАДЖА	N	419	gender	сущ ru f a 4a
 ПАВЛУША	N	419	gender	сущ ru f a 4a
 ПАПАША	N	419	gender	сущ ru f a 4a
 ПАША	N	54	gender	сущ ru f a 4a
 РАДЖА	N	1331	gender	сущ ru f a 4a
-ТАБИША	N	3356	gender	сущ ru f a 4a
+ТАБИША	N	3355	gender	сущ ru f a 4a
 ТОША	N	54	gender	сущ ru f a 4a
-ХАБАША	N	3356	gender	сущ ru f a 4a
-ХАЗЕША	N	3356	gender	сущ ru f a 4a
-ХАКЯША	N	3356	gender	сущ ru f a 4a
-ХАМАША	N	3356	gender	сущ ru f a 4a
-ХАНАША	N	3356	gender	сущ ru f a 4a
-ХАПАЧА	N	3356	gender	сущ ru f a 4a
-ХИЧА	N	3356	gender	сущ ru f a 4a
+ХАБАША	N	3355	gender	сущ ru f a 4a
+ХАЗЕША	N	3355	gender	сущ ru f a 4a
+ХАКЯША	N	3355	gender	сущ ru f a 4a
+ХАМАША	N	3355	gender	сущ ru f a 4a
+ХАНАША	N	3355	gender	сущ ru f a 4a
+ХАПАЧА	N	3355	gender	сущ ru f a 4a
+ХИЧА	N	3355	gender	сущ ru f a 4a
 ЧИНУША	N	419	gender	сущ ru f a 4a
-ШУПАША	N	3356	gender	сущ ru f a 4a
+ШУПАША	N	3355	gender	сущ ru f a 4a
 ЯША	N	54	gender	сущ ru f a 4a
 ПАША	N	54	gender	сущ ru f a 4b
 ХОДЖА	N	1510	gender	сущ ru f a 4b
@@ -1384,32 +1387,32 @@ lemma	pos	model	reason	template
 ФОТОБЬЕННАЛЕ	N	17	gender	сущ ru f ina 0
 ФЬЮЖЕН	N	17	gender	сущ ru f ina 0
 АЙОВА	N	22	gender	сущ ru f ina 1a
-БАРДАЧИНА	N	3353	gender	сущ ru f ina 1a
+БАРДАЧИНА	N	3352	gender	сущ ru f ina 1a
 ГОЛОСИНА	N	615	gender	сущ ru f ina 1a
 ГОРБИНА	N	615	gender	сущ ru f ina 1a
 ДОЖДИНА	N	615	gender	сущ ru f ina 1a
 ДОМИНА	N	615	gender	сущ ru f ina 1a
-ДУАЛА	N	3353	gender	сущ ru f ina 1a
-ДЫМИНА	N	3353	gender	сущ ru f ina 1a
-ЕЛДАЧИНА	N	3353	gender	сущ ru f ina 1a
+ДУАЛА	N	3352	gender	сущ ru f ina 1a
+ДЫМИНА	N	3352	gender	сущ ru f ina 1a
+ЕЛДАЧИНА	N	3352	gender	сущ ru f ina 1a
 КАЛИМБА	N	110	gender	сущ ru f ina 1a
 КИРПИЧИНА	N	615	gender	сущ ru f ina 1a
 ЛБИНА	N	615	gender	сущ ru f ina 1a
-МАСУДА	N	3353	gender	сущ ru f ina 1a
-МИСИМА	N	3353	gender	сущ ru f ina 1a
+МАСУДА	N	3352	gender	сущ ru f ina 1a
+МИСИМА	N	3352	gender	сущ ru f ina 1a
 НАФТА	N	1358	gender	сущ ru f ina 1a
-НОСЯРА	N	3353	gender	сущ ru f ina 1a
-ОМУРА	N	3353	gender	сущ ru f ina 1a
+НОСЯРА	N	3352	gender	сущ ru f ina 1a
+ОМУРА	N	3352	gender	сущ ru f ina 1a
 ОСТРОВИНА	N	615	gender	сущ ru f ina 1a
 ПОЛЛИТРА	N	1244	gender	сущ ru f ina 1a
-ПРИБЛУДА	N	3353	gender	сущ ru f ina 1a
+ПРИБЛУДА	N	3352	gender	сущ ru f ina 1a
 РАНЕПА	N	1358	gender	сущ ru f ina 1a
 САЙМА	N	95	gender	сущ ru f ina 1a
 СТВОЛИНА	N	615	gender	сущ ru f ina 1a
 СУГРОБИНА	N	615	gender	сущ ru f ina 1a
-ТАМУРА	N	3353	gender	сущ ru f ina 1a
-ТУЗЛА	N	3353	gender	сущ ru f ina 1a
-ХАМУРА	N	3353	gender	сущ ru f ina 1a
+ТАМУРА	N	3352	gender	сущ ru f ina 1a
+ТУЗЛА	N	3352	gender	сущ ru f ina 1a
+ХАМУРА	N	3352	gender	сущ ru f ina 1a
 АБА	N	22	gender	сущ ru f ina 1b
 ШАСЛА	N	110	gender	сущ ru f ina 1b
 АРАМИЛЬ	N	56	gender	сущ ru f ina 2a
@@ -1431,6 +1434,7 @@ lemma	pos	model	reason	template
 БЕБЕ	N	17	gender	сущ ru m a 0
 ГРИЗЛИ	N	17	gender	сущ ru m a 0
 ГРУППИ	N	19	gender	сущ ru m a 0
+ДАЙАН	N	116	gender	сущ ru m a 0
 ДЖЕССИ	N	116	gender	сущ ru m a 0
 ДИНГО	N	19	gender	сущ ru m a 0
 ЖАКО	N	19	gender	сущ ru m a 0
@@ -1465,7 +1469,7 @@ lemma	pos	model	reason	template
 АУРЕЛЬ	N	116	gender	сущ ru m a 2a
 ВЫХУХОЛЬ	N	237	gender	сущ ru m a 2a
 МАНУЭЛЬ	N	116	gender	сущ ru m a 2a
-ШВАЛЬ	N	3416	gender	сущ ru m a 2a
+ШВАЛЬ	N	3415	gender	сущ ru m a 2a
 ЭМАНУЭЛЬ	N	116	gender	сущ ru m a 2a
 ПРУСАК	N	19	gender	сущ ru m a 3b
 ДЖЕЙ	N	106	gender	сущ ru m a 6a
@@ -1482,7 +1486,7 @@ lemma	pos	model	reason	template
 АНТИГУА	N	106	gender	сущ ru m ina 0
 АНТУКА	N	17	gender	сущ ru m ina 0
 БАМАКО	N	19	gender	сущ ru m ina 0
-БАРБИ	N	1827	gender	сущ ru m ina 0
+БАРБИ	N	1826	gender	сущ ru m ina 0
 БЕШТАУ	N	106	gender	сущ ru m ina 0
 БИГУДИ	N	17	gender	сущ ru m ina 0
 БУНДЕСТИМ	N	19	gender	сущ ru m ina 0
@@ -1513,12 +1517,12 @@ lemma	pos	model	reason	template
 НЕРОЛИ	N	95	gender	сущ ru m ina 0
 ПЕНАЛЬТИ	N	17	gender	сущ ru m ina 0
 ПЕХЛЕВИ	N	17	gender	сущ ru m ina 0
-ПОЛПУТИ	N	1727	gender	сущ ru m ina 0
+ПОЛПУТИ	N	1726	gender	сущ ru m ina 0
 СКА	N	106	gender	сущ ru m ina 0
 СКОПЬЕ	N	125	gender	сущ ru m ina 0
 СОМАЛИ	N	95	gender	сущ ru m ina 0
 СТАТУС-КВО	N	17	gender	сущ ru m ina 0
-СУ	N	1819	gender	сущ ru m ina 0
+СУ	N	1818	gender	сущ ru m ina 0
 СУЛУГУНИ	N	17	gender	сущ ru m ina 0
 ТОБАГО	N	95	gender	сущ ru m ina 0
 ТОРПЕДО	N	19	gender	сущ ru m ina 0
@@ -1562,7 +1566,7 @@ lemma	pos	model	reason	template
 ЛЭНГЛИ	N	106	gender	сущ ru n a 0
 УИСТИТИ	N	32	gender	сущ ru n a 0
 УРО	N	1358	gender	сущ ru n a 0
-ХУИЛО	N	2676	gender	сущ ru n a 1a
+ХУИЛО	N	2675	gender	сущ ru n a 1a
 АА	N	1358	gender	сущ ru n ina 0
 АЛЬПАКА	N	110	gender	сущ ru n ina 0
 АФРО	N	106	gender	сущ ru n ina 0
@@ -1631,7 +1635,7 @@ lemma	pos	model	reason	template
 РАЙЯ	N	1336	gender	сущ ru n ina 0
 РАМИ	N	106	gender	сущ ru n ina 0
 РИ	N	1358	gender	сущ ru n ina 0
-РОВНО	N	1601	gender	сущ ru n ina 0
+РОВНО	N	1600	gender	сущ ru n ina 0
 САМОА	N	22	gender	сущ ru n ina 0
 САМОА	N	106	gender	сущ ru n ina 0
 САН-МАРИНО	N	22	gender	сущ ru n ina 0
@@ -1666,7 +1670,7 @@ lemma	pos	model	reason	template
 ПОЖАРИЩЕ	N	145	gender	сущ ru n ina 4a
 ТОПОРИЩЕ	N	145	gender	сущ ru n ina 4a
 ГНЕДКО	N	512	indeclinable	сущ ru m a 0
-ЗАМКОМАНДУЮЩЕГО	N	1714	indeclinable	сущ ru m a 0
+ЗАМКОМАНДУЮЩЕГО	N	1713	indeclinable	сущ ru m a 0
 АФАР	N	24	indeclinable	сущ ru m ina 0
 ВАН	N	24	indeclinable	сущ ru m ina 0
 ФИНЬШАМПАНЬ	N	56	indeclinable	сущ ru m ina 0
