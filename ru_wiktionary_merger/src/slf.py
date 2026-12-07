@@ -362,14 +362,29 @@ VERB_ASPECTS: Dict[str, Tuple[List[str], str]] = {
 }
 
 
+def two_aspect_templates(morpho: dict) -> bool:
+    """
+    The article gives the conjugation of both aspects by two templates (`родить`: `{{гл ru 4b/c-тСВ}}`, then
+    «Второй вариант спряжения по схеме 4b (несов. в.)» `{{гл ru 4b-т}}`): the verb is biaspectual, the line under
+    the first table says only `совершенный вид` (2026-12-07, `родить`, `родиться`).
+    """
+    verbs = [t for t in morpho.get("section_templates", []) if t.startswith("гл ru")]
+    return len({"СВ" in t for t in verbs}) == 2
+
+
+def verb_aspect(article: dict):
+    return "both" if article.get("aspect") in ("pf", "impf") and two_aspect_templates(article["morpho"]) \
+        else article.get("aspect")
+
+
 def verb_paradigm(article: dict) -> Tuple[Optional[TParadigm], str]:
     """
     A verb with participles and gerunds is one paradigm, as in aot. The non-past forms are the present
     for imperfective verbs, the future for perfective ones and both for biaspectual ones.
     """
-    if article.get("aspect") not in VERB_ASPECTS:
+    if verb_aspect(article) not in VERB_ASPECTS:
         return None, "вид не указан"
-    tenses, aspect = VERB_ASPECTS[article["aspect"]]
+    tenses, aspect = VERB_ASPECTS[verb_aspect(article)]
     transitivity = "trans" if article.get("transitive") else "intrans"
     paradigm = TParadigm(f"{aspect},{transitivity}")
     forms = article["generated_forms"]

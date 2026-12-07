@@ -1190,3 +1190,11 @@ lemma stays ЧТО for the syntax and the dictionaries, and the generation of a 
 gramtab). The adverb ЧТО has a model of its own (`-то/-ё`), the model of ГДЕ, КУДА is not changed. The lemma ЧЁ of
 Wiktionary (a pronoun-adjective) is removed. НАФИГ (an adverb, no Wiktionary article) and КПП (an indeclinable
 masculine abbreviation) are added (`result/manual_frequent_words.slf`).
+
+## Two conjugation templates of different aspects
+`родить`, `родиться`: the article gives the perfective template (`{{гл ru 4b/c-тСВ}}`) and, after «Второй вариант
+спряжения по схеме 4b (несов. в.)», the imperfective one (`{{гл ru 4b-т}}`); the line under the first table says only
+`совершенный вид`, so the export read them as perfective and the decisions called it a `wiki_error`. Now a verb with
+conjugation templates of both aspects in its section is biaspectual (`src.slf.two_aspect_templates`, used by
+`export_slf.py` and `generate_wordforms.py`); the two decisions are `convention`. Only these two articles of the dump
+have such templates (140 more have two templates of one aspect).

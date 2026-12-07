@@ -5,6 +5,8 @@ Generates the word forms of Russian Wiktionary articles from the inflection tabl
 import argparse
 import json
 import re
+
+from src.slf import two_aspect_templates
 from typing import List, Dict, Optional, Tuple
 
 from constants import WRITE_PATHS, ADJ_FULL_FORMS, ADJ_COMPARATIVE, VERB_TABLE_TEMPLATE, INVARIABLE_TEMPLATES, \
@@ -334,6 +336,9 @@ class TWiktionary:
         if marks:
             article["form_marks"] = marks
         article["aspect"] = properties["aspect"]
+        # `родить`: the second template gives the other aspect (`src.slf.two_aspect_templates`)
+        if article["aspect"] in ("pf", "impf") and two_aspect_templates(article["morpho"]):
+            article["aspect"] = "both"
         article["transitive"] = bool(properties["transitive"])
         if properties["impersonal"]:
             article["impersonal"] = True
