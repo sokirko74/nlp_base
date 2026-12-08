@@ -1284,3 +1284,10 @@ words (`остальное`, `ничего`, `раз`, `только`, `прич
 67 paradigms (`незачем`, `готово`, `положено`, `составляющая`, `посторонний`, `обезболивающее`, `происходящее`,
 `Сонин`, `Зинин`, `Галин`, `Шагал`, `Троя`...), no new flexia model. The canon of synan `12.very_long` changed:
 `никого постороннего` has the variants of ПОСТОРОННИЙ С too, the best variant is the same.
+
+## СКОРЕЕ ЧАСТ, СКОРЕЕ ВВОДН (2026-12-08)
+The full article `скорее` of Wiktionary has `{{помета|частица}}` (более вероятно: `Он скорее умрёт, чем сдастся`) and
+`{{вводн.}}` (вернее, точнее), the load had taken the comparative of СКОРЫЙ only. `result/skoree_rnc.slf` adds both
+(as ЛУЧШЕ ЧАСТ, ВЕРНЕЕ ВВОДН). The user sees no syntactic difference between the particle and the comparative (the
+construction with `чем` is the same, only the lexical meaning differs) and follows the tradition. The Russian tests do
+not change.
