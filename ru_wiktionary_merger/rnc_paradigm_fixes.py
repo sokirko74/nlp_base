@@ -6,7 +6,9 @@ The paradigms that the first version of the Russian National Corpus showed wrong
 gramcode of the second genitive (AC: mas,sg,gen,2) with the same stress. The lemmas: those whose paradigm in Wiktionary
 has `Р=` (the second genitive) and the first version of the Russian National Corpus marks the form as the genitive
 (2026-12-08). The other forms of the corpus (`ни разу`, `с голоду`, `до зарезу`, `с перепугу`) are phraseologisms in
-Wiktionary and are not added. An animate homonym (ДУХ the being) gets no second genitive. A lemma gets its own copy of the endings, `slf_convert --pack` merges equal models.
+Wiktionary and are not added. An animate homonym (ДУХ the being) gets no second genitive.
+The 22 nouns of `add_second_genitive.py` (2026-11-01) got it before. A lemma gets its own copy of the endings,
+`slf_convert --pack` merges equal models.
 """
 import argparse
 import json
