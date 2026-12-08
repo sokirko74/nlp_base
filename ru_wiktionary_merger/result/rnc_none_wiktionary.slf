@@ -1,0 +1,887 @@
+=====
+// none of the Russian National Corpus: other авелев {{мест ru 1a-в}}
+$type_grm = poss
+а'велев A mas,sg,nom,anim,inanim
+а'велево A neu,sg,nom,anim,inanim
+а'велева A fem,sg,nom,anim,inanim
+а'велевы A pl,nom,anim,inanim
+а'велева A mas,sg,gen,anim,inanim
+а'велева A neu,sg,gen,anim,inanim
+а'велевой A fem,sg,gen,anim,inanim
+а'велевых A pl,gen,anim,inanim
+а'велеву A mas,sg,dat,anim,inanim
+а'велеву A neu,sg,dat,anim,inanim
+а'велевой A fem,sg,dat,anim,inanim
+а'велевым A pl,dat,anim,inanim
+а'велева A mas,sg,acc,anim
+а'велево A neu,sg,acc,anim,inanim
+а'велеву A fem,sg,acc,anim,inanim
+а'велевых A pl,acc,anim
+а'велев A mas,sg,acc,inanim
+а'велевы A pl,acc,inanim
+а'велевым A mas,sg,ins,anim,inanim
+а'велевым A neu,sg,ins,anim,inanim
+а'велевой A fem,sg,ins,anim,inanim
+а'велевою A fem,sg,ins,anim,inanim
+а'велевыми A pl,ins,anim,inanim
+а'велевом A mas,sg,prp,anim,inanim
+а'велевом A neu,sg,prp,anim,inanim
+а'велевой A fem,sg,prp,anim,inanim
+а'велевых A pl,prp,anim,inanim
+=====
+// none of the Russian National Corpus: other авраамов {{мест ru 1a-в}}
+$type_grm = poss
+авраамов A mas,sg,nom,anim,inanim
+авраамово A neu,sg,nom,anim,inanim
+авраамова A fem,sg,nom,anim,inanim
+авраамовы A pl,nom,anim,inanim
+авраамова A mas,sg,gen,anim,inanim
+авраамова A neu,sg,gen,anim,inanim
+авраамовой A fem,sg,gen,anim,inanim
+авраамовых A pl,gen,anim,inanim
+авраамову A mas,sg,dat,anim,inanim
+авраамову A neu,sg,dat,anim,inanim
+авраамовой A fem,sg,dat,anim,inanim
+авраамовым A pl,dat,anim,inanim
+авраамова A mas,sg,acc,anim
+авраамово A neu,sg,acc,anim,inanim
+авраамову A fem,sg,acc,anim,inanim
+авраамовых A pl,acc,anim
+авраамов A mas,sg,acc,inanim
+авраамовы A pl,acc,inanim
+авраамовым A mas,sg,ins,anim,inanim
+авраамовым A neu,sg,ins,anim,inanim
+авраамовой A fem,sg,ins,anim,inanim
+авраамовою A fem,sg,ins,anim,inanim
+авраамовыми A pl,ins,anim,inanim
+авраамовом A mas,sg,prp,anim,inanim
+авраамовом A neu,sg,prp,anim,inanim
+авраамовой A fem,sg,prp,anim,inanim
+авраамовых A pl,prp,anim,inanim
+=====
+// none of the Russian National Corpus: other бабочкин {{мест ru 1a-н}}
+$type_grm = poss
+ба'бочкин A mas,sg,nom,anim,inanim
+ба'бочкино A neu,sg,nom,anim,inanim
+ба'бочкина A fem,sg,nom,anim,inanim
+ба'бочкины A pl,nom,anim,inanim
+ба'бочкина A mas,sg,gen,anim,inanim
+ба'бочкиного A mas,sg,gen,anim,inanim
+ба'бочкина A neu,sg,gen,anim,inanim
+ба'бочкиного A neu,sg,gen,anim,inanim
+ба'бочкиной A fem,sg,gen,anim,inanim
+ба'бочкиных A pl,gen,anim,inanim
+ба'бочкину A mas,sg,dat,anim,inanim
+ба'бочкиному A mas,sg,dat,anim,inanim
+ба'бочкину A neu,sg,dat,anim,inanim
+ба'бочкиному A neu,sg,dat,anim,inanim
+ба'бочкиной A fem,sg,dat,anim,inanim
+ба'бочкиным A pl,dat,anim,inanim
+ба'бочкина A mas,sg,acc,anim
+ба'бочкиного A mas,sg,acc,anim
+ба'бочкино A neu,sg,acc,anim,inanim
+ба'бочкину A fem,sg,acc,anim,inanim
+ба'бочкиных A pl,acc,anim
+ба'бочкин A mas,sg,acc,inanim
+ба'бочкины A pl,acc,inanim
+ба'бочкиным A mas,sg,ins,anim,inanim
+ба'бочкиным A neu,sg,ins,anim,inanim
+ба'бочкиной A fem,sg,ins,anim,inanim
+ба'бочкиною A fem,sg,ins,anim,inanim
+ба'бочкиными A pl,ins,anim,inanim
+ба'бочкином A mas,sg,prp,anim,inanim
+ба'бочкином A neu,sg,prp,anim,inanim
+ба'бочкиной A fem,sg,prp,anim,inanim
+ба'бочкиных A pl,prp,anim,inanim
+=====
+// none of the Russian National Corpus: other безветренно {{predic ru}}
+безветренно PRED pres
+=====
+// none of the Russian National Corpus: other боле {{adv ru}}
+боле ADV
+=====
+// none of the Russian National Corpus: surnames Босой {{Фам ru прил 1b}}
+$type_grm = anim,surname
+босо'й N mas,sg,nom
+боса'я N fem,sg,nom
+босы'е N mas,fem,pl,nom
+босо'го N mas,sg,gen
+босо'й N fem,sg,gen
+босы'х N mas,fem,pl,gen
+босо'му N mas,sg,dat
+босо'й N fem,sg,dat
+босы'м N mas,fem,pl,dat
+босо'го N mas,sg,acc
+босу'ю N fem,sg,acc
+босы'х N mas,fem,pl,acc
+босы'м N mas,sg,ins
+босо'й N fem,sg,ins
+босы'ми N mas,fem,pl,ins
+босо'м N mas,sg,prp
+босо'й N fem,sg,prp
+босы'х N mas,fem,pl,prp
+=====
+// none of the Russian National Corpus: other браво I {{adv ru}}
+браво ADV
+=====
+// none of the Russian National Corpus: other ведомо {{predic ru}}
+ведомо PRED pres
+=====
+// none of the Russian National Corpus: surnames Верн {{Фам ru m 1a}}
+$type_grm = anim,surname
+ве'рн N mas,sg,nom
+ве'рн N fem,0
+ве'рны N mas,fem,pl,nom
+ве'рна N mas,sg,gen
+ве'рнов N mas,fem,pl,gen
+ве'рну N mas,sg,dat
+ве'рнам N mas,fem,pl,dat
+ве'рна N mas,sg,acc
+ве'рнов N mas,fem,pl,acc
+ве'рном N mas,sg,ins
+ве'рнами N mas,fem,pl,ins
+ве'рне N mas,sg,prp
+ве'рнах N mas,fem,pl,prp
+=====
+// none of the Russian National Corpus: other Викин 2 {{мест ru 1a-н}}
+$type_grm = poss
+ви'кин A mas,sg,nom,anim,inanim
+ви'кино A neu,sg,nom,anim,inanim
+ви'кина A fem,sg,nom,anim,inanim
+ви'кины A pl,nom,anim,inanim
+ви'кина A mas,sg,gen,anim,inanim
+ви'киного A mas,sg,gen,anim,inanim
+ви'кина A neu,sg,gen,anim,inanim
+ви'киного A neu,sg,gen,anim,inanim
+ви'киной A fem,sg,gen,anim,inanim
+ви'киных A pl,gen,anim,inanim
+ви'кину A mas,sg,dat,anim,inanim
+ви'киному A mas,sg,dat,anim,inanim
+ви'кину A neu,sg,dat,anim,inanim
+ви'киному A neu,sg,dat,anim,inanim
+ви'киной A fem,sg,dat,anim,inanim
+ви'киным A pl,dat,anim,inanim
+ви'кина A mas,sg,acc,anim
+ви'киного A mas,sg,acc,anim
+ви'кино A neu,sg,acc,anim,inanim
+ви'кину A fem,sg,acc,anim,inanim
+ви'киных A pl,acc,anim
+ви'кин A mas,sg,acc,inanim
+ви'кины A pl,acc,inanim
+ви'киным A mas,sg,ins,anim,inanim
+ви'киным A neu,sg,ins,anim,inanim
+ви'киной A fem,sg,ins,anim,inanim
+ви'киною A fem,sg,ins,anim,inanim
+ви'киными A pl,ins,anim,inanim
+ви'кином A mas,sg,prp,anim,inanim
+ви'кином A neu,sg,prp,anim,inanim
+ви'киной A fem,sg,prp,anim,inanim
+ви'киных A pl,prp,anim,inanim
+=====
+// none of the Russian National Corpus: other Володин I {{мест ru 1a-н}}
+$type_grm = poss
+воло'дин A mas,sg,nom,anim,inanim
+воло'дино A neu,sg,nom,anim,inanim
+воло'дина A fem,sg,nom,anim,inanim
+воло'дины A pl,nom,anim,inanim
+воло'дина A mas,sg,gen,anim,inanim
+воло'диного A mas,sg,gen,anim,inanim
+воло'дина A neu,sg,gen,anim,inanim
+воло'диного A neu,sg,gen,anim,inanim
+воло'диной A fem,sg,gen,anim,inanim
+воло'диных A pl,gen,anim,inanim
+воло'дину A mas,sg,dat,anim,inanim
+воло'диному A mas,sg,dat,anim,inanim
+воло'дину A neu,sg,dat,anim,inanim
+воло'диному A neu,sg,dat,anim,inanim
+воло'диной A fem,sg,dat,anim,inanim
+воло'диным A pl,dat,anim,inanim
+воло'дина A mas,sg,acc,anim
+воло'диного A mas,sg,acc,anim
+воло'дино A neu,sg,acc,anim,inanim
+воло'дину A fem,sg,acc,anim,inanim
+воло'диных A pl,acc,anim
+воло'дин A mas,sg,acc,inanim
+воло'дины A pl,acc,inanim
+воло'диным A mas,sg,ins,anim,inanim
+воло'диным A neu,sg,ins,anim,inanim
+воло'диной A fem,sg,ins,anim,inanim
+воло'диною A fem,sg,ins,anim,inanim
+воло'диными A pl,ins,anim,inanim
+воло'дином A mas,sg,prp,anim,inanim
+воло'дином A neu,sg,prp,anim,inanim
+воло'диной A fem,sg,prp,anim,inanim
+воло'диных A pl,prp,anim,inanim
+=====
+// none of the Russian National Corpus: other Галин 1 {{мест ru 1a-н}}
+$type_grm = poss
+га'лин A mas,sg,nom,anim,inanim
+га'лино A neu,sg,nom,anim,inanim
+га'лина A fem,sg,nom,anim,inanim
+га'лины A pl,nom,anim,inanim
+га'лина A mas,sg,gen,anim,inanim
+га'линого A mas,sg,gen,anim,inanim
+га'лина A neu,sg,gen,anim,inanim
+га'линого A neu,sg,gen,anim,inanim
+га'линой A fem,sg,gen,anim,inanim
+га'линых A pl,gen,anim,inanim
+га'лину A mas,sg,dat,anim,inanim
+га'линому A mas,sg,dat,anim,inanim
+га'лину A neu,sg,dat,anim,inanim
+га'линому A neu,sg,dat,anim,inanim
+га'линой A fem,sg,dat,anim,inanim
+га'линым A pl,dat,anim,inanim
+га'лина A mas,sg,acc,anim
+га'линого A mas,sg,acc,anim
+га'лино A neu,sg,acc,anim,inanim
+га'лину A fem,sg,acc,anim,inanim
+га'линых A pl,acc,anim
+га'лин A mas,sg,acc,inanim
+га'лины A pl,acc,inanim
+га'линым A mas,sg,ins,anim,inanim
+га'линым A neu,sg,ins,anim,inanim
+га'линой A fem,sg,ins,anim,inanim
+га'линою A fem,sg,ins,anim,inanim
+га'лиными A pl,ins,anim,inanim
+га'лином A mas,sg,prp,anim,inanim
+га'лином A neu,sg,prp,anim,inanim
+га'линой A fem,sg,prp,anim,inanim
+га'линых A pl,prp,anim,inanim
+=====
+// none of the Russian National Corpus: other готово {{predic ru}}
+готово PRED pres
+=====
+// none of the Russian National Corpus: nouns грей {{сущ ru m ina 6a}}
+$type_grm = inanim
+гре'й N mas,sg,nom
+гре'и N mas,pl,nom
+гре'я N mas,sg,gen
+гре'ев N mas,pl,gen
+гре'ю N mas,sg,dat
+гре'ям N mas,pl,dat
+гре'й N mas,sg,acc
+гре'и N mas,pl,acc
+гре'ем N mas,sg,ins
+гре'ями N mas,pl,ins
+гре'е N mas,sg,prp
+гре'ях N mas,pl,prp
+=====
+// none of the Russian National Corpus: other девушкин {{мест ru 1a-н}}
+$type_grm = poss
+де'вушкин A mas,sg,nom,anim,inanim
+де'вушкино A neu,sg,nom,anim,inanim
+де'вушкина A fem,sg,nom,anim,inanim
+де'вушкины A pl,nom,anim,inanim
+де'вушкина A mas,sg,gen,anim,inanim
+де'вушкиного A mas,sg,gen,anim,inanim
+де'вушкина A neu,sg,gen,anim,inanim
+де'вушкиного A neu,sg,gen,anim,inanim
+де'вушкиной A fem,sg,gen,anim,inanim
+де'вушкиных A pl,gen,anim,inanim
+де'вушкину A mas,sg,dat,anim,inanim
+де'вушкиному A mas,sg,dat,anim,inanim
+де'вушкину A neu,sg,dat,anim,inanim
+де'вушкиному A neu,sg,dat,anim,inanim
+де'вушкиной A fem,sg,dat,anim,inanim
+де'вушкиным A pl,dat,anim,inanim
+де'вушкина A mas,sg,acc,anim
+де'вушкиного A mas,sg,acc,anim
+де'вушкино A neu,sg,acc,anim,inanim
+де'вушкину A fem,sg,acc,anim,inanim
+де'вушкиных A pl,acc,anim
+де'вушкин A mas,sg,acc,inanim
+де'вушкины A pl,acc,inanim
+де'вушкиным A mas,sg,ins,anim,inanim
+де'вушкиным A neu,sg,ins,anim,inanim
+де'вушкиной A fem,sg,ins,anim,inanim
+де'вушкиною A fem,sg,ins,anim,inanim
+де'вушкиными A pl,ins,anim,inanim
+де'вушкином A mas,sg,prp,anim,inanim
+де'вушкином A neu,sg,prp,anim,inanim
+де'вушкиной A fem,sg,prp,anim,inanim
+де'вушкиных A pl,prp,anim,inanim
+=====
+// none of the Russian National Corpus: surnames Драгунский {{Фам ru прил 3a}}
+$type_grm = anim,surname
+драгу'нский N mas,sg,nom
+драгу'нская N fem,sg,nom
+драгу'нские N mas,fem,pl,nom
+драгу'нского N mas,sg,gen
+драгу'нской N fem,sg,gen
+драгу'нских N mas,fem,pl,gen
+драгу'нскому N mas,sg,dat
+драгу'нской N fem,sg,dat
+драгу'нским N mas,fem,pl,dat
+драгу'нского N mas,sg,acc
+драгу'нскую N fem,sg,acc
+драгу'нских N mas,fem,pl,acc
+драгу'нским N mas,sg,ins
+драгу'нской N fem,sg,ins
+драгу'нскою N fem,sg,ins
+драгу'нскими N mas,fem,pl,ins
+драгу'нском N mas,sg,prp
+драгу'нской N fem,sg,prp
+драгу'нских N mas,fem,pl,prp
+=====
+// none of the Russian National Corpus: nouns загородь {{сущ-ru}}
+$type_grm = inanim
+за'городь N fem,sg,nom
+за'городи N fem,pl,nom
+за'городи N fem,sg,gen
+за'городей N fem,pl,gen
+за'городи N fem,sg,dat
+за'городям N fem,pl,dat
+за'городь N fem,sg,acc
+за'городи N fem,pl,acc
+за'городью N fem,sg,ins
+за'городями N fem,pl,ins
+за'городи N fem,sg,prp
+за'городях N fem,pl,prp
+=====
+// none of the Russian National Corpus: other затуманенно {{adv ru}}
+затуманенно ADV
+=====
+// none of the Russian National Corpus: other Зинин 1 {{мест ru 1a-н}}
+$type_grm = poss
+зи'нин A mas,sg,nom,anim,inanim
+зи'нино A neu,sg,nom,anim,inanim
+зи'нина A fem,sg,nom,anim,inanim
+зи'нины A pl,nom,anim,inanim
+зи'нина A mas,sg,gen,anim,inanim
+зи'ниного A mas,sg,gen,anim,inanim
+зи'нина A neu,sg,gen,anim,inanim
+зи'ниного A neu,sg,gen,anim,inanim
+зи'ниной A fem,sg,gen,anim,inanim
+зи'ниных A pl,gen,anim,inanim
+зи'нину A mas,sg,dat,anim,inanim
+зи'ниному A mas,sg,dat,anim,inanim
+зи'нину A neu,sg,dat,anim,inanim
+зи'ниному A neu,sg,dat,anim,inanim
+зи'ниной A fem,sg,dat,anim,inanim
+зи'ниным A pl,dat,anim,inanim
+зи'нина A mas,sg,acc,anim
+зи'ниного A mas,sg,acc,anim
+зи'нино A neu,sg,acc,anim,inanim
+зи'нину A fem,sg,acc,anim,inanim
+зи'ниных A pl,acc,anim
+зи'нин A mas,sg,acc,inanim
+зи'нины A pl,acc,inanim
+зи'ниным A mas,sg,ins,anim,inanim
+зи'ниным A neu,sg,ins,anim,inanim
+зи'ниной A fem,sg,ins,anim,inanim
+зи'ниною A fem,sg,ins,anim,inanim
+зи'ниными A pl,ins,anim,inanim
+зи'нином A mas,sg,prp,anim,inanim
+зи'нином A neu,sg,prp,anim,inanim
+зи'ниной A fem,sg,prp,anim,inanim
+зи'ниных A pl,prp,anim,inanim
+=====
+// none of the Russian National Corpus: nouns Карден {{сущ ru m ina 1a}}
+$type_grm = inanim
+карде'н N mas,sg,nom
+карде'ны N mas,pl,nom
+карде'на N mas,sg,gen
+карде'нов N mas,pl,gen
+карде'ну N mas,sg,dat
+карде'нам N mas,pl,dat
+карде'н N mas,sg,acc
+карде'ны N mas,pl,acc
+карде'ном N mas,sg,ins
+карде'нами N mas,pl,ins
+карде'не N mas,sg,prp
+карде'нах N mas,pl,prp
+=====
+// none of the Russian National Corpus: other куды {{adv ru}}
+куды ADV
+=====
+// none of the Russian National Corpus: other лады {{predic ru}}
+лады PRED pres
+=====
+// none of the Russian National Corpus: other левее {{adv ru}}
+левее ADV
+=====
+// none of the Russian National Corpus: other мамочкин {{мест ru 1a-н}}
+$type_grm = poss
+ма'мочкин A mas,sg,nom,anim,inanim
+ма'мочкино A neu,sg,nom,anim,inanim
+ма'мочкина A fem,sg,nom,anim,inanim
+ма'мочкины A pl,nom,anim,inanim
+ма'мочкина A mas,sg,gen,anim,inanim
+ма'мочкиного A mas,sg,gen,anim,inanim
+ма'мочкина A neu,sg,gen,anim,inanim
+ма'мочкиного A neu,sg,gen,anim,inanim
+ма'мочкиной A fem,sg,gen,anim,inanim
+ма'мочкиных A pl,gen,anim,inanim
+ма'мочкину A mas,sg,dat,anim,inanim
+ма'мочкиному A mas,sg,dat,anim,inanim
+ма'мочкину A neu,sg,dat,anim,inanim
+ма'мочкиному A neu,sg,dat,anim,inanim
+ма'мочкиной A fem,sg,dat,anim,inanim
+ма'мочкиным A pl,dat,anim,inanim
+ма'мочкина A mas,sg,acc,anim
+ма'мочкиного A mas,sg,acc,anim
+ма'мочкино A neu,sg,acc,anim,inanim
+ма'мочкину A fem,sg,acc,anim,inanim
+ма'мочкиных A pl,acc,anim
+ма'мочкин A mas,sg,acc,inanim
+ма'мочкины A pl,acc,inanim
+ма'мочкиным A mas,sg,ins,anim,inanim
+ма'мочкиным A neu,sg,ins,anim,inanim
+ма'мочкиной A fem,sg,ins,anim,inanim
+ма'мочкиною A fem,sg,ins,anim,inanim
+ма'мочкиными A pl,ins,anim,inanim
+ма'мочкином A mas,sg,prp,anim,inanim
+ма'мочкином A neu,sg,prp,anim,inanim
+ма'мочкиной A fem,sg,prp,anim,inanim
+ма'мочкиных A pl,prp,anim,inanim
+=====
+// none of the Russian National Corpus: nouns Минна 1 {{сущ ru f a 1a}}
+$type_grm = anim
+минна N fem,sg,nom,name
+минны N fem,pl,nom,name
+минны N fem,sg,gen,name
+минн N fem,pl,gen,name
+минне N fem,sg,dat,name
+миннам N fem,pl,dat,name
+минну N fem,sg,acc,name
+минн N fem,pl,acc,name
+минной N fem,sg,ins,name
+минною N fem,sg,ins,name
+миннами N fem,pl,ins,name
+минне N fem,sg,prp,name
+миннах N fem,pl,prp,name
+=====
+// none of the Russian National Corpus: surnames Морзе {{Фам ru неизм}}
+$type_grm = anim,surname
+мо'рзе N mas,fem,0
+=====
+// none of the Russian National Corpus: other налицо {{predic ru}}
+налицо PRED pres
+=====
+// none of the Russian National Corpus: other напрокат {{adv ru}}
+напрокат ADV
+=====
+// none of the Russian National Corpus: other незачем {{adv ru}}
+незачем ADV
+=====
+// none of the Russian National Corpus: other нема I {{predic ru}}
+нема PRED pres
+=====
+// none of the Russian National Corpus: other нетрудно 2 {{predic ru}}
+нетрудно PRED pres
+=====
+// none of the Russian National Corpus: other неудивительно {{predic ru}}
+неудивительно PRED pres
+=====
+// none of the Russian National Corpus: nouns обезболивающее {{сущ-ru}}
+$type_grm = inanim
+обезбо'ливающее N neu,sg,nom
+обезбо'ливающие N neu,pl,nom
+обезбо'ливающего N neu,sg,gen
+обезбо'ливающих N neu,pl,gen
+обезбо'ливающему N neu,sg,dat
+обезбо'ливающим N neu,pl,dat
+обезбо'ливающее N neu,sg,acc
+обезбо'ливающие N neu,pl,acc
+обезбо'ливающим N neu,sg,ins
+обезбо'ливающими N neu,pl,ins
+обезбо'ливающем N neu,sg,prp
+обезбо'ливающих N neu,pl,prp
+=====
+// none of the Russian National Corpus: other огорчительно {{predic ru}}
+огорчительно PRED pres
+=====
+// none of the Russian National Corpus: other Олечкин {{мест ru 1a-н}}
+$type_grm = poss
+о'лечкин A mas,sg,nom,anim,inanim
+о'лечкино A neu,sg,nom,anim,inanim
+о'лечкина A fem,sg,nom,anim,inanim
+о'лечкины A pl,nom,anim,inanim
+о'лечкина A mas,sg,gen,anim,inanim
+о'лечкиного A mas,sg,gen,anim,inanim
+о'лечкина A neu,sg,gen,anim,inanim
+о'лечкиного A neu,sg,gen,anim,inanim
+о'лечкиной A fem,sg,gen,anim,inanim
+о'лечкиных A pl,gen,anim,inanim
+о'лечкину A mas,sg,dat,anim,inanim
+о'лечкиному A mas,sg,dat,anim,inanim
+о'лечкину A neu,sg,dat,anim,inanim
+о'лечкиному A neu,sg,dat,anim,inanim
+о'лечкиной A fem,sg,dat,anim,inanim
+о'лечкиным A pl,dat,anim,inanim
+о'лечкина A mas,sg,acc,anim
+о'лечкиного A mas,sg,acc,anim
+о'лечкино A neu,sg,acc,anim,inanim
+о'лечкину A fem,sg,acc,anim,inanim
+о'лечкиных A pl,acc,anim
+о'лечкин A mas,sg,acc,inanim
+о'лечкины A pl,acc,inanim
+о'лечкиным A mas,sg,ins,anim,inanim
+о'лечкиным A neu,sg,ins,anim,inanim
+о'лечкиной A fem,sg,ins,anim,inanim
+о'лечкиною A fem,sg,ins,anim,inanim
+о'лечкиными A pl,ins,anim,inanim
+о'лечкином A mas,sg,prp,anim,inanim
+о'лечкином A neu,sg,prp,anim,inanim
+о'лечкиной A fem,sg,prp,anim,inanim
+о'лечкиных A pl,prp,anim,inanim
+=====
+// none of the Russian National Corpus: nouns Пер {{сущ-ru}}
+$type_grm = anim
+пер N mas,sg,nom,name
+пе'ры N mas,pl,nom,name
+пе'ра N mas,sg,gen,name
+пе'ров N mas,pl,gen,name
+пе'ру N mas,sg,dat,name
+пе'рам N mas,pl,dat,name
+пе'ра N mas,sg,acc,name
+пе'ров N mas,pl,acc,name
+пе'ром N mas,sg,ins,name
+пе'рами N mas,pl,ins,name
+пе'ре N mas,sg,prp,name
+пе'рах N mas,pl,prp,name
+=====
+// none of the Russian National Corpus: other позволительно {{predic ru}}
+позволительно PRED pres
+=====
+// none of the Russian National Corpus: other положено {{predic ru}}
+положено PRED pres
+=====
+// none of the Russian National Corpus: surnames Польский {{Фам ru прил 3a}}
+$type_grm = anim,surname
+по'льский N mas,sg,nom
+по'льская N fem,sg,nom
+по'льские N mas,fem,pl,nom
+по'льского N mas,sg,gen
+по'льской N fem,sg,gen
+по'льских N mas,fem,pl,gen
+по'льскому N mas,sg,dat
+по'льской N fem,sg,dat
+по'льским N mas,fem,pl,dat
+по'льского N mas,sg,acc
+по'льскую N fem,sg,acc
+по'льских N mas,fem,pl,acc
+по'льским N mas,sg,ins
+по'льской N fem,sg,ins
+по'льскою N fem,sg,ins
+по'льскими N mas,fem,pl,ins
+по'льском N mas,sg,prp
+по'льской N fem,sg,prp
+по'льских N mas,fem,pl,prp
+=====
+// none of the Russian National Corpus: other помельче {{adv ru}}
+помельче ADV
+=====
+// none of the Russian National Corpus: nouns постеля {{сущ-ru}}
+$type_grm = inanim
+посте'ля N fem,sg,nom
+посте'ли N fem,pl,nom
+посте'ли N fem,sg,gen
+посте'ль N fem,pl,gen
+посте'ле N fem,sg,dat
+посте'лям N fem,pl,dat
+посте'лю N fem,sg,acc
+посте'ли N fem,pl,acc
+посте'лей N fem,sg,ins
+посте'лею N fem,sg,ins
+посте'лями N fem,pl,ins
+посте'ле N fem,sg,prp
+посте'лях N fem,pl,prp
+=====
+// none of the Russian National Corpus: nouns посторонний (существительное) {{сущ ru m a (п 4a)}}
+$type_grm = anim
+посторо'нний N mas,sg,nom
+посторо'нние N mas,pl,nom
+посторо'ннего N mas,sg,gen
+посторо'нних N mas,pl,gen
+посторо'ннему N mas,sg,dat
+посторо'нним N mas,pl,dat
+посторо'ннего N mas,sg,acc
+посторо'нних N mas,pl,acc
+посторо'нним N mas,sg,ins
+посторо'нними N mas,pl,ins
+посторо'ннем N mas,sg,prp
+посторо'нних N mas,pl,prp
+=====
+// none of the Russian National Corpus: other потише {{adv ru}}
+потише ADV
+=====
+// none of the Russian National Corpus: nouns потряс {{сущ-ru}}
+$type_grm = inanim
+потря'с N mas,sg,nom
+потря'сы N mas,pl,nom
+потря'са N mas,sg,gen
+потря'сов N mas,pl,gen
+потря'су N mas,sg,dat
+потря'сам N mas,pl,dat
+потря'с N mas,sg,acc
+потря'сы N mas,pl,acc
+потря'сом N mas,sg,ins
+потря'сами N mas,pl,ins
+потря'се N mas,sg,prp
+потря'сах N mas,pl,prp
+=====
+// none of the Russian National Corpus: other принято {{predic ru}}
+принято PRED pres
+=====
+// none of the Russian National Corpus: nouns происходящее {{сущ-ru}}
+$type_grm = inanim
+происходя'щее N neu,sg,nom
+происходя'щие N neu,pl,nom
+происходя'щего N neu,sg,gen
+происходя'щих N neu,pl,gen
+происходя'щему N neu,sg,dat
+происходя'щим N neu,pl,dat
+происходя'щее N neu,sg,acc
+происходя'щие N neu,pl,acc
+происходя'щим N neu,sg,ins
+происходя'щими N neu,pl,ins
+происходя'щем N neu,sg,prp
+происходя'щих N neu,pl,prp
+=====
+// none of the Russian National Corpus: other простительно {{predic ru}}
+простительно PRED pres
+=====
+// none of the Russian National Corpus: other пыльно 2 {{predic ru}}
+пыльно PRED pres
+=====
+// none of the Russian National Corpus: nouns раздолбай {{сущ ru m a 6a}}
+$type_grm = anim
+раздолба'й N mas,sg,nom
+раздолба'и N mas,pl,nom
+раздолба'я N mas,sg,gen
+раздолба'ев N mas,pl,gen
+раздолба'ю N mas,sg,dat
+раздолба'ям N mas,pl,dat
+раздолба'я N mas,sg,acc
+раздолба'ев N mas,pl,acc
+раздолба'ем N mas,sg,ins
+раздолба'ями N mas,pl,ins
+раздолба'е N mas,sg,prp
+раздолба'ях N mas,pl,prp
+=====
+// none of the Russian National Corpus: other растудыть {{adv ru}}
+растудыть ADV
+=====
+// none of the Russian National Corpus: other сашин {{мест ru 1a-н}}
+$type_grm = poss
+са'шин A mas,sg,nom,anim,inanim
+са'шино A neu,sg,nom,anim,inanim
+са'шина A fem,sg,nom,anim,inanim
+са'шины A pl,nom,anim,inanim
+са'шина A mas,sg,gen,anim,inanim
+са'шиного A mas,sg,gen,anim,inanim
+са'шина A neu,sg,gen,anim,inanim
+са'шиного A neu,sg,gen,anim,inanim
+са'шиной A fem,sg,gen,anim,inanim
+са'шиных A pl,gen,anim,inanim
+са'шину A mas,sg,dat,anim,inanim
+са'шиному A mas,sg,dat,anim,inanim
+са'шину A neu,sg,dat,anim,inanim
+са'шиному A neu,sg,dat,anim,inanim
+са'шиной A fem,sg,dat,anim,inanim
+са'шиным A pl,dat,anim,inanim
+са'шина A mas,sg,acc,anim
+са'шиного A mas,sg,acc,anim
+са'шино A neu,sg,acc,anim,inanim
+са'шину A fem,sg,acc,anim,inanim
+са'шиных A pl,acc,anim
+са'шин A mas,sg,acc,inanim
+са'шины A pl,acc,inanim
+са'шиным A mas,sg,ins,anim,inanim
+са'шиным A neu,sg,ins,anim,inanim
+са'шиной A fem,sg,ins,anim,inanim
+са'шиною A fem,sg,ins,anim,inanim
+са'шиными A pl,ins,anim,inanim
+са'шином A mas,sg,prp,anim,inanim
+са'шином A neu,sg,prp,anim,inanim
+са'шиной A fem,sg,prp,anim,inanim
+са'шиных A pl,prp,anim,inanim
+=====
+// none of the Russian National Corpus: other сладко 2 {{predic ru}}
+сладко PRED pres
+=====
+// none of the Russian National Corpus: other смерть 3 {{adv ru}}
+смерть ADV
+=====
+// none of the Russian National Corpus: other Сонин 1 {{мест ru 1a-н}}
+$type_grm = poss
+со'нин A mas,sg,nom,anim,inanim
+со'нино A neu,sg,nom,anim,inanim
+со'нина A fem,sg,nom,anim,inanim
+со'нины A pl,nom,anim,inanim
+со'нина A mas,sg,gen,anim,inanim
+со'ниного A mas,sg,gen,anim,inanim
+со'нина A neu,sg,gen,anim,inanim
+со'ниного A neu,sg,gen,anim,inanim
+со'ниной A fem,sg,gen,anim,inanim
+со'ниных A pl,gen,anim,inanim
+со'нину A mas,sg,dat,anim,inanim
+со'ниному A mas,sg,dat,anim,inanim
+со'нину A neu,sg,dat,anim,inanim
+со'ниному A neu,sg,dat,anim,inanim
+со'ниной A fem,sg,dat,anim,inanim
+со'ниным A pl,dat,anim,inanim
+со'нина A mas,sg,acc,anim
+со'ниного A mas,sg,acc,anim
+со'нино A neu,sg,acc,anim,inanim
+со'нину A fem,sg,acc,anim,inanim
+со'ниных A pl,acc,anim
+со'нин A mas,sg,acc,inanim
+со'нины A pl,acc,inanim
+со'ниным A mas,sg,ins,anim,inanim
+со'ниным A neu,sg,ins,anim,inanim
+со'ниной A fem,sg,ins,anim,inanim
+со'ниною A fem,sg,ins,anim,inanim
+со'ниными A pl,ins,anim,inanim
+со'нином A mas,sg,prp,anim,inanim
+со'нином A neu,sg,prp,anim,inanim
+со'ниной A fem,sg,prp,anim,inanim
+со'ниных A pl,prp,anim,inanim
+=====
+// none of the Russian National Corpus: nouns составляющая {{сущ ru f ina (п 4a)}}
+$type_grm = inanim
+составля'ющая N fem,sg,nom
+составля'ющие N fem,pl,nom
+составля'ющей N fem,sg,gen
+составля'ющих N fem,pl,gen
+составля'ющей N fem,sg,dat
+составля'ющим N fem,pl,dat
+составля'ющую N fem,sg,acc
+составля'ющие N fem,pl,acc
+составля'ющей N fem,sg,ins
+составля'ющею N fem,sg,ins
+составля'ющими N fem,pl,ins
+составля'ющей N fem,sg,prp
+составля'ющих N fem,pl,prp
+=====
+// none of the Russian National Corpus: other способно {{predic ru}}
+способно PRED pres
+=====
+// none of the Russian National Corpus: nouns супер I {{сущ ru m ina 1a}}
+$type_grm = inanim
+су'пер N mas,sg,nom
+су'перы N mas,pl,nom
+су'пера N mas,sg,gen
+су'перов N mas,pl,gen
+су'перу N mas,sg,dat
+су'перам N mas,pl,dat
+су'пер N mas,sg,acc
+су'перы N mas,pl,acc
+су'пером N mas,sg,ins
+су'перами N mas,pl,ins
+су'пере N mas,sg,prp
+су'перах N mas,pl,prp
+=====
+// none of the Russian National Corpus: other трошки {{adv ru}}
+трошки ADV
+=====
+// none of the Russian National Corpus: nouns Троя {{сущ-ru}}
+$type_grm = inanim
+тро'я N fem,sg,nom
+тро'и N fem,pl,nom
+тро'и N fem,sg,gen
+трой N fem,pl,gen
+тро'е N fem,sg,dat
+тро'ям N fem,pl,dat
+тро'ю N fem,sg,acc
+тро'и N fem,pl,acc
+тро'ей N fem,sg,ins
+тро'ею N fem,sg,ins
+тро'ями N fem,pl,ins
+тро'е N fem,sg,prp
+тро'ях N fem,pl,prp
+=====
+// none of the Russian National Corpus: other туго 2 {{predic ru}}
+туго PRED pres
+=====
+// none of the Russian National Corpus: other тута 2 {{adv ru}}
+тута ADV
+=====
+// none of the Russian National Corpus: other хана 1 {{predic ru}}
+хана PRED pres
+=====
+// none of the Russian National Corpus: nouns хлебало {{сущ ru n ina 1a}}
+$type_grm = inanim
+хлеба'ло N neu,sg,nom
+хлеба'ла N neu,pl,nom
+хлеба'ла N neu,sg,gen
+хлеба'л N neu,pl,gen
+хлеба'лу N neu,sg,dat
+хлеба'лам N neu,pl,dat
+хлеба'ло N neu,sg,acc
+хлеба'ла N neu,pl,acc
+хлеба'лом N neu,sg,ins
+хлеба'лами N neu,pl,ins
+хлеба'ле N neu,sg,prp
+хлеба'лах N neu,pl,prp
+=====
+// none of the Russian National Corpus: nouns чифирь {{сущ ru m ina 2b}}
+$type_grm = inanim
+чифи'рь N mas,sg,nom
+чифири' N mas,pl,nom
+чифиря' N mas,sg,gen
+чифире'й N mas,pl,gen
+чифирю' N mas,sg,dat
+чифиря'м N mas,pl,dat
+чифи'рь N mas,sg,acc
+чифири' N mas,pl,acc
+чифирём N mas,sg,ins
+чифиря'ми N mas,pl,ins
+чифире' N mas,sg,prp
+чифиря'х N mas,pl,prp
+чифирю' N mas,sg,gen,2
+=====
+// none of the Russian National Corpus: surnames Шагал {{Фам ru m 1a}}
+$type_grm = anim,surname
+шага'л N mas,sg,nom
+шага'л N fem,0
+шага'лы N mas,fem,pl,nom
+шага'ла N mas,sg,gen
+шага'лов N mas,fem,pl,gen
+шага'лу N mas,sg,dat
+шага'лам N mas,fem,pl,dat
+шага'ла N mas,sg,acc
+шага'лов N mas,fem,pl,acc
+шага'лом N mas,sg,ins
+шага'лами N mas,fem,pl,ins
+шага'ле N mas,sg,prp
+шага'лах N mas,fem,pl,prp
+=====
+// none of the Russian National Corpus: nouns Эва {{сущ-ru}}
+$type_grm = anim
+э'ва N fem,sg,nom,name
+э'вы N fem,pl,nom,name
+э'вы N fem,sg,gen,name
+эв N fem,pl,gen,name
+э'ве N fem,sg,dat,name
+э'вам N fem,pl,dat,name
+э'ву N fem,sg,acc,name
+эв N fem,pl,acc,name
+э'вой N fem,sg,ins,name
+э'вою N fem,sg,ins,name
+э'вами N fem,pl,ins,name
+э'ве N fem,sg,prp,name
+э'вах N fem,pl,prp,name
+=====
+// none of the Russian National Corpus: surnames Юрский 2 {{Фам ru прил 3a}}
+$type_grm = anim,surname
+ю'рский N mas,sg,nom
+ю'рская N fem,sg,nom
+ю'рские N mas,fem,pl,nom
+ю'рского N mas,sg,gen
+ю'рской N fem,sg,gen
+ю'рских N mas,fem,pl,gen
+ю'рскому N mas,sg,dat
+ю'рской N fem,sg,dat
+ю'рским N mas,fem,pl,dat
+ю'рского N mas,sg,acc
+ю'рскую N fem,sg,acc
+ю'рских N mas,fem,pl,acc
+ю'рским N mas,sg,ins
+ю'рской N fem,sg,ins
+ю'рскою N fem,sg,ins
+ю'рскими N mas,fem,pl,ins
+ю'рском N mas,sg,prp
+ю'рской N fem,sg,prp
+ю'рских N mas,fem,pl,prp

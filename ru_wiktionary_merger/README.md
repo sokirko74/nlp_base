@@ -1268,3 +1268,19 @@ that Wiktionary has as nouns (`// nouns`, mostly `(п 1a)`: declined as adjectiv
 mapost `fio` (`Операционная система`: + ОПЕРАЦИОННАЯ С), seman `corpora100` (`отношение к обвиняемому и потерпевшему`:
 both are nouns now, `attitude towards culprit and victim`; `ПОТЕРПЕВШИЙ VICTIM` added to `Dicts/SrcBinDict/dict2809.txt`,
 without it the noun was transliterated `poterpevshiy`).
+
+## The words `none` of the Russian National Corpus that Wiktionary has (2026-12-08)
+The user decided: a word of the corpus without a reading of aot (`none`) whose lemma and part of speech have a paradigm
+in Wiktionary containing the form gets the whole paradigm, but no new function words and no new flexia models. The
+filters (words of `none`): function or no part of speech 1238; no paradigm of the lemma in Wiktionary 2869; the
+paradigm without the form 271; the lemma with this part of speech already in aot (the paradigms differ, another task)
+746; a new flexia model 115; the form has a reading of aot of the same part of speech with another lemma (an error of
+the lemma of the annotators: `христиан`, `кур`, `китайцев`, `сорок`) 191. Excluded by hand: close to the function
+words (`остальное`, `ничего`, `раз`, `только`, `причем`), the comparatives used as adverbs (`дальше`, `позже`,
+`позднее`, `пуще`, `повыше`: as `раньше`, by sense), the names of letters (`а`, `э`, `р`, `я`, `о`, `он`), `нет` С,
+`хватит` ПРЕДК, `другое` С (homonyms of very frequent words: the canons of mapost changed in 5 tests), `смог`, `ходя`
+(doubtful labels), `ОП`, and the predicatives whose Wiktionary header is `{{adv ru}}` only (`долго`, `естественно`,
+`прекрасно`...: aot does not give ПРЕДК to every adverb, cf. `filter_by_aot.py`). `result/rnc_none_wiktionary.slf`,
+67 paradigms (`незачем`, `готово`, `положено`, `составляющая`, `посторонний`, `обезболивающее`, `происходящее`,
+`Сонин`, `Зинин`, `Галин`, `Шагал`, `Троя`...), no new flexia model. The canon of synan `12.very_long` changed:
+`никого постороннего` has the variants of ПОСТОРОННИЙ С too, the best variant is the same.
