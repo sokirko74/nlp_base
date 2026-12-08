@@ -399,23 +399,23 @@ lemma	wiktionary	aot	flibusta inf	frame	ger	decision	reason
 ВОЗМЕЧТАТЬ	imperf	perf	34	0	19	keep	flibusta agrees with aot (a wiki_error)
 ВОССОЕДИНИТЬСЯ	imperf	perf	1448	3	90	keep	flibusta agrees with aot (a wiki_error)
 ВТЯПАТЬСЯ	imperf	perf	5	0	2	keep	rechecked with the full corpus 2026-11-30: contexts: the aot aspect or too few
-ГОПАТЬ	imperf	perf	31	2	1	keep	rechecked with the full corpus 2026-11-30: contexts: the aot aspect or too few
-ДЕЗОРГАНИЗОВАТЬСЯ	imperf	perf	15	0	0	keep	rechecked with the full corpus 2026-11-30: no evidence
-ДОВОЗИТЬСЯ	imperf	perf	5	0	0	keep	rechecked with the full corpus 2026-11-30: no evidence
+ГОПАТЬ	imperf	perf	31	2	1	imperf	rechecked 2026-12-08: present participles 4, gerunds 2, Claude: imperfective
+ДЕЗОРГАНИЗОВАТЬСЯ	imperf	perf	15	0	0	imperf,perf	rechecked 2026-12-08: present participles 3, gerunds 1 (recheck_verb_aspects.py), Claude: biaspectual
+ДОВОЗИТЬСЯ	imperf	perf	5	0	0	imperf,perf	rechecked 2026-12-08: two homonyms, perfective (довозился до вечера) and imperfective passive (грузы довозятся), Claude
 ДОКОВЫЛЯТЬ	imperf	perf	770	1	344	keep	flibusta agrees with aot (a wiki_error)
-ДОКУПАТЬСЯ	imperf	perf	41	4	1	keep	rechecked with the full corpus 2026-11-30: contexts: the aot aspect or too few
+ДОКУПАТЬСЯ	imperf	perf	41	4	1	imperf,perf	rechecked 2026-12-08: two homonyms, perfective (довозился до вечера) and imperfective passive (грузы довозятся), Claude
 ДОСНИМАТЬСЯ	imperf	perf	38	5	0	imperf	rechecked with the full corpus 2026-11-30: contexts: будут досниматься фильмы, не стал досниматься; no gerund
 ДОЧИТАТЬ	imperf	perf	1727	7	975	keep	flibusta agrees with aot (a wiki_error)
 ДУТЬСЯ	imperf	perf	3118	613	0	imperf	будет дуться пару дней; no gerund of 3118
 ЗАБРОСАТЬ	imperf	perf	1260	9	436	keep	flibusta agrees with aot (a wiki_error)
 ЗАГАВКАТЬ	imperf	perf	12	0	3	keep	flibusta agrees with aot (a wiki_error)
 ЗАГОРОДИТЬСЯ	imperf	perf	267	0	166	keep	flibusta agrees with aot (a wiki_error)
-ЗАДЕВАТЬСЯ	imperf	perf	134	3	0	keep	rechecked with the full corpus 2026-11-30: contexts: the aot aspect or too few
+ЗАДЕВАТЬСЯ	imperf	perf	134	3	0	imperf,perf	rechecked 2026-12-08: two homonyms, perfective (довозился до вечера) and imperfective passive (грузы довозятся), Claude
 ЗАИЗОЛИРОВАТЬ	imperf	perf	38	0	8	keep	flibusta agrees with aot (a wiki_error)
 ЗАИЗОЛИРОВАТЬСЯ	imperf	perf	5	0	1	keep	rechecked with the full corpus 2026-11-30: no evidence
 ЗАИНВЕНТАРИЗИРОВАТЬ	imperf	perf	7	0	0	keep	rechecked with the full corpus 2026-11-30: no evidence
 ЗАКЛИНИТЬСЯ	imperf	perf	28	0	27	keep	flibusta agrees with aot (a wiki_error)
-ЗАЛАЗАТЬ	imperf	perf	6	2	1	keep	rechecked with the full corpus 2026-11-30: contexts: the aot aspect or too few
+ЗАЛАЗАТЬ	imperf	perf	6	2	1	imperf	rechecked 2026-12-08: present participles 0, gerunds 3, Claude: imperfective
 ЗАЛАЗИТЬ	imperf	perf	466	29	5	imperf	стал залазить в кабину
 ЗАМАЯЧИТЬ	imperf	perf	74	0	5	keep	flibusta agrees with aot (a wiki_error)
 ЗАПАКОВАТЬСЯ	imperf	perf	20	0	3	keep	flibusta agrees with aot (a wiki_error)
@@ -432,7 +432,7 @@ lemma	wiktionary	aot	flibusta inf	frame	ger	decision	reason
 ЗАЧЕРНЕТЬ	imperf	perf	7	0	9	keep	rechecked with the full corpus 2026-11-30: contexts: the aot aspect or too few
 ЗАЧЕРНЕТЬСЯ	imperf	perf	1	0	0	keep	rechecked with the full corpus 2026-11-30: no evidence
 ЗАШЕПТАТЬСЯ	imperf	perf	18	0	10	keep	flibusta agrees with aot (a wiki_error)
-ЗНАХАРИТЬ	imperf	perf	41	1	0	keep	rechecked with the full corpus 2026-11-30: no evidence
+ЗНАХАРИТЬ	imperf	perf	41	1	0	imperf	rechecked 2026-12-08: present participles 0, gerunds 9355, Claude: imperfective
 ИДЕНТИФИЦИРОВАТЬСЯ	imperf	perf	74	11	2	imperf,perf	будешь идентифицироваться; идентифицировавшись с идеологией
 ИЗВОЛИТЬ	imperf	perf	84	3	63	imperf	будут изволить гневаться
 ИЗЪЯБЕДНИЧАТЬСЯ	imperf	perf	0	0	0	keep	rechecked with the full corpus 2026-11-30: no evidence
@@ -441,7 +441,7 @@ lemma	wiktionary	aot	flibusta inf	frame	ger	decision	reason
 ИССЕЧЬСЯ	imperf	perf	3	0	0	keep	rechecked with the full corpus 2026-11-30: no evidence
 ИСХОДАТАЙСТВОВАТЬ	imperf	perf	1205	6	43	keep	rechecked with the full corpus 2026-11-30: the frames are modal (легко будет исходатайствовать)
 ИСШАРКАТЬСЯ	imperf	perf	3	0	0	keep	rechecked with the full corpus 2026-11-30: no evidence
-КОРРЕГИРОВАТЬ	imperf	perf	23	0	0	keep	rechecked with the full corpus 2026-11-30: no evidence
+КОРРЕГИРОВАТЬ	imperf	perf	23	0	0	imperf	rechecked 2026-12-08: present participles 52, gerunds 7, Claude: imperfective
 КОРРЕСПОНДИРОВАТЬ	imperf	perf	156	11	0	imperf	rechecked with the full corpus 2026-11-30: contexts: буду корреспондировать, продолжала корреспондировать; no gerund
 ЛЕГАЛИЗОВАТЬСЯ	imperf	perf	959	14	20	imperf,perf	rechecked 2026-12-02 by contexts (was: flibusta agrees with aot): стали легализоваться, начало легализоваться
 МИНОВАТЬСЯ	imperf	perf	26	0	0	keep	rechecked with the full corpus 2026-11-30: no evidence
@@ -458,21 +458,21 @@ lemma	wiktionary	aot	flibusta inf	frame	ger	decision	reason
 ОБМИШУРИТЬСЯ	imperf	perf	249	0	8	keep	rechecked with the full corpus 2026-11-30: contexts: the aot aspect or too few
 ОКАПАТЬСЯ	imperf	perf	63	0	5	keep	rechecked with the full corpus 2026-11-30: contexts: the aot aspect or too few
 ОПРОСТАТЬСЯ	imperf	perf	68	0	13	keep	flibusta agrees with aot (a wiki_error)
-ОСТРЕКАТЬ	imperf	perf	9	0	6	keep	rechecked with the full corpus 2026-11-30: contexts: the aot aspect or too few
+ОСТРЕКАТЬ	imperf	perf	9	0	6	imperf	rechecked 2026-12-08: present participles 53, gerunds 2, Claude: imperfective
 ОСТРЕКАТЬСЯ	imperf	perf	9	1	6	keep	rechecked with the full corpus 2026-11-30: contexts: the aot aspect or too few
 ОТГОРОДИТЬСЯ	imperf	perf	3082	6	1332	keep	flibusta agrees with aot (a wiki_error)
 ОТХОДИТЬСЯ	imperf	perf	5	0	3	keep	rechecked with the full corpus 2026-11-30: contexts: the aot aspect or too few
 ОТЪЮСТИРОВАТЬ	imperf	perf	21	0	3	keep	flibusta agrees with aot (a wiki_error)
 ОШЛАКОВАТЬСЯ	imperf	perf	0	0	0	keep	rechecked with the full corpus 2026-11-30: no evidence
-ПАРСИТЬ	imperf	perf	4	0	1	keep	rechecked with the full corpus 2026-11-30: no evidence
+ПАРСИТЬ	imperf	perf	4	0	1	imperf	rechecked 2026-12-08: present participles 1, gerunds 71, Claude: imperfective
 ПАСТУШИТЬ	imperf	perf	95	3	0	imperf	rechecked with the full corpus 2026-11-30: contexts: будет пастушить, стал пастушить; no gerund
 ПЕРЕГОРОДИТЬСЯ	imperf	perf	8	0	6	keep	rechecked with the full corpus 2026-11-30: contexts: the aot aspect or too few
 ПЕРЕДНЕВАТЬ	imperf	perf	30	0	3	keep	flibusta agrees with aot (a wiki_error)
 ПЕРЕЗАБЫВАТЬ	imperf	perf	3	0	0	keep	rechecked with the full corpus 2026-11-30: no evidence
-ПЕРЕКУПАТЬСЯ	imperf	perf	28	3	8	keep	rechecked with the full corpus 2026-11-30: contexts: the aot aspect or too few
+ПЕРЕКУПАТЬСЯ	imperf	perf	28	3	8	imperf,perf	rechecked 2026-12-08: two homonyms, perfective (довозился до вечера) and imperfective passive (грузы довозятся), Claude
 ПЕРЕЛАЗИТЬ	imperf	perf	171	32	1	imperf	начала перелазить через
-ПЕРЕОРГАНИЗОВАТЬ	imperf	perf	83	0	2	keep	rechecked with the full corpus 2026-11-30: contexts: the aot aspect or too few
-ПЕРЕОРГАНИЗОВАТЬСЯ	imperf	perf	29	0	3	keep	rechecked with the full corpus 2026-11-30: contexts: the aot aspect or too few
+ПЕРЕОРГАНИЗОВАТЬ	imperf	perf	83	0	2	imperf,perf	rechecked 2026-12-08: present participles 3, gerunds 0 (recheck_verb_aspects.py), Claude: biaspectual
+ПЕРЕОРГАНИЗОВАТЬСЯ	imperf	perf	29	0	3	imperf,perf	rechecked 2026-12-08: present participles 0, gerunds 0 (recheck_verb_aspects.py), Claude: biaspectual
 ПЕРЕПУТАТЬСЯ	imperf	perf	65	0	58	keep	flibusta agrees with aot (a wiki_error)
 ПОВЕШАТЬ	imperf	perf	94	0	14	keep	rechecked with the full corpus 2026-11-30: contexts: the aot aspect or too few
 ПОВОДИТЬСЯ	imperf	perf	78	1	0	keep	rechecked with the full corpus 2026-11-30: no evidence
@@ -482,7 +482,7 @@ lemma	wiktionary	aot	flibusta inf	frame	ger	decision	reason
 ПОЖЕНИТЬ	imperf	perf	841	6	15	keep	flibusta agrees with aot (a wiki_error)
 ПОЗЕЛЕНИТЬ	imperf	perf	25	0	2	keep	rechecked with the full corpus 2026-11-30: contexts: the aot aspect or too few
 ПОИКАТЬ	imperf	perf	73	1	7	keep	rechecked with the full corpus 2026-11-30: contexts: the aot aspect or too few
-ПОЛИМЕРИЗОВАТЬ	imperf	perf	28	0	0	keep	rechecked with the full corpus 2026-11-30: no evidence
+ПОЛИМЕРИЗОВАТЬ	imperf	perf	28	0	0	imperf,perf	rechecked 2026-12-08: present participles 8, gerunds 2 (recheck_verb_aspects.py), Claude: biaspectual
 ПОМАССИРОВАТЬ	imperf	perf	383	1	361	keep	flibusta agrees with aot (a wiki_error)
 ПОМОШЕННИЧАТЬ	imperf	perf	4	0	0	keep	rechecked with the full corpus 2026-11-30: no evidence
 ПОНАВИДАТЬСЯ	imperf	perf	4	0	0	keep	rechecked with the full corpus 2026-11-30: no evidence
@@ -500,10 +500,10 @@ lemma	wiktionary	aot	flibusta inf	frame	ger	decision	reason
 ПРОДЮСИРОВАТЬ	imperf	perf	62	13	0	imperf	буду продюсировать; no gerund
 ПРОЗАКЛАДЫВАТЬ	imperf	perf	1677	0	3	keep	rechecked with the full corpus 2026-11-30: contexts: the aot aspect or too few
 ПРОИНВЕНТАРИЗИРОВАТЬ	imperf	perf	68	0	2	keep	rechecked with the full corpus 2026-11-30: contexts: the aot aspect or too few
-ПРОЛАЗАТЬ	imperf	perf	6	1	6	keep	rechecked with the full corpus 2026-11-30: contexts: the aot aspect or too few
+ПРОЛАЗАТЬ	imperf	perf	6	1	6	imperf	rechecked 2026-12-08: present participles 0, gerunds 0, Claude: imperfective
 ПРОСТАВИТЬ	imperf	perf	384	6	81	keep	flibusta agrees with aot (a wiki_error)
-ПРОТЫКАТЬСЯ	imperf	perf	49	7	2	keep	rechecked with the full corpus 2026-11-30: contexts: the aot aspect or too few
-РАЗВОЗИТЬСЯ	imperf	perf	38	9	2	keep	rechecked with the full corpus 2026-11-30: contexts: the aot aspect or too few
+ПРОТЫКАТЬСЯ	imperf	perf	49	7	2	imperf,perf	rechecked 2026-12-08: two homonyms, perfective (довозился до вечера) and imperfective passive (грузы довозятся), Claude
+РАЗВОЗИТЬСЯ	imperf	perf	38	9	2	imperf,perf	rechecked 2026-12-08: two homonyms, perfective (довозился до вечера) and imperfective passive (грузы довозятся), Claude
 РАЗМОРИТЬ	imperf	perf	20	0	4	keep	flibusta agrees with aot (a wiki_error)
 РАЗЫГРАТЬСЯ	imperf	perf	396	1	47	keep	flibusta agrees with aot (a wiki_error)
 РАСПОЛОСКАТЬСЯ	imperf	perf	1	0	0	keep	rechecked with the full corpus 2026-11-30: no evidence
@@ -514,7 +514,7 @@ lemma	wiktionary	aot	flibusta inf	frame	ger	decision	reason
 СНИЗАТЬ	imperf	perf	33	0	17	keep	rechecked with the full corpus 2026-11-30: contexts: the aot aspect or too few
 СПОНТИРОВАТЬ	imperf	perf	11	1	0	keep	rechecked with the full corpus 2026-11-30: no evidence
 СРАВНИТЬ	imperf	perf	22250	161	1082	keep	flibusta agrees with aot (a wiki_error)
-СТРОБИРОВАТЬ	imperf	perf	3	0	0	keep	rechecked with the full corpus 2026-11-30: no evidence
+СТРОБИРОВАТЬ	imperf	perf	3	0	0	imperf,perf	rechecked 2026-12-08: present participles 62, gerunds 2 (recheck_verb_aspects.py), Claude: biaspectual
 УБЛАГОТВОРИТЬСЯ	imperf	perf	7	0	8	keep	rechecked with the full corpus 2026-11-30: contexts: the aot aspect or too few
 УВАЛЯТЬСЯ	imperf	perf	5	0	1	keep	rechecked with the full corpus 2026-11-30: no evidence
 УДЕЛИТЬ	imperf	perf	9331	89	1413	keep	flibusta agrees with aot (a wiki_error)
@@ -584,7 +584,7 @@ lemma	wiktionary	aot	flibusta inf	frame	ger	decision	reason
 РАСТЫКАТЬСЯ	perf	imperf	1	0	0	keep	rechecked with the full corpus 2026-11-30: no evidence
 РЫХЛЕТЬ	perf	imperf	59	22	0	keep	rechecked with the full corpus 2026-11-30: contexts: the aot aspect or too few
 САДНЕТЬ	perf	imperf	9	2	0	keep	rechecked with the full corpus 2026-11-30: contexts: the aot aspect or too few
-САМООРГАНИЗОВАТЬСЯ	perf	imperf	108	0	4	perf	самоорганизовавшись; no frame, the pair самоорганизовываться
+САМООРГАНИЗОВАТЬСЯ	perf	imperf	108	0	4	imperf,perf	rechecked 2026-12-08: present participles 2235, gerunds 22 (recheck_verb_aspects.py), Claude: biaspectual
 СВЕРЧАТЬ	perf	imperf	26	5	0	keep	rechecked with the full corpus 2026-11-30: contexts: the aot aspect or too few
 СВОЛОЧИТЬСЯ	perf	imperf	50	4	1	keep	rechecked with the full corpus 2026-11-30: contexts: the aot aspect or too few
 СДОБИТЬСЯ	perf	imperf	2	0	0	keep	rechecked with the full corpus 2026-11-30: no evidence
@@ -605,7 +605,7 @@ lemma	wiktionary	aot	flibusta inf	frame	ger	decision	reason
 УРЕЗАТЬСЯ	perf	imperf	68	25	1	keep	rechecked with the full corpus 2026-11-30: contexts: the aot aspect or too few
 ЦИКЛИТЬСЯ	perf	imperf	62	4	0	keep	flibusta agrees with aot (a wiki_error)
 ВОСПРЕПЯТСТВОВАТЬ	perf	imperf,perf	3759	14	43	perf	воспрепятствовав; the frames are modal (нельзя будет)
-ДЕМАТЕРИАЛИЗОВАТЬ	perf	imperf,perf	58	1	16	perf	дематериализовав перчатки; the frame is modal
+ДЕМАТЕРИАЛИЗОВАТЬ	perf	imperf,perf	58	1	16	imperf,perf	rechecked 2026-12-08: present participles 55, gerunds 45 (recheck_verb_aspects.py), Claude: biaspectual
 ДЕМАТЕРИАЛИЗОВАТЬСЯ	perf	imperf,perf	100	3	9	keep	flibusta agrees with aot (a wiki_error)
 ДЕМИЛИТАРИЗОВАТЬ	perf	imperf,perf	106	1	3	keep	rechecked with the full corpus 2026-11-30: contexts: the aot aspect or too few
 ДЕМОБИЛИЗОВАТЬ	perf	imperf,perf	140	1	5	keep	contexts: the aot aspect
@@ -633,14 +633,14 @@ lemma	wiktionary	aot	flibusta inf	frame	ger	decision	reason
 РОДИТЬ	perf	imperf,perf	13140	93	780	keep	contexts: the aot aspect
 РОДИТЬСЯ	perf	imperf,perf	12178	48	1082	keep	contexts: the aot aspect
 ДЕЗИНФОРМИРОВАТЬ	imperf,perf	perf	238	2	7	imperf,perf	rechecked 2026-12-02 by contexts (was: flibusta agrees with aot): начало дезинформировать, продолжали дезинформировать
-ДЕЗОРГАНИЗОВАТЬ	imperf,perf	perf	253	0	28	keep	flibusta agrees with aot (a wiki_error)
+ДЕЗОРГАНИЗОВАТЬ	imperf,perf	perf	253	0	28	imperf,perf	rechecked 2026-12-08: present participles 866, gerunds 264 (recheck_verb_aspects.py), Claude: biaspectual
 ДЕМОБИЛИЗОВАТЬСЯ	imperf,perf	perf	123	1	46	imperf,perf	rechecked 2026-12-02 by contexts (was: flibusta agrees with aot): начали демобилизоваться сами, будут демобилизоваться предприятия
-ДЕЦЕНТРАЛИЗОВАТЬ	imperf,perf	perf	277	1	6	keep	rechecked with the full corpus 2026-11-30: contexts: the aot aspect or too few
+ДЕЦЕНТРАЛИЗОВАТЬ	imperf,perf	perf	277	1	6	imperf,perf	rechecked 2026-12-08: present participles 29, gerunds 6 (recheck_verb_aspects.py), Claude: biaspectual
 ИММИГРИРОВАТЬ	imperf,perf	perf	77	2	3	imperf,perf	rechecked 2026-12-02 by contexts (was: flibusta agrees with aot): начали иммигрировать, продолжали иммигрировать
-ИНДИВИДУАЛИЗИРОВАТЬ	imperf,perf	perf	519	4	8	keep	rechecked with the full corpus 2026-11-30: contexts: the aot aspect or too few
+ИНДИВИДУАЛИЗИРОВАТЬ	imperf,perf	perf	519	4	8	imperf,perf	rechecked 2026-12-08: present participles 684, gerunds 68 (recheck_verb_aspects.py), Claude: biaspectual
 ИНКРУСТИРОВАТЬ	imperf,perf	perf	70	1	4	imperf,perf	rechecked 2026-12-02 by contexts (was: flibusta agrees with aot): стал инкрустировать камни, стали инкрустировать хрусталем
 ИНСПИРИРОВАТЬ	imperf,perf	perf	67	1	6	imperf,perf	rechecked 2026-12-02 by contexts (was: flibusta agrees with aot): стал инспирировать слухи, будут инспирировать
-ИНТЕРПОЛИРОВАТЬ	imperf,perf	perf	162	0	7	keep	rechecked with the full corpus 2026-11-30: contexts: the aot aspect or too few
+ИНТЕРПОЛИРОВАТЬ	imperf,perf	perf	162	0	7	imperf,perf	rechecked 2026-12-08: present participles 43, gerunds 29 (recheck_verb_aspects.py), Claude: biaspectual
 КАПИТАЛИЗИРОВАТЬ	imperf,perf	perf	334	13	4	imperf,perf	rechecked with the full corpus 2026-11-30: contexts: будет капитализировать рост, начала капитализировать; aot perf
 КЛОНИРОВАТЬ	imperf,perf	perf	538	12	8	imperf,perf	меня начали клонировать; клонировав Еву
 КОНСОЛИДИРОВАТЬСЯ	imperf,perf	perf	146	9	5	imperf,perf	начал консолидироваться; консолидировавшись вокруг Думы
@@ -648,14 +648,14 @@ lemma	wiktionary	aot	flibusta inf	frame	ger	decision	reason
 НОРМАЛИЗОВАТЬСЯ	imperf,perf	perf	63	15	1	imperf,perf	стало нормализоваться; немного нормализовавшись
 ОРГАНИЗОВАТЬСЯ	imperf,perf	perf	886	7	35	imperf,perf	rechecked 2026-12-02 by contexts (was: flibusta agrees with aot): стали организоваться коммуны, опыт начал организоваться в науку
 ПЕРЕАДМИНИСТРИРОВАТЬ	imperf,perf	perf	0	0	0	keep	rechecked with the full corpus 2026-11-30: no evidence
-ПЕРЕАССИГНОВАТЬ	imperf,perf	perf	3	0	0	keep	rechecked with the full corpus 2026-11-30: no evidence
+ПЕРЕАССИГНОВАТЬ	imperf,perf	perf	3	0	0	imperf,perf	rechecked 2026-12-08: present participles 0, gerunds 0 (recheck_verb_aspects.py), Claude: biaspectual
 ПЕРЕОБОРУДОВАТЬ	imperf,perf	perf	1050	62	46	imperf,perf	начали переоборудовать; переоборудовав медкапсулу
 ПОСПРОШАТЬ	imperf,perf	perf	483	16	8	keep	contexts: the aot aspect
 ПРЕОБРАЗОВАТЬ	imperf,perf	perf	2238	19	271	imperf,perf	rechecked 2026-12-02 by contexts (was: flibusta agrees with aot): стал преобразовать Элладу, начал преобразовать материал
 ПРОПОВЕДАТЬ	imperf,perf	perf	307	7	45	imperf,perf	rechecked with the full corpus 2026-11-30: contexts: стал проповедать учение, буду проповедать; проповедав Христа
-РАЗБЛОКИРОВАТЬ	imperf,perf	perf	1507	9	246	keep	flibusta agrees with aot (a wiki_error)
+РАЗБЛОКИРОВАТЬ	imperf,perf	perf	1507	9	246	imperf,perf	rechecked 2026-12-08: present participles 109, gerunds 190 (recheck_verb_aspects.py), Claude: biaspectual
 РАЗМИНИРОВАТЬ	imperf,perf	perf	561	15	15	imperf,perf	кто будет разминировать; разминировав подходы
-РАСКОНСЕРВИРОВАТЬ	imperf,perf	perf	457	10	5	keep	contexts: the aot aspect
+РАСКОНСЕРВИРОВАТЬ	imperf,perf	perf	457	10	5	imperf,perf	rechecked 2026-12-08: present participles 4, gerunds 11 (recheck_verb_aspects.py), Claude: biaspectual
 СТАБИЛИЗИРОВАТЬСЯ	imperf,perf	perf	427	89	41	imperf,perf	начала стабилизироваться; стабилизировавшись, замер
 ТРАНСФОРМИРОВАТЬСЯ	imperf,perf	perf	1892	455	189	imperf,perf	начал трансформироваться; трансформировавшись в стрелку
 УСОВЕРШЕНСТВОВАТЬ	imperf,perf	perf	2503	26	106	imperf,perf	rechecked 2026-12-02 by contexts (was: flibusta agrees with aot): продолжал усовершенствовать двигатель, перестал усовершенствовать

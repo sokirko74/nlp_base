@@ -16,6 +16,9 @@ the form of the other tense; the present participles and the gerund of a verb th
 with the endings and gramcodes of МОБИЛИЗОВАТЬ / МОБИЛИЗОВАТЬСЯ, only if Wiktionary gives them (not `перелазимый`);
 the stress is that of the Wiktionary form (`нано́сятся`, but `нанося́щийся`).
 
+`--only` applies the listed decisions only; `--build-present` builds the present forms without Wiktionary (2026-12-08:
+`самоорганизоваться`, `дематериализовать` are perfective in Wiktionary, the corpus has `самоорганизующийся` 2235).
+
 The result should be saved by `slf_convert --to-mrd` with an empty slf file.
 """
 import argparse
@@ -155,6 +158,8 @@ def main():
         parts = line.rstrip("\n").split("\t")
         if line.startswith(("#", "lemma\t")) or parts[6] == "keep":
             continue
+        if args.only and parts[0] not in args.only.split(","):
+            continue
         decisions.append((parts[0], parts[6]))
     counts = Counter()
     report = []
@@ -182,9 +187,14 @@ def main():
         rest = [x for x in rest if x not in present]
         added_present = []
         if "imperf" in new:
-            if present:
-                rest += present
-            else:
+            # each kind of the present forms that the paradigm lacks is built: `дезорганизовать` had the passive
+            # participles (`дезорганизуемый`), not the active ones and the gerund
+            def kind(c):
+                g = set(codes[c[:2]]["g"])
+                return "ger" if codes[c[:2]]["p"] == "ADV_PARTICIPLE" else "act" if "act" in g else "pass"
+            has = {kind(c) for _, c, _ in present}
+            rest += present
+            if has != {"act", "ger", "pass"}:
                 third = [(f, a) for f, c, a in source if {"3p", "pl"} <= set(codes[c[:2]]["g"])]
                 first = [(f, a) for f, c, a in source if {"1p", "pl"} <= set(codes[c[:2]]["g"])]
                 if not third:
@@ -193,18 +203,29 @@ def main():
                 plain3 = form3[:-2] if refl else form3
                 stem = plain3[:-1]
                 group = [(stem + "Щ" + ending, gramcode) for ending, gramcode in models[(refl, "Щ")]]
-                if wiki_form(word, "ptcp-prs-act-nom-sg-m"):
+                # the stress of the 3rd person plural (`самооргани́зуются` -> `самооргани́зующийся`) for a verb whose
+                # Wiktionary article is perfective (`--build-present`, the corpus has the forms)
+                stress3 = stressed_char(form3, third[0][1])
+                if "act" in has:
+                    pass
+                elif wiki_form(word, "ptcp-prs-act-nom-sg-m"):
                     if wiki_form(word, "ptcp-prs-act-nom-sg-m") != group[0][0]:
                         raise ValueError(f"{group[0][0]} is not {wiki_form(word, 'ptcp-prs-act-nom-sg-m')}")
                     stress = wiki_stress(word, "ptcp-prs-act-nom-sg-m")
                     added_present += [(f, c, accent_of(f, stress)) for f, c in group]
+                elif args.build_present:
+                    added_present += [(f, c, accent_of(f, stress3)) for f, c in group]
                 gerund = plain3[:-2] + ("А" if plain3[-3] in HUSHING else "Я") + ("СЬ" if refl else "")
                 gerund_code = code_by_grammems[("ADV_PARTICIPLE", frozenset({"act", "pres"}))]
-                if wiki_form(word, "ger-prs"):
+                if "ger" in has:
+                    pass
+                elif wiki_form(word, "ger-prs"):
                     if wiki_form(word, "ger-prs") != gerund:
                         raise ValueError(f"{gerund} is not {wiki_form(word, 'ger-prs')}")
                     added_present.append((gerund, gerund_code, accent_of(gerund, wiki_stress(word, "ger-prs"))))
-                if transitive and not refl and first and wiki_form(word, "ptcp-prs-pass-nom-sg-m"):
+                elif args.build_present:
+                    added_present.append((gerund, gerund_code, accent_of(gerund, stress3)))
+                if "pass" not in has and transitive and not refl and first and wiki_form(word, "ptcp-prs-pass-nom-sg-m"):
                     form1 = first[0][0]
                     group = [(form1 + ending, gramcode) for ending, gramcode in models[(False, "М")]]
                     if wiki_form(word, "ptcp-prs-pass-nom-sg-m") != group[0][0]:
@@ -247,5 +268,9 @@ if __name__ == "__main__":
     parser.add_argument("--wiki", default="result/verbs.jsonl")
     parser.add_argument("--decisions", default="verb_aspects.tsv")
     parser.add_argument("--report", default="result/verb_aspects_changed.tsv")
+    parser.add_argument("--only", help="the lemmas to change (comma separated), the other decisions are not applied")
+    parser.add_argument("--build-present", action="store_true",
+                        help="build the present participles and gerund of a verb made imperfective even if "
+                             "Wiktionary has none (its article is perfective)")
     args = parser.parse_args()
     main()

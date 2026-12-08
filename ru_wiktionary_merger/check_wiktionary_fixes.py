@@ -29,7 +29,7 @@ TEMPLATE_CALL = re.compile(r"\{\{\s*((?:гл|сущ|прил) ru[^|}]*)((?:\|[^{
 FULL_MARK = ": заменить шаблон на\n"
 BROKEN_FORM = re.compile(r"[бвгджзклмнпрстфхцчшщ]й")
 # `добавить |2в=1`, `добавить |НП=1`, `|2в= → |2в=1`
-REMOVED_PARAMETER = re.compile(r"снять\s*\|([^=|\s]+)")
+REMOVED_PARAMETER = re.compile(r"(?:снять|убрать)\s*\|([^=|\s]+)")
 PARAMETER_FIX = re.compile(r"(?:добавить|→)\s*\|([^=|\s]+)\s*=\s*([^\s,;()|]*)")
 
 

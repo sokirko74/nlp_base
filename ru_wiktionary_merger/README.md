@@ -1198,3 +1198,24 @@ masculine abbreviation) are added (`result/manual_frequent_words.slf`).
 conjugation templates of both aspects in its section is biaspectual (`src.slf.two_aspect_templates`, used by
 `export_slf.py` and `generate_wordforms.py`); the two decisions are `convention`. Only these two articles of the dump
 have such templates (140 more have two templates of one aspect).
+
+## The imperative of the verbs 3a (`-нуть`)
+`check_3a_imperatives.py`: Wiktionary has `гл ru 3a...` (imperative `-и`: `крикни`) and `гл ru 3a-г...` (`-ь`: `сунь`);
+the letter `г` is not explained by Wiktionary, by the data it marks a vowel before `-нуть` (117 of 121 `3a-г`
+articles, 620 of 686 `3a` have a consonant). The suffix `-ян-` of a single action keeps `-и` (`кашляни` 166 :
+`кашлянь` 2, `вытяни`, `выгляни`). Of the 87 exceptions (with the marks `(2)`, `((3))` that give `-ь` too) 28 are
+`wiki_error` with the whole template (`сплюнуть` 655 : 0, `всунуть`, `стронуть`, `поглянуть`; `пшикнуть` the other
+way: `пшикни` 24 : 0), voices: the corpus, aot, Claude. `fix_3a_imperatives.py` fixes the imperative of 14 verbs of aot
+(`поглянь`, `засунься`, `отсунь`, `пшикни`, `выкашляни`).
+
+## The aspect rechecked by the present forms
+`recheck_verb_aspects.py`: the 131 decisions of `verb_aspects.tsv` that left a verb perfective only against
+Wiktionary are rechecked with the present active participles (a perfective verb has none) and the present gerunds
+(weaker: the old perfective gerunds `заслонясь`, the homographs `знахаря`), and with Claude's voice
+(`result/aspect_recheck.tsv`). 27 verbs of aot are changed (`set_verb_aspects.py --only ... --build-present`):
+biaspectual 20 (`самоорганизоваться` 2235 participles, `дезорганизовать` 866, `индивидуализировать` 684,
+`разблокировать`, `стробировать`, `дематериализовать`, and 6 pairs of homonyms: the perfective `довозиться до вечера`
+and the passive `грузы довозятся`), imperfective 7 (`корригировать`, `парсить`, `знахарить`, `гопать`, `залазать`,
+`пролазать`, `острекать`); 7 new `wiki_error` add `|2в=1`. The sent fixes of the aspect (59) are confirmed.
+`check_wiktionary_fixes.py` takes `убрать |x` as `снять |x`. The decisions of `compare_decisions.json` agree with
+Claude's own answer unless the corpus has hard, surprising data (the user decided 2026-12-08).

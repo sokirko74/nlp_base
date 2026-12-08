@@ -3294,21 +3294,12 @@
         "wiktionary_status": ""
     },
     {
-        "lemma": "ГОПАТЬ",
-        "pos": "V",
-        "reason": "wiki_doubtful",
-        "differences": "ADV_PARTICIPLE act,pres: -Я / 0 | PARTICIPLE acc,act,anim,fem,inanim,pres,sg: -ЮЩУЮ / 0 | PARTICIPLE acc,act,anim,inanim,neu,pres,sg: -ЮЩЕЕ / 0 | PARTICIPLE acc,act,anim,mas,pres,sg: -ЮЩЕГО / 0 | PARTICIPLE acc,act,anim,pl,pres: -ЮЩИХ / 0 | PARTICIPLE acc,act,inanim,mas,pres,sg: -ЮЩИЙ / 0 | PARTICIPLE acc,act,inanim,pl,pres: -ЮЩИЕ / 0 | PARTICIPLE act,anim,dat,fem,inanim,pres,sg: -ЮЩЕЙ / 0 | PARTICIPLE act,anim,dat,inanim,mas,pres,sg: -ЮЩЕМУ / 0 | PARTICIPLE act,anim,dat,inanim,neu,pres,sg: -ЮЩЕМУ / 0 | PARTICIPLE act,anim,dat,inanim,pl,pres: -ЮЩИМ / 0 | PARTICIPLE act,anim,fem,gen,inanim,pres,sg: -ЮЩЕЙ / 0 | PARTICIPLE act,anim,fem,inanim,ins,pres,sg: -ЮЩЕЙ -ЮЩЕЮ / 0 | PARTICIPLE act,anim,fem,inanim,nom,pres,sg: -ЮЩАЯ / 0 | PARTICIPLE act,anim,fem,inanim,pres,prp,sg: -ЮЩЕЙ / 0 | PARTICIPLE act,anim,gen,inanim,mas,pres,sg: -ЮЩЕГО / 0 | PARTICIPLE act,anim,gen,inanim,neu,pres,sg: -ЮЩЕГО / 0 | PARTICIPLE act,anim,gen,inanim,pl,pres: -ЮЩИХ / 0 | PARTICIPLE act,anim,inanim,ins,mas,pres,sg: -ЮЩИМ / 0 | PARTICIPLE act,anim,inanim,ins,neu,pres,sg: -ЮЩИМ / 0 | PARTICIPLE act,anim,inanim,ins,pl,pres: -ЮЩИМИ / 0 | PARTICIPLE act,anim,inanim,mas,nom,pres,sg: -ЮЩИЙ / 0 | PARTICIPLE act,anim,inanim,mas,pres,prp,sg: -ЮЩЕМ / 0 | PARTICIPLE act,anim,inanim,neu,nom,pres,sg: -ЮЩЕЕ / 0 | PARTICIPLE act,anim,inanim,neu,pres,prp,sg: -ЮЩЕМ / 0 | PARTICIPLE act,anim,inanim,nom,pl,pres: -ЮЩИЕ / 0 | PARTICIPLE act,anim,inanim,pl,pres,prp: -ЮЩИХ / 0 | V 1p,act,fut,pl: 0 / -ЕМ | V 1p,act,fut,sg: 0 / -Ю | V 1p,act,pl,pres: -ЕМ / 0 | V 1p,act,pres,sg: -Ю / 0 | V 2p,act,fut,pl: 0 / -ЕТЕ | V 2p,act,fut,sg: 0 / -ЕШЬ | V 2p,act,pl,pres: -ЕТЕ / 0 | V 2p,act,pres,sg: -ЕШЬ / 0 | V 3p,act,fut,pl: 0 / -ЮТ | V 3p,act,fut,sg: 0 / -ЕТ | V 3p,act,pl,pres: -ЮТ / 0 | V 3p,act,pres,sg: -ЕТ / 0",
-        "comment": "the aspect imperf of the template against perf of aot, no evidence in Flibusta (verb_aspects.tsv)",
-        "wiktionary_fix": "",
-        "wiktionary_status": ""
-    },
-    {
         "lemma": "ДЕЗОРГАНИЗОВАТЬСЯ",
         "pos": "V",
-        "reason": "wiki_doubtful",
+        "reason": "wiki_error",
         "differences": "ADV_PARTICIPLE act,pres: -УЯСЬ / 0 | PARTICIPLE acc,act,anim,fem,inanim,pres,sg: -УЮЩУЮСЯ / 0 | PARTICIPLE acc,act,anim,inanim,neu,pres,sg: -УЮЩЕЕСЯ / 0 | PARTICIPLE acc,act,anim,mas,pres,sg: -УЮЩЕГОСЯ / 0 | PARTICIPLE acc,act,anim,pl,pres: -УЮЩИХСЯ / 0 | PARTICIPLE acc,act,inanim,mas,pres,sg: -УЮЩИЙСЯ / 0 | PARTICIPLE acc,act,inanim,pl,pres: -УЮЩИЕСЯ / 0 | PARTICIPLE act,anim,dat,fem,inanim,pres,sg: -УЮЩЕЙСЯ / 0 | PARTICIPLE act,anim,dat,inanim,mas,pres,sg: -УЮЩЕМУСЯ / 0 | PARTICIPLE act,anim,dat,inanim,neu,pres,sg: -УЮЩЕМУСЯ / 0 | PARTICIPLE act,anim,dat,inanim,pl,pres: -УЮЩИМСЯ / 0 | PARTICIPLE act,anim,fem,gen,inanim,pres,sg: -УЮЩЕЙСЯ / 0 | PARTICIPLE act,anim,fem,inanim,ins,pres,sg: -УЮЩЕЙСЯ -УЮЩЕЮСЯ / 0 | PARTICIPLE act,anim,fem,inanim,nom,pres,sg: -УЮЩАЯСЯ / 0 | PARTICIPLE act,anim,fem,inanim,pres,prp,sg: -УЮЩЕЙСЯ / 0 | PARTICIPLE act,anim,gen,inanim,mas,pres,sg: -УЮЩЕГОСЯ / 0 | PARTICIPLE act,anim,gen,inanim,neu,pres,sg: -УЮЩЕГОСЯ / 0 | PARTICIPLE act,anim,gen,inanim,pl,pres: -УЮЩИХСЯ / 0 | PARTICIPLE act,anim,inanim,ins,mas,pres,sg: -УЮЩИМСЯ / 0 | PARTICIPLE act,anim,inanim,ins,neu,pres,sg: -УЮЩИМСЯ / 0 | PARTICIPLE act,anim,inanim,ins,pl,pres: -УЮЩИМИСЯ / 0 | PARTICIPLE act,anim,inanim,mas,nom,pres,sg: -УЮЩИЙСЯ / 0 | PARTICIPLE act,anim,inanim,mas,pres,prp,sg: -УЮЩЕМСЯ / 0 | PARTICIPLE act,anim,inanim,neu,nom,pres,sg: -УЮЩЕЕСЯ / 0 | PARTICIPLE act,anim,inanim,neu,pres,prp,sg: -УЮЩЕМСЯ / 0 | PARTICIPLE act,anim,inanim,nom,pl,pres: -УЮЩИЕСЯ / 0 | PARTICIPLE act,anim,inanim,pl,pres,prp: -УЮЩИХСЯ / 0 | V 1p,act,fut,pl: 0 / -УЕМСЯ | V 1p,act,fut,sg: 0 / -УЮСЬ | V 1p,act,pl,pres: -УЕМСЯ / 0 | V 1p,act,pres,sg: -УЮСЬ / 0 | V 2p,act,fut,pl: 0 / -УЕТЕСЬ | V 2p,act,fut,sg: 0 / -УЕШЬСЯ | V 2p,act,pl,pres: -УЕТЕСЬ / 0 | V 2p,act,pres,sg: -УЕШЬСЯ / 0 | V 3p,act,fut,pl: 0 / -УЮТСЯ | V 3p,act,fut,sg: 0 / -УЕТСЯ | V 3p,act,pl,pres: -УЮТСЯ / 0 | V 3p,act,pres,sg: -УЕТСЯ / 0",
-        "comment": "the aspect imperf of the template against perf of aot, no evidence in Flibusta (verb_aspects.tsv)",
-        "wiktionary_fix": "",
+        "comment": "biaspectual: present participles 3, gerunds 1 in the corpus (recheck_verb_aspects.py, 2026-12-08), Claude: biaspectual; aot made biaspectual (set_verb_aspects.py)",
+        "wiktionary_fix": "дезорганизоваться: заменить шаблон на\n{{гл ru 2a-ся\n|основа=дезорганизова́\n|основа1=дезорганизу́\n|слоги={{по-слогам|дезорганизова́ться}}\n|НП=\n|соотв=\n|2в=1\n}}\n(добавить |2в=1)",
         "wiktionary_status": ""
     },
     {
@@ -3316,7 +3307,7 @@
         "pos": "V",
         "reason": "wiki_doubtful",
         "differences": "ADV_PARTICIPLE act,pres: -ЗЯСЬ / 0 | PARTICIPLE acc,act,anim,fem,inanim,pres,sg: -ЗЯЩУЮСЯ / 0 | PARTICIPLE acc,act,anim,inanim,neu,pres,sg: -ЗЯЩЕЕСЯ / 0 | PARTICIPLE acc,act,anim,mas,pres,sg: -ЗЯЩЕГОСЯ / 0 | PARTICIPLE acc,act,anim,pl,pres: -ЗЯЩИХСЯ / 0 | PARTICIPLE acc,act,inanim,mas,pres,sg: -ЗЯЩИЙСЯ / 0 | PARTICIPLE acc,act,inanim,pl,pres: -ЗЯЩИЕСЯ / 0 | PARTICIPLE act,anim,dat,fem,inanim,pres,sg: -ЗЯЩЕЙСЯ / 0 | PARTICIPLE act,anim,dat,inanim,mas,pres,sg: -ЗЯЩЕМУСЯ / 0 | PARTICIPLE act,anim,dat,inanim,neu,pres,sg: -ЗЯЩЕМУСЯ / 0 | PARTICIPLE act,anim,dat,inanim,pl,pres: -ЗЯЩИМСЯ / 0 | PARTICIPLE act,anim,fem,gen,inanim,pres,sg: -ЗЯЩЕЙСЯ / 0 | PARTICIPLE act,anim,fem,inanim,ins,pres,sg: -ЗЯЩЕЙСЯ -ЗЯЩЕЮСЯ / 0 | PARTICIPLE act,anim,fem,inanim,nom,pres,sg: -ЗЯЩАЯСЯ / 0 | PARTICIPLE act,anim,fem,inanim,pres,prp,sg: -ЗЯЩЕЙСЯ / 0 | PARTICIPLE act,anim,gen,inanim,mas,pres,sg: -ЗЯЩЕГОСЯ / 0 | PARTICIPLE act,anim,gen,inanim,neu,pres,sg: -ЗЯЩЕГОСЯ / 0 | PARTICIPLE act,anim,gen,inanim,pl,pres: -ЗЯЩИХСЯ / 0 | PARTICIPLE act,anim,inanim,ins,mas,pres,sg: -ЗЯЩИМСЯ / 0 | PARTICIPLE act,anim,inanim,ins,neu,pres,sg: -ЗЯЩИМСЯ / 0 | PARTICIPLE act,anim,inanim,ins,pl,pres: -ЗЯЩИМИСЯ / 0 | PARTICIPLE act,anim,inanim,mas,nom,pres,sg: -ЗЯЩИЙСЯ / 0 | PARTICIPLE act,anim,inanim,mas,pres,prp,sg: -ЗЯЩЕМСЯ / 0 | PARTICIPLE act,anim,inanim,neu,nom,pres,sg: -ЗЯЩЕЕСЯ / 0 | PARTICIPLE act,anim,inanim,neu,pres,prp,sg: -ЗЯЩЕМСЯ / 0 | PARTICIPLE act,anim,inanim,nom,pl,pres: -ЗЯЩИЕСЯ / 0 | PARTICIPLE act,anim,inanim,pl,pres,prp: -ЗЯЩИХСЯ / 0 | V 1p,act,fut,pl: 0 / -ЗИМСЯ | V 1p,act,fut,sg: 0 / -ЖУСЬ | V 1p,act,pl,pres: -ЗИМСЯ / 0 | V 1p,act,pres,sg: -ЖУСЬ / 0 | V 2p,act,fut,pl: 0 / -ЗИТЕСЬ | V 2p,act,fut,sg: 0 / -ЗИШЬСЯ | V 2p,act,pl,pres: -ЗИТЕСЬ / 0 | V 2p,act,pres,sg: -ЗИШЬСЯ / 0 | V 3p,act,fut,pl: 0 / -ЗЯТСЯ | V 3p,act,fut,sg: 0 / -ЗИТСЯ | V 3p,act,pl,pres: -ЗЯТСЯ / 0 | V 3p,act,pres,sg: -ЗИТСЯ / 0",
-        "comment": "the aspect imperf of the template against perf of aot, no evidence in Flibusta (verb_aspects.tsv)",
+        "comment": "two homonyms in aot: the perfective (`довозился до вечера`: to finish, to spend time) and the imperfective passive (`грузы довозятся`); Wiktionary has the imperfective only (rechecked 2026-12-08, Claude)",
         "wiktionary_fix": "",
         "wiktionary_status": ""
     },
@@ -3334,7 +3325,7 @@
         "pos": "V",
         "reason": "wiki_doubtful",
         "differences": "ADV_PARTICIPLE act,pres: -ЯСЬ / 0 | PARTICIPLE acc,act,anim,fem,inanim,pres,sg: -ЮЩУЮСЯ / 0 | PARTICIPLE acc,act,anim,inanim,neu,pres,sg: -ЮЩЕЕСЯ / 0 | PARTICIPLE acc,act,anim,mas,pres,sg: -ЮЩЕГОСЯ / 0 | PARTICIPLE acc,act,anim,pl,pres: -ЮЩИХСЯ / 0 | PARTICIPLE acc,act,inanim,mas,pres,sg: -ЮЩИЙСЯ / 0 | PARTICIPLE acc,act,inanim,pl,pres: -ЮЩИЕСЯ / 0 | PARTICIPLE act,anim,dat,fem,inanim,pres,sg: -ЮЩЕЙСЯ / 0 | PARTICIPLE act,anim,dat,inanim,mas,pres,sg: -ЮЩЕМУСЯ / 0 | PARTICIPLE act,anim,dat,inanim,neu,pres,sg: -ЮЩЕМУСЯ / 0 | PARTICIPLE act,anim,dat,inanim,pl,pres: -ЮЩИМСЯ / 0 | PARTICIPLE act,anim,fem,gen,inanim,pres,sg: -ЮЩЕЙСЯ / 0 | PARTICIPLE act,anim,fem,inanim,ins,pres,sg: -ЮЩЕЙСЯ -ЮЩЕЮСЯ / 0 | PARTICIPLE act,anim,fem,inanim,nom,pres,sg: -ЮЩАЯСЯ / 0 | PARTICIPLE act,anim,fem,inanim,pres,prp,sg: -ЮЩЕЙСЯ / 0 | PARTICIPLE act,anim,gen,inanim,mas,pres,sg: -ЮЩЕГОСЯ / 0 | PARTICIPLE act,anim,gen,inanim,neu,pres,sg: -ЮЩЕГОСЯ / 0 | PARTICIPLE act,anim,gen,inanim,pl,pres: -ЮЩИХСЯ / 0 | PARTICIPLE act,anim,inanim,ins,mas,pres,sg: -ЮЩИМСЯ / 0 | PARTICIPLE act,anim,inanim,ins,neu,pres,sg: -ЮЩИМСЯ / 0 | PARTICIPLE act,anim,inanim,ins,pl,pres: -ЮЩИМИСЯ / 0 | PARTICIPLE act,anim,inanim,mas,nom,pres,sg: -ЮЩИЙСЯ / 0 | PARTICIPLE act,anim,inanim,mas,pres,prp,sg: -ЮЩЕМСЯ / 0 | PARTICIPLE act,anim,inanim,neu,nom,pres,sg: -ЮЩЕЕСЯ / 0 | PARTICIPLE act,anim,inanim,neu,pres,prp,sg: -ЮЩЕМСЯ / 0 | PARTICIPLE act,anim,inanim,nom,pl,pres: -ЮЩИЕСЯ / 0 | PARTICIPLE act,anim,inanim,pl,pres,prp: -ЮЩИХСЯ / 0 | V 1p,act,fut,pl: 0 / -ЕМСЯ | V 1p,act,fut,sg: 0 / -ЮСЬ | V 1p,act,pl,pres: -ЕМСЯ / 0 | V 1p,act,pres,sg: -ЮСЬ / 0 | V 2p,act,fut,pl: 0 / -ЕТЕСЬ | V 2p,act,fut,sg: 0 / -ЕШЬСЯ | V 2p,act,pl,pres: -ЕТЕСЬ / 0 | V 2p,act,pres,sg: -ЕШЬСЯ / 0 | V 3p,act,fut,pl: 0 / -ЮТСЯ | V 3p,act,fut,sg: 0 / -ЕТСЯ | V 3p,act,pl,pres: -ЮТСЯ / 0 | V 3p,act,pres,sg: -ЕТСЯ / 0",
-        "comment": "the aspect imperf of the template against perf of aot, no evidence in Flibusta (verb_aspects.tsv)",
+        "comment": "two homonyms in aot: the perfective (`довозился до вечера`: to finish, to spend time) and the imperfective passive (`грузы довозятся`); Wiktionary has the imperfective only (rechecked 2026-12-08, Claude)",
         "wiktionary_fix": "",
         "wiktionary_status": ""
     },
@@ -3379,7 +3370,7 @@
         "pos": "V",
         "reason": "wiki_doubtful",
         "differences": "ADV_PARTICIPLE act,pres: -ЯСЬ / 0 | PARTICIPLE acc,act,anim,fem,inanim,pres,sg: -ЮЩУЮСЯ / 0 | PARTICIPLE acc,act,anim,inanim,neu,pres,sg: -ЮЩЕЕСЯ / 0 | PARTICIPLE acc,act,anim,mas,pres,sg: -ЮЩЕГОСЯ / 0 | PARTICIPLE acc,act,anim,pl,pres: -ЮЩИХСЯ / 0 | PARTICIPLE acc,act,inanim,mas,pres,sg: -ЮЩИЙСЯ / 0 | PARTICIPLE acc,act,inanim,pl,pres: -ЮЩИЕСЯ / 0 | PARTICIPLE act,anim,dat,fem,inanim,pres,sg: -ЮЩЕЙСЯ / 0 | PARTICIPLE act,anim,dat,inanim,mas,pres,sg: -ЮЩЕМУСЯ / 0 | PARTICIPLE act,anim,dat,inanim,neu,pres,sg: -ЮЩЕМУСЯ / 0 | PARTICIPLE act,anim,dat,inanim,pl,pres: -ЮЩИМСЯ / 0 | PARTICIPLE act,anim,fem,gen,inanim,pres,sg: -ЮЩЕЙСЯ / 0 | PARTICIPLE act,anim,fem,inanim,ins,pres,sg: -ЮЩЕЙСЯ -ЮЩЕЮСЯ / 0 | PARTICIPLE act,anim,fem,inanim,nom,pres,sg: -ЮЩАЯСЯ / 0 | PARTICIPLE act,anim,fem,inanim,pres,prp,sg: -ЮЩЕЙСЯ / 0 | PARTICIPLE act,anim,gen,inanim,mas,pres,sg: -ЮЩЕГОСЯ / 0 | PARTICIPLE act,anim,gen,inanim,neu,pres,sg: -ЮЩЕГОСЯ / 0 | PARTICIPLE act,anim,gen,inanim,pl,pres: -ЮЩИХСЯ / 0 | PARTICIPLE act,anim,inanim,ins,mas,pres,sg: -ЮЩИМСЯ / 0 | PARTICIPLE act,anim,inanim,ins,neu,pres,sg: -ЮЩИМСЯ / 0 | PARTICIPLE act,anim,inanim,ins,pl,pres: -ЮЩИМИСЯ / 0 | PARTICIPLE act,anim,inanim,mas,nom,pres,sg: -ЮЩИЙСЯ / 0 | PARTICIPLE act,anim,inanim,mas,pres,prp,sg: -ЮЩЕМСЯ / 0 | PARTICIPLE act,anim,inanim,neu,nom,pres,sg: -ЮЩЕЕСЯ / 0 | PARTICIPLE act,anim,inanim,neu,pres,prp,sg: -ЮЩЕМСЯ / 0 | PARTICIPLE act,anim,inanim,nom,pl,pres: -ЮЩИЕСЯ / 0 | PARTICIPLE act,anim,inanim,pl,pres,prp: -ЮЩИХСЯ / 0 | V 1p,act,fut,pl: 0 / -ЕМСЯ | V 1p,act,fut,sg: 0 / -ЮСЬ | V 1p,act,pl,pres: -ЕМСЯ / 0 | V 1p,act,pres,sg: -ЮСЬ / 0 | V 2p,act,fut,pl: 0 / -ЕТЕСЬ | V 2p,act,fut,sg: 0 / -ЕШЬСЯ | V 2p,act,pl,pres: -ЕТЕСЬ / 0 | V 2p,act,pres,sg: -ЕШЬСЯ / 0 | V 3p,act,fut,pl: 0 / -ЮТСЯ | V 3p,act,fut,sg: 0 / -ЕТСЯ | V 3p,act,pl,pres: -ЮТСЯ / 0 | V 3p,act,pres,sg: -ЕТСЯ / 0",
-        "comment": "the aspect imperf of the template against perf of aot, no evidence in Flibusta (verb_aspects.tsv)",
+        "comment": "two homonyms in aot: the perfective (`довозился до вечера`: to finish, to spend time) and the imperfective passive (`грузы довозятся`); Wiktionary has the imperfective only (rechecked 2026-12-08, Claude)",
         "wiktionary_fix": "",
         "wiktionary_status": ""
     },
@@ -3418,15 +3409,6 @@
         "comment": "the aspect imperf of the template; Flibusta: perf (verb_aspects.tsv); check_wiktionary_fixes.py: {{гл ru 4a-сяСВ}} without the mark gives the broken imperative закли́нйся",
         "wiktionary_fix": "заклиниться: заменить шаблон на\n{{гл ru 4a-ь-сяСВ\n|основа=закли́н\n|основа1=\n|слоги={{по-слогам|за|кли́|нить|ся}}\n|НП=\n|соотв=\n}}\n({{гл ru 4a-ся}} → {{гл ru 4a-ь-сяСВ}} (помета -ь сохраняет повелительное закли́нься; без неё модуль даёт закли́нйся))",
         "wiktionary_status": "отправлено"
-    },
-    {
-        "lemma": "ЗАЛАЗАТЬ",
-        "pos": "V",
-        "reason": "wiki_doubtful",
-        "differences": "ADV_PARTICIPLE act,pres: -Я / 0 | PARTICIPLE acc,act,anim,fem,inanim,pres,sg: -ЮЩУЮ / 0 | PARTICIPLE acc,act,anim,inanim,neu,pres,sg: -ЮЩЕЕ / 0 | PARTICIPLE acc,act,anim,mas,pres,sg: -ЮЩЕГО / 0 | PARTICIPLE acc,act,anim,pl,pres: -ЮЩИХ / 0 | PARTICIPLE acc,act,inanim,mas,pres,sg: -ЮЩИЙ / 0 | PARTICIPLE acc,act,inanim,pl,pres: -ЮЩИЕ / 0 | PARTICIPLE act,anim,dat,fem,inanim,pres,sg: -ЮЩЕЙ / 0 | PARTICIPLE act,anim,dat,inanim,mas,pres,sg: -ЮЩЕМУ / 0 | PARTICIPLE act,anim,dat,inanim,neu,pres,sg: -ЮЩЕМУ / 0 | PARTICIPLE act,anim,dat,inanim,pl,pres: -ЮЩИМ / 0 | PARTICIPLE act,anim,fem,gen,inanim,pres,sg: -ЮЩЕЙ / 0 | PARTICIPLE act,anim,fem,inanim,ins,pres,sg: -ЮЩЕЙ -ЮЩЕЮ / 0 | PARTICIPLE act,anim,fem,inanim,nom,pres,sg: -ЮЩАЯ / 0 | PARTICIPLE act,anim,fem,inanim,pres,prp,sg: -ЮЩЕЙ / 0 | PARTICIPLE act,anim,gen,inanim,mas,pres,sg: -ЮЩЕГО / 0 | PARTICIPLE act,anim,gen,inanim,neu,pres,sg: -ЮЩЕГО / 0 | PARTICIPLE act,anim,gen,inanim,pl,pres: -ЮЩИХ / 0 | PARTICIPLE act,anim,inanim,ins,mas,pres,sg: -ЮЩИМ / 0 | PARTICIPLE act,anim,inanim,ins,neu,pres,sg: -ЮЩИМ / 0 | PARTICIPLE act,anim,inanim,ins,pl,pres: -ЮЩИМИ / 0 | PARTICIPLE act,anim,inanim,mas,nom,pres,sg: -ЮЩИЙ / 0 | PARTICIPLE act,anim,inanim,mas,pres,prp,sg: -ЮЩЕМ / 0 | PARTICIPLE act,anim,inanim,neu,nom,pres,sg: -ЮЩЕЕ / 0 | PARTICIPLE act,anim,inanim,neu,pres,prp,sg: -ЮЩЕМ / 0 | PARTICIPLE act,anim,inanim,nom,pl,pres: -ЮЩИЕ / 0 | PARTICIPLE act,anim,inanim,pl,pres,prp: -ЮЩИХ / 0 | V 1p,act,fut,pl: 0 / -ЕМ | V 1p,act,fut,sg: 0 / -Ю | V 1p,act,pl,pres: -ЕМ / 0 | V 1p,act,pres,sg: -Ю / 0 | V 2p,act,fut,pl: 0 / -ЕТЕ | V 2p,act,fut,sg: 0 / -ЕШЬ | V 2p,act,pl,pres: -ЕТЕ / 0 | V 2p,act,pres,sg: -ЕШЬ / 0 | V 3p,act,fut,pl: 0 / -ЮТ | V 3p,act,fut,sg: 0 / -ЕТ | V 3p,act,pl,pres: -ЮТ / 0 | V 3p,act,pres,sg: -ЕТ / 0",
-        "comment": "the aspect imperf of the template against perf of aot, no evidence in Flibusta (verb_aspects.tsv)",
-        "wiktionary_fix": "",
-        "wiktionary_status": ""
     },
     {
         "lemma": "ЗАМАЯЧИТЬ",
@@ -3721,26 +3703,26 @@
         "pos": "V",
         "reason": "wiki_doubtful",
         "differences": "ADV_PARTICIPLE act,pres: -ЯСЬ / 0 | PARTICIPLE acc,act,anim,fem,inanim,pres,sg: -ЮЩУЮСЯ / 0 | PARTICIPLE acc,act,anim,inanim,neu,pres,sg: -ЮЩЕЕСЯ / 0 | PARTICIPLE acc,act,anim,mas,pres,sg: -ЮЩЕГОСЯ / 0 | PARTICIPLE acc,act,anim,pl,pres: -ЮЩИХСЯ / 0 | PARTICIPLE acc,act,inanim,mas,pres,sg: -ЮЩИЙСЯ / 0 | PARTICIPLE acc,act,inanim,pl,pres: -ЮЩИЕСЯ / 0 | PARTICIPLE act,anim,dat,fem,inanim,pres,sg: -ЮЩЕЙСЯ / 0 | PARTICIPLE act,anim,dat,inanim,mas,pres,sg: -ЮЩЕМУСЯ / 0 | PARTICIPLE act,anim,dat,inanim,neu,pres,sg: -ЮЩЕМУСЯ / 0 | PARTICIPLE act,anim,dat,inanim,pl,pres: -ЮЩИМСЯ / 0 | PARTICIPLE act,anim,fem,gen,inanim,pres,sg: -ЮЩЕЙСЯ / 0 | PARTICIPLE act,anim,fem,inanim,ins,pres,sg: -ЮЩЕЙСЯ -ЮЩЕЮСЯ / 0 | PARTICIPLE act,anim,fem,inanim,nom,pres,sg: -ЮЩАЯСЯ / 0 | PARTICIPLE act,anim,fem,inanim,pres,prp,sg: -ЮЩЕЙСЯ / 0 | PARTICIPLE act,anim,gen,inanim,mas,pres,sg: -ЮЩЕГОСЯ / 0 | PARTICIPLE act,anim,gen,inanim,neu,pres,sg: -ЮЩЕГОСЯ / 0 | PARTICIPLE act,anim,gen,inanim,pl,pres: -ЮЩИХСЯ / 0 | PARTICIPLE act,anim,inanim,ins,mas,pres,sg: -ЮЩИМСЯ / 0 | PARTICIPLE act,anim,inanim,ins,neu,pres,sg: -ЮЩИМСЯ / 0 | PARTICIPLE act,anim,inanim,ins,pl,pres: -ЮЩИМИСЯ / 0 | PARTICIPLE act,anim,inanim,mas,nom,pres,sg: -ЮЩИЙСЯ / 0 | PARTICIPLE act,anim,inanim,mas,pres,prp,sg: -ЮЩЕМСЯ / 0 | PARTICIPLE act,anim,inanim,neu,nom,pres,sg: -ЮЩЕЕСЯ / 0 | PARTICIPLE act,anim,inanim,neu,pres,prp,sg: -ЮЩЕМСЯ / 0 | PARTICIPLE act,anim,inanim,nom,pl,pres: -ЮЩИЕСЯ / 0 | PARTICIPLE act,anim,inanim,pl,pres,prp: -ЮЩИХСЯ / 0 | V 1p,act,fut,pl: 0 / -ЕМСЯ | V 1p,act,fut,sg: 0 / -ЮСЬ | V 1p,act,pl,pres: -ЕМСЯ / 0 | V 1p,act,pres,sg: -ЮСЬ / 0 | V 2p,act,fut,pl: 0 / -ЕТЕСЬ | V 2p,act,fut,sg: 0 / -ЕШЬСЯ | V 2p,act,pl,pres: -ЕТЕСЬ / 0 | V 2p,act,pres,sg: -ЕШЬСЯ / 0 | V 3p,act,fut,pl: 0 / -ЮТСЯ | V 3p,act,fut,sg: 0 / -ЕТСЯ | V 3p,act,pl,pres: -ЮТСЯ / 0 | V 3p,act,pres,sg: -ЕТСЯ / 0",
-        "comment": "the aspect imperf of the template against perf of aot, no evidence in Flibusta (verb_aspects.tsv)",
+        "comment": "two homonyms in aot: the perfective (`довозился до вечера`: to finish, to spend time) and the imperfective passive (`грузы довозятся`); Wiktionary has the imperfective only (rechecked 2026-12-08, Claude)",
         "wiktionary_fix": "",
         "wiktionary_status": ""
     },
     {
         "lemma": "ПЕРЕОРГАНИЗОВАТЬ",
         "pos": "V",
-        "reason": "wiki_doubtful",
+        "reason": "wiki_error",
         "differences": "ADV_PARTICIPLE act,pres: -УЯ / 0 | PARTICIPLE acc,act,anim,fem,inanim,pres,sg: -УЮЩУЮ / 0 | PARTICIPLE acc,act,anim,inanim,neu,pres,sg: -УЮЩЕЕ / 0 | PARTICIPLE acc,act,anim,mas,pres,sg: -УЮЩЕГО / 0 | PARTICIPLE acc,act,anim,pl,pres: -УЮЩИХ / 0 | PARTICIPLE acc,act,inanim,mas,pres,sg: -УЮЩИЙ / 0 | PARTICIPLE acc,act,inanim,pl,pres: -УЮЩИЕ / 0 | PARTICIPLE acc,anim,fem,inanim,pass,pres,sg: -УЕМУЮ / 0 | PARTICIPLE acc,anim,inanim,neu,pass,pres,sg: -УЕМОЕ / 0 | PARTICIPLE acc,anim,mas,pass,pres,sg: -УЕМОГО / 0 | PARTICIPLE acc,anim,pass,pl,pres: -УЕМЫХ / 0 | PARTICIPLE acc,inanim,mas,pass,pres,sg: -УЕМЫЙ / 0 | PARTICIPLE acc,inanim,pass,pl,pres: -УЕМЫЕ / 0 | PARTICIPLE act,anim,dat,fem,inanim,pres,sg: -УЮЩЕЙ / 0 | PARTICIPLE act,anim,dat,inanim,mas,pres,sg: -УЮЩЕМУ / 0 | PARTICIPLE act,anim,dat,inanim,neu,pres,sg: -УЮЩЕМУ / 0 | PARTICIPLE act,anim,dat,inanim,pl,pres: -УЮЩИМ / 0 | PARTICIPLE act,anim,fem,gen,inanim,pres,sg: -УЮЩЕЙ / 0 | PARTICIPLE act,anim,fem,inanim,ins,pres,sg: -УЮЩЕЙ -УЮЩЕЮ / 0 | PARTICIPLE act,anim,fem,inanim,nom,pres,sg: -УЮЩАЯ / 0 | PARTICIPLE act,anim,fem,inanim,pres,prp,sg: -УЮЩЕЙ / 0 | PARTICIPLE act,anim,gen,inanim,mas,pres,sg: -УЮЩЕГО / 0 | PARTICIPLE act,anim,gen,inanim,neu,pres,sg: -УЮЩЕГО / 0 | PARTICIPLE act,anim,gen,inanim,pl,pres: -УЮЩИХ / 0 | PARTICIPLE act,anim,inanim,ins,mas,pres,sg: -УЮЩИМ / 0 | PARTICIPLE act,anim,inanim,ins,neu,pres,sg: -УЮЩИМ / 0 | PARTICIPLE act,anim,inanim,ins,pl,pres: -УЮЩИМИ / 0 | PARTICIPLE act,anim,inanim,mas,nom,pres,sg: -УЮЩИЙ / 0 | PARTICIPLE act,anim,inanim,mas,pres,prp,sg: -УЮЩЕМ / 0 | PARTICIPLE act,anim,inanim,neu,nom,pres,sg: -УЮЩЕЕ / 0 | PARTICIPLE act,anim,inanim,neu,pres,prp,sg: -УЮЩЕМ / 0 | PARTICIPLE act,anim,inanim,nom,pl,pres: -УЮЩИЕ / 0 | PARTICIPLE act,anim,inanim,pl,pres,prp: -УЮЩИХ / 0 | PARTICIPLE anim,dat,fem,inanim,pass,pres,sg: -УЕМОЙ / 0 | PARTICIPLE anim,dat,inanim,mas,pass,pres,sg: -УЕМОМУ / 0 | PARTICIPLE anim,dat,inanim,neu,pass,pres,sg: -УЕМОМУ / 0 | PARTICIPLE anim,dat,inanim,pass,pl,pres: -УЕМЫМ / 0 | PARTICIPLE anim,fem,gen,inanim,pass,pres,sg: -УЕМОЙ / 0 | PARTICIPLE anim,fem,inanim,ins,pass,pres,sg: -УЕМОЙ -УЕМОЮ / 0 | PARTICIPLE anim,fem,inanim,nom,pass,pres,sg: -УЕМАЯ / 0 | PARTICIPLE anim,fem,inanim,pass,pres,prp,sg: -УЕМОЙ / 0 | PARTICIPLE anim,gen,inanim,mas,pass,pres,sg: -УЕМОГО / 0 | PARTICIPLE anim,gen,inanim,neu,pass,pres,sg: -УЕМОГО / 0 | PARTICIPLE anim,gen,inanim,pass,pl,pres: -УЕМЫХ / 0 | PARTICIPLE anim,inanim,ins,mas,pass,pres,sg: -УЕМЫМ / 0 | PARTICIPLE anim,inanim,ins,neu,pass,pres,sg: -УЕМЫМ / 0 | PARTICIPLE anim,inanim,ins,pass,pl,pres: -УЕМЫМИ / 0 | PARTICIPLE anim,inanim,mas,nom,pass,pres,sg: -УЕМЫЙ / 0 | PARTICIPLE anim,inanim,mas,pass,pres,prp,sg: -УЕМОМ / 0 | PARTICIPLE anim,inanim,neu,nom,pass,pres,sg: -УЕМОЕ / 0 | PARTICIPLE anim,inanim,neu,pass,pres,prp,sg: -УЕМОМ / 0 | PARTICIPLE anim,inanim,nom,pass,pl,pres: -УЕМЫЕ / 0 | PARTICIPLE anim,inanim,pass,pl,pres,prp: -УЕМЫХ / 0 | PARTICIPLE_SHORT anim,fem,inanim,pass,pres,sg: -УЕМА / 0 | PARTICIPLE_SHORT anim,inanim,mas,pass,pres,sg: -УЕМ / 0 | PARTICIPLE_SHORT anim,inanim,neu,pass,pres,sg: -УЕМО / 0 | PARTICIPLE_SHORT anim,inanim,pass,pl,pres: -УЕМЫ / 0 | V 1p,act,fut,pl: 0 / -УЕМ | V 1p,act,fut,sg: 0 / -УЮ | V 1p,act,pl,pres: -УЕМ / 0 | V 1p,act,pres,sg: -УЮ / 0 | V 2p,act,fut,pl: 0 / -УЕТЕ | V 2p,act,fut,sg: 0 / -УЕШЬ | V 2p,act,pl,pres: -УЕТЕ / 0 | V 2p,act,pres,sg: -УЕШЬ / 0 | V 3p,act,fut,pl: 0 / -УЮТ | V 3p,act,fut,sg: 0 / -УЕТ | V 3p,act,pl,pres: -УЮТ / 0 | V 3p,act,pres,sg: -УЕТ / 0",
-        "comment": "the aspect imperf of the template against perf of aot, no evidence in Flibusta (verb_aspects.tsv)",
-        "wiktionary_fix": "",
+        "comment": "biaspectual: present participles 3, gerunds 0 in the corpus (recheck_verb_aspects.py, 2026-12-08), Claude: biaspectual; aot made biaspectual (set_verb_aspects.py)",
+        "wiktionary_fix": "переорганизовать: заменить шаблон на\n{{гл ru 2a\n|основа=переорганизова́\n|основа1=переорганизу́\n|слоги={{по-слогам|переорганизова́ть}}\n|2в=1\n|НП=\n|соотв=\n}}\n(добавить |2в=1)",
         "wiktionary_status": ""
     },
     {
         "lemma": "ПЕРЕОРГАНИЗОВАТЬСЯ",
         "pos": "V",
-        "reason": "wiki_doubtful",
+        "reason": "wiki_error",
         "differences": "ADV_PARTICIPLE act,pres: -УЯСЬ / 0 | PARTICIPLE acc,act,anim,fem,inanim,pres,sg: -УЮЩУЮСЯ / 0 | PARTICIPLE acc,act,anim,inanim,neu,pres,sg: -УЮЩЕЕСЯ / 0 | PARTICIPLE acc,act,anim,mas,pres,sg: -УЮЩЕГОСЯ / 0 | PARTICIPLE acc,act,anim,pl,pres: -УЮЩИХСЯ / 0 | PARTICIPLE acc,act,inanim,mas,pres,sg: -УЮЩИЙСЯ / 0 | PARTICIPLE acc,act,inanim,pl,pres: -УЮЩИЕСЯ / 0 | PARTICIPLE act,anim,dat,fem,inanim,pres,sg: -УЮЩЕЙСЯ / 0 | PARTICIPLE act,anim,dat,inanim,mas,pres,sg: -УЮЩЕМУСЯ / 0 | PARTICIPLE act,anim,dat,inanim,neu,pres,sg: -УЮЩЕМУСЯ / 0 | PARTICIPLE act,anim,dat,inanim,pl,pres: -УЮЩИМСЯ / 0 | PARTICIPLE act,anim,fem,gen,inanim,pres,sg: -УЮЩЕЙСЯ / 0 | PARTICIPLE act,anim,fem,inanim,ins,pres,sg: -УЮЩЕЙСЯ -УЮЩЕЮСЯ / 0 | PARTICIPLE act,anim,fem,inanim,nom,pres,sg: -УЮЩАЯСЯ / 0 | PARTICIPLE act,anim,fem,inanim,pres,prp,sg: -УЮЩЕЙСЯ / 0 | PARTICIPLE act,anim,gen,inanim,mas,pres,sg: -УЮЩЕГОСЯ / 0 | PARTICIPLE act,anim,gen,inanim,neu,pres,sg: -УЮЩЕГОСЯ / 0 | PARTICIPLE act,anim,gen,inanim,pl,pres: -УЮЩИХСЯ / 0 | PARTICIPLE act,anim,inanim,ins,mas,pres,sg: -УЮЩИМСЯ / 0 | PARTICIPLE act,anim,inanim,ins,neu,pres,sg: -УЮЩИМСЯ / 0 | PARTICIPLE act,anim,inanim,ins,pl,pres: -УЮЩИМИСЯ / 0 | PARTICIPLE act,anim,inanim,mas,nom,pres,sg: -УЮЩИЙСЯ / 0 | PARTICIPLE act,anim,inanim,mas,pres,prp,sg: -УЮЩЕМСЯ / 0 | PARTICIPLE act,anim,inanim,neu,nom,pres,sg: -УЮЩЕЕСЯ / 0 | PARTICIPLE act,anim,inanim,neu,pres,prp,sg: -УЮЩЕМСЯ / 0 | PARTICIPLE act,anim,inanim,nom,pl,pres: -УЮЩИЕСЯ / 0 | PARTICIPLE act,anim,inanim,pl,pres,prp: -УЮЩИХСЯ / 0 | V 1p,act,fut,pl: 0 / -УЕМСЯ | V 1p,act,fut,sg: 0 / -УЮСЬ | V 1p,act,pl,pres: -УЕМСЯ / 0 | V 1p,act,pres,sg: -УЮСЬ / 0 | V 2p,act,fut,pl: 0 / -УЕТЕСЬ | V 2p,act,fut,sg: 0 / -УЕШЬСЯ | V 2p,act,pl,pres: -УЕТЕСЬ / 0 | V 2p,act,pres,sg: -УЕШЬСЯ / 0 | V 3p,act,fut,pl: 0 / -УЮТСЯ | V 3p,act,fut,sg: 0 / -УЕТСЯ | V 3p,act,pl,pres: -УЮТСЯ / 0 | V 3p,act,pres,sg: -УЕТСЯ / 0",
-        "comment": "the aspect imperf of the template against perf of aot, no evidence in Flibusta (verb_aspects.tsv)",
-        "wiktionary_fix": "",
+        "comment": "biaspectual: present participles 0, gerunds 0 in the corpus (recheck_verb_aspects.py, 2026-12-08), Claude: biaspectual; aot made biaspectual (set_verb_aspects.py)",
+        "wiktionary_fix": "переорганизоваться: заменить шаблон на\n{{гл ru 2a-ся\n|основа=переорганизова́\n|основа1=переорганизу́\n|слоги={{по-слогам|переорганизова́ться}}\n|НП=\n|соотв=\n|2в=1\n}}\n(добавить |2в=1)",
         "wiktionary_status": ""
     },
     {
@@ -3791,10 +3773,10 @@
     {
         "lemma": "ПОЛИМЕРИЗОВАТЬ",
         "pos": "V",
-        "reason": "wiki_doubtful",
+        "reason": "wiki_error",
         "differences": "ADV_PARTICIPLE act,pres: -УЯ / 0 | PARTICIPLE acc,act,anim,fem,inanim,pres,sg: -УЮЩУЮ / 0 | PARTICIPLE acc,act,anim,inanim,neu,pres,sg: -УЮЩЕЕ / 0 | PARTICIPLE acc,act,anim,mas,pres,sg: -УЮЩЕГО / 0 | PARTICIPLE acc,act,anim,pl,pres: -УЮЩИХ / 0 | PARTICIPLE acc,act,inanim,mas,pres,sg: -УЮЩИЙ / 0 | PARTICIPLE acc,act,inanim,pl,pres: -УЮЩИЕ / 0 | PARTICIPLE acc,anim,fem,inanim,pass,pres,sg: -УЕМУЮ / 0 | PARTICIPLE acc,anim,inanim,neu,pass,pres,sg: -УЕМОЕ / 0 | PARTICIPLE acc,anim,mas,pass,pres,sg: -УЕМОГО / 0 | PARTICIPLE acc,anim,pass,pl,pres: -УЕМЫХ / 0 | PARTICIPLE acc,inanim,mas,pass,pres,sg: -УЕМЫЙ / 0 | PARTICIPLE acc,inanim,pass,pl,pres: -УЕМЫЕ / 0 | PARTICIPLE act,anim,dat,fem,inanim,pres,sg: -УЮЩЕЙ / 0 | PARTICIPLE act,anim,dat,inanim,mas,pres,sg: -УЮЩЕМУ / 0 | PARTICIPLE act,anim,dat,inanim,neu,pres,sg: -УЮЩЕМУ / 0 | PARTICIPLE act,anim,dat,inanim,pl,pres: -УЮЩИМ / 0 | PARTICIPLE act,anim,fem,gen,inanim,pres,sg: -УЮЩЕЙ / 0 | PARTICIPLE act,anim,fem,inanim,ins,pres,sg: -УЮЩЕЙ -УЮЩЕЮ / 0 | PARTICIPLE act,anim,fem,inanim,nom,pres,sg: -УЮЩАЯ / 0 | PARTICIPLE act,anim,fem,inanim,pres,prp,sg: -УЮЩЕЙ / 0 | PARTICIPLE act,anim,gen,inanim,mas,pres,sg: -УЮЩЕГО / 0 | PARTICIPLE act,anim,gen,inanim,neu,pres,sg: -УЮЩЕГО / 0 | PARTICIPLE act,anim,gen,inanim,pl,pres: -УЮЩИХ / 0 | PARTICIPLE act,anim,inanim,ins,mas,pres,sg: -УЮЩИМ / 0 | PARTICIPLE act,anim,inanim,ins,neu,pres,sg: -УЮЩИМ / 0 | PARTICIPLE act,anim,inanim,ins,pl,pres: -УЮЩИМИ / 0 | PARTICIPLE act,anim,inanim,mas,nom,pres,sg: -УЮЩИЙ / 0 | PARTICIPLE act,anim,inanim,mas,pres,prp,sg: -УЮЩЕМ / 0 | PARTICIPLE act,anim,inanim,neu,nom,pres,sg: -УЮЩЕЕ / 0 | PARTICIPLE act,anim,inanim,neu,pres,prp,sg: -УЮЩЕМ / 0 | PARTICIPLE act,anim,inanim,nom,pl,pres: -УЮЩИЕ / 0 | PARTICIPLE act,anim,inanim,pl,pres,prp: -УЮЩИХ / 0 | PARTICIPLE anim,dat,fem,inanim,pass,pres,sg: -УЕМОЙ / 0 | PARTICIPLE anim,dat,inanim,mas,pass,pres,sg: -УЕМОМУ / 0 | PARTICIPLE anim,dat,inanim,neu,pass,pres,sg: -УЕМОМУ / 0 | PARTICIPLE anim,dat,inanim,pass,pl,pres: -УЕМЫМ / 0 | PARTICIPLE anim,fem,gen,inanim,pass,pres,sg: -УЕМОЙ / 0 | PARTICIPLE anim,fem,inanim,ins,pass,pres,sg: -УЕМОЙ -УЕМОЮ / 0 | PARTICIPLE anim,fem,inanim,nom,pass,pres,sg: -УЕМАЯ / 0 | PARTICIPLE anim,fem,inanim,pass,pres,prp,sg: -УЕМОЙ / 0 | PARTICIPLE anim,gen,inanim,mas,pass,pres,sg: -УЕМОГО / 0 | PARTICIPLE anim,gen,inanim,neu,pass,pres,sg: -УЕМОГО / 0 | PARTICIPLE anim,gen,inanim,pass,pl,pres: -УЕМЫХ / 0 | PARTICIPLE anim,inanim,ins,mas,pass,pres,sg: -УЕМЫМ / 0 | PARTICIPLE anim,inanim,ins,neu,pass,pres,sg: -УЕМЫМ / 0 | PARTICIPLE anim,inanim,ins,pass,pl,pres: -УЕМЫМИ / 0 | PARTICIPLE anim,inanim,mas,nom,pass,pres,sg: -УЕМЫЙ / 0 | PARTICIPLE anim,inanim,mas,pass,pres,prp,sg: -УЕМОМ / 0 | PARTICIPLE anim,inanim,neu,nom,pass,pres,sg: -УЕМОЕ / 0 | PARTICIPLE anim,inanim,neu,pass,pres,prp,sg: -УЕМОМ / 0 | PARTICIPLE anim,inanim,nom,pass,pl,pres: -УЕМЫЕ / 0 | PARTICIPLE anim,inanim,pass,pl,pres,prp: -УЕМЫХ / 0 | PARTICIPLE_SHORT anim,fem,inanim,pass,pres,sg: -УЕМА / 0 | PARTICIPLE_SHORT anim,inanim,mas,pass,pres,sg: -УЕМ / 0 | PARTICIPLE_SHORT anim,inanim,neu,pass,pres,sg: -УЕМО / 0 | PARTICIPLE_SHORT anim,inanim,pass,pl,pres: -УЕМЫ / 0 | V 1p,act,fut,pl: 0 / -УЕМ | V 1p,act,fut,sg: 0 / -УЮ | V 1p,act,pl,pres: -УЕМ / 0 | V 1p,act,pres,sg: -УЮ / 0 | V 2p,act,fut,pl: 0 / -УЕТЕ | V 2p,act,fut,sg: 0 / -УЕШЬ | V 2p,act,pl,pres: -УЕТЕ / 0 | V 2p,act,pres,sg: -УЕШЬ / 0 | V 3p,act,fut,pl: 0 / -УЮТ | V 3p,act,fut,sg: 0 / -УЕТ | V 3p,act,pl,pres: -УЮТ / 0 | V 3p,act,pres,sg: -УЕТ / 0",
-        "comment": "the aspect imperf of the template against perf of aot, no evidence in Flibusta (verb_aspects.tsv)",
-        "wiktionary_fix": "",
+        "comment": "biaspectual: present participles 8, gerunds 2 in the corpus (recheck_verb_aspects.py, 2026-12-08), Claude: biaspectual; aot made biaspectual (set_verb_aspects.py)",
+        "wiktionary_fix": "полимеризовать: заменить шаблон на\n{{гл ru 2a\n|основа=полимеризова́\n|основа1=полимеризу́\n|слоги={{по-слогам|полимеризова́ть}}\n|НП=\n|соотв=\n|2в=1\n}}\n(добавить |2в=1)",
         "wiktionary_status": ""
     },
     {
@@ -3879,15 +3861,6 @@
         "wiktionary_status": "отправлено"
     },
     {
-        "lemma": "ПРОЛАЗАТЬ",
-        "pos": "V",
-        "reason": "wiki_doubtful",
-        "differences": "ADV_PARTICIPLE act,pres: -Я / 0 | PARTICIPLE acc,act,anim,fem,inanim,pres,sg: -ЮЩУЮ / 0 | PARTICIPLE acc,act,anim,inanim,neu,pres,sg: -ЮЩЕЕ / 0 | PARTICIPLE acc,act,anim,mas,pres,sg: -ЮЩЕГО / 0 | PARTICIPLE acc,act,anim,pl,pres: -ЮЩИХ / 0 | PARTICIPLE acc,act,inanim,mas,pres,sg: -ЮЩИЙ / 0 | PARTICIPLE acc,act,inanim,pl,pres: -ЮЩИЕ / 0 | PARTICIPLE act,anim,dat,fem,inanim,pres,sg: -ЮЩЕЙ / 0 | PARTICIPLE act,anim,dat,inanim,mas,pres,sg: -ЮЩЕМУ / 0 | PARTICIPLE act,anim,dat,inanim,neu,pres,sg: -ЮЩЕМУ / 0 | PARTICIPLE act,anim,dat,inanim,pl,pres: -ЮЩИМ / 0 | PARTICIPLE act,anim,fem,gen,inanim,pres,sg: -ЮЩЕЙ / 0 | PARTICIPLE act,anim,fem,inanim,ins,pres,sg: -ЮЩЕЙ -ЮЩЕЮ / 0 | PARTICIPLE act,anim,fem,inanim,nom,pres,sg: -ЮЩАЯ / 0 | PARTICIPLE act,anim,fem,inanim,pres,prp,sg: -ЮЩЕЙ / 0 | PARTICIPLE act,anim,gen,inanim,mas,pres,sg: -ЮЩЕГО / 0 | PARTICIPLE act,anim,gen,inanim,neu,pres,sg: -ЮЩЕГО / 0 | PARTICIPLE act,anim,gen,inanim,pl,pres: -ЮЩИХ / 0 | PARTICIPLE act,anim,inanim,ins,mas,pres,sg: -ЮЩИМ / 0 | PARTICIPLE act,anim,inanim,ins,neu,pres,sg: -ЮЩИМ / 0 | PARTICIPLE act,anim,inanim,ins,pl,pres: -ЮЩИМИ / 0 | PARTICIPLE act,anim,inanim,mas,nom,pres,sg: -ЮЩИЙ / 0 | PARTICIPLE act,anim,inanim,mas,pres,prp,sg: -ЮЩЕМ / 0 | PARTICIPLE act,anim,inanim,neu,nom,pres,sg: -ЮЩЕЕ / 0 | PARTICIPLE act,anim,inanim,neu,pres,prp,sg: -ЮЩЕМ / 0 | PARTICIPLE act,anim,inanim,nom,pl,pres: -ЮЩИЕ / 0 | PARTICIPLE act,anim,inanim,pl,pres,prp: -ЮЩИХ / 0 | V 1p,act,fut,pl: 0 / -ЕМ | V 1p,act,fut,sg: 0 / -Ю | V 1p,act,pl,pres: -ЕМ / 0 | V 1p,act,pres,sg: -Ю / 0 | V 2p,act,fut,pl: 0 / -ЕТЕ | V 2p,act,fut,sg: 0 / -ЕШЬ | V 2p,act,pl,pres: -ЕТЕ / 0 | V 2p,act,pres,sg: -ЕШЬ / 0 | V 3p,act,fut,pl: 0 / -ЮТ | V 3p,act,fut,sg: 0 / -ЕТ | V 3p,act,pl,pres: -ЮТ / 0 | V 3p,act,pres,sg: -ЕТ / 0",
-        "comment": "the aspect imperf of the template against perf of aot, no evidence in Flibusta (verb_aspects.tsv)",
-        "wiktionary_fix": "",
-        "wiktionary_status": ""
-    },
-    {
         "lemma": "ПРОСТАВИТЬ",
         "pos": "V",
         "reason": "wiki_error",
@@ -3901,7 +3874,7 @@
         "pos": "V",
         "reason": "wiki_doubtful",
         "differences": "ADV_PARTICIPLE act,pres: -ЯСЬ / 0 | PARTICIPLE acc,act,anim,fem,inanim,pres,sg: -ЮЩУЮСЯ / 0 | PARTICIPLE acc,act,anim,inanim,neu,pres,sg: -ЮЩЕЕСЯ / 0 | PARTICIPLE acc,act,anim,mas,pres,sg: -ЮЩЕГОСЯ / 0 | PARTICIPLE acc,act,anim,pl,pres: -ЮЩИХСЯ / 0 | PARTICIPLE acc,act,inanim,mas,pres,sg: -ЮЩИЙСЯ / 0 | PARTICIPLE acc,act,inanim,pl,pres: -ЮЩИЕСЯ / 0 | PARTICIPLE act,anim,dat,fem,inanim,pres,sg: -ЮЩЕЙСЯ / 0 | PARTICIPLE act,anim,dat,inanim,mas,pres,sg: -ЮЩЕМУСЯ / 0 | PARTICIPLE act,anim,dat,inanim,neu,pres,sg: -ЮЩЕМУСЯ / 0 | PARTICIPLE act,anim,dat,inanim,pl,pres: -ЮЩИМСЯ / 0 | PARTICIPLE act,anim,fem,gen,inanim,pres,sg: -ЮЩЕЙСЯ / 0 | PARTICIPLE act,anim,fem,inanim,ins,pres,sg: -ЮЩЕЙСЯ -ЮЩЕЮСЯ / 0 | PARTICIPLE act,anim,fem,inanim,nom,pres,sg: -ЮЩАЯСЯ / 0 | PARTICIPLE act,anim,fem,inanim,pres,prp,sg: -ЮЩЕЙСЯ / 0 | PARTICIPLE act,anim,gen,inanim,mas,pres,sg: -ЮЩЕГОСЯ / 0 | PARTICIPLE act,anim,gen,inanim,neu,pres,sg: -ЮЩЕГОСЯ / 0 | PARTICIPLE act,anim,gen,inanim,pl,pres: -ЮЩИХСЯ / 0 | PARTICIPLE act,anim,inanim,ins,mas,pres,sg: -ЮЩИМСЯ / 0 | PARTICIPLE act,anim,inanim,ins,neu,pres,sg: -ЮЩИМСЯ / 0 | PARTICIPLE act,anim,inanim,ins,pl,pres: -ЮЩИМИСЯ / 0 | PARTICIPLE act,anim,inanim,mas,nom,pres,sg: -ЮЩИЙСЯ / 0 | PARTICIPLE act,anim,inanim,mas,pres,prp,sg: -ЮЩЕМСЯ / 0 | PARTICIPLE act,anim,inanim,neu,nom,pres,sg: -ЮЩЕЕСЯ / 0 | PARTICIPLE act,anim,inanim,neu,pres,prp,sg: -ЮЩЕМСЯ / 0 | PARTICIPLE act,anim,inanim,nom,pl,pres: -ЮЩИЕСЯ / 0 | PARTICIPLE act,anim,inanim,pl,pres,prp: -ЮЩИХСЯ / 0 | V 1p,act,fut,pl: 0 / -ЕМСЯ | V 1p,act,fut,sg: 0 / -ЮСЬ | V 1p,act,pl,pres: -ЕМСЯ / 0 | V 1p,act,pres,sg: -ЮСЬ / 0 | V 2p,act,fut,pl: 0 / -ЕТЕСЬ | V 2p,act,fut,sg: 0 / -ЕШЬСЯ | V 2p,act,pl,pres: -ЕТЕСЬ / 0 | V 2p,act,pres,sg: -ЕШЬСЯ / 0 | V 3p,act,fut,pl: 0 / -ЮТСЯ | V 3p,act,fut,sg: 0 / -ЕТСЯ | V 3p,act,pl,pres: -ЮТСЯ / 0 | V 3p,act,pres,sg: -ЕТСЯ / 0",
-        "comment": "the aspect imperf of the template against perf of aot, no evidence in Flibusta (verb_aspects.tsv)",
+        "comment": "two homonyms in aot: the perfective (`довозился до вечера`: to finish, to spend time) and the imperfective passive (`грузы довозятся`); Wiktionary has the imperfective only (rechecked 2026-12-08, Claude)",
         "wiktionary_fix": "",
         "wiktionary_status": ""
     },
@@ -3910,7 +3883,7 @@
         "pos": "V",
         "reason": "wiki_doubtful",
         "differences": "ADV_PARTICIPLE act,pres: -ЗЯСЬ / 0 | PARTICIPLE acc,act,anim,fem,inanim,pres,sg: -ЗЯЩУЮСЯ / 0 | PARTICIPLE acc,act,anim,inanim,neu,pres,sg: -ЗЯЩЕЕСЯ / 0 | PARTICIPLE acc,act,anim,mas,pres,sg: -ЗЯЩЕГОСЯ / 0 | PARTICIPLE acc,act,anim,pl,pres: -ЗЯЩИХСЯ / 0 | PARTICIPLE acc,act,inanim,mas,pres,sg: -ЗЯЩИЙСЯ / 0 | PARTICIPLE acc,act,inanim,pl,pres: -ЗЯЩИЕСЯ / 0 | PARTICIPLE act,anim,dat,fem,inanim,pres,sg: -ЗЯЩЕЙСЯ / 0 | PARTICIPLE act,anim,dat,inanim,mas,pres,sg: -ЗЯЩЕМУСЯ / 0 | PARTICIPLE act,anim,dat,inanim,neu,pres,sg: -ЗЯЩЕМУСЯ / 0 | PARTICIPLE act,anim,dat,inanim,pl,pres: -ЗЯЩИМСЯ / 0 | PARTICIPLE act,anim,fem,gen,inanim,pres,sg: -ЗЯЩЕЙСЯ / 0 | PARTICIPLE act,anim,fem,inanim,ins,pres,sg: -ЗЯЩЕЙСЯ -ЗЯЩЕЮСЯ / 0 | PARTICIPLE act,anim,fem,inanim,nom,pres,sg: -ЗЯЩАЯСЯ / 0 | PARTICIPLE act,anim,fem,inanim,pres,prp,sg: -ЗЯЩЕЙСЯ / 0 | PARTICIPLE act,anim,gen,inanim,mas,pres,sg: -ЗЯЩЕГОСЯ / 0 | PARTICIPLE act,anim,gen,inanim,neu,pres,sg: -ЗЯЩЕГОСЯ / 0 | PARTICIPLE act,anim,gen,inanim,pl,pres: -ЗЯЩИХСЯ / 0 | PARTICIPLE act,anim,inanim,ins,mas,pres,sg: -ЗЯЩИМСЯ / 0 | PARTICIPLE act,anim,inanim,ins,neu,pres,sg: -ЗЯЩИМСЯ / 0 | PARTICIPLE act,anim,inanim,ins,pl,pres: -ЗЯЩИМИСЯ / 0 | PARTICIPLE act,anim,inanim,mas,nom,pres,sg: -ЗЯЩИЙСЯ / 0 | PARTICIPLE act,anim,inanim,mas,pres,prp,sg: -ЗЯЩЕМСЯ / 0 | PARTICIPLE act,anim,inanim,neu,nom,pres,sg: -ЗЯЩЕЕСЯ / 0 | PARTICIPLE act,anim,inanim,neu,pres,prp,sg: -ЗЯЩЕМСЯ / 0 | PARTICIPLE act,anim,inanim,nom,pl,pres: -ЗЯЩИЕСЯ / 0 | PARTICIPLE act,anim,inanim,pl,pres,prp: -ЗЯЩИХСЯ / 0 | V 1p,act,fut,pl: 0 / -ЗИМСЯ | V 1p,act,fut,sg: 0 / -ЖУСЬ | V 1p,act,pl,pres: -ЗИМСЯ / 0 | V 1p,act,pres,sg: -ЖУСЬ / 0 | V 2p,act,fut,pl: 0 / -ЗИТЕСЬ | V 2p,act,fut,sg: 0 / -ЗИШЬСЯ | V 2p,act,pl,pres: -ЗИТЕСЬ / 0 | V 2p,act,pres,sg: -ЗИШЬСЯ / 0 | V 3p,act,fut,pl: 0 / -ЗЯТСЯ | V 3p,act,fut,sg: 0 / -ЗИТСЯ | V 3p,act,pl,pres: -ЗЯТСЯ / 0 | V 3p,act,pres,sg: -ЗИТСЯ / 0",
-        "comment": "the aspect imperf of the template against perf of aot, no evidence in Flibusta (verb_aspects.tsv)",
+        "comment": "two homonyms in aot: the perfective (`довозился до вечера`: to finish, to spend time) and the imperfective passive (`грузы довозятся`); Wiktionary has the imperfective only (rechecked 2026-12-08, Claude)",
         "wiktionary_fix": "",
         "wiktionary_status": ""
     },
@@ -4128,7 +4101,7 @@
         "differences": "ADV_PARTICIPLE act,pres: 0 / -УЯ | PARTICIPLE acc,act,anim,fem,inanim,pres,sg: 0 / -УЮЩУЮ | PARTICIPLE acc,act,anim,inanim,neu,pres,sg: 0 / -УЮЩЕЕ | PARTICIPLE acc,act,anim,mas,pres,sg: 0 / -УЮЩЕГО | PARTICIPLE acc,act,anim,pl,pres: 0 / -УЮЩИХ | PARTICIPLE acc,act,inanim,mas,pres,sg: 0 / -УЮЩИЙ | PARTICIPLE acc,act,inanim,pl,pres: 0 / -УЮЩИЕ | PARTICIPLE acc,anim,fem,inanim,pass,pres,sg: 0 / -УЕМУЮ | PARTICIPLE acc,anim,inanim,neu,pass,pres,sg: 0 / -УЕМОЕ | PARTICIPLE acc,anim,mas,pass,pres,sg: 0 / -УЕМОГО | PARTICIPLE acc,anim,pass,pl,pres: 0 / -УЕМЫХ | PARTICIPLE acc,inanim,mas,pass,pres,sg: 0 / -УЕМЫЙ | PARTICIPLE acc,inanim,pass,pl,pres: 0 / -УЕМЫЕ | PARTICIPLE act,anim,dat,fem,inanim,pres,sg: 0 / -УЮЩЕЙ | PARTICIPLE act,anim,dat,inanim,mas,pres,sg: 0 / -УЮЩЕМУ | PARTICIPLE act,anim,dat,inanim,neu,pres,sg: 0 / -УЮЩЕМУ | PARTICIPLE act,anim,dat,inanim,pl,pres: 0 / -УЮЩИМ | PARTICIPLE act,anim,fem,gen,inanim,pres,sg: 0 / -УЮЩЕЙ | PARTICIPLE act,anim,fem,inanim,ins,pres,sg: 0 / -УЮЩЕЙ -УЮЩЕЮ | PARTICIPLE act,anim,fem,inanim,nom,pres,sg: 0 / -УЮЩАЯ | PARTICIPLE act,anim,fem,inanim,pres,prp,sg: 0 / -УЮЩЕЙ | PARTICIPLE act,anim,gen,inanim,mas,pres,sg: 0 / -УЮЩЕГО | PARTICIPLE act,anim,gen,inanim,neu,pres,sg: 0 / -УЮЩЕГО | PARTICIPLE act,anim,gen,inanim,pl,pres: 0 / -УЮЩИХ | PARTICIPLE act,anim,inanim,ins,mas,pres,sg: 0 / -УЮЩИМ | PARTICIPLE act,anim,inanim,ins,neu,pres,sg: 0 / -УЮЩИМ | PARTICIPLE act,anim,inanim,ins,pl,pres: 0 / -УЮЩИМИ | PARTICIPLE act,anim,inanim,mas,nom,pres,sg: 0 / -УЮЩИЙ | PARTICIPLE act,anim,inanim,mas,pres,prp,sg: 0 / -УЮЩЕМ | PARTICIPLE act,anim,inanim,neu,nom,pres,sg: 0 / -УЮЩЕЕ | PARTICIPLE act,anim,inanim,neu,pres,prp,sg: 0 / -УЮЩЕМ | PARTICIPLE act,anim,inanim,nom,pl,pres: 0 / -УЮЩИЕ | PARTICIPLE act,anim,inanim,pl,pres,prp: 0 / -УЮЩИХ | PARTICIPLE anim,dat,fem,inanim,pass,pres,sg: 0 / -УЕМОЙ | PARTICIPLE anim,dat,inanim,mas,pass,pres,sg: 0 / -УЕМОМУ | PARTICIPLE anim,dat,inanim,neu,pass,pres,sg: 0 / -УЕМОМУ | PARTICIPLE anim,dat,inanim,pass,pl,pres: 0 / -УЕМЫМ | PARTICIPLE anim,fem,gen,inanim,pass,pres,sg: 0 / -УЕМОЙ | PARTICIPLE anim,fem,inanim,ins,pass,pres,sg: 0 / -УЕМОЙ -УЕМОЮ | PARTICIPLE anim,fem,inanim,nom,pass,pres,sg: 0 / -УЕМАЯ | PARTICIPLE anim,fem,inanim,pass,pres,prp,sg: 0 / -УЕМОЙ | PARTICIPLE anim,gen,inanim,mas,pass,pres,sg: 0 / -УЕМОГО | PARTICIPLE anim,gen,inanim,neu,pass,pres,sg: 0 / -УЕМОГО | PARTICIPLE anim,gen,inanim,pass,pl,pres: 0 / -УЕМЫХ | PARTICIPLE anim,inanim,ins,mas,pass,pres,sg: 0 / -УЕМЫМ | PARTICIPLE anim,inanim,ins,neu,pass,pres,sg: 0 / -УЕМЫМ | PARTICIPLE anim,inanim,ins,pass,pl,pres: 0 / -УЕМЫМИ | PARTICIPLE anim,inanim,mas,nom,pass,pres,sg: 0 / -УЕМЫЙ | PARTICIPLE anim,inanim,mas,pass,pres,prp,sg: 0 / -УЕМОМ | PARTICIPLE anim,inanim,neu,nom,pass,pres,sg: 0 / -УЕМОЕ | PARTICIPLE anim,inanim,neu,pass,pres,prp,sg: 0 / -УЕМОМ | PARTICIPLE anim,inanim,nom,pass,pl,pres: 0 / -УЕМЫЕ | PARTICIPLE anim,inanim,pass,pl,pres,prp: 0 / -УЕМЫХ | PARTICIPLE_SHORT anim,fem,inanim,pass,pres,sg: 0 / -УЕМА | PARTICIPLE_SHORT anim,inanim,mas,pass,pres,sg: 0 / -УЕМ | PARTICIPLE_SHORT anim,inanim,neu,pass,pres,sg: 0 / -УЕМО | PARTICIPLE_SHORT anim,inanim,pass,pl,pres: 0 / -УЕМЫ | V 1p,act,pl,pres: 0 / -УЕМ | V 1p,act,pres,sg: 0 / -УЮ | V 2p,act,pl,pres: 0 / -УЕТЕ | V 2p,act,pres,sg: 0 / -УЕШЬ | V 3p,act,pl,pres: 0 / -УЮТ | V 3p,act,pres,sg: 0 / -УЕТ",
         "comment": "the aspect perf of the template; Flibusta contexts: imperf,perf (verb_aspects.tsv)",
         "wiktionary_fix": "переформатировать: заменить шаблон на\n{{гл ru 2a\n|основа=переформати́рова\n|основа1=переформати́ру\n|слоги={{по-слогам|пе|ре|фор|ма|ти́|ро|вать}}\n|НП=\n|соотв=\n|2в=1\n}}\n({{гл ru 2aСВ}} → {{гл ru 2a}}, добавить |2в=1)",
-        "wiktionary_status": ""
+        "wiktionary_status": "отправлено"
     },
     {
         "lemma": "ПЕРЕФОРМАТИРОВАТЬСЯ",
@@ -4212,52 +4185,7 @@
         "wiktionary_status": ""
     },
     {
-        "lemma": "ДЕЗОРГАНИЗОВАТЬ",
-        "pos": "V",
-        "reason": "wiki_error",
-        "differences": "ADV_PARTICIPLE act,pres: -УЯ / 0 | PARTICIPLE acc,act,anim,fem,inanim,pres,sg: -УЮЩУЮ / 0 | PARTICIPLE acc,act,anim,inanim,neu,pres,sg: -УЮЩЕЕ / 0 | PARTICIPLE acc,act,anim,mas,pres,sg: -УЮЩЕГО / 0 | PARTICIPLE acc,act,anim,pl,pres: -УЮЩИХ / 0 | PARTICIPLE acc,act,inanim,mas,pres,sg: -УЮЩИЙ / 0 | PARTICIPLE acc,act,inanim,pl,pres: -УЮЩИЕ / 0 | PARTICIPLE acc,anim,fem,inanim,pass,pres,sg: -УЕМУЮ / 0 | PARTICIPLE acc,anim,inanim,neu,pass,pres,sg: -УЕМОЕ / 0 | PARTICIPLE acc,anim,mas,pass,pres,sg: -УЕМОГО / 0 | PARTICIPLE acc,anim,pass,pl,pres: -УЕМЫХ / 0 | PARTICIPLE acc,inanim,mas,pass,pres,sg: -УЕМЫЙ / 0 | PARTICIPLE acc,inanim,pass,pl,pres: -УЕМЫЕ / 0 | PARTICIPLE act,anim,dat,fem,inanim,pres,sg: -УЮЩЕЙ / 0 | PARTICIPLE act,anim,dat,inanim,mas,pres,sg: -УЮЩЕМУ / 0 | PARTICIPLE act,anim,dat,inanim,neu,pres,sg: -УЮЩЕМУ / 0 | PARTICIPLE act,anim,dat,inanim,pl,pres: -УЮЩИМ / 0 | PARTICIPLE act,anim,fem,gen,inanim,pres,sg: -УЮЩЕЙ / 0 | PARTICIPLE act,anim,fem,inanim,ins,pres,sg: -УЮЩЕЙ -УЮЩЕЮ / 0 | PARTICIPLE act,anim,fem,inanim,nom,pres,sg: -УЮЩАЯ / 0 | PARTICIPLE act,anim,fem,inanim,pres,prp,sg: -УЮЩЕЙ / 0 | PARTICIPLE act,anim,gen,inanim,mas,pres,sg: -УЮЩЕГО / 0 | PARTICIPLE act,anim,gen,inanim,neu,pres,sg: -УЮЩЕГО / 0 | PARTICIPLE act,anim,gen,inanim,pl,pres: -УЮЩИХ / 0 | PARTICIPLE act,anim,inanim,ins,mas,pres,sg: -УЮЩИМ / 0 | PARTICIPLE act,anim,inanim,ins,neu,pres,sg: -УЮЩИМ / 0 | PARTICIPLE act,anim,inanim,ins,pl,pres: -УЮЩИМИ / 0 | PARTICIPLE act,anim,inanim,mas,nom,pres,sg: -УЮЩИЙ / 0 | PARTICIPLE act,anim,inanim,mas,pres,prp,sg: -УЮЩЕМ / 0 | PARTICIPLE act,anim,inanim,neu,nom,pres,sg: -УЮЩЕЕ / 0 | PARTICIPLE act,anim,inanim,neu,pres,prp,sg: -УЮЩЕМ / 0 | PARTICIPLE act,anim,inanim,nom,pl,pres: -УЮЩИЕ / 0 | PARTICIPLE act,anim,inanim,pl,pres,prp: -УЮЩИХ / 0 | PARTICIPLE anim,dat,fem,inanim,pass,pres,sg: -УЕМОЙ / 0 | PARTICIPLE anim,dat,inanim,mas,pass,pres,sg: -УЕМОМУ / 0 | PARTICIPLE anim,dat,inanim,neu,pass,pres,sg: -УЕМОМУ / 0 | PARTICIPLE anim,dat,inanim,pass,pl,pres: -УЕМЫМ / 0 | PARTICIPLE anim,fem,gen,inanim,pass,pres,sg: -УЕМОЙ / 0 | PARTICIPLE anim,fem,inanim,ins,pass,pres,sg: -УЕМОЙ -УЕМОЮ / 0 | PARTICIPLE anim,fem,inanim,nom,pass,pres,sg: -УЕМАЯ / 0 | PARTICIPLE anim,fem,inanim,pass,pres,prp,sg: -УЕМОЙ / 0 | PARTICIPLE anim,gen,inanim,mas,pass,pres,sg: -УЕМОГО / 0 | PARTICIPLE anim,gen,inanim,neu,pass,pres,sg: -УЕМОГО / 0 | PARTICIPLE anim,gen,inanim,pass,pl,pres: -УЕМЫХ / 0 | PARTICIPLE anim,inanim,ins,mas,pass,pres,sg: -УЕМЫМ / 0 | PARTICIPLE anim,inanim,ins,neu,pass,pres,sg: -УЕМЫМ / 0 | PARTICIPLE anim,inanim,ins,pass,pl,pres: -УЕМЫМИ / 0 | PARTICIPLE anim,inanim,mas,nom,pass,pres,sg: -УЕМЫЙ / 0 | PARTICIPLE anim,inanim,mas,pass,pres,prp,sg: -УЕМОМ / 0 | PARTICIPLE anim,inanim,neu,nom,pass,pres,sg: -УЕМОЕ / 0 | PARTICIPLE anim,inanim,neu,pass,pres,prp,sg: -УЕМОМ / 0 | PARTICIPLE anim,inanim,nom,pass,pl,pres: -УЕМЫЕ / 0 | PARTICIPLE anim,inanim,pass,pl,pres,prp: -УЕМЫХ / 0 | PARTICIPLE_SHORT anim,fem,inanim,pass,pres,sg: -УЕМА / 0 | PARTICIPLE_SHORT anim,inanim,mas,pass,pres,sg: -УЕМ / 0 | PARTICIPLE_SHORT anim,inanim,neu,pass,pres,sg: -УЕМО / 0 | PARTICIPLE_SHORT anim,inanim,pass,pl,pres: -УЕМЫ / 0 | V 1p,act,pl,pres: -УЕМ / 0 | V 1p,act,pres,sg: -УЮ / 0 | V 2p,act,pl,pres: -УЕТЕ / 0 | V 2p,act,pres,sg: -УЕШЬ / 0 | V 3p,act,pl,pres: -УЮТ / 0 | V 3p,act,pres,sg: -УЕТ / 0",
-        "comment": "the aspect imperf,perf of the template; Flibusta: perf (verb_aspects.tsv)",
-        "wiktionary_fix": "дезорганизовать: заменить шаблон на\n{{гл ru 2aСВ\n|основа=дезорганизова́\n|основа1=дезорганизу́\n|основа2=дезорганизо́в\n|слоги={{по-слогам|дез|ор|га|ни|зо|ва́ть}}\n|2в=1\n}}\n({{гл ru 2a}} → {{гл ru 2aСВ}}, убрать |2в=1)",
-        "wiktionary_status": ""
-    },
-    {
-        "lemma": "ДЕЦЕНТРАЛИЗОВАТЬ",
-        "pos": "V",
-        "reason": "wiki_doubtful",
-        "differences": "ADV_PARTICIPLE act,pres: -УЯ / 0 | PARTICIPLE acc,act,anim,fem,inanim,pres,sg: -УЮЩУЮ / 0 | PARTICIPLE acc,act,anim,inanim,neu,pres,sg: -УЮЩЕЕ / 0 | PARTICIPLE acc,act,anim,mas,pres,sg: -УЮЩЕГО / 0 | PARTICIPLE acc,act,anim,pl,pres: -УЮЩИХ / 0 | PARTICIPLE acc,act,inanim,mas,pres,sg: -УЮЩИЙ / 0 | PARTICIPLE acc,act,inanim,pl,pres: -УЮЩИЕ / 0 | PARTICIPLE acc,anim,fem,inanim,pass,pres,sg: -УЕМУЮ / 0 | PARTICIPLE acc,anim,inanim,neu,pass,pres,sg: -УЕМОЕ / 0 | PARTICIPLE acc,anim,mas,pass,pres,sg: -УЕМОГО / 0 | PARTICIPLE acc,anim,pass,pl,pres: -УЕМЫХ / 0 | PARTICIPLE acc,inanim,mas,pass,pres,sg: -УЕМЫЙ / 0 | PARTICIPLE acc,inanim,pass,pl,pres: -УЕМЫЕ / 0 | PARTICIPLE act,anim,dat,fem,inanim,pres,sg: -УЮЩЕЙ / 0 | PARTICIPLE act,anim,dat,inanim,mas,pres,sg: -УЮЩЕМУ / 0 | PARTICIPLE act,anim,dat,inanim,neu,pres,sg: -УЮЩЕМУ / 0 | PARTICIPLE act,anim,dat,inanim,pl,pres: -УЮЩИМ / 0 | PARTICIPLE act,anim,fem,gen,inanim,pres,sg: -УЮЩЕЙ / 0 | PARTICIPLE act,anim,fem,inanim,ins,pres,sg: -УЮЩЕЙ -УЮЩЕЮ / 0 | PARTICIPLE act,anim,fem,inanim,nom,pres,sg: -УЮЩАЯ / 0 | PARTICIPLE act,anim,fem,inanim,pres,prp,sg: -УЮЩЕЙ / 0 | PARTICIPLE act,anim,gen,inanim,mas,pres,sg: -УЮЩЕГО / 0 | PARTICIPLE act,anim,gen,inanim,neu,pres,sg: -УЮЩЕГО / 0 | PARTICIPLE act,anim,gen,inanim,pl,pres: -УЮЩИХ / 0 | PARTICIPLE act,anim,inanim,ins,mas,pres,sg: -УЮЩИМ / 0 | PARTICIPLE act,anim,inanim,ins,neu,pres,sg: -УЮЩИМ / 0 | PARTICIPLE act,anim,inanim,ins,pl,pres: -УЮЩИМИ / 0 | PARTICIPLE act,anim,inanim,mas,nom,pres,sg: -УЮЩИЙ / 0 | PARTICIPLE act,anim,inanim,mas,pres,prp,sg: -УЮЩЕМ / 0 | PARTICIPLE act,anim,inanim,neu,nom,pres,sg: -УЮЩЕЕ / 0 | PARTICIPLE act,anim,inanim,neu,pres,prp,sg: -УЮЩЕМ / 0 | PARTICIPLE act,anim,inanim,nom,pl,pres: -УЮЩИЕ / 0 | PARTICIPLE act,anim,inanim,pl,pres,prp: -УЮЩИХ / 0 | PARTICIPLE anim,dat,fem,inanim,pass,pres,sg: -УЕМОЙ / 0 | PARTICIPLE anim,dat,inanim,mas,pass,pres,sg: -УЕМОМУ / 0 | PARTICIPLE anim,dat,inanim,neu,pass,pres,sg: -УЕМОМУ / 0 | PARTICIPLE anim,dat,inanim,pass,pl,pres: -УЕМЫМ / 0 | PARTICIPLE anim,fem,gen,inanim,pass,pres,sg: -УЕМОЙ / 0 | PARTICIPLE anim,fem,inanim,ins,pass,pres,sg: -УЕМОЙ -УЕМОЮ / 0 | PARTICIPLE anim,fem,inanim,nom,pass,pres,sg: -УЕМАЯ / 0 | PARTICIPLE anim,fem,inanim,pass,pres,prp,sg: -УЕМОЙ / 0 | PARTICIPLE anim,gen,inanim,mas,pass,pres,sg: -УЕМОГО / 0 | PARTICIPLE anim,gen,inanim,neu,pass,pres,sg: -УЕМОГО / 0 | PARTICIPLE anim,gen,inanim,pass,pl,pres: -УЕМЫХ / 0 | PARTICIPLE anim,inanim,ins,mas,pass,pres,sg: -УЕМЫМ / 0 | PARTICIPLE anim,inanim,ins,neu,pass,pres,sg: -УЕМЫМ / 0 | PARTICIPLE anim,inanim,ins,pass,pl,pres: -УЕМЫМИ / 0 | PARTICIPLE anim,inanim,mas,nom,pass,pres,sg: -УЕМЫЙ / 0 | PARTICIPLE anim,inanim,mas,pass,pres,prp,sg: -УЕМОМ / 0 | PARTICIPLE anim,inanim,neu,nom,pass,pres,sg: -УЕМОЕ / 0 | PARTICIPLE anim,inanim,neu,pass,pres,prp,sg: -УЕМОМ / 0 | PARTICIPLE anim,inanim,nom,pass,pl,pres: -УЕМЫЕ / 0 | PARTICIPLE anim,inanim,pass,pl,pres,prp: -УЕМЫХ / 0 | PARTICIPLE_SHORT anim,fem,inanim,pass,pres,sg: -УЕМА / 0 | PARTICIPLE_SHORT anim,inanim,mas,pass,pres,sg: -УЕМ / 0 | PARTICIPLE_SHORT anim,inanim,neu,pass,pres,sg: -УЕМО / 0 | PARTICIPLE_SHORT anim,inanim,pass,pl,pres: -УЕМЫ / 0 | V 1p,act,pl,pres: -УЕМ / 0 | V 1p,act,pres,sg: -УЮ / 0 | V 2p,act,pl,pres: -УЕТЕ / 0 | V 2p,act,pres,sg: -УЕШЬ / 0 | V 3p,act,pl,pres: -УЮТ / 0 | V 3p,act,pres,sg: -УЕТ / 0",
-        "comment": "the aspect imperf,perf of the template against perf of aot, no evidence in Flibusta (verb_aspects.tsv)",
-        "wiktionary_fix": "",
-        "wiktionary_status": ""
-    },
-    {
-        "lemma": "ИНДИВИДУАЛИЗИРОВАТЬ",
-        "pos": "V",
-        "reason": "wiki_doubtful",
-        "differences": "ADV_PARTICIPLE act,pres: -УЯ / 0 | PARTICIPLE acc,act,anim,fem,inanim,pres,sg: -УЮЩУЮ / 0 | PARTICIPLE acc,act,anim,inanim,neu,pres,sg: -УЮЩЕЕ / 0 | PARTICIPLE acc,act,anim,mas,pres,sg: -УЮЩЕГО / 0 | PARTICIPLE acc,act,anim,pl,pres: -УЮЩИХ / 0 | PARTICIPLE acc,act,inanim,mas,pres,sg: -УЮЩИЙ / 0 | PARTICIPLE acc,act,inanim,pl,pres: -УЮЩИЕ / 0 | PARTICIPLE acc,anim,fem,inanim,pass,pres,sg: -УЕМУЮ / 0 | PARTICIPLE acc,anim,inanim,neu,pass,pres,sg: -УЕМОЕ / 0 | PARTICIPLE acc,anim,mas,pass,pres,sg: -УЕМОГО / 0 | PARTICIPLE acc,anim,pass,pl,pres: -УЕМЫХ / 0 | PARTICIPLE acc,inanim,mas,pass,pres,sg: -УЕМЫЙ / 0 | PARTICIPLE acc,inanim,pass,pl,pres: -УЕМЫЕ / 0 | PARTICIPLE act,anim,dat,fem,inanim,pres,sg: -УЮЩЕЙ / 0 | PARTICIPLE act,anim,dat,inanim,mas,pres,sg: -УЮЩЕМУ / 0 | PARTICIPLE act,anim,dat,inanim,neu,pres,sg: -УЮЩЕМУ / 0 | PARTICIPLE act,anim,dat,inanim,pl,pres: -УЮЩИМ / 0 | PARTICIPLE act,anim,fem,gen,inanim,pres,sg: -УЮЩЕЙ / 0 | PARTICIPLE act,anim,fem,inanim,ins,pres,sg: -УЮЩЕЙ -УЮЩЕЮ / 0 | PARTICIPLE act,anim,fem,inanim,nom,pres,sg: -УЮЩАЯ / 0 | PARTICIPLE act,anim,fem,inanim,pres,prp,sg: -УЮЩЕЙ / 0 | PARTICIPLE act,anim,gen,inanim,mas,pres,sg: -УЮЩЕГО / 0 | PARTICIPLE act,anim,gen,inanim,neu,pres,sg: -УЮЩЕГО / 0 | PARTICIPLE act,anim,gen,inanim,pl,pres: -УЮЩИХ / 0 | PARTICIPLE act,anim,inanim,ins,mas,pres,sg: -УЮЩИМ / 0 | PARTICIPLE act,anim,inanim,ins,neu,pres,sg: -УЮЩИМ / 0 | PARTICIPLE act,anim,inanim,ins,pl,pres: -УЮЩИМИ / 0 | PARTICIPLE act,anim,inanim,mas,nom,pres,sg: -УЮЩИЙ / 0 | PARTICIPLE act,anim,inanim,mas,pres,prp,sg: -УЮЩЕМ / 0 | PARTICIPLE act,anim,inanim,neu,nom,pres,sg: -УЮЩЕЕ / 0 | PARTICIPLE act,anim,inanim,neu,pres,prp,sg: -УЮЩЕМ / 0 | PARTICIPLE act,anim,inanim,nom,pl,pres: -УЮЩИЕ / 0 | PARTICIPLE act,anim,inanim,pl,pres,prp: -УЮЩИХ / 0 | PARTICIPLE anim,dat,fem,inanim,pass,pres,sg: -УЕМОЙ / 0 | PARTICIPLE anim,dat,inanim,mas,pass,pres,sg: -УЕМОМУ / 0 | PARTICIPLE anim,dat,inanim,neu,pass,pres,sg: -УЕМОМУ / 0 | PARTICIPLE anim,dat,inanim,pass,pl,pres: -УЕМЫМ / 0 | PARTICIPLE anim,fem,gen,inanim,pass,pres,sg: -УЕМОЙ / 0 | PARTICIPLE anim,fem,inanim,ins,pass,pres,sg: -УЕМОЙ -УЕМОЮ / 0 | PARTICIPLE anim,fem,inanim,nom,pass,pres,sg: -УЕМАЯ / 0 | PARTICIPLE anim,fem,inanim,pass,pres,prp,sg: -УЕМОЙ / 0 | PARTICIPLE anim,gen,inanim,mas,pass,pres,sg: -УЕМОГО / 0 | PARTICIPLE anim,gen,inanim,neu,pass,pres,sg: -УЕМОГО / 0 | PARTICIPLE anim,gen,inanim,pass,pl,pres: -УЕМЫХ / 0 | PARTICIPLE anim,inanim,ins,mas,pass,pres,sg: -УЕМЫМ / 0 | PARTICIPLE anim,inanim,ins,neu,pass,pres,sg: -УЕМЫМ / 0 | PARTICIPLE anim,inanim,ins,pass,pl,pres: -УЕМЫМИ / 0 | PARTICIPLE anim,inanim,mas,nom,pass,pres,sg: -УЕМЫЙ / 0 | PARTICIPLE anim,inanim,mas,pass,pres,prp,sg: -УЕМОМ / 0 | PARTICIPLE anim,inanim,neu,nom,pass,pres,sg: -УЕМОЕ / 0 | PARTICIPLE anim,inanim,neu,pass,pres,prp,sg: -УЕМОМ / 0 | PARTICIPLE anim,inanim,nom,pass,pl,pres: -УЕМЫЕ / 0 | PARTICIPLE anim,inanim,pass,pl,pres,prp: -УЕМЫХ / 0 | PARTICIPLE_SHORT anim,fem,inanim,pass,pres,sg: -УЕМА / 0 | PARTICIPLE_SHORT anim,inanim,mas,pass,pres,sg: -УЕМ / 0 | PARTICIPLE_SHORT anim,inanim,neu,pass,pres,sg: -УЕМО / 0 | PARTICIPLE_SHORT anim,inanim,pass,pl,pres: -УЕМЫ / 0 | V 1p,act,pl,pres: -УЕМ / 0 | V 1p,act,pres,sg: -УЮ / 0 | V 2p,act,pl,pres: -УЕТЕ / 0 | V 2p,act,pres,sg: -УЕШЬ / 0 | V 3p,act,pl,pres: -УЮТ / 0 | V 3p,act,pres,sg: -УЕТ / 0",
-        "comment": "the aspect imperf,perf of the template against perf of aot, no evidence in Flibusta (verb_aspects.tsv)",
-        "wiktionary_fix": "",
-        "wiktionary_status": ""
-    },
-    {
-        "lemma": "ИНТЕРПОЛИРОВАТЬ",
-        "pos": "V",
-        "reason": "wiki_doubtful",
-        "differences": "ADV_PARTICIPLE act,pres: -УЯ / 0 | PARTICIPLE acc,act,anim,fem,inanim,pres,sg: -УЮЩУЮ / 0 | PARTICIPLE acc,act,anim,inanim,neu,pres,sg: -УЮЩЕЕ / 0 | PARTICIPLE acc,act,anim,mas,pres,sg: -УЮЩЕГО / 0 | PARTICIPLE acc,act,anim,pl,pres: -УЮЩИХ / 0 | PARTICIPLE acc,act,inanim,mas,pres,sg: -УЮЩИЙ / 0 | PARTICIPLE acc,act,inanim,pl,pres: -УЮЩИЕ / 0 | PARTICIPLE acc,anim,fem,inanim,pass,pres,sg: -УЕМУЮ / 0 | PARTICIPLE acc,anim,inanim,neu,pass,pres,sg: -УЕМОЕ / 0 | PARTICIPLE acc,anim,mas,pass,pres,sg: -УЕМОГО / 0 | PARTICIPLE acc,anim,pass,pl,pres: -УЕМЫХ / 0 | PARTICIPLE acc,inanim,mas,pass,pres,sg: -УЕМЫЙ / 0 | PARTICIPLE acc,inanim,pass,pl,pres: -УЕМЫЕ / 0 | PARTICIPLE act,anim,dat,fem,inanim,pres,sg: -УЮЩЕЙ / 0 | PARTICIPLE act,anim,dat,inanim,mas,pres,sg: -УЮЩЕМУ / 0 | PARTICIPLE act,anim,dat,inanim,neu,pres,sg: -УЮЩЕМУ / 0 | PARTICIPLE act,anim,dat,inanim,pl,pres: -УЮЩИМ / 0 | PARTICIPLE act,anim,fem,gen,inanim,pres,sg: -УЮЩЕЙ / 0 | PARTICIPLE act,anim,fem,inanim,ins,pres,sg: -УЮЩЕЙ -УЮЩЕЮ / 0 | PARTICIPLE act,anim,fem,inanim,nom,pres,sg: -УЮЩАЯ / 0 | PARTICIPLE act,anim,fem,inanim,pres,prp,sg: -УЮЩЕЙ / 0 | PARTICIPLE act,anim,gen,inanim,mas,pres,sg: -УЮЩЕГО / 0 | PARTICIPLE act,anim,gen,inanim,neu,pres,sg: -УЮЩЕГО / 0 | PARTICIPLE act,anim,gen,inanim,pl,pres: -УЮЩИХ / 0 | PARTICIPLE act,anim,inanim,ins,mas,pres,sg: -УЮЩИМ / 0 | PARTICIPLE act,anim,inanim,ins,neu,pres,sg: -УЮЩИМ / 0 | PARTICIPLE act,anim,inanim,ins,pl,pres: -УЮЩИМИ / 0 | PARTICIPLE act,anim,inanim,mas,nom,pres,sg: -УЮЩИЙ / 0 | PARTICIPLE act,anim,inanim,mas,pres,prp,sg: -УЮЩЕМ / 0 | PARTICIPLE act,anim,inanim,neu,nom,pres,sg: -УЮЩЕЕ / 0 | PARTICIPLE act,anim,inanim,neu,pres,prp,sg: -УЮЩЕМ / 0 | PARTICIPLE act,anim,inanim,nom,pl,pres: -УЮЩИЕ / 0 | PARTICIPLE act,anim,inanim,pl,pres,prp: -УЮЩИХ / 0 | PARTICIPLE anim,dat,fem,inanim,pass,pres,sg: -УЕМОЙ / 0 | PARTICIPLE anim,dat,inanim,mas,pass,pres,sg: -УЕМОМУ / 0 | PARTICIPLE anim,dat,inanim,neu,pass,pres,sg: -УЕМОМУ / 0 | PARTICIPLE anim,dat,inanim,pass,pl,pres: -УЕМЫМ / 0 | PARTICIPLE anim,fem,gen,inanim,pass,pres,sg: -УЕМОЙ / 0 | PARTICIPLE anim,fem,inanim,ins,pass,pres,sg: -УЕМОЙ -УЕМОЮ / 0 | PARTICIPLE anim,fem,inanim,nom,pass,pres,sg: -УЕМАЯ / 0 | PARTICIPLE anim,fem,inanim,pass,pres,prp,sg: -УЕМОЙ / 0 | PARTICIPLE anim,gen,inanim,mas,pass,pres,sg: -УЕМОГО / 0 | PARTICIPLE anim,gen,inanim,neu,pass,pres,sg: -УЕМОГО / 0 | PARTICIPLE anim,gen,inanim,pass,pl,pres: -УЕМЫХ / 0 | PARTICIPLE anim,inanim,ins,mas,pass,pres,sg: -УЕМЫМ / 0 | PARTICIPLE anim,inanim,ins,neu,pass,pres,sg: -УЕМЫМ / 0 | PARTICIPLE anim,inanim,ins,pass,pl,pres: -УЕМЫМИ / 0 | PARTICIPLE anim,inanim,mas,nom,pass,pres,sg: -УЕМЫЙ / 0 | PARTICIPLE anim,inanim,mas,pass,pres,prp,sg: -УЕМОМ / 0 | PARTICIPLE anim,inanim,neu,nom,pass,pres,sg: -УЕМОЕ / 0 | PARTICIPLE anim,inanim,neu,pass,pres,prp,sg: -УЕМОМ / 0 | PARTICIPLE anim,inanim,nom,pass,pl,pres: -УЕМЫЕ / 0 | PARTICIPLE anim,inanim,pass,pl,pres,prp: -УЕМЫХ / 0 | PARTICIPLE_SHORT anim,fem,inanim,pass,pres,sg: -УЕМА / 0 | PARTICIPLE_SHORT anim,inanim,mas,pass,pres,sg: -УЕМ / 0 | PARTICIPLE_SHORT anim,inanim,neu,pass,pres,sg: -УЕМО / 0 | PARTICIPLE_SHORT anim,inanim,pass,pl,pres: -УЕМЫ / 0 | V 1p,act,pl,pres: -УЕМ / 0 | V 1p,act,pres,sg: -УЮ / 0 | V 2p,act,pl,pres: -УЕТЕ / 0 | V 2p,act,pres,sg: -УЕШЬ / 0 | V 3p,act,pl,pres: -УЮТ / 0 | V 3p,act,pres,sg: -УЕТ / 0",
-        "comment": "the aspect imperf,perf of the template against perf of aot, no evidence in Flibusta (verb_aspects.tsv)",
-        "wiktionary_fix": "",
-        "wiktionary_status": ""
-    },
-    {
         "lemma": "КАПИТАЛИЗИРОВАТЬ",
-        "pos": "V",
-        "reason": "wiki_doubtful",
-        "differences": "ADV_PARTICIPLE act,pres: -УЯ / 0 | PARTICIPLE acc,act,anim,fem,inanim,pres,sg: -УЮЩУЮ / 0 | PARTICIPLE acc,act,anim,inanim,neu,pres,sg: -УЮЩЕЕ / 0 | PARTICIPLE acc,act,anim,mas,pres,sg: -УЮЩЕГО / 0 | PARTICIPLE acc,act,anim,pl,pres: -УЮЩИХ / 0 | PARTICIPLE acc,act,inanim,mas,pres,sg: -УЮЩИЙ / 0 | PARTICIPLE acc,act,inanim,pl,pres: -УЮЩИЕ / 0 | PARTICIPLE acc,anim,fem,inanim,pass,pres,sg: -УЕМУЮ / 0 | PARTICIPLE acc,anim,inanim,neu,pass,pres,sg: -УЕМОЕ / 0 | PARTICIPLE acc,anim,mas,pass,pres,sg: -УЕМОГО / 0 | PARTICIPLE acc,anim,pass,pl,pres: -УЕМЫХ / 0 | PARTICIPLE acc,inanim,mas,pass,pres,sg: -УЕМЫЙ / 0 | PARTICIPLE acc,inanim,pass,pl,pres: -УЕМЫЕ / 0 | PARTICIPLE act,anim,dat,fem,inanim,pres,sg: -УЮЩЕЙ / 0 | PARTICIPLE act,anim,dat,inanim,mas,pres,sg: -УЮЩЕМУ / 0 | PARTICIPLE act,anim,dat,inanim,neu,pres,sg: -УЮЩЕМУ / 0 | PARTICIPLE act,anim,dat,inanim,pl,pres: -УЮЩИМ / 0 | PARTICIPLE act,anim,fem,gen,inanim,pres,sg: -УЮЩЕЙ / 0 | PARTICIPLE act,anim,fem,inanim,ins,pres,sg: -УЮЩЕЙ -УЮЩЕЮ / 0 | PARTICIPLE act,anim,fem,inanim,nom,pres,sg: -УЮЩАЯ / 0 | PARTICIPLE act,anim,fem,inanim,pres,prp,sg: -УЮЩЕЙ / 0 | PARTICIPLE act,anim,gen,inanim,mas,pres,sg: -УЮЩЕГО / 0 | PARTICIPLE act,anim,gen,inanim,neu,pres,sg: -УЮЩЕГО / 0 | PARTICIPLE act,anim,gen,inanim,pl,pres: -УЮЩИХ / 0 | PARTICIPLE act,anim,inanim,ins,mas,pres,sg: -УЮЩИМ / 0 | PARTICIPLE act,anim,inanim,ins,neu,pres,sg: -УЮЩИМ / 0 | PARTICIPLE act,anim,inanim,ins,pl,pres: -УЮЩИМИ / 0 | PARTICIPLE act,anim,inanim,mas,nom,pres,sg: -УЮЩИЙ / 0 | PARTICIPLE act,anim,inanim,mas,pres,prp,sg: -УЮЩЕМ / 0 | PARTICIPLE act,anim,inanim,neu,nom,pres,sg: -УЮЩЕЕ / 0 | PARTICIPLE act,anim,inanim,neu,pres,prp,sg: -УЮЩЕМ / 0 | PARTICIPLE act,anim,inanim,nom,pl,pres: -УЮЩИЕ / 0 | PARTICIPLE act,anim,inanim,pl,pres,prp: -УЮЩИХ / 0 | PARTICIPLE anim,dat,fem,inanim,pass,pres,sg: -УЕМОЙ / 0 | PARTICIPLE anim,dat,inanim,mas,pass,pres,sg: -УЕМОМУ / 0 | PARTICIPLE anim,dat,inanim,neu,pass,pres,sg: -УЕМОМУ / 0 | PARTICIPLE anim,dat,inanim,pass,pl,pres: -УЕМЫМ / 0 | PARTICIPLE anim,fem,gen,inanim,pass,pres,sg: -УЕМОЙ / 0 | PARTICIPLE anim,fem,inanim,ins,pass,pres,sg: -УЕМОЙ -УЕМОЮ / 0 | PARTICIPLE anim,fem,inanim,nom,pass,pres,sg: -УЕМАЯ / 0 | PARTICIPLE anim,fem,inanim,pass,pres,prp,sg: -УЕМОЙ / 0 | PARTICIPLE anim,gen,inanim,mas,pass,pres,sg: -УЕМОГО / 0 | PARTICIPLE anim,gen,inanim,neu,pass,pres,sg: -УЕМОГО / 0 | PARTICIPLE anim,gen,inanim,pass,pl,pres: -УЕМЫХ / 0 | PARTICIPLE anim,inanim,ins,mas,pass,pres,sg: -УЕМЫМ / 0 | PARTICIPLE anim,inanim,ins,neu,pass,pres,sg: -УЕМЫМ / 0 | PARTICIPLE anim,inanim,ins,pass,pl,pres: -УЕМЫМИ / 0 | PARTICIPLE anim,inanim,mas,nom,pass,pres,sg: -УЕМЫЙ / 0 | PARTICIPLE anim,inanim,mas,pass,pres,prp,sg: -УЕМОМ / 0 | PARTICIPLE anim,inanim,neu,nom,pass,pres,sg: -УЕМОЕ / 0 | PARTICIPLE anim,inanim,neu,pass,pres,prp,sg: -УЕМОМ / 0 | PARTICIPLE anim,inanim,nom,pass,pl,pres: -УЕМЫЕ / 0 | PARTICIPLE anim,inanim,pass,pl,pres,prp: -УЕМЫХ / 0 | PARTICIPLE_SHORT anim,fem,inanim,pass,pres,sg: -УЕМА / 0 | PARTICIPLE_SHORT anim,inanim,mas,pass,pres,sg: -УЕМ / 0 | PARTICIPLE_SHORT anim,inanim,neu,pass,pres,sg: -УЕМО / 0 | PARTICIPLE_SHORT anim,inanim,pass,pl,pres: -УЕМЫ / 0 | V 1p,act,pl,pres: -УЕМ / 0 | V 1p,act,pres,sg: -УЮ / 0 | V 2p,act,pl,pres: -УЕТЕ / 0 | V 2p,act,pres,sg: -УЕШЬ / 0 | V 3p,act,pl,pres: -УЮТ / 0 | V 3p,act,pres,sg: -УЕТ / 0",
-        "comment": "the aspect imperf,perf of the template against perf of aot, no evidence in Flibusta (verb_aspects.tsv)",
-        "wiktionary_fix": "",
-        "wiktionary_status": ""
-    },
-    {
-        "lemma": "ПЕРЕАССИГНОВАТЬ",
         "pos": "V",
         "reason": "wiki_doubtful",
         "differences": "ADV_PARTICIPLE act,pres: -УЯ / 0 | PARTICIPLE acc,act,anim,fem,inanim,pres,sg: -УЮЩУЮ / 0 | PARTICIPLE acc,act,anim,inanim,neu,pres,sg: -УЮЩЕЕ / 0 | PARTICIPLE acc,act,anim,mas,pres,sg: -УЮЩЕГО / 0 | PARTICIPLE acc,act,anim,pl,pres: -УЮЩИХ / 0 | PARTICIPLE acc,act,inanim,mas,pres,sg: -УЮЩИЙ / 0 | PARTICIPLE acc,act,inanim,pl,pres: -УЮЩИЕ / 0 | PARTICIPLE acc,anim,fem,inanim,pass,pres,sg: -УЕМУЮ / 0 | PARTICIPLE acc,anim,inanim,neu,pass,pres,sg: -УЕМОЕ / 0 | PARTICIPLE acc,anim,mas,pass,pres,sg: -УЕМОГО / 0 | PARTICIPLE acc,anim,pass,pl,pres: -УЕМЫХ / 0 | PARTICIPLE acc,inanim,mas,pass,pres,sg: -УЕМЫЙ / 0 | PARTICIPLE acc,inanim,pass,pl,pres: -УЕМЫЕ / 0 | PARTICIPLE act,anim,dat,fem,inanim,pres,sg: -УЮЩЕЙ / 0 | PARTICIPLE act,anim,dat,inanim,mas,pres,sg: -УЮЩЕМУ / 0 | PARTICIPLE act,anim,dat,inanim,neu,pres,sg: -УЮЩЕМУ / 0 | PARTICIPLE act,anim,dat,inanim,pl,pres: -УЮЩИМ / 0 | PARTICIPLE act,anim,fem,gen,inanim,pres,sg: -УЮЩЕЙ / 0 | PARTICIPLE act,anim,fem,inanim,ins,pres,sg: -УЮЩЕЙ -УЮЩЕЮ / 0 | PARTICIPLE act,anim,fem,inanim,nom,pres,sg: -УЮЩАЯ / 0 | PARTICIPLE act,anim,fem,inanim,pres,prp,sg: -УЮЩЕЙ / 0 | PARTICIPLE act,anim,gen,inanim,mas,pres,sg: -УЮЩЕГО / 0 | PARTICIPLE act,anim,gen,inanim,neu,pres,sg: -УЮЩЕГО / 0 | PARTICIPLE act,anim,gen,inanim,pl,pres: -УЮЩИХ / 0 | PARTICIPLE act,anim,inanim,ins,mas,pres,sg: -УЮЩИМ / 0 | PARTICIPLE act,anim,inanim,ins,neu,pres,sg: -УЮЩИМ / 0 | PARTICIPLE act,anim,inanim,ins,pl,pres: -УЮЩИМИ / 0 | PARTICIPLE act,anim,inanim,mas,nom,pres,sg: -УЮЩИЙ / 0 | PARTICIPLE act,anim,inanim,mas,pres,prp,sg: -УЮЩЕМ / 0 | PARTICIPLE act,anim,inanim,neu,nom,pres,sg: -УЮЩЕЕ / 0 | PARTICIPLE act,anim,inanim,neu,pres,prp,sg: -УЮЩЕМ / 0 | PARTICIPLE act,anim,inanim,nom,pl,pres: -УЮЩИЕ / 0 | PARTICIPLE act,anim,inanim,pl,pres,prp: -УЮЩИХ / 0 | PARTICIPLE anim,dat,fem,inanim,pass,pres,sg: -УЕМОЙ / 0 | PARTICIPLE anim,dat,inanim,mas,pass,pres,sg: -УЕМОМУ / 0 | PARTICIPLE anim,dat,inanim,neu,pass,pres,sg: -УЕМОМУ / 0 | PARTICIPLE anim,dat,inanim,pass,pl,pres: -УЕМЫМ / 0 | PARTICIPLE anim,fem,gen,inanim,pass,pres,sg: -УЕМОЙ / 0 | PARTICIPLE anim,fem,inanim,ins,pass,pres,sg: -УЕМОЙ -УЕМОЮ / 0 | PARTICIPLE anim,fem,inanim,nom,pass,pres,sg: -УЕМАЯ / 0 | PARTICIPLE anim,fem,inanim,pass,pres,prp,sg: -УЕМОЙ / 0 | PARTICIPLE anim,gen,inanim,mas,pass,pres,sg: -УЕМОГО / 0 | PARTICIPLE anim,gen,inanim,neu,pass,pres,sg: -УЕМОГО / 0 | PARTICIPLE anim,gen,inanim,pass,pl,pres: -УЕМЫХ / 0 | PARTICIPLE anim,inanim,ins,mas,pass,pres,sg: -УЕМЫМ / 0 | PARTICIPLE anim,inanim,ins,neu,pass,pres,sg: -УЕМЫМ / 0 | PARTICIPLE anim,inanim,ins,pass,pl,pres: -УЕМЫМИ / 0 | PARTICIPLE anim,inanim,mas,nom,pass,pres,sg: -УЕМЫЙ / 0 | PARTICIPLE anim,inanim,mas,pass,pres,prp,sg: -УЕМОМ / 0 | PARTICIPLE anim,inanim,neu,nom,pass,pres,sg: -УЕМОЕ / 0 | PARTICIPLE anim,inanim,neu,pass,pres,prp,sg: -УЕМОМ / 0 | PARTICIPLE anim,inanim,nom,pass,pl,pres: -УЕМЫЕ / 0 | PARTICIPLE anim,inanim,pass,pl,pres,prp: -УЕМЫХ / 0 | PARTICIPLE_SHORT anim,fem,inanim,pass,pres,sg: -УЕМА / 0 | PARTICIPLE_SHORT anim,inanim,mas,pass,pres,sg: -УЕМ / 0 | PARTICIPLE_SHORT anim,inanim,neu,pass,pres,sg: -УЕМО / 0 | PARTICIPLE_SHORT anim,inanim,pass,pl,pres: -УЕМЫ / 0 | V 1p,act,pl,pres: -УЕМ / 0 | V 1p,act,pres,sg: -УЮ / 0 | V 2p,act,pl,pres: -УЕТЕ / 0 | V 2p,act,pres,sg: -УЕШЬ / 0 | V 3p,act,pl,pres: -УЮТ / 0 | V 3p,act,pres,sg: -УЕТ / 0",
@@ -4272,24 +4200,6 @@
         "differences": "ADV_PARTICIPLE act,pres: -Я / 0 | PARTICIPLE acc,act,anim,fem,inanim,pres,sg: -ЮЩУЮ / 0 | PARTICIPLE acc,act,anim,inanim,neu,pres,sg: -ЮЩЕЕ / 0 | PARTICIPLE acc,act,anim,mas,pres,sg: -ЮЩЕГО / 0 | PARTICIPLE acc,act,anim,pl,pres: -ЮЩИХ / 0 | PARTICIPLE acc,act,inanim,mas,pres,sg: -ЮЩИЙ / 0 | PARTICIPLE acc,act,inanim,pl,pres: -ЮЩИЕ / 0 | PARTICIPLE acc,anim,fem,inanim,pass,pres,sg: -ЕМУЮ / 0 | PARTICIPLE acc,anim,inanim,neu,pass,pres,sg: -ЕМОЕ / 0 | PARTICIPLE acc,anim,mas,pass,pres,sg: -ЕМОГО / 0 | PARTICIPLE acc,anim,pass,pl,pres: -ЕМЫХ / 0 | PARTICIPLE acc,inanim,mas,pass,pres,sg: -ЕМЫЙ / 0 | PARTICIPLE acc,inanim,pass,pl,pres: -ЕМЫЕ / 0 | PARTICIPLE act,anim,dat,fem,inanim,pres,sg: -ЮЩЕЙ / 0 | PARTICIPLE act,anim,dat,inanim,mas,pres,sg: -ЮЩЕМУ / 0 | PARTICIPLE act,anim,dat,inanim,neu,pres,sg: -ЮЩЕМУ / 0 | PARTICIPLE act,anim,dat,inanim,pl,pres: -ЮЩИМ / 0 | PARTICIPLE act,anim,fem,gen,inanim,pres,sg: -ЮЩЕЙ / 0 | PARTICIPLE act,anim,fem,inanim,ins,pres,sg: -ЮЩЕЙ -ЮЩЕЮ / 0 | PARTICIPLE act,anim,fem,inanim,nom,pres,sg: -ЮЩАЯ / 0 | PARTICIPLE act,anim,fem,inanim,pres,prp,sg: -ЮЩЕЙ / 0 | PARTICIPLE act,anim,gen,inanim,mas,pres,sg: -ЮЩЕГО / 0 | PARTICIPLE act,anim,gen,inanim,neu,pres,sg: -ЮЩЕГО / 0 | PARTICIPLE act,anim,gen,inanim,pl,pres: -ЮЩИХ / 0 | PARTICIPLE act,anim,inanim,ins,mas,pres,sg: -ЮЩИМ / 0 | PARTICIPLE act,anim,inanim,ins,neu,pres,sg: -ЮЩИМ / 0 | PARTICIPLE act,anim,inanim,ins,pl,pres: -ЮЩИМИ / 0 | PARTICIPLE act,anim,inanim,mas,nom,pres,sg: -ЮЩИЙ / 0 | PARTICIPLE act,anim,inanim,mas,pres,prp,sg: -ЮЩЕМ / 0 | PARTICIPLE act,anim,inanim,neu,nom,pres,sg: -ЮЩЕЕ / 0 | PARTICIPLE act,anim,inanim,neu,pres,prp,sg: -ЮЩЕМ / 0 | PARTICIPLE act,anim,inanim,nom,pl,pres: -ЮЩИЕ / 0 | PARTICIPLE act,anim,inanim,pl,pres,prp: -ЮЩИХ / 0 | PARTICIPLE anim,dat,fem,inanim,pass,pres,sg: -ЕМОЙ / 0 | PARTICIPLE anim,dat,inanim,mas,pass,pres,sg: -ЕМОМУ / 0 | PARTICIPLE anim,dat,inanim,neu,pass,pres,sg: -ЕМОМУ / 0 | PARTICIPLE anim,dat,inanim,pass,pl,pres: -ЕМЫМ / 0 | PARTICIPLE anim,fem,gen,inanim,pass,pres,sg: -ЕМОЙ / 0 | PARTICIPLE anim,fem,inanim,ins,pass,pres,sg: -ЕМОЙ -ЕМОЮ / 0 | PARTICIPLE anim,fem,inanim,nom,pass,pres,sg: -ЕМАЯ / 0 | PARTICIPLE anim,fem,inanim,pass,pres,prp,sg: -ЕМОЙ / 0 | PARTICIPLE anim,gen,inanim,mas,pass,pres,sg: -ЕМОГО / 0 | PARTICIPLE anim,gen,inanim,neu,pass,pres,sg: -ЕМОГО / 0 | PARTICIPLE anim,gen,inanim,pass,pl,pres: -ЕМЫХ / 0 | PARTICIPLE anim,inanim,ins,mas,pass,pres,sg: -ЕМЫМ / 0 | PARTICIPLE anim,inanim,ins,neu,pass,pres,sg: -ЕМЫМ / 0 | PARTICIPLE anim,inanim,ins,pass,pl,pres: -ЕМЫМИ / 0 | PARTICIPLE anim,inanim,mas,nom,pass,pres,sg: -ЕМЫЙ / 0 | PARTICIPLE anim,inanim,mas,pass,pres,prp,sg: -ЕМОМ / 0 | PARTICIPLE anim,inanim,neu,nom,pass,pres,sg: -ЕМОЕ / 0 | PARTICIPLE anim,inanim,neu,pass,pres,prp,sg: -ЕМОМ / 0 | PARTICIPLE anim,inanim,nom,pass,pl,pres: -ЕМЫЕ / 0 | PARTICIPLE anim,inanim,pass,pl,pres,prp: -ЕМЫХ / 0 | PARTICIPLE_SHORT anim,fem,inanim,pass,pres,sg: -ЕМА / 0 | PARTICIPLE_SHORT anim,inanim,mas,pass,pres,sg: -ЕМ / 0 | PARTICIPLE_SHORT anim,inanim,neu,pass,pres,sg: -ЕМО / 0 | PARTICIPLE_SHORT anim,inanim,pass,pl,pres: -ЕМЫ / 0 | V 1p,act,pl,pres: -ЕМ / 0 | V 1p,act,pres,sg: -Ю / 0 | V 2p,act,pl,pres: -ЕТЕ / 0 | V 2p,act,pres,sg: -ЕШЬ / 0 | V 3p,act,pl,pres: -ЮТ / 0 | V 3p,act,pres,sg: -ЕТ / 0",
         "comment": "the aspect imperf,perf of the template against perf of aot, no evidence in Flibusta (verb_aspects.tsv)",
         "wiktionary_fix": "",
-        "wiktionary_status": ""
-    },
-    {
-        "lemma": "РАЗБЛОКИРОВАТЬ",
-        "pos": "V",
-        "reason": "wiki_error",
-        "differences": "ADV_PARTICIPLE act,pres: -УЯ / 0 | PARTICIPLE acc,act,anim,fem,inanim,pres,sg: -УЮЩУЮ / 0 | PARTICIPLE acc,act,anim,inanim,neu,pres,sg: -УЮЩЕЕ / 0 | PARTICIPLE acc,act,anim,mas,pres,sg: -УЮЩЕГО / 0 | PARTICIPLE acc,act,anim,pl,pres: -УЮЩИХ / 0 | PARTICIPLE acc,act,inanim,mas,pres,sg: -УЮЩИЙ / 0 | PARTICIPLE acc,act,inanim,pl,pres: -УЮЩИЕ / 0 | PARTICIPLE acc,anim,fem,inanim,pass,pres,sg: -УЕМУЮ / 0 | PARTICIPLE acc,anim,inanim,neu,pass,pres,sg: -УЕМОЕ / 0 | PARTICIPLE acc,anim,mas,pass,pres,sg: -УЕМОГО / 0 | PARTICIPLE acc,anim,pass,pl,pres: -УЕМЫХ / 0 | PARTICIPLE acc,inanim,mas,pass,pres,sg: -УЕМЫЙ / 0 | PARTICIPLE acc,inanim,pass,pl,pres: -УЕМЫЕ / 0 | PARTICIPLE act,anim,dat,fem,inanim,pres,sg: -УЮЩЕЙ / 0 | PARTICIPLE act,anim,dat,inanim,mas,pres,sg: -УЮЩЕМУ / 0 | PARTICIPLE act,anim,dat,inanim,neu,pres,sg: -УЮЩЕМУ / 0 | PARTICIPLE act,anim,dat,inanim,pl,pres: -УЮЩИМ / 0 | PARTICIPLE act,anim,fem,gen,inanim,pres,sg: -УЮЩЕЙ / 0 | PARTICIPLE act,anim,fem,inanim,ins,pres,sg: -УЮЩЕЙ -УЮЩЕЮ / 0 | PARTICIPLE act,anim,fem,inanim,nom,pres,sg: -УЮЩАЯ / 0 | PARTICIPLE act,anim,fem,inanim,pres,prp,sg: -УЮЩЕЙ / 0 | PARTICIPLE act,anim,gen,inanim,mas,pres,sg: -УЮЩЕГО / 0 | PARTICIPLE act,anim,gen,inanim,neu,pres,sg: -УЮЩЕГО / 0 | PARTICIPLE act,anim,gen,inanim,pl,pres: -УЮЩИХ / 0 | PARTICIPLE act,anim,inanim,ins,mas,pres,sg: -УЮЩИМ / 0 | PARTICIPLE act,anim,inanim,ins,neu,pres,sg: -УЮЩИМ / 0 | PARTICIPLE act,anim,inanim,ins,pl,pres: -УЮЩИМИ / 0 | PARTICIPLE act,anim,inanim,mas,nom,pres,sg: -УЮЩИЙ / 0 | PARTICIPLE act,anim,inanim,mas,pres,prp,sg: -УЮЩЕМ / 0 | PARTICIPLE act,anim,inanim,neu,nom,pres,sg: -УЮЩЕЕ / 0 | PARTICIPLE act,anim,inanim,neu,pres,prp,sg: -УЮЩЕМ / 0 | PARTICIPLE act,anim,inanim,nom,pl,pres: -УЮЩИЕ / 0 | PARTICIPLE act,anim,inanim,pl,pres,prp: -УЮЩИХ / 0 | PARTICIPLE anim,dat,fem,inanim,pass,pres,sg: -УЕМОЙ / 0 | PARTICIPLE anim,dat,inanim,mas,pass,pres,sg: -УЕМОМУ / 0 | PARTICIPLE anim,dat,inanim,neu,pass,pres,sg: -УЕМОМУ / 0 | PARTICIPLE anim,dat,inanim,pass,pl,pres: -УЕМЫМ / 0 | PARTICIPLE anim,fem,gen,inanim,pass,pres,sg: -УЕМОЙ / 0 | PARTICIPLE anim,fem,inanim,ins,pass,pres,sg: -УЕМОЙ -УЕМОЮ / 0 | PARTICIPLE anim,fem,inanim,nom,pass,pres,sg: -УЕМАЯ / 0 | PARTICIPLE anim,fem,inanim,pass,pres,prp,sg: -УЕМОЙ / 0 | PARTICIPLE anim,gen,inanim,mas,pass,pres,sg: -УЕМОГО / 0 | PARTICIPLE anim,gen,inanim,neu,pass,pres,sg: -УЕМОГО / 0 | PARTICIPLE anim,gen,inanim,pass,pl,pres: -УЕМЫХ / 0 | PARTICIPLE anim,inanim,ins,mas,pass,pres,sg: -УЕМЫМ / 0 | PARTICIPLE anim,inanim,ins,neu,pass,pres,sg: -УЕМЫМ / 0 | PARTICIPLE anim,inanim,ins,pass,pl,pres: -УЕМЫМИ / 0 | PARTICIPLE anim,inanim,mas,nom,pass,pres,sg: -УЕМЫЙ / 0 | PARTICIPLE anim,inanim,mas,pass,pres,prp,sg: -УЕМОМ / 0 | PARTICIPLE anim,inanim,neu,nom,pass,pres,sg: -УЕМОЕ / 0 | PARTICIPLE anim,inanim,neu,pass,pres,prp,sg: -УЕМОМ / 0 | PARTICIPLE anim,inanim,nom,pass,pl,pres: -УЕМЫЕ / 0 | PARTICIPLE anim,inanim,pass,pl,pres,prp: -УЕМЫХ / 0 | PARTICIPLE_SHORT anim,fem,inanim,pass,pres,sg: -УЕМА / 0 | PARTICIPLE_SHORT anim,inanim,mas,pass,pres,sg: -УЕМ / 0 | PARTICIPLE_SHORT anim,inanim,neu,pass,pres,sg: -УЕМО / 0 | PARTICIPLE_SHORT anim,inanim,pass,pl,pres: -УЕМЫ / 0 | V 1p,act,pl,pres: -УЕМ / 0 | V 1p,act,pres,sg: -УЮ / 0 | V 2p,act,pl,pres: -УЕТЕ / 0 | V 2p,act,pres,sg: -УЕШЬ / 0 | V 3p,act,pl,pres: -УЮТ / 0 | V 3p,act,pres,sg: -УЕТ / 0",
-        "comment": "the aspect imperf,perf of the template; Flibusta: perf (verb_aspects.tsv)",
-        "wiktionary_fix": "разблокировать: заменить шаблон на\n{{гл ru 2aСВ\n|основа=разблоки́рова\n|основа1=разблоки́ру\n|слоги={{по-слогам|раз|бло|ки́|ро|вать}}\n|2в=1\n|НП=\n|соотв=\n|дореф=\n}}\n({{гл ru 2a}} → {{гл ru 2aСВ}}, убрать |2в=1)",
-        "wiktionary_status": ""
-    },
-    {
-        "lemma": "РАСКОНСЕРВИРОВАТЬ",
-        "pos": "V",
-        "reason": "wiki_error",
-        "differences": "ADV_PARTICIPLE act,pres: -УЯ / 0 | PARTICIPLE acc,act,anim,fem,inanim,pres,sg: -УЮЩУЮ / 0 | PARTICIPLE acc,act,anim,inanim,neu,pres,sg: -УЮЩЕЕ / 0 | PARTICIPLE acc,act,anim,mas,pres,sg: -УЮЩЕГО / 0 | PARTICIPLE acc,act,anim,pl,pres: -УЮЩИХ / 0 | PARTICIPLE acc,act,inanim,mas,pres,sg: -УЮЩИЙ / 0 | PARTICIPLE acc,act,inanim,pl,pres: -УЮЩИЕ / 0 | PARTICIPLE acc,anim,fem,inanim,pass,pres,sg: -УЕМУЮ / 0 | PARTICIPLE acc,anim,inanim,neu,pass,pres,sg: -УЕМОЕ / 0 | PARTICIPLE acc,anim,mas,pass,pres,sg: -УЕМОГО / 0 | PARTICIPLE acc,anim,pass,pl,pres: -УЕМЫХ / 0 | PARTICIPLE acc,inanim,mas,pass,pres,sg: -УЕМЫЙ / 0 | PARTICIPLE acc,inanim,pass,pl,pres: -УЕМЫЕ / 0 | PARTICIPLE act,anim,dat,fem,inanim,pres,sg: -УЮЩЕЙ / 0 | PARTICIPLE act,anim,dat,inanim,mas,pres,sg: -УЮЩЕМУ / 0 | PARTICIPLE act,anim,dat,inanim,neu,pres,sg: -УЮЩЕМУ / 0 | PARTICIPLE act,anim,dat,inanim,pl,pres: -УЮЩИМ / 0 | PARTICIPLE act,anim,fem,gen,inanim,pres,sg: -УЮЩЕЙ / 0 | PARTICIPLE act,anim,fem,inanim,ins,pres,sg: -УЮЩЕЙ -УЮЩЕЮ / 0 | PARTICIPLE act,anim,fem,inanim,nom,pres,sg: -УЮЩАЯ / 0 | PARTICIPLE act,anim,fem,inanim,pres,prp,sg: -УЮЩЕЙ / 0 | PARTICIPLE act,anim,gen,inanim,mas,pres,sg: -УЮЩЕГО / 0 | PARTICIPLE act,anim,gen,inanim,neu,pres,sg: -УЮЩЕГО / 0 | PARTICIPLE act,anim,gen,inanim,pl,pres: -УЮЩИХ / 0 | PARTICIPLE act,anim,inanim,ins,mas,pres,sg: -УЮЩИМ / 0 | PARTICIPLE act,anim,inanim,ins,neu,pres,sg: -УЮЩИМ / 0 | PARTICIPLE act,anim,inanim,ins,pl,pres: -УЮЩИМИ / 0 | PARTICIPLE act,anim,inanim,mas,nom,pres,sg: -УЮЩИЙ / 0 | PARTICIPLE act,anim,inanim,mas,pres,prp,sg: -УЮЩЕМ / 0 | PARTICIPLE act,anim,inanim,neu,nom,pres,sg: -УЮЩЕЕ / 0 | PARTICIPLE act,anim,inanim,neu,pres,prp,sg: -УЮЩЕМ / 0 | PARTICIPLE act,anim,inanim,nom,pl,pres: -УЮЩИЕ / 0 | PARTICIPLE act,anim,inanim,pl,pres,prp: -УЮЩИХ / 0 | PARTICIPLE anim,dat,fem,inanim,pass,pres,sg: -УЕМОЙ / 0 | PARTICIPLE anim,dat,inanim,mas,pass,pres,sg: -УЕМОМУ / 0 | PARTICIPLE anim,dat,inanim,neu,pass,pres,sg: -УЕМОМУ / 0 | PARTICIPLE anim,dat,inanim,pass,pl,pres: -УЕМЫМ / 0 | PARTICIPLE anim,fem,gen,inanim,pass,pres,sg: -УЕМОЙ / 0 | PARTICIPLE anim,fem,inanim,ins,pass,pres,sg: -УЕМОЙ -УЕМОЮ / 0 | PARTICIPLE anim,fem,inanim,nom,pass,pres,sg: -УЕМАЯ / 0 | PARTICIPLE anim,fem,inanim,pass,pres,prp,sg: -УЕМОЙ / 0 | PARTICIPLE anim,gen,inanim,mas,pass,pres,sg: -УЕМОГО / 0 | PARTICIPLE anim,gen,inanim,neu,pass,pres,sg: -УЕМОГО / 0 | PARTICIPLE anim,gen,inanim,pass,pl,pres: -УЕМЫХ / 0 | PARTICIPLE anim,inanim,ins,mas,pass,pres,sg: -УЕМЫМ / 0 | PARTICIPLE anim,inanim,ins,neu,pass,pres,sg: -УЕМЫМ / 0 | PARTICIPLE anim,inanim,ins,pass,pl,pres: -УЕМЫМИ / 0 | PARTICIPLE anim,inanim,mas,nom,pass,pres,sg: -УЕМЫЙ / 0 | PARTICIPLE anim,inanim,mas,pass,pres,prp,sg: -УЕМОМ / 0 | PARTICIPLE anim,inanim,neu,nom,pass,pres,sg: -УЕМОЕ / 0 | PARTICIPLE anim,inanim,neu,pass,pres,prp,sg: -УЕМОМ / 0 | PARTICIPLE anim,inanim,nom,pass,pl,pres: -УЕМЫЕ / 0 | PARTICIPLE anim,inanim,pass,pl,pres,prp: -УЕМЫХ / 0 | PARTICIPLE_SHORT anim,fem,inanim,pass,pres,sg: -УЕМА / 0 | PARTICIPLE_SHORT anim,inanim,mas,pass,pres,sg: -УЕМ / 0 | PARTICIPLE_SHORT anim,inanim,neu,pass,pres,sg: -УЕМО / 0 | PARTICIPLE_SHORT anim,inanim,pass,pl,pres: -УЕМЫ / 0 | V 1p,act,pl,pres: -УЕМ / 0 | V 1p,act,pres,sg: -УЮ / 0 | V 2p,act,pl,pres: -УЕТЕ / 0 | V 2p,act,pres,sg: -УЕШЬ / 0 | V 3p,act,pl,pres: -УЮТ / 0 | V 3p,act,pres,sg: -УЕТ / 0",
-        "comment": "the aspect imperf,perf of the template; Flibusta contexts: perf (verb_aspects.tsv)",
-        "wiktionary_fix": "расконсервировать: заменить шаблон на\n{{гл ru 2aСВ\n|основа=расконсерви́рова\n|основа1=расконсерви́ру\n|слоги={{по-слогам|рас|кон|сер|ви́|ро|вать}}\n|2в=1\n|НП=\n|соотв=\n}}\n({{гл ru 2a}} → {{гл ru 2aСВ}}, убрать |2в=1)",
         "wiktionary_status": ""
     },
     {
@@ -4317,7 +4227,7 @@
         "differences": "V 2p,act,imp,pl: -ЙТЕСЬ / -ЬТЕСЬ | V 2p,act,imp,sg: -ЙСЯ / -ЬСЯ",
         "comment": "the imperative вверйся вверйтесь of Wiktionary against вверься вверьтесь of aot, wiktionary error: й after a consonant (imperatives.tsv)",
         "wiktionary_fix": "ввериться: заменить шаблон на\n{{гл ru 4a-ь-сяСВ\n|основа=вве́р\n|слоги={{по-слогам|вве́риться}}\n|соотв=\n}}\n({{гл ru 4a-сяСВ}} → {{гл ru 4a-ь-сяСВ}} (повелительное вверься))",
-        "wiktionary_status": ""
+        "wiktionary_status": "отправлено"
     },
     {
         "lemma": "ВДУНУТЬ",
@@ -4353,7 +4263,7 @@
         "differences": "V 2p,act,imp,pl: -ЬТЕ / -ИТЕ | V 2p,act,imp,sg: -Ь / -И",
         "comment": "the imperative восполнь восполньте of Wiktionary against восполни восполните of aot, flibusta: the form of aot (imperatives.tsv)",
         "wiktionary_fix": "восполнить: заменить шаблон на\n{{гл ru 4a-иСВ\n|основа=воспо́лн\n|слоги={{по-слогам|вос|по́л|нить}}\n|соотв=восполня́ть\n}}\n({{гл ru 4aСВ}} → {{гл ru 4a-иСВ}} (повелительное восполни))",
-        "wiktionary_status": ""
+        "wiktionary_status": "отправлено"
     },
     {
         "lemma": "ВПЯЛИТЬСЯ",
@@ -4362,16 +4272,16 @@
         "differences": "V 2p,act,imp,pl: -ЙТЕСЬ / -ЬТЕСЬ | V 2p,act,imp,sg: -ЙСЯ / -ЬСЯ",
         "comment": "the imperative впялйся впялйтесь of Wiktionary against впялься впяльтесь of aot, wiktionary error: й after a consonant (imperatives.tsv)",
         "wiktionary_fix": "впялиться: заменить шаблон на\n{{гл ru 4a-ь-сяСВ\n|основа=впя́л\n|слоги={{по-слогам|впя́литься}}\n|соотв=\n}}\n({{гл ru 4a-сяСВ}} → {{гл ru 4a-ь-сяСВ}} (повелительное впялься))",
-        "wiktionary_status": ""
+        "wiktionary_status": "отправлено"
     },
     {
         "lemma": "ВСУНУТЬ",
         "pos": "V",
         "reason": "wiki_error",
         "differences": "V 2p,act,imp,pl: -ИТЕ / -ЬТЕ | V 2p,act,imp,sg: -И / -Ь",
-        "comment": "the imperative всуни всуните of Wiktionary against всунь всуньте of aot, flibusta: the form of aot (imperatives.tsv)",
-        "wiktionary_fix": "проверить: the imperative всуни всуните of Wiktionary against всунь всуньте of aot, flibusta: the form of aot",
-        "wiktionary_status": ""
+        "comment": "the imperative всуни of the template {{гл ru 3aСВ}} against всунь: all voices -ь against the template; corpus всунь(те) 263 : всуни(те) 0; Claude: всунь (check_3a_imperatives.py, result/3a_imperatives.tsv)",
+        "wiktionary_fix": "всунуть: заменить шаблон на\n{{гл ru 3a-гСВ\n|основа=всу́н\n|основа1=\n|слоги={{по-слогам|всу́нуть}}\n|2в=\n|НП=\n|соотв=всо́вывать\n}}\n({{гл ru 3aСВ}} → {{гл ru 3a-гСВ}}, добавить |соотв=всо́вывать)",
+        "wiktionary_status": "отправлено"
     },
     {
         "lemma": "ВТЕМЯШИТЬСЯ",
@@ -4443,7 +4353,7 @@
         "differences": "V 2p,act,imp,pl: -ЗЬТЕСЬ / -ЗИТЕСЬ | V 2p,act,imp,sg: -ЗЬСЯ / -ЗИСЬ",
         "comment": "the imperative выгрузься выгрузьтесь of Wiktionary against выгрузись выгрузитесь of aot, flibusta: the form of aot (imperatives.tsv)",
         "wiktionary_fix": "выгрузиться: заменить шаблон на\n{{гл ru 4a-т-и-сяСВ\n|основа=вы́груз\n|основа1=вы́груж\n|слоги={{по-слогам|вы́|гру|зить|ся}}\n|НП=1\n|соотв=выгружа́ться\n|дореф=\n}}\n({{гл ru 4a-т-сяСВ}} → {{гл ru 4a-т-и-сяСВ}} (повелительное выгрузись))",
-        "wiktionary_status": ""
+        "wiktionary_status": "отправлено"
     },
     {
         "lemma": "ВЫДАВИТЬСЯ",
@@ -4514,15 +4424,6 @@
         "reason": "wiki_doubtful",
         "differences": "V 2p,act,imp,pl: -ЬТЕ / -ИТЕ | V 2p,act,imp,sg: -Ь / -И",
         "comment": "the imperative выкаль выкальте of Wiktionary against выкали выкалите of aot, flibusta: no form (imperatives.tsv)",
-        "wiktionary_fix": "",
-        "wiktionary_status": ""
-    },
-    {
-        "lemma": "ВЫКАШЛЯНУТЬ",
-        "pos": "V",
-        "reason": "wiki_doubtful",
-        "differences": "V 2p,act,imp,pl: -ИТЕ / -ЬТЕ | V 2p,act,imp,sg: -И / -Ь",
-        "comment": "the imperative выкашляни выкашляните of Wiktionary against выкашлянь выкашляньте of aot, flibusta: no form (imperatives.tsv)",
         "wiktionary_fix": "",
         "wiktionary_status": ""
     },
@@ -4835,10 +4736,10 @@
     {
         "lemma": "ГРЯНУТЬСЯ",
         "pos": "V",
-        "reason": "wiki_doubtful",
+        "reason": "wiki_error",
         "differences": "V 2p,act,imp,pl: -ИТЕСЬ / -ЬТЕСЬ | V 2p,act,imp,sg: -ИСЬ / -ЬСЯ",
-        "comment": "the imperative грянись грянитесь of Wiktionary against грянься гряньтесь of aot, flibusta: no clear majority (imperatives.tsv)",
-        "wiktionary_fix": "",
+        "comment": "the imperative грянись of the template {{гл ru 3a-сяСВ}} against грянься: all voices -ь against the template; corpus грянься(те) 5 : грянись(те) 0; Claude: грянься (check_3a_imperatives.py, result/3a_imperatives.tsv)",
+        "wiktionary_fix": "грянуться: заменить шаблон на\n{{гл ru 3a-г-сяСВ\n|основа=гря́н\n|слоги={{по-слогам|гря́нуться}}\n|соотв=\n}}\n({{гл ru 3a-сяСВ}} → {{гл ru 3a-г-сяСВ}})",
         "wiktionary_status": ""
     },
     {
@@ -4864,8 +4765,8 @@
         "pos": "V",
         "reason": "wiki_error",
         "differences": "V 2p,act,imp,pl: -ИТЕ / -ЬТЕ | V 2p,act,imp,sg: -И / -Ь",
-        "comment": "the imperative доплюни доплюните of Wiktionary against доплюнь доплюньте of aot, flibusta: the form of aot (imperatives.tsv)",
-        "wiktionary_fix": "проверить: the imperative доплюни доплюните of Wiktionary against доплюнь доплюньте of aot, flibusta: the form of aot",
+        "comment": "the imperative доплюни of the template {{гл ru 3aСВ}} against доплюнь: all voices -ь against the template; corpus доплюнь(те) 10 : доплюни(те) 0; Claude: доплюнь (check_3a_imperatives.py, result/3a_imperatives.tsv)",
+        "wiktionary_fix": "доплюнуть: заменить шаблон на\n{{гл ru 3a-гСВ\n|основа=доплю́н\n|основа1=\n|слоги={{по слогам|доплю́нуть}}\n|НП=\n|соотв=\n}}\n({{гл ru 3aСВ}} → {{гл ru 3a-гСВ}})",
         "wiktionary_status": ""
     },
     {
@@ -5087,19 +4988,19 @@
     {
         "lemma": "НАКЛЮНУТЬ",
         "pos": "V",
-        "reason": "wiki_doubtful",
+        "reason": "wiki_error",
         "differences": "V 2p,act,imp,pl: -ИТЕ / -ЬТЕ | V 2p,act,imp,sg: -И / -Ь",
-        "comment": "the imperative наклюни наклюните of Wiktionary against наклюнь наклюньте of aot, flibusta: no form (imperatives.tsv)",
-        "wiktionary_fix": "",
+        "comment": "the imperative наклюни of the template {{гл ru 3aСВ}} against наклюнь: no form in the corpus, by the base verb (клюнь, дунь, сунь); corpus наклюнь(те) 0 : наклюни(те) 0; Claude: наклюнь (check_3a_imperatives.py, result/3a_imperatives.tsv)",
+        "wiktionary_fix": "наклюнуть: заменить шаблон на\n{{гл ru 3a-гСВ\n|основа=наклю́н\n|основа1=\n|слоги={{по-слогам|наклю́нуть}}\n|2в=\n|НП=\n|соотв=\n}}\n({{гл ru 3aСВ}} → {{гл ru 3a-гСВ}})",
         "wiktionary_status": ""
     },
     {
         "lemma": "НАКЛЮНУТЬСЯ",
         "pos": "V",
-        "reason": "wiki_doubtful",
+        "reason": "wiki_error",
         "differences": "V 2p,act,imp,pl: -ИТЕСЬ / -ЬТЕСЬ | V 2p,act,imp,sg: -ИСЬ / -ЬСЯ",
-        "comment": "the imperative наклюнись наклюнитесь of Wiktionary against наклюнься наклюньтесь of aot, flibusta: no form (imperatives.tsv)",
-        "wiktionary_fix": "",
+        "comment": "the imperative наклюнись of the template {{гл ru 3a-сяСВ}} against наклюнься: no form in the corpus, by the base verb (клюнь, дунь, сунь); corpus наклюнься(те) 0 : наклюнись(те) 0; Claude: наклюнься (check_3a_imperatives.py, result/3a_imperatives.tsv)",
+        "wiktionary_fix": "наклюнуться: заменить шаблон на\n{{гл ru 3a-г-сяСВ\n|основа=наклю́н\n|основа1=\n|слоги={{по-слогам|наклю́нуться}}\n|НП=\n|соотв=\n}}\n({{гл ru 3a-сяСВ}} → {{гл ru 3a-г-сяСВ}})",
         "wiktionary_status": ""
     },
     {
@@ -5141,10 +5042,10 @@
     {
         "lemma": "НАПЛЮНУТЬ",
         "pos": "V",
-        "reason": "wiki_doubtful",
+        "reason": "wiki_error",
         "differences": "V 2p,act,imp,pl: -ИТЕ / -ЬТЕ | V 2p,act,imp,sg: -И / -Ь",
-        "comment": "the imperative наплюни наплюните of Wiktionary against наплюнь наплюньте of aot, flibusta: no clear majority (imperatives.tsv)",
-        "wiktionary_fix": "",
+        "comment": "the imperative наплюни of the template {{гл ru 3aСВ}} against наплюнь: all voices -ь against the template; corpus наплюнь(те) 50 : наплюни(те) 0; Claude: наплюнь (check_3a_imperatives.py, result/3a_imperatives.tsv)",
+        "wiktionary_fix": "наплюнуть: заменить шаблон на\n{{гл ru 3a-гСВ\n|основа=наплю́н\n|основа1=\n|слоги={{по-слогам|наплю́нуть}}\n|2в=\n|НП=1\n|соотв=\n}}\n({{гл ru 3aСВ}} → {{гл ru 3a-гСВ}})",
         "wiktionary_status": ""
     },
     {
@@ -5168,10 +5069,10 @@
     {
         "lemma": "НАСУНУТЬСЯ",
         "pos": "V",
-        "reason": "wiki_doubtful",
+        "reason": "wiki_error",
         "differences": "V 2p,act,imp,pl: -ИТЕСЬ / -ЬТЕСЬ | V 2p,act,imp,sg: -ИСЬ / -ЬСЯ",
-        "comment": "the imperative насунись насунитесь of Wiktionary against насунься насуньтесь of aot, flibusta: no form (imperatives.tsv)",
-        "wiktionary_fix": "",
+        "comment": "the imperative насунись of the template {{гл ru 3a-сяСВ}} against насунься: no form in the corpus, by the base verb (клюнь, дунь, сунь); corpus насунься(те) 2 : насунись(те) 0; Claude: насунься (check_3a_imperatives.py, result/3a_imperatives.tsv)",
+        "wiktionary_fix": "насунуться: заменить шаблон на\n{{гл ru 3a-г-сяСВ\n|слоги={{по-слогам|на|су́|нуть|ся}}\n|основа=насу́н\n|основа1=\n|основа2=\n}}\n({{гл ru 3a-сяСВ}} → {{гл ru 3a-г-сяСВ}})",
         "wiktionary_status": ""
     },
     {
@@ -5204,10 +5105,10 @@
     {
         "lemma": "ОБДУНУТЬ",
         "pos": "V",
-        "reason": "wiki_doubtful",
+        "reason": "wiki_error",
         "differences": "V 2p,act,imp,pl: -ИТЕ / -ЬТЕ | V 2p,act,imp,sg: -И / -Ь",
-        "comment": "the imperative обдуни обдуните of Wiktionary against обдунь обдуньте of aot, flibusta: no form (imperatives.tsv)",
-        "wiktionary_fix": "",
+        "comment": "the imperative обдуни of the template {{гл ru 3aСВ}} against обдунь: no form in the corpus, by the base verb (клюнь, дунь, сунь); corpus обдунь(те) 0 : обдуни(те) 0; Claude: обдунь (check_3a_imperatives.py, result/3a_imperatives.tsv)",
+        "wiktionary_fix": "обдунуть: заменить шаблон на\n{{гл ru 3a-гСВ\n|основа=обду́н\n|основа1=\n|слоги={{по-слогам|об|ду́|нуть}}\n|НП=\n|соотв=\n}}\n({{гл ru 3aСВ}} → {{гл ru 3a-гСВ}})",
         "wiktionary_status": ""
     },
     {
@@ -5400,15 +5301,6 @@
         "wiktionary_status": ""
     },
     {
-        "lemma": "ОТКАШЛЯНУТЬ",
-        "pos": "V",
-        "reason": "wiki_doubtful",
-        "differences": "V 2p,act,imp,pl: -ИТЕ / -ЬТЕ | V 2p,act,imp,sg: -И / -Ь",
-        "comment": "the imperative откашляни откашляните of Wiktionary against откашлянь откашляньте of aot, flibusta: no form (imperatives.tsv)",
-        "wiktionary_fix": "",
-        "wiktionary_status": ""
-    },
-    {
         "lemma": "ОТКРАСИТЬ",
         "pos": "V",
         "reason": "wiki_doubtful",
@@ -5458,8 +5350,8 @@
         "pos": "V",
         "reason": "wiki_error",
         "differences": "V 2p,act,imp,pl: -ИТЕ / -ЬТЕ | V 2p,act,imp,sg: -И / -Ь",
-        "comment": "the imperative отхлыни отхлыните of Wiktionary against отхлынь отхлыньте of aot, flibusta: the form of aot (imperatives.tsv)",
-        "wiktionary_fix": "проверить: the imperative отхлыни отхлыните of Wiktionary against отхлынь отхлыньте of aot, flibusta: the form of aot",
+        "comment": "the imperative отхлыни of the template {{гл ru 3aСВ}} against отхлынь: all voices -ь against the template; corpus отхлынь(те) 40 : отхлыни(те) 0; Claude: отхлынь (check_3a_imperatives.py, result/3a_imperatives.tsv)",
+        "wiktionary_fix": "отхлынуть: заменить шаблон на\n{{гл ru 3a-гСВ\n|основа=отхлы́н\n|основа1=\n|слоги={{по-слогам|отхлы́нуть}}\n|2в=\n|НП=1\n|соотв=\n}}\n({{гл ru 3aСВ}} → {{гл ru 3a-гСВ}})",
         "wiktionary_status": ""
     },
     {
@@ -5512,17 +5404,17 @@
         "pos": "V",
         "reason": "wiki_error",
         "differences": "V 2p,act,imp,pl: -ИТЕ / -ЬТЕ | V 2p,act,imp,sg: -И / -Ь",
-        "comment": "the imperative переплюни переплюните of Wiktionary against переплюнь переплюньте of aot, flibusta: the form of aot (imperatives.tsv)",
-        "wiktionary_fix": "проверить: the imperative переплюни переплюните of Wiktionary against переплюнь переплюньте of aot, flibusta: the form of aot",
+        "comment": "the imperative переплюни of the template {{гл ru 3aСВ}} against переплюнь: all voices -ь against the template; corpus переплюнь(те) 55 : переплюни(те) 1; Claude: переплюнь (check_3a_imperatives.py, result/3a_imperatives.tsv)",
+        "wiktionary_fix": "переплюнуть: заменить шаблон на\n{{гл ru 3a-гСВ\n|основа=переплю́н\n|основа1=\n|слоги={{по-слогам|переплю́нуть}}\n|2в=\n|НП=\n|соотв=\n}}\n({{гл ru 3aСВ}} → {{гл ru 3a-гСВ}})",
         "wiktionary_status": ""
     },
     {
         "lemma": "ПЕРЕСУНУТЬ",
         "pos": "V",
-        "reason": "wiki_doubtful",
+        "reason": "wiki_error",
         "differences": "V 2p,act,imp,pl: -ИТЕ / -ЬТЕ | V 2p,act,imp,sg: -И / -Ь",
-        "comment": "the imperative пересуни пересуните of Wiktionary against пересунь пересуньте of aot, flibusta: no form (imperatives.tsv)",
-        "wiktionary_fix": "",
+        "comment": "the imperative пересуни of the template {{гл ru 3aСВ}} against пересунь: all voices -ь against the template; corpus пересунь(те) 9 : пересуни(те) 0; Claude: пересунь (check_3a_imperatives.py, result/3a_imperatives.tsv)",
+        "wiktionary_fix": "пересунуть: заменить шаблон на\n{{гл ru 3a-гСВ\n|основа=пересу́н\n|основа1=\n|слоги={{по-слогам|пересу́нуть}}\n|2в=\n|НП=\n|соотв=\n}}\n({{гл ru 3aСВ}} → {{гл ru 3a-гСВ}})",
         "wiktionary_status": ""
     },
     {
@@ -5832,21 +5724,12 @@
         "wiktionary_status": ""
     },
     {
-        "lemma": "ПРОКАШЛЯНУТЬ",
-        "pos": "V",
-        "reason": "wiki_doubtful",
-        "differences": "V 2p,act,imp,pl: -ИТЕ / -ЬТЕ | V 2p,act,imp,sg: -И / -Ь",
-        "comment": "the imperative прокашляни прокашляните of Wiktionary against прокашлянь прокашляньте of aot, flibusta: no form (imperatives.tsv)",
-        "wiktionary_fix": "",
-        "wiktionary_status": ""
-    },
-    {
         "lemma": "ПРОКЛЮНУТЬ",
         "pos": "V",
-        "reason": "wiki_doubtful",
+        "reason": "wiki_error",
         "differences": "V 2p,act,imp,pl: -ИТЕ / -ЬТЕ | V 2p,act,imp,sg: -И / -Ь",
-        "comment": "the imperative проклюни проклюните of Wiktionary against проклюнь проклюньте of aot, flibusta: no form (imperatives.tsv)",
-        "wiktionary_fix": "",
+        "comment": "the imperative проклюни of the template {{гл ru 3aСВ}} against проклюнь: no form in the corpus, by the base verb (клюнь, дунь, сунь); corpus проклюнь(те) 1 : проклюни(те) 0; Claude: проклюнь (check_3a_imperatives.py, result/3a_imperatives.tsv)",
+        "wiktionary_fix": "проклюнуть: заменить шаблон на\n{{гл ru 3a-гСВ\n|основа=проклю́н\n|основа1=\n|слоги={{по-слогам|проклю́нуть}}\n|2в=\n|НП=\n|соотв=\n}}\n({{гл ru 3aСВ}} → {{гл ru 3a-гСВ}})",
         "wiktionary_status": ""
     },
     {
@@ -6023,10 +5906,10 @@
     {
         "lemma": "СДУНУТЬ",
         "pos": "V",
-        "reason": "wiki_doubtful",
+        "reason": "wiki_error",
         "differences": "V 2p,act,imp,pl: -ИТЕ / -ЬТЕ | V 2p,act,imp,sg: -И / -Ь",
-        "comment": "the imperative сдуни сдуните of Wiktionary against сдунь сдуньте of aot, flibusta: no clear majority (imperatives.tsv)",
-        "wiktionary_fix": "",
+        "comment": "the imperative сдуни of the template {{гл ru 3aСВ}} against сдунь: all voices -ь against the template; corpus сдунь(те) 25 : сдуни(те) 0; Claude: сдунь (check_3a_imperatives.py, result/3a_imperatives.tsv)",
+        "wiktionary_fix": "сдунуть: заменить шаблон на\n{{гл ru 3a-гСВ\n|основа=сду́н\n|основа1=\n|слоги={{по-слогам|сду́нуть}}\n|2в=\n|НП=\n|соотв=\n}}\n({{гл ru 3aСВ}} → {{гл ru 3a-гСВ}})",
         "wiktionary_status": ""
     },
     {
@@ -6088,8 +5971,8 @@
         "pos": "V",
         "reason": "wiki_error",
         "differences": "V 2p,act,imp,pl: -ИТЕ / -ЬТЕ | V 2p,act,imp,sg: -И / -Ь",
-        "comment": "the imperative сплюни сплюните of Wiktionary against сплюнь сплюньте of aot, flibusta: the form of aot (imperatives.tsv)",
-        "wiktionary_fix": "проверить: the imperative сплюни сплюните of Wiktionary against сплюнь сплюньте of aot, flibusta: the form of aot",
+        "comment": "the imperative сплюни of the template {{гл ru 3aСВ}} against сплюнь: all voices -ь against the template; corpus сплюнь(те) 655 : сплюни(те) 0; Claude: сплюнь (check_3a_imperatives.py, result/3a_imperatives.tsv)",
+        "wiktionary_fix": "сплюнуть: заменить шаблон на\n{{гл ru 3a-гСВ\n|основа=сплю́н\n|слоги={{по-слогам|сплю́|нуть}}\n|соотв=[[сплёвывать]]\n|НП=\n}}\n({{гл ru 3aСВ}} → {{гл ru 3a-гСВ}})",
         "wiktionary_status": ""
     },
     {
@@ -6106,17 +5989,17 @@
         "pos": "V",
         "reason": "wiki_error",
         "differences": "V 2p,act,imp,pl: -ИТЕ / -ЬТЕ | V 2p,act,imp,sg: -И / -Ь",
-        "comment": "the imperative строни строните of Wiktionary against стронь строньте of aot, flibusta: the form of aot (imperatives.tsv)",
-        "wiktionary_fix": "проверить: the imperative строни строните of Wiktionary against стронь строньте of aot, flibusta: the form of aot",
+        "comment": "the imperative строни of the template {{гл ru 3aСВ}} against стронь: all voices -ь against the template; corpus стронь(те) 59 : строни(те) 0; Claude: стронь (check_3a_imperatives.py, result/3a_imperatives.tsv)",
+        "wiktionary_fix": "стронуть: заменить шаблон на\n{{гл ru 3a-гСВ\n|основа=стро́н\n|основа1=\n|слоги={{по-слогам|стро́|нуть}}\n|соотв=страгивать\n}}\n({{гл ru 3aСВ}} → {{гл ru 3a-гСВ}})",
         "wiktionary_status": ""
     },
     {
         "lemma": "СТРОНУТЬСЯ",
         "pos": "V",
-        "reason": "wiki_doubtful",
+        "reason": "wiki_error",
         "differences": "V 2p,act,imp,pl: -ИТЕСЬ / -ЬТЕСЬ | V 2p,act,imp,sg: -ИСЬ / -ЬСЯ",
-        "comment": "the imperative стронись стронитесь of Wiktionary against стронься строньтесь of aot, flibusta: no clear majority (imperatives.tsv)",
-        "wiktionary_fix": "",
+        "comment": "the imperative стронись of the template {{гл ru 3a-сяСВ}} against стронься: all voices -ь against the template; corpus стронься(те) 12 : стронись(те) 0; Claude: стронься (check_3a_imperatives.py, result/3a_imperatives.tsv)",
+        "wiktionary_fix": "стронуться: заменить шаблон на\n{{гл ru 3a-г-сяСВ\n|основа=стро́н\n|основа1=стро́н\n|слоги={{по слогам|стро́нуться}}\n|НП=1\n|соотв=\n}}\n({{гл ru 3a-сяСВ}} → {{гл ru 3a-г-сяСВ}})",
         "wiktionary_status": ""
     },
     {
@@ -6133,8 +6016,8 @@
         "pos": "V",
         "reason": "wiki_error",
         "differences": "V 2p,act,imp,pl: -ИТЕ / -ЬТЕ | V 2p,act,imp,sg: -И / -Ь",
-        "comment": "the imperative схлыни схлыните of Wiktionary against схлынь схлыньте of aot, flibusta: the form of aot (imperatives.tsv)",
-        "wiktionary_fix": "проверить: the imperative схлыни схлыните of Wiktionary against схлынь схлыньте of aot, flibusta: the form of aot",
+        "comment": "the imperative схлыни of the template {{гл ru 3aСВ}} against схлынь: all voices -ь against the template; corpus схлынь(те) 17 : схлыни(те) 5; Claude: схлынь (check_3a_imperatives.py, result/3a_imperatives.tsv)",
+        "wiktionary_fix": "схлынуть: заменить шаблон на\n{{гл ru 3a-гСВ\n|основа=схлы́н\n|основа1=\n|слоги={{по-слогам|схлы́нуть}}\n|соотв=\n|2в=\n|НП=1\n}}\n({{гл ru 3aСВ}} → {{гл ru 3a-гСВ}})",
         "wiktionary_status": ""
     },
     {
@@ -26520,6 +26403,132 @@
         "differences": "impersonal: aot impersonal / wiki personal",
         "comment": "impersonal in aot, personal in Wiktionary; the personal forms (the plural, the feminine of the past, the 1st and 3rd person) have 1 uses in the corpus",
         "wiktionary_fix": "подхолаживать: заменить шаблон на\n{{гл ru 1a\n|основа=подхола́жива\n|основа1=\n|слоги={{по слогам|подхола́живать}}\n|НП=\n|соотв=\n|безличный=1\n}}\n(добавить |безличный=1)",
+        "wiktionary_status": ""
+    },
+    {
+        "lemma": "ПОГЛЯНУТЬ",
+        "pos": "V",
+        "reason": "wiki_error",
+        "differences": "V 2p,act,imp,pl: -ЬТЕ / -ИТЕ | V 2p,act,imp,sg: -Ь / -И",
+        "comment": "the imperative погляни of the template {{гл ru 3aСВ}} against поглянь: aot fixed too (2026-12-08, fix_3a_imperatives.py); corpus поглянь(те) 519 : погляни(те) 0; Claude: поглянь (check_3a_imperatives.py, result/3a_imperatives.tsv)",
+        "wiktionary_fix": "поглянуть: заменить шаблон на\n{{гл ru 3a-гСВ\n|слоги={{по-слогам|по|гля́|нуть}} и {{по-слогам|по|гля|ну́ть}}\n|основа=погля́н\n|основа1=\n|основа2=\n}}\n({{гл ru 3aСВ}} → {{гл ru 3a-гСВ}})",
+        "wiktionary_status": ""
+    },
+    {
+        "lemma": "ПОСУНУТЬСЯ",
+        "pos": "V",
+        "reason": "wiki_error",
+        "differences": "V 2p,act,imp,pl: -ЬТЕ / -ИТЕ | V 2p,act,imp,sg: -Ь / -И",
+        "comment": "the imperative посунись of the template {{гл ru 3a-сяСВ}} against посунься: aot fixed too (2026-12-08, fix_3a_imperatives.py); corpus посунься(те) 64 : посунись(те) 0; Claude: посунься (check_3a_imperatives.py, result/3a_imperatives.tsv)",
+        "wiktionary_fix": "посунуться: заменить шаблон на\n{{гл ru 3a-г-сяСВ\n|слоги={{по-слогам|по|су́|нуть|ся}}\n|основа=посу́н\n}}\n({{гл ru 3a-сяСВ}} → {{гл ru 3a-г-сяСВ}})",
+        "wiktionary_status": ""
+    },
+    {
+        "lemma": "ЗАСУНУТЬСЯ",
+        "pos": "V",
+        "reason": "wiki_error",
+        "differences": "V 2p,act,imp,pl: -ЬТЕ / -ИТЕ | V 2p,act,imp,sg: -Ь / -И",
+        "comment": "the imperative засунись of the template {{гл ru 3a-сяСВ}} against засунься: aot fixed too (2026-12-08, fix_3a_imperatives.py); corpus засунься(те) 20 : засунись(те) 0; Claude: засунься (check_3a_imperatives.py, result/3a_imperatives.tsv)",
+        "wiktionary_fix": "засунуться: заменить шаблон на\n{{гл ru 3a-г-сяСВ\n|основа=засу́н\n|основа1=\n|слоги={{по-слогам|засу́нуться}}\n|НП=\n|соотв=\n}}\n({{гл ru 3a-сяСВ}} → {{гл ru 3a-г-сяСВ}})",
+        "wiktionary_status": ""
+    },
+    {
+        "lemma": "ОТСУНУТЬ",
+        "pos": "V",
+        "reason": "wiki_error",
+        "differences": "V 2p,act,imp,pl: -ЬТЕ / -ИТЕ | V 2p,act,imp,sg: -Ь / -И",
+        "comment": "the imperative отсуни of the template {{гл ru 3aСВ}} against отсунь: aot fixed too (2026-12-08, fix_3a_imperatives.py); corpus отсунь(те) 13 : отсуни(те) 0; Claude: отсунь (check_3a_imperatives.py, result/3a_imperatives.tsv)",
+        "wiktionary_fix": "отсунуть: заменить шаблон на\n{{гл ru 3a-гСВ\n|слоги={{по-слогам|от|су́|нуть}}\n|основа=отсу́н\n|основа1=\n|основа2=\n}}\n({{гл ru 3aСВ}} → {{гл ru 3a-гСВ}})",
+        "wiktionary_status": ""
+    },
+    {
+        "lemma": "ГЛЯНУТЬСЯ",
+        "pos": "V",
+        "reason": "wiki_error",
+        "differences": "V 2p,act,imp,pl: -ЬТЕ / -ИТЕ | V 2p,act,imp,sg: -Ь / -И",
+        "comment": "the imperative глянись of the template {{гл ru 3a-сяСВ}} against глянься: aot fixed too (2026-12-08, fix_3a_imperatives.py); corpus глянься(те) 12 : глянись(те) 2; Claude: глянься (check_3a_imperatives.py, result/3a_imperatives.tsv)",
+        "wiktionary_fix": "глянуться: заменить шаблон на\n{{гл ru 3a-г-сяСВ\n|основа=гля́н\n|слоги={{по-слогам|гля́нуться}}\n|соотв=\n}}\n({{гл ru 3a-сяСВ}} → {{гл ru 3a-г-сяСВ}})",
+        "wiktionary_status": ""
+    },
+    {
+        "lemma": "ПРИСУНУТЬСЯ",
+        "pos": "V",
+        "reason": "wiki_error",
+        "differences": "V 2p,act,imp,pl: -ЬТЕ / -ИТЕ | V 2p,act,imp,sg: -Ь / -И",
+        "comment": "the imperative присунись of the template {{гл ru 3a-сяСВ}} against присунься: aot fixed too (2026-12-08, fix_3a_imperatives.py); corpus присунься(те) 10 : присунись(те) 0; Claude: присунься (check_3a_imperatives.py, result/3a_imperatives.tsv)",
+        "wiktionary_fix": "присунуться: заменить шаблон на\n{{гл ru 3a-г-сяСВ\n|слоги={{по-слогам|при|су́|нуть|ся}}\n|основа=прису́н\n|основа1=\n|основа2=\n}}\n({{гл ru 3a-сяСВ}} → {{гл ru 3a-г-сяСВ}})",
+        "wiktionary_status": ""
+    },
+    {
+        "lemma": "ВСУНУТЬСЯ",
+        "pos": "V",
+        "reason": "wiki_error",
+        "differences": "V 2p,act,imp,pl: -ЬТЕ / -ИТЕ | V 2p,act,imp,sg: -Ь / -И",
+        "comment": "the imperative всунись of the template {{гл ru 3a-сяСВ}} against всунься: aot fixed too (2026-12-08, fix_3a_imperatives.py); corpus всунься(те) 5 : всунись(те) 0; Claude: всунься (check_3a_imperatives.py, result/3a_imperatives.tsv)",
+        "wiktionary_fix": "всунуться: заменить шаблон на\n{{гл ru 3a-г-сяСВ\n|основа=всу́н\n|основа1=\n|слоги={{по-слогам|всу́нуться}}\n|НП=\n|соотв=\n}}\n({{гл ru 3a-сяСВ}} → {{гл ru 3a-г-сяСВ}})",
+        "wiktionary_status": ""
+    },
+    {
+        "lemma": "ПШИКНУТЬ",
+        "pos": "V",
+        "reason": "wiki_error",
+        "differences": "V 2p,act,imp,pl: -ИТЕ / -ЬТЕ | V 2p,act,imp,sg: -И / -Ь",
+        "comment": "the imperative пшикнь of the template {{гл ru 3a-гСВ}} against пшикни: a consonant cluster before -нуть, the template has г; corpus пшикни(те) 24 : пшикнь(те) 0; Claude: пшикни (check_3a_imperatives.py, result/3a_imperatives.tsv)",
+        "wiktionary_fix": "пшикнуть: заменить шаблон на\n{{гл ru 3aСВ\n|основа=пши́кн\n|слоги={{по-слогам|пши́к|нуть}}\n|соотв=пшикать\n}}\n({{гл ru 3a-гСВ}} → {{гл ru 3aСВ}})",
+        "wiktionary_status": ""
+    },
+    {
+        "lemma": "ГЫКНУТЬ",
+        "pos": "V",
+        "reason": "wiki_error",
+        "differences": "V 2p,act,imp,pl: -ИТЕ / -ЬТЕ | V 2p,act,imp,sg: -И / -Ь",
+        "comment": "the imperative гыкнь of the template {{гл ru 3a-гСВ}} against гыкни: a consonant cluster before -нуть, the template has г; corpus гыкни(те) 3 : гыкнь(те) 0; Claude: гыкни (check_3a_imperatives.py, result/3a_imperatives.tsv)",
+        "wiktionary_fix": "гыкнуть: заменить шаблон на\n{{гл ru 3aСВ\n|основа=гы́кн\n|основа1=\n|слоги={{по-слогам|гы́к|нуть}}\n|НП=1\n|соотв=гыкать\n}}\n({{гл ru 3a-гСВ}} → {{гл ru 3aСВ}})",
+        "wiktionary_status": ""
+    },
+    {
+        "lemma": "ПШЕКНУТЬ",
+        "pos": "V",
+        "reason": "wiki_error",
+        "differences": "V 2p,act,imp,pl: -ИТЕ / -ЬТЕ | V 2p,act,imp,sg: -И / -Ь",
+        "comment": "the imperative пшекнь of the template {{гл ru 3a-гСВ}} against пшекни: a consonant cluster before -нуть, the template has г; corpus пшекни(те) 0 : пшекнь(те) 0; Claude: пшекни (check_3a_imperatives.py, result/3a_imperatives.tsv)",
+        "wiktionary_fix": "пшекнуть: заменить шаблон на\n{{гл ru 3aСВ\n|основа=пше́кн\n|слоги={{по-слогам|пшек|нуть}}\n|соотв=пшекать\n}}\n({{гл ru 3a-гСВ}} → {{гл ru 3aСВ}})",
+        "wiktionary_status": ""
+    },
+    {
+        "lemma": "ВЫКЛЮНУТЬ",
+        "pos": "V",
+        "reason": "wiki_error",
+        "differences": "V 2p,act,imp,pl: -ЬТЕ / -ИТЕ | V 2p,act,imp,sg: -Ь / -И",
+        "comment": "the imperative выклюни of the template {{гл ru 3aСВ}} against выклюнь: no form in the corpus, by the base verb (клюнь, дунь, сунь); corpus выклюнь(те) 4 : выклюни(те) 0; Claude: выклюнь (check_3a_imperatives.py, result/3a_imperatives.tsv)",
+        "wiktionary_fix": "выклюнуть: заменить шаблон на\n{{гл ru 3a-гСВ\n|основа=вы́клюн\n|основа1=\n|слоги={{по-слогам|вы́клюнуть}}\n|2в=\n|НП=\n|соотв=\n}}\n({{гл ru 3aСВ}} → {{гл ru 3a-гСВ}})",
+        "wiktionary_status": ""
+    },
+    {
+        "lemma": "САМООРГАНИЗОВАТЬСЯ",
+        "pos": "V",
+        "reason": "wiki_error",
+        "differences": "the aspect: biaspectual in aot",
+        "comment": "biaspectual: present participles 2235, gerunds 22 in the corpus (recheck_verb_aspects.py, 2026-12-08), Claude: biaspectual; aot made biaspectual (set_verb_aspects.py)",
+        "wiktionary_fix": "самоорганизоваться: заменить шаблон на\n{{гл ru 2a-ся\n|основа=самоорганизова́\n|основа1=самоорганизу́\n|слоги={{по-слогам|самоорганизова́ться}}\n|НП=\n|соотв=\n|2в=1\n}}\n({{гл ru 2a-сяСВ}} → {{гл ru 2a-ся}}, добавить |2в=1)",
+        "wiktionary_status": ""
+    },
+    {
+        "lemma": "ДЕМАТЕРИАЛИЗОВАТЬ",
+        "pos": "V",
+        "reason": "wiki_error",
+        "differences": "the aspect: biaspectual in aot",
+        "comment": "biaspectual: present participles 55, gerunds 45 in the corpus (recheck_verb_aspects.py, 2026-12-08), Claude: biaspectual; aot made biaspectual (set_verb_aspects.py)",
+        "wiktionary_fix": "дематериализовать: заменить шаблон на\n{{гл ru 2a\n|основа=дематериализова́\n|основа1=дематериализу́\n|основа2=дематериализо́ва\n|слоги={{по-слогам|де|ма|те|ри|а|ли|зо|ва́ть}}\n|НП=\n|соотв=\n|2в=1\n}}\n({{гл ru 2aСВ}} → {{гл ru 2a}}, добавить |2в=1)",
+        "wiktionary_status": ""
+    },
+    {
+        "lemma": "СТРОБИРОВАТЬ",
+        "pos": "V",
+        "reason": "wiki_error",
+        "differences": "the aspect: biaspectual in aot",
+        "comment": "biaspectual: present participles 62, gerunds 2 in the corpus (recheck_verb_aspects.py, 2026-12-08), Claude: biaspectual; aot made biaspectual (set_verb_aspects.py)",
+        "wiktionary_fix": "стробировать: заменить шаблон на\n{{гл ru 2a\n|основа=строби́рова\n|основа1=строби́ру\n|слоги={{по-слогам|стро|би́|ро|вать}}\n|НП=\n|соотв=\n|2в=1\n}}\n(добавить |2в=1)",
         "wiktionary_status": ""
     }
 ]
