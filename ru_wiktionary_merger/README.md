@@ -1233,3 +1233,14 @@ The first version of the Russian National Corpus marks them as particles (`да�
 its translations (`Давай пойдем в лес` -> `Let's go to the wood`) are the same. `Он, разумеется, пришел` was `He is
 razumet', arrived`, now the particle has no article in ROSS and is printed untranslated in a broken encoding, as
 `ведь`, `ишь`, `вишь` were before (`He РІРµРґСЊ arrived`).
+
+## The adverbs that are homonyms of aot forms, ВИДНЫЙ, the second genitive (2026-12-08)
+The first version of the Russian National Corpus marks `деловито`, `машинально`, `брезгливо` as adverbs (2011 words);
+aot had only the short adjectives. `add_homonym_adverbs.py` takes the adverbs of Wiktionary (`{{adv ru}}`) whose form
+aot has as a short adjective, a short participle or a verb form and no adverb (the filter of aot homonyms had left them
+out): 2373 lemmas, `result/homonym_adverbs.slf`, the stress of `{{по-слогам}}` or of the homonym of aot. Not added: the
+comparatives (`раньше`), the function words, the forms of nouns (`ножками`).
+`rnc_paradigm_fixes.py`: ВИДНЫЙ gets the models of ВЕРНЫЙ (1*a', with the short forms `виден, видна, видно, видны`);
+the second genitive (AC) of ШАГ, ДУХ (inanimate), ЛАД, КИПЯТОЧЕК, whose paradigm in Wiktionary has `Р=`. After `--pack`
+no new flexia model. Canons changed: seman `03.collocs` (`не хватило духу`: 2,рд), mapost `redub` (`видно` ВИДНЫЙ),
+synan `12.very_long` (`пререкались скандально`: the adverb is in the clause, not a clause of a short adjective).
