@@ -1244,3 +1244,9 @@ comparatives (`раньше`), the function words, the forms of nouns (`ножк
 the second genitive (AC) of ШАГ, ДУХ (inanimate), ЛАД, КИПЯТОЧЕК, whose paradigm in Wiktionary has `Р=`. After `--pack`
 no new flexia model. Canons changed: seman `03.collocs` (`не хватило духу`: 2,рд), mapost `redub` (`видно` ВИДНЫЙ),
 synan `12.very_long` (`пререкались скандально`: the adverb is in the clause, not a clause of a short adjective).
+
+## The adverb РАНЬШЕ (2026-12-08)
+`раньше` has two senses: the comparative of `рано` (`встал раньше обычного`; РАННИЙ П сравн in aot) and the adverb
+`прежде` (`раньше здесь был лес`; Wiktionary `{{adv ru}}`, left out as "other" by the load). `result/adverb_ranshe.slf`
+adds РАНЬШЕ Н. The canon of `11.unsorted.txt` (synan) changed: `Как он раньше жил` takes РАНЬШЕ Н and the group
+НАРЕЧ_ГЛАГОЛ `раньше жил`. The contexts of the Russian National Corpus are to be labeled by sense.
