@@ -15,5 +15,4 @@ The library is used as a git submodule named `nlp_base` (includes are written as
 The code must stay compilable under Windows (RML) and Linux.
 
 This repository contains sources of Aot.ru morphological dictionaries (Russian, English and German) and
-C++ sources for manipulating these dictionaries (editing, creating binary versions). Russian morphological dictionary is based on
-Zaliznyak's grammar dictionary; since 2026 it is checked against and extended from the Russian Wiktionary (ru_wiktionary_merger).
+C++ sources for manipulating these dictionaries (editing, creating binary versions). Russian morphological dictionary is based on the Russian Wiktionary.
