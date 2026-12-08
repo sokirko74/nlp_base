@@ -1219,3 +1219,17 @@ and the passive `грузы довозятся`), imperfective 7 (`корриг�
 `пролазать`, `острекать`); 7 new `wiki_error` add `|2в=1`. The sent fixes of the aspect (59) are confirmed.
 `check_wiktionary_fixes.py` takes `убрать |x` as `снять |x`. The decisions of `compare_decisions.json` agree with
 Claude's own answer unless the corpus has hard, surprising data (the user decided 2026-12-08).
+
+## The particle ЧТО
+Added 2026-12-08 (`result/particle_chto.slf`): Wiktionary has `что` as a particle (`{{part ru}}`: `Что?`, `Вы что,
+не поняли?`, `что ли`), the hand-disambiguated Russian National Corpus marks it ЧАСТ 1764 times; aot had МС, Н `вопр`,
+СОЮЗ only. The Russian tests do not change.
+
+## The particles ДАВАЙ, ДАВАЙТЕ, СПАСИБО, РАЗУМЕЕТСЯ (2026-12-08)
+The first version of the Russian National Corpus marks them as particles (`давай` 208, `давайте` 153, `спасибо` 154,
+`разумеется` 54), Wiktionary has `{{part ru}}` for them; aot had only the verbs and the noun / predicative СПАСИБО.
+`result/particles_rnc.slf` was loaded by `slf_convert --to-mrd`. The canon of `10.clauses.txt` (synan) changed: `Давайте
+будем дружить` takes ДАВАЙТЕ ЧАСТ, the groups and clauses are the same. Seman finds the node ДАВАЙ by its word form,
+its translations (`Давай пойдем в лес` -> `Let's go to the wood`) are the same. `Он, разумеется, пришел` was `He is
+razumet', arrived`, now the particle has no article in ROSS and is printed untranslated in a broken encoding, as
+`ведь`, `ишь`, `вишь` were before (`He РІРµРґСЊ arrived`).
