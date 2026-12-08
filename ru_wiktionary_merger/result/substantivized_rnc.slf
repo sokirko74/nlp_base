@@ -1,0 +1,570 @@
+=====
+// substantivized adjective (the Russian National Corpus) уполномоченный 3 {{сущ-ru}}
+$type_grm = anim
+уполномо'ченный N mas,sg,nom
+уполномо'ченные N mas,pl,nom
+уполномо'ченного N mas,sg,gen
+уполномо'ченных N mas,pl,gen
+уполномо'ченному N mas,sg,dat
+уполномо'ченным N mas,pl,dat
+уполномо'ченный N mas,sg,acc
+уполномо'ченные N mas,pl,acc
+уполномо'ченным N mas,sg,ins
+уполномо'ченными N mas,pl,ins
+уполномо'ченном N mas,sg,prp
+уполномо'ченных N mas,pl,prp
+=====
+// substantivized adjective (the Russian National Corpus) сладкий 2 {{сущ-ru}}
+$type_grm = anim
+сла'дкий N mas,sg,nom
+сла'дкие N mas,pl,nom
+сла'дкого N mas,sg,gen
+сла'дких N mas,pl,gen
+сла'дкому N mas,sg,dat
+сла'дким N mas,pl,dat
+сла'дкого N mas,sg,acc
+сла'дких N mas,pl,acc
+сла'дким N mas,sg,ins
+сла'дкими N mas,pl,ins
+сла'дком N mas,sg,prp
+сла'дких N mas,pl,prp
+=====
+// substantivized adjective (the Russian National Corpus) снотворное {{сущ ru n ina (п 1a)}}
+$type_grm = inanim
+снотво'рное N neu,sg,nom
+снотво'рные N neu,pl,nom
+снотво'рного N neu,sg,gen
+снотво'рных N neu,pl,gen
+снотво'рному N neu,sg,dat
+снотво'рным N neu,pl,dat
+снотво'рное N neu,sg,acc
+снотво'рные N neu,pl,acc
+снотво'рным N neu,sg,ins
+снотво'рными N neu,pl,ins
+снотво'рном N neu,sg,prp
+снотво'рных N neu,pl,prp
+=====
+// substantivized adjective (the Russian National Corpus) гардеробная {{сущ ru f ina (п 1a)}}
+$type_grm = inanim
+гардеро'бная N fem,sg,nom
+гардеро'бные N fem,pl,nom
+гардеро'бной N fem,sg,gen
+гардеро'бных N fem,pl,gen
+гардеро'бной N fem,sg,dat
+гардеро'бным N fem,pl,dat
+гардеро'бную N fem,sg,acc
+гардеро'бные N fem,pl,acc
+гардеро'бной N fem,sg,ins
+гардеро'бною N fem,sg,ins
+гардеро'бными N fem,pl,ins
+гардеро'бной N fem,sg,prp
+гардеро'бных N fem,pl,prp
+=====
+// substantivized adjective (the Russian National Corpus) гладильная {{сущ ru f ina (п 1a)}}
+$type_grm = inanim
+глади'льная N fem,sg,nom
+глади'льные N fem,pl,nom
+глади'льной N fem,sg,gen
+глади'льных N fem,pl,gen
+глади'льной N fem,sg,dat
+глади'льным N fem,pl,dat
+глади'льную N fem,sg,acc
+глади'льные N fem,pl,acc
+глади'льной N fem,sg,ins
+глади'льною N fem,sg,ins
+глади'льными N fem,pl,ins
+глади'льной N fem,sg,prp
+глади'льных N fem,pl,prp
+=====
+// substantivized adjective (the Russian National Corpus) дарственная {{сущ ru f ina (п 1a)}}
+$type_grm = inanim
+да'рственная N fem,sg,nom
+да'рственные N fem,pl,nom
+да'рственной N fem,sg,gen
+да'рственных N fem,pl,gen
+да'рственной N fem,sg,dat
+да'рственным N fem,pl,dat
+да'рственную N fem,sg,acc
+да'рственные N fem,pl,acc
+да'рственной N fem,sg,ins
+да'рственною N fem,sg,ins
+да'рственными N fem,pl,ins
+да'рственной N fem,sg,prp
+да'рственных N fem,pl,prp
+=====
+// substantivized adjective (the Russian National Corpus) девичья {{сущ-ru}}
+$type_grm = inanim
+де'вичья N fem,sg,nom
+де'вичьи N fem,pl,nom
+де'вичьей N fem,sg,gen
+де'вичьих N fem,pl,gen
+де'вичьей N fem,sg,dat
+де'вичьим N fem,pl,dat
+де'вичью N fem,sg,acc
+де'вичьи N fem,pl,acc
+де'вичьей N fem,sg,ins
+де'вичьею N fem,sg,ins
+де'вичьими N fem,pl,ins
+де'вичьей N fem,sg,prp
+де'вичьих N fem,pl,prp
+=====
+// substantivized adjective (the Russian National Corpus) кондитерская {{сущ-ru}}
+$type_grm = inanim
+конди'терская N fem,sg,nom
+конди'терские N fem,pl,nom
+конди'терской N fem,sg,gen
+конди'терских N fem,pl,gen
+конди'терской N fem,sg,dat
+конди'терским N fem,pl,dat
+конди'терскую N fem,sg,acc
+конди'терские N fem,pl,acc
+конди'терской N fem,sg,ins
+конди'терскою N fem,sg,ins
+конди'терскими N fem,pl,ins
+конди'терской N fem,sg,prp
+конди'терских N fem,pl,prp
+=====
+// substantivized adjective (the Russian National Corpus) контрольная {{сущ ru f ina (п 1a)}}
+$type_grm = inanim
+контро'льная N fem,sg,nom
+контро'льные N fem,pl,nom
+контро'льной N fem,sg,gen
+контро'льных N fem,pl,gen
+контро'льной N fem,sg,dat
+контро'льным N fem,pl,dat
+контро'льную N fem,sg,acc
+контро'льные N fem,pl,acc
+контро'льной N fem,sg,ins
+контро'льною N fem,sg,ins
+контро'льными N fem,pl,ins
+контро'льной N fem,sg,prp
+контро'льных N fem,pl,prp
+=====
+// substantivized adjective (the Russian National Corpus) костюмерная {{сущ-ru}}
+$type_grm = inanim
+костюме'рная N fem,sg,nom
+костюме'рные N fem,pl,nom
+костюме'рной N fem,sg,gen
+костюме'рных N fem,pl,gen
+костюме'рной N fem,sg,dat
+костюме'рным N fem,pl,dat
+костюме'рную N fem,sg,acc
+костюме'рные N fem,pl,acc
+костюме'рной N fem,sg,ins
+костюме'рною N fem,sg,ins
+костюме'рными N fem,pl,ins
+костюме'рной N fem,sg,prp
+костюме'рных N fem,pl,prp
+=====
+// substantivized adjective (the Russian National Corpus) зелёненькая {{сущ-ru}}
+$type_grm = inanim
+зелёненькая N fem,sg,nom
+зелёненькие N fem,pl,nom
+зелёненькой N fem,sg,gen
+зелёненьких N fem,pl,gen
+зелёненькой N fem,sg,dat
+зелёненьким N fem,pl,dat
+зелёненькую N fem,sg,acc
+зелёненькие N fem,pl,acc
+зелёненькой N fem,sg,ins
+зелёненькою N fem,sg,ins
+зелёненькими N fem,pl,ins
+зелёненькой N fem,sg,prp
+зелёненьких N fem,pl,prp
+=====
+// substantivized adjective (the Russian National Corpus) моечная {{сущ-ru}}
+$type_grm = inanim
+мо'ечная N fem,sg,nom
+мо'ечные N fem,pl,nom
+мо'ечной N fem,sg,gen
+мо'ечных N fem,pl,gen
+мо'ечной N fem,sg,dat
+мо'ечным N fem,pl,dat
+мо'ечную N fem,sg,acc
+мо'ечные N fem,pl,acc
+мо'ечной N fem,sg,ins
+мо'ечною N fem,sg,ins
+мо'ечными N fem,pl,ins
+мо'ечной N fem,sg,prp
+мо'ечных N fem,pl,prp
+=====
+// substantivized adjective (the Russian National Corpus) неизвестное {{сущ ru n ina (п 3a)}}
+$type_grm = inanim,sing_tant
+неизве'стное N neu,sg,nom
+неизве'стного N neu,sg,gen
+неизве'стному N neu,sg,dat
+неизве'стное N neu,sg,acc
+неизве'стним N neu,sg,ins
+неизве'стном N neu,sg,prp
+=====
+// substantivized adjective (the Russian National Corpus) операционная {{сущ ru f ina (п 1a)}}
+$type_grm = inanim
+операцио'нная N fem,sg,nom
+операцио'нные N fem,pl,nom
+операцио'нной N fem,sg,gen
+операцио'нных N fem,pl,gen
+операцио'нной N fem,sg,dat
+операцио'нным N fem,pl,dat
+операцио'нную N fem,sg,acc
+операцио'нные N fem,pl,acc
+операцио'нной N fem,sg,ins
+операцио'нною N fem,sg,ins
+операцио'нными N fem,pl,ins
+операцио'нной N fem,sg,prp
+операцио'нных N fem,pl,prp
+=====
+// substantivized adjective (the Russian National Corpus) пельменная {{сущ-ru}}
+$type_grm = inanim
+пельме'нная N fem,sg,nom
+пельме'нные N fem,pl,nom
+пельме'нной N fem,sg,gen
+пельме'нных N fem,pl,gen
+пельме'нной N fem,sg,dat
+пельме'нным N fem,pl,dat
+пельме'нную N fem,sg,acc
+пельме'нные N fem,pl,acc
+пельме'нной N fem,sg,ins
+пельме'нною N fem,sg,ins
+пельме'нными N fem,pl,ins
+пельме'нной N fem,sg,prp
+пельме'нных N fem,pl,prp
+=====
+// substantivized adjective (the Russian National Corpus) передовая 1 {{сущ-ru}}
+$type_grm = inanim
+передова'я N fem,sg,nom
+передовы'е N fem,pl,nom
+передово'й N fem,sg,gen
+передовы'х N fem,pl,gen
+передово'й N fem,sg,dat
+передовы'м N fem,pl,dat
+передову'ю N fem,sg,acc
+передовы'е N fem,pl,acc
+передово'й N fem,sg,ins
+передово'ю N fem,sg,ins
+передовы'ми N fem,pl,ins
+передово'й N fem,sg,prp
+передовы'х N fem,pl,prp
+=====
+// substantivized adjective (the Russian National Corpus) постоянная {{сущ-ru}}
+$type_grm = inanim
+постоя'нная N fem,sg,nom
+постоя'нные N fem,pl,nom
+постоя'нной N fem,sg,gen
+постоя'нных N fem,pl,gen
+постоя'нной N fem,sg,dat
+постоя'нным N fem,pl,dat
+постоя'нную N fem,sg,acc
+постоя'нные N fem,pl,acc
+постоя'нной N fem,sg,ins
+постоя'нною N fem,sg,ins
+постоя'нными N fem,pl,ins
+постоя'нной N fem,sg,prp
+постоя'нных N fem,pl,prp
+=====
+// substantivized adjective (the Russian National Corpus) потерпевший 2 {{сущ-ru}}
+$type_grm = anim
+потерпе'вший N mas,sg,nom
+потерпе'вшие N mas,pl,nom
+потерпе'вшего N mas,sg,gen
+потерпе'вших N mas,pl,gen
+потерпе'вшему N mas,sg,dat
+потерпе'вшим N mas,pl,dat
+потерпе'вшего N mas,sg,acc
+потерпе'вших N mas,pl,acc
+потерпе'вшим N mas,sg,ins
+потерпе'вшими N mas,pl,ins
+потерпе'вшем N mas,sg,prp
+потерпе'вших N mas,pl,prp
+=====
+// substantivized adjective (the Russian National Corpus) убитая {{сущ-ru}}
+$type_grm = anim
+уби'тая N fem,sg,nom
+уби'тые N fem,pl,nom
+уби'той N fem,sg,gen
+уби'тых N fem,pl,gen
+уби'той N fem,sg,dat
+уби'тым N fem,pl,dat
+уби'тую N fem,sg,acc
+уби'тых N fem,pl,acc
+уби'той N fem,sg,ins
+уби'тою N fem,sg,ins
+уби'тыми N fem,pl,ins
+уби'той N fem,sg,prp
+уби'тых N fem,pl,prp
+=====
+// substantivized adjective (the Russian National Corpus) увольнительная {{сущ-ru}}
+$type_grm = inanim
+увольни'тельная N fem,sg,nom
+увольни'тельные N fem,pl,nom
+увольни'тельной N fem,sg,gen
+увольни'тельных N fem,pl,gen
+увольни'тельной N fem,sg,dat
+увольни'тельным N fem,pl,dat
+увольни'тельную N fem,sg,acc
+увольни'тельные N fem,pl,acc
+увольни'тельной N fem,sg,ins
+увольни'тельною N fem,sg,ins
+увольни'тельными N fem,pl,ins
+увольни'тельной N fem,sg,prp
+увольни'тельных N fem,pl,prp
+=====
+// substantivized adjective (the Russian National Corpus) парнокопытное {{сущ ru n a (п 1a)}}
+$type_grm = anim
+парнокопы'тное N neu,sg,nom
+парнокопы'тные N neu,pl,nom
+парнокопы'тного N neu,sg,gen
+парнокопы'тных N neu,pl,gen
+парнокопы'тному N neu,sg,dat
+парнокопы'тным N neu,pl,dat
+парнокопы'тное N neu,sg,acc
+парнокопы'тных N neu,pl,acc
+парнокопы'тным N neu,sg,ins
+парнокопы'тными N neu,pl,ins
+парнокопы'тном N neu,sg,prp
+парнокопы'тных N neu,pl,prp
+=====
+// substantivized adjective (the Russian National Corpus) членистоногое {{сущ ru n a (п 3a)}}
+$type_grm = anim
+членистоно'гое N neu,sg,nom
+членистоно'гие N neu,pl,nom
+членистоно'гого N neu,sg,gen
+членистоно'гих N neu,pl,gen
+членистоно'гому N neu,sg,dat
+членистоно'гим N neu,pl,dat
+членистоно'гое N neu,sg,acc
+членистоно'гих N neu,pl,acc
+членистоно'гим N neu,sg,ins
+членистоно'гими N neu,pl,ins
+членистоно'гом N neu,sg,prp
+членистоно'гих N neu,pl,prp
+=====
+// substantivized adjective (the Russian National Corpus) холодная {{сущ-ru}}
+$type_grm = inanim
+холо'дная N fem,sg,nom
+холо'дные N fem,pl,nom
+холо'дной N fem,sg,gen
+холо'дных N fem,pl,gen
+холо'дной N fem,sg,dat
+холо'дным N fem,pl,dat
+холо'дную N fem,sg,acc
+холо'дные N fem,pl,acc
+холо'дной N fem,sg,ins
+холо'дною N fem,sg,ins
+холо'дными N fem,pl,ins
+холо'дной N fem,sg,prp
+холо'дных N fem,pl,prp
+=====
+// substantivized adjective (the Russian National Corpus) колбасная {{сущ ru f ina (п 1a)}}
+$type_grm = inanim
+колба'сная N fem,sg,nom
+колба'сные N fem,pl,nom
+колба'сной N fem,sg,gen
+колба'сных N fem,pl,gen
+колба'сной N fem,sg,dat
+колба'сным N fem,pl,dat
+колба'сную N fem,sg,acc
+колба'сные N fem,pl,acc
+колба'сной N fem,sg,ins
+колба'сною N fem,sg,ins
+колба'сными N fem,pl,ins
+колба'сной N fem,sg,prp
+колба'сных N fem,pl,prp
+=====
+// substantivized adjective (the Russian National Corpus) былое {{сущ-ru}}
+$type_grm = inanim,sing_tant
+было'е N neu,sg,nom
+было'го N neu,sg,gen
+было'му N neu,sg,dat
+было'е N neu,sg,acc
+былы'м N neu,sg,ins
+было'м N neu,sg,prp
+=====
+// substantivized adjective (the Russian National Corpus) общее 1 {{сущ-ru}}
+$type_grm = inanim
+о'бщее N neu,sg,nom
+о'бщие N neu,pl,nom
+о'бщего N neu,sg,gen
+о'бщих N neu,pl,gen
+о'бщему N neu,sg,dat
+о'бщим N neu,pl,dat
+о'бщее N neu,sg,acc
+о'бщие N neu,pl,acc
+о'бщим N neu,sg,ins
+о'бщими N neu,pl,ins
+о'бщем N neu,sg,prp
+о'бщих N neu,pl,prp
+=====
+// substantivized adjective (the Russian National Corpus) дальнейшее {{сущ ru n ina (п 4a)}}
+$type_grm = inanim
+дальне'йшее N neu,sg,nom
+дальне'йшие N neu,pl,nom
+дальне'йшего N neu,sg,gen
+дальне'йших N neu,pl,gen
+дальне'йшему N neu,sg,dat
+дальне'йшим N neu,pl,dat
+дальне'йшее N neu,sg,acc
+дальне'йшие N neu,pl,acc
+дальне'йшим N neu,sg,ins
+дальне'йшими N neu,pl,ins
+дальне'йшем N neu,sg,prp
+дальне'йших N neu,pl,prp
+=====
+// substantivized adjective (the Russian National Corpus) бритоголовый 2 {{сущ ru m a (п 1a)}}
+$type_grm = anim
+бритоголо'вый N mas,sg,nom
+бритоголо'вые N mas,pl,nom
+бритоголо'вого N mas,sg,gen
+бритоголо'вых N mas,pl,gen
+бритоголо'вому N mas,sg,dat
+бритоголо'вым N mas,pl,dat
+бритоголо'вого N mas,sg,acc
+бритоголо'вых N mas,pl,acc
+бритоголо'вым N mas,sg,ins
+бритоголо'выми N mas,pl,ins
+бритоголо'вом N mas,sg,prp
+бритоголо'вых N mas,pl,prp
+=====
+// substantivized adjective (the Russian National Corpus) волосня {{сущ ru f ina 2*b}}
+$type_grm = inanim
+волосня' N fem,sg,nom
+волосни' N fem,pl,nom
+волосни' N fem,sg,gen
+волосне'й N fem,pl,gen
+волосне' N fem,sg,dat
+волосня'м N fem,pl,dat
+волосню' N fem,sg,acc
+волосни' N fem,pl,acc
+волоснёй N fem,sg,ins
+волоснёю N fem,sg,ins
+волосня'ми N fem,pl,ins
+волосне' N fem,sg,prp
+волосня'х N fem,pl,prp
+=====
+// substantivized adjective (the Russian National Corpus) Никольское {{сущ ru n ina (п 3a)}}
+$type_grm = inanim
+нико'льское N neu,sg,nom
+нико'льские N neu,pl,nom
+нико'льского N neu,sg,gen
+нико'льских N neu,pl,gen
+нико'льскому N neu,sg,dat
+нико'льским N neu,pl,dat
+нико'льское N neu,sg,acc
+нико'льские N neu,pl,acc
+нико'льским N neu,sg,ins
+нико'льскими N neu,pl,ins
+нико'льском N neu,sg,prp
+нико'льских N neu,pl,prp
+=====
+// substantivized adjective (the Russian National Corpus) дурное {{сущ-ru}}
+$type_grm = inanim,sing_tant
+дурно'е N neu,sg,nom
+дурно'го N neu,sg,gen
+дурно'му N neu,sg,dat
+дурно'е N neu,sg,acc
+дурны'м N neu,sg,ins
+дурно'м N neu,sg,prp
+=====
+// substantivized adjective (the Russian National Corpus) плохое {{сущ-ru}}
+$type_grm = inanim,sing_tant
+плохо'е N neu,sg,nom
+плохо'го N neu,sg,gen
+плохо'му N neu,sg,dat
+плохо'е N neu,sg,acc
+плохи'м N neu,sg,ins
+плохо'м N neu,sg,prp
+=====
+// substantivized adjective (the Russian National Corpus) Серый 2 {{сущ ru m a (п 1a)}}
+$type_grm = anim
+се'рый N mas,sg,nom,name
+се'рые N mas,pl,nom,name
+се'рого N mas,sg,gen,name
+се'рых N mas,pl,gen,name
+се'рому N mas,sg,dat,name
+се'рым N mas,pl,dat,name
+се'рого N mas,sg,acc,name
+се'рых N mas,pl,acc,name
+се'рым N mas,sg,ins,name
+се'рыми N mas,pl,ins,name
+се'ром N mas,sg,prp,name
+се'рых N mas,pl,prp,name
+=====
+// substantivized adjective (the Russian National Corpus) возможное {{сущ ru n ina (п 1a-)}}
+$type_grm = inanim
+возмо'жное N neu,sg,nom
+возмо'жные N neu,pl,nom
+возмо'жного N neu,sg,gen
+возмо'жных N neu,pl,gen
+возмо'жному N neu,sg,dat
+возмо'жным N neu,pl,dat
+возмо'жное N neu,sg,acc
+возмо'жных N neu,pl,acc
+возмо'жные N neu,pl,acc
+возмо'жным N neu,sg,ins
+возмо'жными N neu,pl,ins
+возмо'жном N neu,sg,prp
+возмо'жных N neu,pl,prp
+=====
+// substantivized adjective (the Russian National Corpus) премиальные {{сущ ru m ina (п 1a)}}
+$type_grm = inanim
+премиа'льные N pl,nom
+премиа'льных N pl,gen
+премиа'льным N pl,dat
+премиа'льные N pl,acc
+премиа'льными N pl,ins
+премиа'льных N pl,prp
+=====
+// substantivized adjective (the Russian National Corpus) пошивочная {{сущ-ru}}
+$type_grm = inanim
+поши'вочная N fem,sg,nom
+поши'вочные N fem,pl,nom
+поши'вочной N fem,sg,gen
+поши'вочных N fem,pl,gen
+поши'вочной N fem,sg,dat
+поши'вочным N fem,pl,dat
+поши'вочную N fem,sg,acc
+поши'вочные N fem,pl,acc
+поши'вочной N fem,sg,ins
+поши'вочною N fem,sg,ins
+поши'вочными N fem,pl,ins
+поши'вочной N fem,sg,prp
+поши'вочных N fem,pl,prp
+=====
+// substantivized adjective (the Russian National Corpus) съедобное {{сущ-ru}}
+$type_grm = inanim
+съедо'бное N neu,sg,nom
+съедо'бные N neu,pl,nom
+съедо'бного N neu,sg,gen
+съедо'бных N neu,pl,gen
+съедо'бному N neu,sg,dat
+съедо'бным N neu,pl,dat
+съедо'бное N neu,sg,acc
+съедо'бные N neu,pl,acc
+съедо'бным N neu,sg,ins
+съедо'бными N neu,pl,ins
+съедо'бном N neu,sg,prp
+съедо'бных N neu,pl,prp
+=====
+// substantivized adjective (the Russian National Corpus) Раздельная {{сущ-ru}}
+$type_grm = inanim
+разде'льная N fem,sg,nom
+разде'льные N fem,pl,nom
+разде'льной N fem,sg,gen
+разде'льных N fem,pl,gen
+разде'льной N fem,sg,dat
+разде'льным N fem,pl,dat
+разде'льную N fem,sg,acc
+разде'льные N fem,pl,acc
+разде'льной N fem,sg,ins
+разде'льною N fem,sg,ins
+разде'льными N fem,pl,ins
+разде'льной N fem,sg,prp
+разде'льных N fem,pl,prp
+=====
+// substantivized adjective (the Russian National Corpus) мясное {{сущ-ru}}
+$type_grm = inanim,sing_tant
+мя'сное N neu,sg,nom
+мя'сного N neu,sg,gen
+мя'сному N neu,sg,dat
+мя'сное N neu,sg,acc
+мя'сным N neu,sg,ins
+мя'сном N neu,sg,prp

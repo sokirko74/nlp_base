@@ -1257,3 +1257,14 @@ has `ни разу` as a phraseologism, the user decided to add both: the second
 `rnc_paradigm_fixes.py` (`разу`: 2,рд,ед and дт,ед) and the oborot `ни разу` (`data/Obor/ross.txt`, GF НАР, SF TIME,
 after `ни_в_коем_случае`). The canons of mapost (fio, hom, other, rare_homonyms, seminouns) changed only by the
 numbers of the oborots (`EXPR_NO` + 1).
+
+## Substantivized adjectives of the Russian National Corpus (2026-12-08)
+The first version of the Russian National Corpus marks as nouns (С) 168 lemmas that aot has only as adjectives. Those
+that Wiktionary has as nouns (`// nouns`, mostly `(п 1a)`: declined as adjectives) are added from
+`wiktionary_stress.slf`: `result/substantivized_rnc.slf`, 39 paradigms (БРИТОГОЛОВЫЙ, ПЕРЕДОВАЯ, ХОЛОДНАЯ,
+КОНДИТЕРСКАЯ, ОПЕРАЦИОННАЯ, СНОТВОРНОЕ, БЫЛОЕ, ДАЛЬНЕЙШЕЕ, ПОТЕРПЕВШИЙ, УПОЛНОМОЧЕННЫЙ...; УПОЛНОМОЧЕННЫЙ is
+`inanim` in the slf, a mistake of the parse of `{{сущ-ru}}`, made `anim`). Not added: the surnames of Wiktionary
+(`Кислый`, `Босой`, `Польский`), the letter `р`, `морзе`, and the lemmas without a noun in Wiktionary. Canons changed:
+mapost `fio` (`Операционная система`: + ОПЕРАЦИОННАЯ С), seman `corpora100` (`отношение к обвиняемому и потерпевшему`:
+both are nouns now, `attitude towards culprit and victim`; `ПОТЕРПЕВШИЙ VICTIM` added to `Dicts/SrcBinDict/dict2809.txt`,
+without it the noun was transliterated `poterpevshiy`).
