@@ -5660,6 +5660,18 @@ SF1     = 1  NEG
              PREDIC
 ENG     =  on_no_account 1
 ============
+TITLE        = ни_разу
+SENSE       = 1
+AUTHOR       = user
+TIME_CREATE       = 8/12/26 12:00:00
+CONTENT =  ни разу
+EXM     =  Он ни разу не был за границей.
+GF      = 1  НАР
+SF      = 1  TIME
+VAL     =  TIME , C , A1
+GF1     = 1  X! : ГГ
+ENG     =  never 1
+============
 TITLE        = ниже+Р
 SENSE       = 1
 TIME_CREATE       = 14/2/1 20:49:40

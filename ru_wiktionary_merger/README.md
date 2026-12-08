@@ -1250,3 +1250,10 @@ synan `12.very_long` (`пререкались скандально`: the adverb 
 `прежде` (`раньше здесь был лес`; Wiktionary `{{adv ru}}`, left out as "other" by the load). `result/adverb_ranshe.slf`
 adds РАНЬШЕ Н. The canon of `11.unsorted.txt` (synan) changed: `Как он раньше жил` takes РАНЬШЕ Н and the group
 НАРЕЧ_ГЛАГОЛ `раньше жил`. The contexts of the Russian National Corpus are to be labeled by sense.
+
+## `ни разу`: the second genitive of РАЗ and the oborot (2026-12-08)
+The first version of the Russian National Corpus marks `разу` of `ни разу` as the genitive (82 of 148). Wiktionary
+has `ни разу` as a phraseologism, the user decided to add both: the second genitive (AC) of РАЗ in
+`rnc_paradigm_fixes.py` (`разу`: 2,рд,ед and дт,ед) and the oborot `ни разу` (`data/Obor/ross.txt`, GF НАР, SF TIME,
+after `ни_в_коем_случае`). The canons of mapost (fio, hom, other, rare_homonyms, seminouns) changed only by the
+numbers of the oborots (`EXPR_NO` + 1).

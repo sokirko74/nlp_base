@@ -648458,6 +648458,62 @@
      "gramcode": "Mt"
     }
    ]
+  },
+  {
+   "endings": [
+    {
+     "flexia": "",
+     "gramcode": "AA"
+    },
+    {
+     "flexia": "А",
+     "gramcode": "AB"
+    },
+    {
+     "flexia": "У",
+     "gramcode": "AC"
+    },
+    {
+     "flexia": "У",
+     "gramcode": "AD"
+    },
+    {
+     "flexia": "",
+     "gramcode": "AE"
+    },
+    {
+     "flexia": "ОМ",
+     "gramcode": "AF"
+    },
+    {
+     "flexia": "Е",
+     "gramcode": "AG"
+    },
+    {
+     "flexia": "Ы",
+     "gramcode": "AJ"
+    },
+    {
+     "flexia": "",
+     "gramcode": "AK"
+    },
+    {
+     "flexia": "АМ",
+     "gramcode": "AL"
+    },
+    {
+     "flexia": "Ы",
+     "gramcode": "AM"
+    },
+    {
+     "flexia": "АМИ",
+     "gramcode": "AN"
+    },
+    {
+     "flexia": "АХ",
+     "gramcode": "AO"
+    }
+   ]
   }
  ],
  "accent_models": [
@@ -786982,6 +787038,11 @@
    "user": "guest",
    "start": "11:27, 08 December 2026",
    "last_save": "11:27, 08 December 2026"
+  },
+  {
+   "user": "guest",
+   "start": "13:42, 08 December 2026",
+   "last_save": "13:42, 08 December 2026"
   }
  ],
  "prefix_sets": [
@@ -2778559,8 +2778620,8 @@
   },
   {
    "l": "РАЗ",
-   "f": 147,
-   "a": 84,
+   "f": 3422,
+   "a": 673,
    "s": 1,
    "t": "MM"
   },
