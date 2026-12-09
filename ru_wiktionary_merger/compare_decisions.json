@@ -4371,7 +4371,7 @@
         "differences": "V 2p,act,imp,pl: -ЙТЕ / -ИТЕ | V 2p,act,imp,sg: -Й / -И",
         "comment": "the imperative выдой выдойте of Wiktionary against выдои выдоите of aot, flibusta: the form of aot (imperatives.tsv)",
         "wiktionary_fix": "проверить: the imperative выдой выдойте of Wiktionary against выдои выдоите of aot, flibusta: the form of aot",
-        "wiktionary_status": ""
+        "wiktionary_status": "отказ, есть оба императива"
     },
     {
         "lemma": "ВЫДУБИТЬ",
@@ -4479,7 +4479,7 @@
         "differences": "V 2p,act,imp,pl: -ЬТЕСЬ / -ИТЕСЬ | V 2p,act,imp,sg: -ЬСЯ / -ИСЬ",
         "comment": "the imperative вылупься вылупьтесь of Wiktionary against вылупись вылупитесь of aot, flibusta: the form of aot (imperatives.tsv)",
         "wiktionary_fix": "вылупиться: заменить шаблон на\n{{гл ru 4a-л-и-сяСВ\n|основа=вы́луп\n|слоги={{по-слогам|вы́|лу|пить|ся}}\n|соотв=вылупля́ться\n}}\n({{гл ru 4a-л-сяСВ}} → {{гл ru 4a-л-и-сяСВ}} (повелительное вылупись))",
-        "wiktionary_status": ""
+        "wiktionary_status": "отправлено"
     },
     {
         "lemma": "ВЫМЕСТИСЬ",
@@ -4551,7 +4551,7 @@
         "differences": "V 2p,act,imp,sg: -ЬСЯ / -ИСЬ",
         "comment": "the imperative выпучься of Wiktionary against выпучись of aot, flibusta: the form of aot (imperatives.tsv); check_wiktionary_fixes.py: the template gives the plural выпучитесь, aot has выпучьтесь (aot is not consistent)",
         "wiktionary_fix": "выпучиться: заменить шаблон на\n{{гл ru 4a-ш-и-сяСВ\n|основа=вы́пуч\n|основа1=\n|слоги={{по-слогам|вы́пучиться}}\n|НП=1\n|соотв=выпу́чиваться\n}}\n({{гл ru 4a-ш-сяСВ}} → {{гл ru 4a-ш-и-сяСВ}} (повелительное выпучись))",
-        "wiktionary_status": ""
+        "wiktionary_status": "отправлено"
     },
     {
         "lemma": "ВЫРОИТЬСЯ",
@@ -4578,7 +4578,7 @@
         "differences": "V 2p,act,imp,pl: -ДЬТЕ / -ДИТЕ | V 2p,act,imp,sg: -ДЬ / -ДИ",
         "comment": "the imperative высидь высидьте of Wiktionary against высиди высидите of aot, flibusta: the form of aot (imperatives.tsv)",
         "wiktionary_fix": "проверить: the imperative высидь высидьте of Wiktionary against высиди высидите of aot, flibusta: the form of aot",
-        "wiktionary_status": ""
+        "wiktionary_status": "отправлено"
     },
     {
         "lemma": "ВЫСИНИТЬ",
@@ -4641,7 +4641,7 @@
         "differences": "V 2p,act,imp,pl: -ЬТЕСЬ / -ИТЕСЬ | V 2p,act,imp,sg: -ЬСЯ / -ИСЬ",
         "comment": "the imperative вытрезвься вытрезвьтесь of Wiktionary against вытрезвись вытрезвитесь of aot, flibusta: the form of aot (imperatives.tsv)",
         "wiktionary_fix": "вытрезвиться: заменить шаблон на\n{{гл ru 4a-л-и-сяСВ\n|основа=вы́трезв\n|слоги={{по-слогам|вы́трезвиться}}\n|НП=1\n|соотв=вытрезвля́ться\n}}\n({{гл ru 4a-л-сяСВ}} → {{гл ru 4a-л-и-сяСВ}} (повелительное вытрезвись))",
-        "wiktionary_status": ""
+        "wiktionary_status": "отправлено"
     },
     {
         "lemma": "ВЫЦЕДИТЬСЯ",
@@ -4740,7 +4740,7 @@
         "differences": "V 2p,act,imp,pl: -ИТЕСЬ / -ЬТЕСЬ | V 2p,act,imp,sg: -ИСЬ / -ЬСЯ",
         "comment": "the imperative грянись of the template {{гл ru 3a-сяСВ}} against грянься: all voices -ь against the template; corpus грянься(те) 5 : грянись(те) 0; Claude: грянься (check_3a_imperatives.py, result/3a_imperatives.tsv)",
         "wiktionary_fix": "грянуться: заменить шаблон на\n{{гл ru 3a-г-сяСВ\n|основа=гря́н\n|слоги={{по-слогам|гря́нуться}}\n|соотв=\n}}\n({{гл ru 3a-сяСВ}} → {{гл ru 3a-г-сяСВ}})",
-        "wiktionary_status": ""
+        "wiktionary_status": "отправлено"
     },
     {
         "lemma": "ДВОИТЬСЯ",
@@ -4776,7 +4776,7 @@
         "differences": "V 2p,act,imp,pl: -ДИТЕ / -ДЬТЕ | V 2p,act,imp,sg: -ДИ / -ДЬ",
         "comment": "the imperative забреди забредите of Wiktionary against забредь забредьте of aot, wiktionary error: забреди is the imperative of забрести (imperatives.tsv)",
         "wiktionary_fix": "забредить: заменить шаблон на\n{{гл ru 4a-т-ьСВ\n|основа=забре́д\n|основа1=забре́ж\n|слоги={{по-слогам|забре́дить}}\n|НП=1\n|соотв=\n}}\n({{гл ru 4a-тСВ}} → {{гл ru 4a-т-ьСВ}} (повелительное забредь))",
-        "wiktionary_status": ""
+        "wiktionary_status": "отправлено"
     },
     {
         "lemma": "ЗАЕЗДИТЬСЯ",
@@ -4911,7 +4911,7 @@
         "differences": "V 2p,act,imp,pl: -ЙТЕСЬ / -ИТЕСЬ | V 2p,act,imp,sg: -ЙСЯ / -ИСЬ",
         "comment": "the imperative измаслйся измаслйтесь of Wiktionary against измаслись измаслитесь of aot, wiktionary error: й after a consonant (imperatives.tsv)",
         "wiktionary_fix": "измаслиться: заменить шаблон на\n{{гл ru 4a-и-сяСВ\n|основа=изма́сл\n|слоги={{по-слогам|из|ма́|сли|ться}}\n|НП=1\n|соотв=изма́сливаться\n}}\n({{гл ru 4a-сяСВ}} → {{гл ru 4a-и-сяСВ}} (повелительное измаслись))",
-        "wiktionary_status": ""
+        "wiktionary_status": "отправлено"
     },
     {
         "lemma": "ИЗЪЕЗДИТЬСЯ",
@@ -4974,7 +4974,7 @@
         "differences": "V 2p,act,imp,pl: -ЬТЕСЬ / -ИТЕСЬ | V 2p,act,imp,sg: -ЬСЯ / -ИСЬ",
         "comment": "the imperative мыслься мысльтесь of Wiktionary against мыслись мыслитесь of aot, flibusta: the form of aot (imperatives.tsv)",
         "wiktionary_fix": "мыслиться: заменить шаблон на\n{{гл ru 4a-и-ся\n|основа=мы́сл\n|слоги={{по-слогам|мы́слиться}}\n|соотв=\n}}\n({{гл ru 4a-ся}} → {{гл ru 4a-и-ся}} (повелительное мыслись))",
-        "wiktionary_status": ""
+        "wiktionary_status": "отправлено"
     },
     {
         "lemma": "НАЕЗДИТЬСЯ",
@@ -4992,7 +4992,7 @@
         "differences": "V 2p,act,imp,pl: -ИТЕ / -ЬТЕ | V 2p,act,imp,sg: -И / -Ь",
         "comment": "the imperative наклюни of the template {{гл ru 3aСВ}} against наклюнь: no form in the corpus, by the base verb (клюнь, дунь, сунь); corpus наклюнь(те) 0 : наклюни(те) 0; Claude: наклюнь (check_3a_imperatives.py, result/3a_imperatives.tsv)",
         "wiktionary_fix": "наклюнуть: заменить шаблон на\n{{гл ru 3a-гСВ\n|основа=наклю́н\n|основа1=\n|слоги={{по-слогам|наклю́нуть}}\n|2в=\n|НП=\n|соотв=\n}}\n({{гл ru 3aСВ}} → {{гл ru 3a-гСВ}})",
-        "wiktionary_status": ""
+        "wiktionary_status": "отправлено"
     },
     {
         "lemma": "НАКЛЮНУТЬСЯ",
@@ -5001,7 +5001,7 @@
         "differences": "V 2p,act,imp,pl: -ИТЕСЬ / -ЬТЕСЬ | V 2p,act,imp,sg: -ИСЬ / -ЬСЯ",
         "comment": "the imperative наклюнись of the template {{гл ru 3a-сяСВ}} against наклюнься: no form in the corpus, by the base verb (клюнь, дунь, сунь); corpus наклюнься(те) 0 : наклюнись(те) 0; Claude: наклюнься (check_3a_imperatives.py, result/3a_imperatives.tsv)",
         "wiktionary_fix": "наклюнуться: заменить шаблон на\n{{гл ru 3a-г-сяСВ\n|основа=наклю́н\n|основа1=\n|слоги={{по-слогам|наклю́нуться}}\n|НП=\n|соотв=\n}}\n({{гл ru 3a-сяСВ}} → {{гл ru 3a-г-сяСВ}})",
-        "wiktionary_status": ""
+        "wiktionary_status": "отправлено"
     },
     {
         "lemma": "НАКЛЯНЧИТЬ",
@@ -5019,7 +5019,7 @@
         "differences": "V 2p,act,imp,pl: -СИТЕ / -СЬТЕ | V 2p,act,imp,sg: -СИ / -СЬ",
         "comment": "the imperative накраси накрасите of Wiktionary against накрась накрасьте of aot, flibusta: the form of aot (imperatives.tsv)",
         "wiktionary_fix": "проверить: the imperative накраси накрасите of Wiktionary against накрась накрасьте of aot, flibusta: the form of aot",
-        "wiktionary_status": ""
+        "wiktionary_status": "отправлено"
     },
     {
         "lemma": "НАНЯНЧИТЬСЯ",
