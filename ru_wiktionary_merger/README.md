@@ -1295,3 +1295,8 @@ not change.
 ## ПУЩЕ Н (2026-12-09)
 `пуще` is an adverb in Wiktionary (`{{adv ru}}`: `пуще всего`, `пуще огня`, `ещё пуще`), left out by the load as
 "other"; aot had ПУЩА С only. `result/pusche_rnc.slf`. The Russian tests do not change.
+
+## НА ЧАСТ (2026-12-09)
+The particle `на` (Wiktionary `на 2 {{part ru}}`: `На, держи!`, `Вот тебе на!`; the Russian National Corpus 37), a pair
+of НАТЕ ЧАСТ of aot. `result/na_particle_rnc.slf`; StatData.txt: `* НА ЧАСТ 1` against НА ПРЕДЛ 100000 (the user's
+1:100000), Mapost `Rule_DeleteRareHomonyms` removes it, the Russian tests do not change.
