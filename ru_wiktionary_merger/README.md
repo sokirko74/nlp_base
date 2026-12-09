@@ -1291,3 +1291,7 @@ The full article `скорее` of Wiktionary has `{{помета|частица
 (as ЛУЧШЕ ЧАСТ, ВЕРНЕЕ ВВОДН). The user sees no syntactic difference between the particle and the comparative (the
 construction with `чем` is the same, only the lexical meaning differs) and follows the tradition. The Russian tests do
 not change.
+
+## ПУЩЕ Н (2026-12-09)
+`пуще` is an adverb in Wiktionary (`{{adv ru}}`: `пуще всего`, `пуще огня`, `ещё пуще`), left out by the load as
+"other"; aot had ПУЩА С only. `result/pusche_rnc.slf`. The Russian tests do not change.
