@@ -1306,3 +1306,8 @@ of НАТЕ ЧАСТ of aot. `result/na_particle_rnc.slf`; StatData.txt: `* НА
 and the adverb (Wiktionary `{{adv ru}}`: `затем` — `что было дальше`; `продолжая начатое` — `жить дальше`).
 `result/adverb_dalshe.slf` adds ДАЛЬШЕ Н. No canon changed. The 686 contexts of the Russian National Corpus are labeled
 by sense.
+
+## The surname ТЫСЯЧНЫЙ (2026-12-13)
+`майор Тысячный` (И. Грекова, «Под Новый год»; 38 words of the Russian National Corpus, С фам there): aot had the ordinal
+ТЫСЯЧНЫЙ ЧИСЛ-П only, Wiktionary has no surname. `result/surname_tysyachny_rnc.slf` adds ТЫСЯЧНЫЙ С фам,од with the
+adjectival paradigm of БОСОЙ (stress on the first syllable); no new flexia model, no weight in StatData (as БОСОЙ).

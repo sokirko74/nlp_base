@@ -1,0 +1,21 @@
+=====
+// the surname Тысячный (майор Тысячный, И. Грекова), the Russian National Corpus; declined as the adjective тысячный
+$type_grm = anim,surname
+ты'сячный N mas,sg,nom
+ты'сячная N fem,sg,nom
+ты'сячные N mas,fem,pl,nom
+ты'сячного N mas,sg,gen
+ты'сячной N fem,sg,gen
+ты'сячных N mas,fem,pl,gen
+ты'сячному N mas,sg,dat
+ты'сячной N fem,sg,dat
+ты'сячным N mas,fem,pl,dat
+ты'сячного N mas,sg,acc
+ты'сячную N fem,sg,acc
+ты'сячных N mas,fem,pl,acc
+ты'сячным N mas,sg,ins
+ты'сячной N fem,sg,ins
+ты'сячными N mas,fem,pl,ins
+ты'сячном N mas,sg,prp
+ты'сячной N fem,sg,prp
+ты'сячных N mas,fem,pl,prp
