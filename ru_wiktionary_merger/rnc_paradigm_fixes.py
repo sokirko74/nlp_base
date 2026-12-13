@@ -5,7 +5,9 @@ The paradigms that the first version of the Russian National Corpus showed wrong
 - the second genitive (`ни шагу`, `ни духу`, `не в ладу`... `кипяточку`): the form of the dative singular gets the
 gramcode of the second genitive (AC: mas,sg,gen,2) with the same stress. The lemmas: those whose paradigm in Wiktionary
 has `Р=` (the second genitive) and the first version of the Russian National Corpus marks the form as the genitive
-(2026-12-08); РАЗ (`ни разу`: a phraseologism in Wiktionary, the user decided to add it, 2026-12-08). The other
+(2026-12-08); РАЗ (`ни разу`: a phraseologism in Wiktionary, the user decided to add it, 2026-12-08). КРАЙ, БОК, ПОЛ
+(`с краю`, `с боку на бок`, `с полу`, `женского полу`: Wiktionary gives only the locative, the user decided to add the
+second genitive, 2026-12-13). The other
 forms of the corpus (`с голоду`, `до зарезу`, `с перепугу`) are phraseologisms in Wiktionary and are not added. An animate homonym (ДУХ the being) gets no second genitive.
 - the second locative `на весу́`, `на (каждом) шагу́` (2026-12-13): Wiktionary `М=`, the corpus 21 `пр`; the form of
 the dative gets the gramcode AH (mas,sg,prp,2) with the stress on the ending (as САД `в саду́`).
@@ -15,7 +17,7 @@ The 22 nouns of `add_second_genitive.py` (2026-11-01) got it before. A lemma get
 import argparse
 import json
 
-TARGET = {"ШАГ", "ДУХ", "ЛАД", "КИПЯТОЧЕК", "РАЗ"}
+TARGET = {"ШАГ", "ДУХ", "ЛАД", "КИПЯТОЧЕК", "РАЗ", "КРАЙ", "БОК", "ПОЛ"}
 SECOND_GENITIVE = "AC"
 LOCATIVE_TARGET = {"ВЕС", "ШАГ"}
 SECOND_LOCATIVE = "AH"

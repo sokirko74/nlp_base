@@ -1326,9 +1326,10 @@ were `none`. The Russian tests do not change.
 
 ## The groups of `none` of the Russian National Corpus with 10 words or more (2026-12-13)
 From Wiktionary, `result/rnc_none_wiktionary2.slf`: the names ТОЛИК (`сущ ru m a 3a`) and НИЛА (`сущ ru f a`, no
-index: the paradigm of МИЛА 1a); КОРОЧЕ ВВОДН (`{{intro ru}}`) and КОРОЧЕ МЕЖД (`{{interj ru}}`), StatData: КОРОТКИЙ П
-100000 against them (the rule of the rare homonyms); ЗДОРОВО МЕЖД (`здоро́во` = здравствуй), StatData: ЗДОРОВЫЙ
+index: the paradigm of МИЛА 1a); КОРОЧЕ ВВОДН (`{{intro ru}}`) and КОРОЧЕ МЕЖД (`{{interj ru}}`), no line in StatData (the
+parenthetical `короче, ...` is frequent in speech, cf. ВЕРНЕЕ ВВОДН 10000; the user decided); ЗДОРОВО МЕЖД (`здоро́во` = здравствуй), StatData: ЗДОРОВЫЙ
 КР_ПРИЛ, ЗДОРОВО Н, ПРЕДК, ЧАСТ 100000 : МЕЖД 1 (the homonyms not listed have the weight 1). `rnc_paradigm_fixes.py`:
-the second locative of ВЕС and ШАГ (`на весу́`, `на каждом шагу́`, Wiktionary `М=`); then `slf_convert --pack`. Not
-added: the second genitive `с краю`, `с боку`, `с полу` (Wiktionary gives only the locative of КРАЙ, БОК, ПОЛ). The
-Russian tests do not change.
+the second locative of ВЕС and ШАГ (`на весу́`, `на каждом шагу́`, Wiktionary `М=`); then `slf_convert --pack`. The
+second genitive of КРАЙ, БОК, ПОЛ (`с краю`, `с боку на бок`, `с полу`, `женского полу`; Wiktionary gives only the
+locative, the user decided to add it). The canon of mapost `kak` changed (`полу` 2,рд). An oborot `что за` was tried and
+removed: mapost `Rule_CHTO_ZA` makes `что за мальчик` one word КАКОЙ, the oborot broke it and matched `что за нами`.
