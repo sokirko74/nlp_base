@@ -1311,3 +1311,9 @@ by sense.
 `майор Тысячный` (И. Грекова, «Под Новый год»; 38 words of the Russian National Corpus, С фам there): aot had the ordinal
 ТЫСЯЧНЫЙ ЧИСЛ-П only, Wiktionary has no surname. `result/surname_tysyachny_rnc.slf` adds ТЫСЯЧНЫЙ С фам,од with the
 adjectival paradigm of БОСОЙ (stress on the first syllable); no new flexia model, no weight in StatData (as БОСОЙ).
+
+## ВО ЧАСТ, ВО МЕЖД (2026-12-13)
+The colloquial particle `во` (= `вот`: `Во как надо делать!`, `Я тебя во как люблю`) and the interjection `во`
+(`Во, какого сома поймали!`, `самомнение -- во!`), Wiktionary `{{part ru}}`, `{{interj ru}}`; the Russian National
+Corpus 30 (ЧАСТ there). `result/vo_particle_interj_rnc.slf`; StatData.txt: `* ВО ЧАСТ 1`, `* ВО МЕЖД 1` against ВО
+ПРЕДЛ 100000 (the rule of the rare homonyms of frequent words); the Russian tests do not change.

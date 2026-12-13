@@ -1,0 +1,6 @@
+=====
+// во {{part ru}} (= вот: Во как надо делать!), the Russian National Corpus; StatData: ВО ПРЕДЛ 100000 : ВО ЧАСТ 1
+во PARTICLE
+=====
+// во {{interj ru}} (Во, какого сома поймали!; Во, правильно!), the Russian National Corpus; StatData: ВО ПРЕДЛ 100000 : ВО МЕЖД 1
+во INT
