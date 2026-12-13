@@ -7,6 +7,8 @@ gramcode of the second genitive (AC: mas,sg,gen,2) with the same stress. The lem
 has `Р=` (the second genitive) and the first version of the Russian National Corpus marks the form as the genitive
 (2026-12-08); РАЗ (`ни разу`: a phraseologism in Wiktionary, the user decided to add it, 2026-12-08). The other
 forms of the corpus (`с голоду`, `до зарезу`, `с перепугу`) are phraseologisms in Wiktionary and are not added. An animate homonym (ДУХ the being) gets no second genitive.
+- the second locative `на весу́`, `на (каждом) шагу́` (2026-12-13): Wiktionary `М=`, the corpus 21 `пр`; the form of
+the dative gets the gramcode AH (mas,sg,prp,2) with the stress on the ending (as САД `в саду́`).
 The 22 nouns of `add_second_genitive.py` (2026-11-01) got it before. A lemma gets its own copy of the endings,
 `slf_convert --pack` merges equal models.
 """
@@ -15,6 +17,16 @@ import json
 
 TARGET = {"ШАГ", "ДУХ", "ЛАД", "КИПЯТОЧЕК", "РАЗ"}
 SECOND_GENITIVE = "AC"
+LOCATIVE_TARGET = {"ВЕС", "ШАГ"}
+SECOND_LOCATIVE = "AH"
+
+
+def add_form(lemma, flexia, accents, k, gramcode, accent):
+    endings = flexia[lemma["f"]]["endings"]
+    flexia.append({"endings": endings + [{**endings[k], "gramcode": gramcode}]})
+    lemma["f"] = len(flexia) - 1
+    accents.append(accents[lemma["a"]] + [accent(accents[lemma["a"]][k])])
+    lemma["a"] = len(accents) - 1
 
 
 def main():
@@ -30,6 +42,13 @@ def main():
         visible["f"], visible["a"], visible["t"] = faithful["f"], faithful["a"], faithful["t"]
         print("ВИДНЫЙ: the short forms")
     for lemma in data["lemmas"]:
+        if lemma["l"] in LOCATIVE_TARGET and "anim" not in codes.get(lemma.get("t", ""), {}).get("g", []):
+            endings = flexia[lemma["f"]]["endings"]
+            if not any(e["gramcode"] == SECOND_LOCATIVE for e in endings):
+                k = [k for k, e in enumerate(endings) if {"mas", "sg", "dat"} <= set(codes[e["gramcode"]]["g"])][0]
+                # the accent is counted from the end of the word: 0 is the ending `у́`
+                add_form(lemma, flexia, accents, k, SECOND_LOCATIVE, lambda a: 0)
+                print(lemma["l"], "the second locative")
         if lemma["l"] not in TARGET or "anim" in codes.get(lemma.get("t", ""), {}).get("g", []):
             continue
         endings = flexia[lemma["f"]]["endings"]

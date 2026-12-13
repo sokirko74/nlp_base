@@ -1,0 +1,40 @@
+=====
+// none of the Russian National Corpus: nouns Толик {{сущ ru m a 3a}}
+$type_grm = anim
+то'лик N mas,sg,nom,name
+то'лики N mas,pl,nom,name
+то'лика N mas,sg,gen,name
+то'ликов N mas,pl,gen,name
+то'лику N mas,sg,dat,name
+то'ликам N mas,pl,dat,name
+то'лика N mas,sg,acc,name
+то'ликов N mas,pl,acc,name
+то'ликом N mas,sg,ins,name
+то'ликами N mas,pl,ins,name
+то'лике N mas,sg,prp,name
+то'ликах N mas,pl,prp,name
+=====
+// none of the Russian National Corpus: nouns Нила {{сущ ru f a}} (баба Нила, Трифонов; no index in Wiktionary, the paradigm of Мила 1a)
+$type_grm = anim
+ни'ла N fem,sg,nom,name
+ни'лы N fem,pl,nom,name
+ни'лы N fem,sg,gen,name
+ни'л N fem,pl,gen,name
+ни'ле N fem,sg,dat,name
+ни'лам N fem,pl,dat,name
+ни'лу N fem,sg,acc,name
+ни'л N fem,pl,acc,name
+ни'лой N fem,sg,ins,name
+ни'лою N fem,sg,ins,name
+ни'лами N fem,pl,ins,name
+ни'ле N fem,sg,prp,name
+ни'лах N fem,pl,prp,name
+=====
+// none of the Russian National Corpus: other короче 3 {{intro ru}}; StatData: КОРОТКИЙ П 100000 : КОРОЧЕ ВВОДН 1
+короче INP
+=====
+// none of the Russian National Corpus: other короче 2 {{interj ru}}; StatData: КОРОТКИЙ П 100000 : КОРОЧЕ МЕЖД 1
+короче INT
+=====
+// none of the Russian National Corpus: other здорово {{interj ru}} (здоро'во = здравствуй: Здорово, дед!); StatData: ЗДОРОВЫЙ КР_ПРИЛ 100000 : ЗДОРОВО МЕЖД 1
+здоро'во INT

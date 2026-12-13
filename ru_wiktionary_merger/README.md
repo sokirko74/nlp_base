@@ -1323,3 +1323,12 @@ Corpus 30 (ЧАСТ there). `result/vo_particle_interj_rnc.slf`; StatData.txt: `
 the weather), Ушаков «в знач. сказуемого безл.»; aot had ТЕМНО, СВЕТЛО, ХОЛОДНО, ТЕПЛО, ДУШНО ПРЕДК but not ТИХО.
 `result/tiho_predic_rnc.slf` adds ТИХО ПРЕДК нст (no weight: a frequent use). The Russian National Corpus: 28 ПРЕДК
 were `none`. The Russian tests do not change.
+
+## The groups of `none` of the Russian National Corpus with 10 words or more (2026-12-13)
+From Wiktionary, `result/rnc_none_wiktionary2.slf`: the names ТОЛИК (`сущ ru m a 3a`) and НИЛА (`сущ ru f a`, no
+index: the paradigm of МИЛА 1a); КОРОЧЕ ВВОДН (`{{intro ru}}`) and КОРОЧЕ МЕЖД (`{{interj ru}}`), StatData: КОРОТКИЙ П
+100000 against them (the rule of the rare homonyms); ЗДОРОВО МЕЖД (`здоро́во` = здравствуй), StatData: ЗДОРОВЫЙ
+КР_ПРИЛ, ЗДОРОВО Н, ПРЕДК, ЧАСТ 100000 : МЕЖД 1 (the homonyms not listed have the weight 1). `rnc_paradigm_fixes.py`:
+the second locative of ВЕС and ШАГ (`на весу́`, `на каждом шагу́`, Wiktionary `М=`); then `slf_convert --pack`. Not
+added: the second genitive `с краю`, `с боку`, `с полу` (Wiktionary gives only the locative of КРАЙ, БОК, ПОЛ). The
+Russian tests do not change.
