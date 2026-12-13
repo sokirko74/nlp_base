@@ -1317,3 +1317,9 @@ The colloquial particle `во` (= `вот`: `Во как надо делать!`
 (`Во, какого сома поймали!`, `самомнение -- во!`), Wiktionary `{{part ru}}`, `{{interj ru}}`; the Russian National
 Corpus 30 (ЧАСТ there). `result/vo_particle_interj_rnc.slf`; StatData.txt: `* ВО ЧАСТ 1`, `* ВО МЕЖД 1` against ВО
 ПРЕДЛ 100000 (the rule of the rare homonyms of frequent words); the Russian tests do not change.
+
+## ТИХО ПРЕДК (2026-12-13)
+`В саду было тихо`, `Стало тихо`: Wiktionary gives `тихо` two senses `{{предик.}}, {{безл.}}` (about the situation and
+the weather), Ушаков «в знач. сказуемого безл.»; aot had ТЕМНО, СВЕТЛО, ХОЛОДНО, ТЕПЛО, ДУШНО ПРЕДК but not ТИХО.
+`result/tiho_predic_rnc.slf` adds ТИХО ПРЕДК нст (no weight: a frequent use). The Russian National Corpus: 28 ПРЕДК
+were `none`. The Russian tests do not change.
