@@ -1333,3 +1333,10 @@ the second locative of ВЕС and ШАГ (`на весу́`, `на каждом 
 second genitive of КРАЙ, БОК, ПОЛ (`с краю`, `с боку на бок`, `с полу`, `женского полу`; Wiktionary gives only the
 locative, the user decided to add it). The canon of mapost `kak` changed (`полу` 2,рд). An oborot `что за` was tried and
 removed: mapost `Rule_CHTO_ZA` makes `что за мальчик` one word КАКОЙ, the oborot broke it and matched `что за нами`.
+
+## Names of the Russian National Corpus (2026-12-13)
+`result/rnc_names.slf`, names and surnames of the characters of the corpus absent from aot and Wiktionary (as the
+surname ТЫСЯЧНЫЙ): НЕМА, КОБА, БАЛА (masculine, the paradigm of СЕМА), НИЗА (МИЛА), ПОНТИЙ (ГЕОРГИЙ), the surnames ДОР
+(as ВЕРН), ГЕРНЕ and РОЗЕ (indeclinable, as МОРЗЕ). No new flexia or accent model. `Атабалы` (Искандер, indeclinable in
+the corpus) was tried and left out: aot has АТАБАЛА with the genitive `Атабалы`, and the indeclinable homonym broke the
+group `дому Атабалы` of synan `12.very_long`.

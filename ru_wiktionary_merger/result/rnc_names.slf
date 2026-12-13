@@ -1,0 +1,103 @@
+=====
+// none of the Russian National Corpus: the name Нема (Нёма, a diminutive of Наум; the corpus 19), the paradigm of Сема
+$type_grm = anim
+не'ма N mas,sg,nom,name
+не'мы N mas,pl,nom,name
+не'мы N mas,sg,gen,name
+не'м N mas,pl,gen,name
+не'ме N mas,sg,dat,name
+не'мам N mas,pl,dat,name
+не'му N mas,sg,acc,name
+не'м N mas,pl,acc,name
+не'мой N mas,sg,ins,name
+не'мою N mas,sg,ins,name
+не'мами N mas,pl,ins,name
+не'ме N mas,sg,prp,name
+не'мах N mas,pl,prp,name
+=====
+// none of the Russian National Corpus: the name Коба (the nickname of Сталин; the corpus 10)
+$type_grm = anim
+ко'ба N mas,sg,nom,name
+ко'бы N mas,pl,nom,name
+ко'бы N mas,sg,gen,name
+ко'б N mas,pl,gen,name
+ко'бе N mas,sg,dat,name
+ко'бам N mas,pl,dat,name
+ко'бу N mas,sg,acc,name
+ко'б N mas,pl,acc,name
+ко'бой N mas,sg,ins,name
+ко'бою N mas,sg,ins,name
+ко'бами N mas,pl,ins,name
+ко'бе N mas,sg,prp,name
+ко'бах N mas,pl,prp,name
+=====
+// none of the Russian National Corpus: the name Бала (Искандер; the corpus 13), the stress on the ending
+$type_grm = anim
+бала' N mas,sg,nom,name
+балы' N mas,pl,nom,name
+балы' N mas,sg,gen,name
+ба'л N mas,pl,gen,name
+бале' N mas,sg,dat,name
+бала'м N mas,pl,dat,name
+балу' N mas,sg,acc,name
+ба'л N mas,pl,acc,name
+бало'й N mas,sg,ins,name
+бало'ю N mas,sg,ins,name
+бала'ми N mas,pl,ins,name
+бале' N mas,sg,prp,name
+бала'х N mas,pl,prp,name
+=====
+// none of the Russian National Corpus: the name Низа (Булгаков, «Мастер и Маргарита»; the corpus 17), the paradigm of Мила
+$type_grm = anim
+ни'за N fem,sg,nom,name
+ни'зы N fem,pl,nom,name
+ни'зы N fem,sg,gen,name
+ни'з N fem,pl,gen,name
+ни'зе N fem,sg,dat,name
+ни'зам N fem,pl,dat,name
+ни'зу N fem,sg,acc,name
+ни'з N fem,pl,acc,name
+ни'зой N fem,sg,ins,name
+ни'зою N fem,sg,ins,name
+ни'зами N fem,pl,ins,name
+ни'зе N fem,sg,prp,name
+ни'зах N fem,pl,prp,name
+=====
+// none of the Russian National Corpus: the name Понтий (Понтий Пилат; the corpus 13), the paradigm of Георгий
+$type_grm = anim
+по'нтий N mas,sg,nom,name
+по'нтии N mas,pl,nom,name
+по'нтия N mas,sg,gen,name
+по'нтиев N mas,pl,gen,name
+по'нтию N mas,sg,dat,name
+по'нтиям N mas,pl,dat,name
+по'нтия N mas,sg,acc,name
+по'нтиев N mas,pl,acc,name
+по'нтием N mas,sg,ins,name
+по'нтиями N mas,pl,ins,name
+по'нтии N mas,sg,prp,name
+по'нтиях N mas,pl,prp,name
+=====
+// none of the Russian National Corpus: the surname Дор (Игорь Васильевич Дор, the corpus 10: Дор, Дора, Доре), as Верн
+$type_grm = anim,surname
+до'р N mas,sg,nom
+до'ры N mas,fem,pl,nom
+до'ра N mas,sg,gen
+до'ров N mas,fem,pl,gen
+до'ру N mas,sg,dat
+до'рам N mas,fem,pl,dat
+до'ра N mas,sg,acc
+до'ров N mas,fem,pl,acc
+до'ром N mas,sg,ins
+до'рами N mas,fem,pl,ins
+до'ре N mas,sg,prp
+до'рах N mas,fem,pl,prp
+до'р N fem,0
+=====
+// none of the Russian National Corpus: the surname Герне (лейтенант Герне, Гроссман; the corpus 19), indeclinable as Морзе
+$type_grm = anim,surname
+ге'рне N mas,fem,0
+=====
+// none of the Russian National Corpus: the surname Розе (солдат Розе, Гроссман; the corpus 12), indeclinable as Морзе
+$type_grm = anim,surname
+ро'зе N mas,fem,0
