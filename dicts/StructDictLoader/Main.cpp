@@ -44,19 +44,20 @@ int main(int argc, const char** argv)
 	catch (const CExpc& c)
 	{
 		LOGE << c.what() << std::endl;
+		return 1;
 	}
 	catch (const article_parse_error& c)
 	{
 		auto a = c.what();
 		LOGE << a << std::endl;
+		return 1;
 	}
 	catch (const std::exception& ex)
 	{
 		auto a = ex.what();
 		LOGE << a << std::endl;
+		return 1;
 	}
-
-
-
+	return 0;
 }
 
