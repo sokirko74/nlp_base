@@ -5046,7 +5046,7 @@
         "differences": "V 2p,act,imp,pl: -ИТЕ / -ЬТЕ | V 2p,act,imp,sg: -И / -Ь",
         "comment": "the imperative наплюни of the template {{гл ru 3aСВ}} against наплюнь: all voices -ь against the template; corpus наплюнь(те) 50 : наплюни(те) 0; Claude: наплюнь (check_3a_imperatives.py, result/3a_imperatives.tsv)",
         "wiktionary_fix": "наплюнуть: заменить шаблон на\n{{гл ru 3a-гСВ\n|основа=наплю́н\n|основа1=\n|слоги={{по-слогам|наплю́нуть}}\n|2в=\n|НП=1\n|соотв=\n}}\n({{гл ru 3aСВ}} → {{гл ru 3a-гСВ}})",
-        "wiktionary_status": ""
+        "wiktionary_status": "отправлено"
     },
     {
         "lemma": "НАСЛЫШАТЬСЯ",
@@ -5073,7 +5073,7 @@
         "differences": "V 2p,act,imp,pl: -ИТЕСЬ / -ЬТЕСЬ | V 2p,act,imp,sg: -ИСЬ / -ЬСЯ",
         "comment": "the imperative насунись of the template {{гл ru 3a-сяСВ}} against насунься: no form in the corpus, by the base verb (клюнь, дунь, сунь); corpus насунься(те) 2 : насунись(те) 0; Claude: насунься (check_3a_imperatives.py, result/3a_imperatives.tsv)",
         "wiktionary_fix": "насунуться: заменить шаблон на\n{{гл ru 3a-г-сяСВ\n|слоги={{по-слогам|на|су́|нуть|ся}}\n|основа=насу́н\n|основа1=\n|основа2=\n}}\n({{гл ru 3a-сяСВ}} → {{гл ru 3a-г-сяСВ}})",
-        "wiktionary_status": ""
+        "wiktionary_status": "отправлено"
     },
     {
         "lemma": "НАУДИТЬСЯ",
@@ -5100,7 +5100,7 @@
         "differences": "V 2p,act,imp,pl: -ЙТЕСЬ / -ЬТЕСЬ | V 2p,act,imp,sg: -ЙСЯ / -ЬСЯ",
         "comment": "the imperative обасурманйся обасурманйтесь of Wiktionary against обасурманься обасурманьтесь of aot, wiktionary error: й after a consonant (imperatives.tsv)",
         "wiktionary_fix": "обасурманиться: заменить шаблон на\n{{гл ru 4a-ь-сяСВ\n|основа=обасурма́н\n|основа1=\n|слоги={{по слогам|обасурма́ниться}}\n|НП=1\n|соотв=обасурма́ниваться\n}}\n({{гл ru 4a-сяСВ}} → {{гл ru 4a-ь-сяСВ}} (повелительное обасурманься))",
-        "wiktionary_status": ""
+        "wiktionary_status": "отправлено"
     },
     {
         "lemma": "ОБДУНУТЬ",
@@ -5109,7 +5109,7 @@
         "differences": "V 2p,act,imp,pl: -ИТЕ / -ЬТЕ | V 2p,act,imp,sg: -И / -Ь",
         "comment": "the imperative обдуни of the template {{гл ru 3aСВ}} against обдунь: no form in the corpus, by the base verb (клюнь, дунь, сунь); corpus обдунь(те) 0 : обдуни(те) 0; Claude: обдунь (check_3a_imperatives.py, result/3a_imperatives.tsv)",
         "wiktionary_fix": "обдунуть: заменить шаблон на\n{{гл ru 3a-гСВ\n|основа=обду́н\n|основа1=\n|слоги={{по-слогам|об|ду́|нуть}}\n|НП=\n|соотв=\n}}\n({{гл ru 3aСВ}} → {{гл ru 3a-гСВ}})",
-        "wiktionary_status": ""
+        "wiktionary_status": "отправлено"
     },
     {
         "lemma": "ОБЕЗВОДИТЬ",
@@ -5181,7 +5181,7 @@
         "differences": "V 2p,act,imp,pl: -ИТЕ / -ЬТЕ | V 2p,act,imp,sg: -И / -Ь",
         "comment": "the imperative образуми образумите of Wiktionary against образумь образумьте of aot, flibusta: the form of aot (imperatives.tsv)",
         "wiktionary_fix": "образумить: заменить шаблон на\n{{гл ru 4a-л-ьСВ\n|основа=образу́м\n|слоги={{по-слогам|образу́мить}}\n|соотв=[[образумливать]], [[образумлять]]\n}}\n({{гл ru 4a-лСВ}} → {{гл ru 4a-л-ьСВ}} (повелительное образумь))",
-        "wiktionary_status": ""
+        "wiktionary_status": "отправлено"
     },
     {
         "lemma": "ОБРЕШЕТИТЬ",
@@ -5217,7 +5217,7 @@
         "differences": "V 2p,act,imp,pl: -ДИТЕ / -ДЬТЕ | V 2p,act,imp,sg: -ДИ / -ДЬ",
         "comment": "the imperative оглади огладите of Wiktionary against огладь огладьте of aot, flibusta: the form of aot (imperatives.tsv)",
         "wiktionary_fix": "огладить: заменить шаблон на\n{{гл ru 4a-т-ьСВ\n|основа=огла́д\n|основа1=огла́ж\n|слоги={{по-слогам|огла́дить}}\n|2в=\n|НП=\n|соотв=\n}}\n({{гл ru 4a-тСВ}} → {{гл ru 4a-т-ьСВ}} (повелительное огладь))",
-        "wiktionary_status": ""
+        "wiktionary_status": "отправлено"
     },
     {
         "lemma": "ОЗАБОТИТЬ",
@@ -5226,7 +5226,7 @@
         "differences": "V 2p,act,imp,pl: -ТИТЕ / -ТЬТЕ | V 2p,act,imp,sg: -ТИ / -ТЬ",
         "comment": "the imperative озаботи озаботите of Wiktionary against озаботь озаботьте of aot, flibusta: the form of aot (imperatives.tsv)",
         "wiktionary_fix": "озаботить: заменить шаблон на\n{{гл ru 4a-т-ьСВ\n|основа=озабо́т\n|основа1=озабо́ч\n|слоги={{по-слогам|озабо́тить}}\n|2в=\n|НП=\n|соотв=\n}}\n({{гл ru 4a-тСВ}} → {{гл ru 4a-т-ьСВ}} (повелительное озаботь))",
-        "wiktionary_status": ""
+        "wiktionary_status": "отправлено"
     },
     {
         "lemma": "ОЗНАКОМИТЬ",
@@ -5235,7 +5235,7 @@
         "differences": "V 2p,act,imp,pl: -ИТЕ / -ЬТЕ | V 2p,act,imp,sg: -И / -Ь",
         "comment": "the imperative ознакоми ознакомите of Wiktionary against ознакомь ознакомьте of aot, flibusta: the form of aot (imperatives.tsv)",
         "wiktionary_fix": "ознакомить: заменить шаблон на\n{{гл ru 4a-л-ьСВ\n|основа=ознако́м\n|слоги={{по-слогам|ознако́мить}}\n|соотв=ознакомлять, знакомить\n}}\n({{гл ru 4a-лСВ}} → {{гл ru 4a-л-ьСВ}} (повелительное ознакомь))",
-        "wiktionary_status": ""
+        "wiktionary_status": "отправлено"
     },
     {
         "lemma": "ОКОНФУЗИТЬ",
@@ -5289,7 +5289,7 @@
         "differences": "V 2p,act,imp,pl: -ДИТЕ / -ДЬТЕ | V 2p,act,imp,sg: -ДИ / -ДЬ",
         "comment": "the imperative отглади отгладите of Wiktionary against отгладь отгладьте of aot, flibusta: the form of aot (imperatives.tsv)",
         "wiktionary_fix": "отгладить: заменить шаблон на\n{{гл ru 4a-т-ьСВ\n|основа=отгла́д\n|основа1=отгла́ж\n|слоги={{по-слогам|от|гла́|дить}}\n|2в=\n|НП=\n|соотв=\n}}\n({{гл ru 4a-тСВ}} → {{гл ru 4a-т-ьСВ}} (повелительное отгладь))",
-        "wiktionary_status": ""
+        "wiktionary_status": "отправлено"
     },
     {
         "lemma": "ОТЖИЛИТЬ",
@@ -5316,7 +5316,7 @@
         "differences": "V 2p,act,imp,pl: -ДИТЕ / -ДЬТЕ | V 2p,act,imp,sg: -ДИ / -ДЬ",
         "comment": "the imperative отлади отладите of Wiktionary against отладь отладьте of aot, flibusta: the form of aot (imperatives.tsv)",
         "wiktionary_fix": "отладить: заменить шаблон на\n{{гл ru 4a-т-ьСВ\n|основа=отла́д\n|основа1=отла́ж\n|слоги={{по-слогам|от|ла́|дить}}\n|2в=\n|НП=\n|соотв=\n}}\n({{гл ru 4a-тСВ}} → {{гл ru 4a-т-ьСВ}} (повелительное отладь))",
-        "wiktionary_status": ""
+        "wiktionary_status": "отправлено"
     },
     {
         "lemma": "ОТЛАЗИТЬ",
@@ -5352,7 +5352,7 @@
         "differences": "V 2p,act,imp,pl: -ИТЕ / -ЬТЕ | V 2p,act,imp,sg: -И / -Ь",
         "comment": "the imperative отхлыни of the template {{гл ru 3aСВ}} against отхлынь: all voices -ь against the template; corpus отхлынь(те) 40 : отхлыни(те) 0; Claude: отхлынь (check_3a_imperatives.py, result/3a_imperatives.tsv)",
         "wiktionary_fix": "отхлынуть: заменить шаблон на\n{{гл ru 3a-гСВ\n|основа=отхлы́н\n|основа1=\n|слоги={{по-слогам|отхлы́нуть}}\n|2в=\n|НП=1\n|соотв=\n}}\n({{гл ru 3aСВ}} → {{гл ru 3a-гСВ}})",
-        "wiktionary_status": ""
+        "wiktionary_status": "отправлено"
     },
     {
         "lemma": "ОТЪЕЗДИТЬСЯ",
@@ -5370,7 +5370,7 @@
         "differences": "V 2p,act,imp,pl: -ЙТЕСЬ / -ЬТЕСЬ | V 2p,act,imp,sg: -ЙСЯ / -ЬСЯ",
         "comment": "the imperative ощетинйся ощетинйтесь of Wiktionary against ощетинься ощетиньтесь of aot, wiktionary error: й after a consonant (imperatives.tsv)",
         "wiktionary_fix": "ощетиниться: заменить шаблон на\n{{гл ru 4a-ь-сяСВ\n|основа=ощети́н\n|основа1=\n|слоги={{по-слогам|ощети́ниться}}\n|НП=1\n|соотв=\n}}\n({{гл ru 4a-сяСВ}} → {{гл ru 4a-ь-сяСВ}} (повелительное ощетинься))",
-        "wiktionary_status": ""
+        "wiktionary_status": "отправлено"
     },
     {
         "lemma": "ПАЛУБИТЬ",
@@ -5388,7 +5388,7 @@
         "differences": "V 2p,act,imp,pl: -ЬТЕСЬ / -ИТЕСЬ | V 2p,act,imp,sg: -ЬСЯ / -ИСЬ",
         "comment": "the imperative перемолвься перемолвьтесь of Wiktionary against перемолвись перемолвитесь of aot, flibusta: the form of aot (imperatives.tsv)",
         "wiktionary_fix": "перемолвиться: заменить шаблон на\n{{гл ru 4a-л-и-сяСВ\n|основа=перемо́лв\n|слоги={{по-слогам|перемо́лвиться}}\n|НП=1\n|соотв=\n}}\n({{гл ru 4a-л-сяСВ}} → {{гл ru 4a-л-и-сяСВ}} (повелительное перемолвись))",
-        "wiktionary_status": ""
+        "wiktionary_status": "отправлено"
     },
     {
         "lemma": "ПЕРЕПАКОСТИТЬСЯ",
@@ -5406,7 +5406,7 @@
         "differences": "V 2p,act,imp,pl: -ИТЕ / -ЬТЕ | V 2p,act,imp,sg: -И / -Ь",
         "comment": "the imperative переплюни of the template {{гл ru 3aСВ}} against переплюнь: all voices -ь against the template; corpus переплюнь(те) 55 : переплюни(те) 1; Claude: переплюнь (check_3a_imperatives.py, result/3a_imperatives.tsv)",
         "wiktionary_fix": "переплюнуть: заменить шаблон на\n{{гл ru 3a-гСВ\n|основа=переплю́н\n|основа1=\n|слоги={{по-слогам|переплю́нуть}}\n|2в=\n|НП=\n|соотв=\n}}\n({{гл ru 3aСВ}} → {{гл ru 3a-гСВ}})",
-        "wiktionary_status": ""
+        "wiktionary_status": "отправлено"
     },
     {
         "lemma": "ПЕРЕСУНУТЬ",
@@ -5415,7 +5415,7 @@
         "differences": "V 2p,act,imp,pl: -ИТЕ / -ЬТЕ | V 2p,act,imp,sg: -И / -Ь",
         "comment": "the imperative пересуни of the template {{гл ru 3aСВ}} against пересунь: all voices -ь against the template; corpus пересунь(те) 9 : пересуни(те) 0; Claude: пересунь (check_3a_imperatives.py, result/3a_imperatives.tsv)",
         "wiktionary_fix": "пересунуть: заменить шаблон на\n{{гл ru 3a-гСВ\n|основа=пересу́н\n|основа1=\n|слоги={{по-слогам|пересу́нуть}}\n|2в=\n|НП=\n|соотв=\n}}\n({{гл ru 3aСВ}} → {{гл ru 3a-гСВ}})",
-        "wiktionary_status": ""
+        "wiktionary_status": "отправлено"
     },
     {
         "lemma": "ПЕРЕУПОРЯДОЧИТЬ",
@@ -5433,7 +5433,7 @@
         "differences": "V 2p,act,imp,pl: -ЙТЕСЬ / -ИТЕСЬ | V 2p,act,imp,sg: -ЙСЯ / -ИСЬ",
         "comment": "the imperative перечислйся перечислйтесь of Wiktionary against перечислись перечислитесь of aot, wiktionary error: й after a consonant (imperatives.tsv)",
         "wiktionary_fix": "перечислиться: заменить шаблон на\n{{гл ru 4a-и-сяСВ\n|основа=перечи́сл\n|слоги={{по-слогам|пе|ре|чи́с|ли|ться}}\n|НП=1\n|соотв=\n}}\n({{гл ru 4a-сяСВ}} → {{гл ru 4a-и-сяСВ}} (повелительное перечислись))",
-        "wiktionary_status": ""
+        "wiktionary_status": "отправлено"
     },
     {
         "lemma": "ПОВАДИТЬ",
@@ -5478,7 +5478,7 @@
         "differences": "V 2p,act,imp,pl: -ЙТЕСЬ / -ЬТЕСЬ | V 2p,act,imp,sg: -ЙСЯ / -ЬСЯ",
         "comment": "the imperative подрумянйся подрумянйтесь of Wiktionary against подрумянься подрумяньтесь of aot, wiktionary error: й after a consonant (imperatives.tsv)",
         "wiktionary_fix": "подрумяниться: заменить шаблон на\n{{гл ru 4a-ь-сяСВ\n|основа=подрумя́н\n|основа1=\n|слоги={{по-слогам|подрумя́ниться}}\n|НП=1\n|соотв=\n}}\n({{гл ru 4a-сяСВ}} → {{гл ru 4a-ь-сяСВ}} (повелительное подрумянься))",
-        "wiktionary_status": ""
+        "wiktionary_status": "отправлное"
     },
     {
         "lemma": "ПОЕЛОЗИТЬ",
@@ -5496,7 +5496,7 @@
         "differences": "V 2p,act,imp,pl: -ЙТЕСЬ / -ЬТЕСЬ | V 2p,act,imp,sg: -ЙСЯ / -ЬСЯ",
         "comment": "the imperative пожеманйся пожеманйтесь of Wiktionary against пожеманься пожеманьтесь of aot, wiktionary error: й after a consonant (imperatives.tsv)",
         "wiktionary_fix": "пожеманиться: заменить шаблон на\n{{гл ru 4a-ь-сяСВ\n|основа=пожема́н\n|слоги={{по-слогам|пожема́ниться}}\n|соотв=жема́ниться\n}}\n({{гл ru 4a-сяСВ}} → {{гл ru 4a-ь-сяСВ}} (повелительное пожеманься))",
-        "wiktionary_status": ""
+        "wiktionary_status": "отправлено"
     },
     {
         "lemma": "ПОМЕРЕЩИТЬСЯ",
@@ -5523,7 +5523,7 @@
         "differences": "V 2p,act,imp,pl: -ЗИТЕ / -ЗЬТЕ | V 2p,act,imp,sg: -ЗИ / -ЗЬ",
         "comment": "the imperative поморози поморозите of Wiktionary against поморозь поморозьте of aot, flibusta: the form of aot (imperatives.tsv)",
         "wiktionary_fix": "поморозить: заменить шаблон на\n{{гл ru 4a-т-ьСВ\n|основа=поморо́з\n|основа1=поморо́ж\n|слоги={{по-слогам|поморо́зить}}\n|2в=\n|НП=\n|соотв=\n}}\n({{гл ru 4a-тСВ}} → {{гл ru 4a-т-ьСВ}} (повелительное поморозь))",
-        "wiktionary_status": ""
+        "wiktionary_status": "отправлено"
     },
     {
         "lemma": "ПОМУРАВИТЬ",
@@ -5577,7 +5577,7 @@
         "differences": "V 2p,act,imp,pl: -ИТЕ / -ЬТЕ | V 2p,act,imp,sg: -И / -Ь",
         "comment": "the imperative потрафи потрафите of Wiktionary against потрафь потрафьте of aot, flibusta: the form of aot (imperatives.tsv)",
         "wiktionary_fix": "потрафить: заменить шаблон на\n{{гл ru 4a-л-ьСВ\n|основа=потра́ф\n|слоги={{по-слогам|по|тра́|фить}}\n|НП=1\n|соотв=[[трафить]], [[потрафлять]]\n}}\n({{гл ru 4a-лСВ}} → {{гл ru 4a-л-ьСВ}} (повелительное потрафь))",
-        "wiktionary_status": ""
+        "wiktionary_status": "отправлено"
     },
     {
         "lemma": "ПОТУРЧИТЬСЯ",
@@ -5595,7 +5595,7 @@
         "differences": "V 2p,act,imp,pl: -ИТЕ / -ЬТЕ | V 2p,act,imp,sg: -И / -Ь",
         "comment": "the imperative поубави поубавите of Wiktionary against поубавь поубавьте of aot, flibusta: the form of aot (imperatives.tsv)",
         "wiktionary_fix": "поубавить: заменить шаблон на\n{{гл ru 4a-л-ьСВ\n|основа=поуба́в\n|слоги={{по-слогам|поуба́вить}}\n|2в=\n|НП=\n|соотв=\n}}\n({{гл ru 4a-лСВ}} → {{гл ru 4a-л-ьСВ}} (повелительное поубавь))",
-        "wiktionary_status": ""
+        "wiktionary_status": "отправлено"
     },
     {
         "lemma": "ПРЕМИНУТЬ",
@@ -5604,7 +5604,7 @@
         "differences": "V 2p,act,imp,pl: -ЬТЕ / -ИТЕ | V 2p,act,imp,sg: -Ь / -И",
         "comment": "the imperative преминь преминьте of Wiktionary against премини премините of aot, flibusta: the form of aot (imperatives.tsv)",
         "wiktionary_fix": "проверить: the imperative преминь преминьте of Wiktionary against премини премините of aot, flibusta: the form of aot",
-        "wiktionary_status": ""
+        "wiktionary_status": "нет шаблона"
     },
     {
         "lemma": "ПРИВАДИТЬ",
@@ -5667,7 +5667,7 @@
         "differences": "V 2p,act,imp,pl: -ЙТЕ / -ЬТЕ | V 2p,act,imp,sg: -Й / -Ь",
         "comment": "the imperative пришпорй пришпорйте of Wiktionary against пришпорь пришпорьте of aot, wiktionary error: й after a consonant (imperatives.tsv)",
         "wiktionary_fix": "пришпорить: заменить шаблон на\n{{гл ru 4a-ьСВ\n|основа=пришпо́р\n|слоги={{по-слогам|при|шпо́|рить}}\n|соотв=пришпо́ривать\n|дореф=\n}}\n({{гл ru 4a-гСВ}} → {{гл ru 4a-ьСВ}} (повелительное пришпорь))",
-        "wiktionary_status": ""
+        "wiktionary_status": "отправлено"
     },
     {
         "lemma": "ПРОБРЕДИТЬ",
@@ -5694,7 +5694,7 @@
         "differences": "V 2p,act,imp,pl: -ДИТЕ / -ДЬТЕ | V 2p,act,imp,sg: -ДИ / -ДЬ",
         "comment": "the imperative проглади прогладите of Wiktionary against прогладь прогладьте of aot, flibusta: the form of aot (imperatives.tsv)",
         "wiktionary_fix": "прогладить: заменить шаблон на\n{{гл ru 4a-т-ьСВ\n|основа=прогла́д\n|основа1=прогла́ж\n|слоги={{по-слогам|прогла́дить}}\n|соотв=проглаживать\n}}\n({{гл ru 4a-тСВ}} → {{гл ru 4a-т-ьСВ}} (повелительное прогладь))",
-        "wiktionary_status": ""
+        "wiktionary_status": "отправлено"
     },
     {
         "lemma": "ПРОЕЗДИТЬСЯ",
@@ -5712,7 +5712,7 @@
         "differences": "V 2p,act,imp,pl: -ЙТЕСЬ / -ЬТЕСЬ | V 2p,act,imp,sg: -ЙСЯ / -ЬСЯ",
         "comment": "the imperative прожирйся прожирйтесь of Wiktionary against прожирься прожирьтесь of aot, wiktionary error: й after a consonant (imperatives.tsv)",
         "wiktionary_fix": "прожириться: заменить шаблон на\n{{гл ru 4a-ь-сяСВ\n|основа=прожи́р\n|слоги={{по-слогам|прожи́риться}}\n|НП=1\n|соотв=\n}}\n({{гл ru 4a-сяСВ}} → {{гл ru 4a-ь-сяСВ}} (повелительное прожирься))",
-        "wiktionary_status": ""
+        "wiktionary_status": "отправлено"
     },
     {
         "lemma": "ПРОКАНИТЕЛИТЬСЯ",
@@ -5721,7 +5721,7 @@
         "differences": "V 2p,act,imp,pl: -ЙТЕСЬ / -ЬТЕСЬ | V 2p,act,imp,sg: -ЙСЯ / -ЬСЯ",
         "comment": "the imperative проканителйся проканителйтесь of Wiktionary against проканителься проканительтесь of aot, wiktionary error: й after a consonant (imperatives.tsv)",
         "wiktionary_fix": "проканителиться: заменить шаблон на\n{{гл ru 4a-ь-сяСВ\n|основа=проканите́л\n|основа1=\n|слоги={{по-слогам|проканите́литься}}\n|НП=1\n|соотв=\n}}\n({{гл ru 4a-сяСВ}} → {{гл ru 4a-ь-сяСВ}} (повелительное проканителься))",
-        "wiktionary_status": ""
+        "wiktionary_status": "отправлено"
     },
     {
         "lemma": "ПРОКЛЮНУТЬ",
@@ -5730,7 +5730,7 @@
         "differences": "V 2p,act,imp,pl: -ИТЕ / -ЬТЕ | V 2p,act,imp,sg: -И / -Ь",
         "comment": "the imperative проклюни of the template {{гл ru 3aСВ}} against проклюнь: no form in the corpus, by the base verb (клюнь, дунь, сунь); corpus проклюнь(те) 1 : проклюни(те) 0; Claude: проклюнь (check_3a_imperatives.py, result/3a_imperatives.tsv)",
         "wiktionary_fix": "проклюнуть: заменить шаблон на\n{{гл ru 3a-гСВ\n|основа=проклю́н\n|основа1=\n|слоги={{по-слогам|проклю́нуть}}\n|2в=\n|НП=\n|соотв=\n}}\n({{гл ru 3aСВ}} → {{гл ru 3a-гСВ}})",
-        "wiktionary_status": ""
+        "wiktionary_status": "отправлено"
     },
     {
         "lemma": "ПРОНЯНЧИТЬ",
@@ -5775,7 +5775,7 @@
         "differences": "V 2p,act,imp,pl: -ЙТЕСЬ / -ЬТЕСЬ | V 2p,act,imp,sg: -ЙСЯ / -ЬСЯ",
         "comment": "the imperative прорезинйся прорезинйтесь of Wiktionary against прорезинься прорезиньтесь of aot, wiktionary error: й after a consonant (imperatives.tsv)",
         "wiktionary_fix": "прорезиниться: заменить шаблон на\n{{гл ru 4a-ь-сяСВ\n|основа=прорези́н\n|основа1=\n|слоги={{по-слогам|прорези́ниться}}\n|НП=\n|соотв=\n}}\n({{гл ru 4a-сяСВ}} → {{гл ru 4a-ь-сяСВ}} (повелительное прорезинься))",
-        "wiktionary_status": ""
+        "wiktionary_status": "отправлено"
     },
     {
         "lemma": "ПРОРЖАВИТЬ",
@@ -5892,7 +5892,7 @@
         "differences": "V 2p,act,imp,pl: -ДЬТЕСЬ / -ДИТЕСЬ | V 2p,act,imp,sg: -ДЬСЯ / -ДИСЬ",
         "comment": "the imperative сгрудься сгрудьтесь of Wiktionary against сгрудись сгрудитесь of aot, flibusta: the form of aot (imperatives.tsv)",
         "wiktionary_fix": "сгрудиться: заменить шаблон на\n{{гл ru 4a-т-и-сяСВ\n|основа=сгру́д\n|основа1=сгру́ж\n|слоги={{по-слогам|сгру́|дить|ся}} и {{по-слогам|сгру|ди́ть|ся}}\n|соотв=сгру́живаться\n}}\n({{гл ru 4a-т-сяСВ}} → {{гл ru 4a-т-и-сяСВ}} (повелительное сгрудись))",
-        "wiktionary_status": ""
+        "wiktionary_status": "примеры во флибусте не убеждают"
     },
     {
         "lemma": "СДВОИТЬСЯ",
@@ -5910,7 +5910,7 @@
         "differences": "V 2p,act,imp,pl: -ИТЕ / -ЬТЕ | V 2p,act,imp,sg: -И / -Ь",
         "comment": "the imperative сдуни of the template {{гл ru 3aСВ}} against сдунь: all voices -ь against the template; corpus сдунь(те) 25 : сдуни(те) 0; Claude: сдунь (check_3a_imperatives.py, result/3a_imperatives.tsv)",
         "wiktionary_fix": "сдунуть: заменить шаблон на\n{{гл ru 3a-гСВ\n|основа=сду́н\n|основа1=\n|слоги={{по-слогам|сду́нуть}}\n|2в=\n|НП=\n|соотв=\n}}\n({{гл ru 3aСВ}} → {{гл ru 3a-гСВ}})",
-        "wiktionary_status": ""
+        "wiktionary_status": "отправлено"
     },
     {
         "lemma": "СКОНФУЗИТЬ",
@@ -5937,7 +5937,7 @@
         "differences": "V 2p,act,imp,pl: -ТИТЕСЬ / -ТЬТЕСЬ | V 2p,act,imp,sg: -ТИСЬ / -ТЬСЯ",
         "comment": "the imperative скопытись скопытитесь of Wiktionary against скопыться скопытьтесь of aot, flibusta: the form of aot (imperatives.tsv)",
         "wiktionary_fix": "проверить: the imperative скопытись скопытитесь of Wiktionary against скопыться скопытьтесь of aot, flibusta: the form of aot",
-        "wiktionary_status": ""
+        "wiktionary_status": "нет шаблона"
     },
     {
         "lemma": "СЛУКАВИТЬ",
@@ -5964,7 +5964,7 @@
         "differences": "V 2p,act,imp,pl: -ИТЕ / -ЬТЕ | V 2p,act,imp,sg: -И / -Ь",
         "comment": "the imperative сопостави сопоставите of Wiktionary against сопоставь сопоставьте of aot, flibusta: the form of aot (imperatives.tsv)",
         "wiktionary_fix": "сопоставить: заменить шаблон на\n{{гл ru 4a-л-ьСВ\n|основа=сопоста́в\n|слоги={{по-слогам|со|по|ста́|вить}}\n|соотв=сопоставлять\n}}\n({{гл ru 4a-лСВ}} → {{гл ru 4a-л-ьСВ}} (повелительное сопоставь))",
-        "wiktionary_status": ""
+        "wiktionary_status": "отправлено"
     },
     {
         "lemma": "СПЛЮНУТЬ",
@@ -5973,7 +5973,7 @@
         "differences": "V 2p,act,imp,pl: -ИТЕ / -ЬТЕ | V 2p,act,imp,sg: -И / -Ь",
         "comment": "the imperative сплюни of the template {{гл ru 3aСВ}} against сплюнь: all voices -ь against the template; corpus сплюнь(те) 655 : сплюни(те) 0; Claude: сплюнь (check_3a_imperatives.py, result/3a_imperatives.tsv)",
         "wiktionary_fix": "сплюнуть: заменить шаблон на\n{{гл ru 3a-гСВ\n|основа=сплю́н\n|слоги={{по-слогам|сплю́|нуть}}\n|соотв=[[сплёвывать]]\n|НП=\n}}\n({{гл ru 3aСВ}} → {{гл ru 3a-гСВ}})",
-        "wiktionary_status": ""
+        "wiktionary_status": "отправлено"
     },
     {
         "lemma": "СПРОКАЗИТЬ",
@@ -5991,7 +5991,7 @@
         "differences": "V 2p,act,imp,pl: -ИТЕ / -ЬТЕ | V 2p,act,imp,sg: -И / -Ь",
         "comment": "the imperative строни of the template {{гл ru 3aСВ}} against стронь: all voices -ь against the template; corpus стронь(те) 59 : строни(те) 0; Claude: стронь (check_3a_imperatives.py, result/3a_imperatives.tsv)",
         "wiktionary_fix": "стронуть: заменить шаблон на\n{{гл ru 3a-гСВ\n|основа=стро́н\n|основа1=\n|слоги={{по-слогам|стро́|нуть}}\n|соотв=страгивать\n}}\n({{гл ru 3aСВ}} → {{гл ru 3a-гСВ}})",
-        "wiktionary_status": ""
+        "wiktionary_status": "отправлено"
     },
     {
         "lemma": "СТРОНУТЬСЯ",
@@ -6009,7 +6009,7 @@
         "differences": "V 2p,act,imp,pl: -ЬТЕ / -ИТЕ | V 2p,act,imp,sg: -Ь / -И",
         "comment": "the imperative струнь струньте of Wiktionary against струни струните of aot, flibusta: the form of aot (imperatives.tsv)",
         "wiktionary_fix": "проверить: the imperative струнь струньте of Wiktionary against струни струните of aot, flibusta: the form of aot",
-        "wiktionary_status": ""
+        "wiktionary_status": "отправлено"
     },
     {
         "lemma": "СХЛЫНУТЬ",
@@ -6018,7 +6018,7 @@
         "differences": "V 2p,act,imp,pl: -ИТЕ / -ЬТЕ | V 2p,act,imp,sg: -И / -Ь",
         "comment": "the imperative схлыни of the template {{гл ru 3aСВ}} against схлынь: all voices -ь against the template; corpus схлынь(те) 17 : схлыни(те) 5; Claude: схлынь (check_3a_imperatives.py, result/3a_imperatives.tsv)",
         "wiktionary_fix": "схлынуть: заменить шаблон на\n{{гл ru 3a-гСВ\n|основа=схлы́н\n|основа1=\n|слоги={{по-слогам|схлы́нуть}}\n|соотв=\n|2в=\n|НП=1\n}}\n({{гл ru 3aСВ}} → {{гл ru 3a-гСВ}})",
-        "wiktionary_status": ""
+        "wiktionary_status": "отправлено"
     },
     {
         "lemma": "СШАБРИТЬ",
@@ -6081,7 +6081,7 @@
         "differences": "V 2p,act,imp,pl: -ЙТЕСЬ / -ИТЕСЬ | V 2p,act,imp,sg: -ЙСЯ / -ИСЬ",
         "comment": "the imperative умедлйся умедлйтесь of Wiktionary against умедлись умедлитесь of aot, wiktionary error: й after a consonant (imperatives.tsv)",
         "wiktionary_fix": "умедлиться: заменить шаблон на\n{{гл ru 4a-и-сяСВ\n|основа=уме́дл\n|слоги={{по слогам|у|.|ме́д|лить|ся}}\n|НП=1\n|соотв=умедля́ться\n|дореф=\n}}\n({{гл ru 4a-сяСВ}} → {{гл ru 4a-и-сяСВ}} (повелительное умедлись))",
-        "wiktionary_status": ""
+        "wiktionary_status": "отправлено"
     },
     {
         "lemma": "УПАРИТЬСЯ",
@@ -6090,7 +6090,7 @@
         "differences": "V 2p,act,imp,pl: -ЙТЕСЬ / -ЬТЕСЬ | V 2p,act,imp,sg: -ЙСЯ / -ЬСЯ",
         "comment": "the imperative упарйся упарйтесь of Wiktionary against упарься упарьтесь of aot, wiktionary error: й after a consonant (imperatives.tsv)",
         "wiktionary_fix": "упариться: заменить шаблон на\n{{гл ru 4a-ь-сяСВ\n|основа=упа́р\n|основа1=\n|слоги={{по-слогам|у|.|па́|рить|ся}}\n|НП=\n|соотв=упариваться\n}}\n({{гл ru 4a-сяСВ}} → {{гл ru 4a-ь-сяСВ}} (повелительное упарься))",
-        "wiktionary_status": ""
+        "wiktionary_status": "отправлено"
     },
     {
         "lemma": "УПОМНИТЬ",
@@ -6099,7 +6099,7 @@
         "differences": "V 2p,act,imp,pl: -ЬТЕ / -ИТЕ | V 2p,act,imp,sg: -Ь / -И",
         "comment": "the imperative упомнь упомньте of Wiktionary against упомни упомните of aot, flibusta: the form of aot (imperatives.tsv)",
         "wiktionary_fix": "упомнить: заменить шаблон на\n{{гл ru 4a-иСВ\n|основа=упо́мн\n|основа1=\n|слоги={{по-слогам|у|.|по́м|нить}}\n|соотв=упоминать\n|2в=\n|НП=\n}}\n({{гл ru 4aСВ}} → {{гл ru 4a-иСВ}} (повелительное упомни))",
-        "wiktionary_status": ""
+        "wiktionary_status": "отправлено"
     },
     {
         "lemma": "УСАХАРИТЬ",
@@ -6135,7 +6135,7 @@
         "differences": "V 2p,act,imp,pl: -ЙТЕСЬ / -ЬТЕСЬ | V 2p,act,imp,sg: -ЙСЯ / -ЬСЯ",
         "comment": "the imperative уширйся уширйтесь of Wiktionary against уширься уширьтесь of aot, wiktionary error: й after a consonant (imperatives.tsv)",
         "wiktionary_fix": "ушириться: заменить шаблон на\n{{гл ru 4a-ь-сяСВ\n|основа=уши́р\n|основа1=\n|слоги={{по-слогам|уши́риться}}\n|НП=1\n|соотв=\n}}\n({{гл ru 4a-сяСВ}} → {{гл ru 4a-ь-сяСВ}} (повелительное уширься))",
-        "wiktionary_status": ""
+        "wiktionary_status": "отправлено"
     },
     {
         "lemma": "ШТОПОРИТЬ",
@@ -6153,7 +6153,7 @@
         "differences": "V 2p,act,imp,pl: -ИТЕ / -ЬТЕ | V 2p,act,imp,sg: -И / -Ь",
         "comment": "the imperative щери щерите of Wiktionary against щерь щерьте of aot, flibusta: the form of aot (imperatives.tsv)",
         "wiktionary_fix": "щерить: заменить шаблон на\n{{гл ru 4a-ь\n|основа=ще́р\n|основа1=\n|слоги={{по-слогам|ще́рить}}\n|соотв=\n|2в=\n|НП=\n}}\n({{гл ru 4a-и}} → {{гл ru 4a-ь}} (повелительное щерь))",
-        "wiktionary_status": ""
+        "wiktionary_status": "отправлено"
     },
     {
         "lemma": "ЩЕРИТЬСЯ",
@@ -6162,7 +6162,7 @@
         "differences": "V 2p,act,imp,pl: -ЙТЕСЬ / -ЬТЕСЬ | V 2p,act,imp,sg: -ЙСЯ / -ЬСЯ",
         "comment": "the imperative щерйся щерйтесь of Wiktionary against щерься щерьтесь of aot, wiktionary error: й after a consonant (imperatives.tsv)",
         "wiktionary_fix": "щериться: заменить шаблон на\n{{гл ru 4a-ь-ся\n|основа=ще́р\n|слоги={{по-слогам|ще́риться}}\n|соотв=\n}}\n({{гл ru 4a-г-ся}} → {{гл ru 4a-ь-ся}} (повелительное щерься))",
-        "wiktionary_status": ""
+        "wiktionary_status": "отправлено"
     },
     {
         "lemma": "ЩЕТИНИТЬ",
@@ -6180,7 +6180,7 @@
         "differences": "V 2p,act,imp,pl: -ИТЕСЬ / -ЬТЕСЬ | V 2p,act,imp,sg: -ИСЬ / -ЬСЯ",
         "comment": "the imperative щетинись щетинитесь of Wiktionary against щетинься щетиньтесь of aot, flibusta: the form of aot (imperatives.tsv)",
         "wiktionary_fix": "щетиниться: заменить шаблон на\n{{гл ru 4a-ь-ся\n|основа=щети́н\n|основа1=\n|слоги={{по-слогам|щети́ниться}}\n|НП=\n|соотв=\n}}\n({{гл ru 4a-и-ся}} → {{гл ru 4a-ь-ся}} (повелительное щетинься))",
-        "wiktionary_status": ""
+        "wiktionary_status": "отправлено"
     },
     {
         "lemma": "АХНУТЬ",
