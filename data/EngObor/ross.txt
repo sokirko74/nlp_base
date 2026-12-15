@@ -5291,6 +5291,14 @@ GF      = 1  PREP
 GF2     = 1  >> NP
 RUS     =  плюс+И 1
 ============
+TITLE        = properly
+SENSE       = 1
+TIME_CREATE       = 15/12/26 12:00:00
+CONTENT =  properly
+GF      = 1  ADV
+GF1     = 1  VERB
+RUS     =  как_следует 1
+============
 TITLE        = quoad
 SENSE       = 1
 AUTHOR       = graf
