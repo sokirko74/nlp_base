@@ -417,8 +417,7 @@ std::string GetOborotRef(const CDictionary* oborDic, int oborotNo) {
 }
 
 
-// the characters of the graphematical lines for a space, a tabulation and an end of line (the bytes of cp1251 and
-// cp1252 GraphematicalSPACE, GraphematicalTAB and GraphematicalEOLN)
+// the characters of the graphematical lines for a space (a no-break space), a tabulation and an end of line (a pilcrow)
 const char32_t GraphematicalSpaceChar = 0x00A0;
 const char32_t GraphematicalTabChar = 0x0010;
 const char32_t GraphematicalEolnChar = 0x00B6;

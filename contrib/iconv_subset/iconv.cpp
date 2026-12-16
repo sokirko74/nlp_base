@@ -110,12 +110,16 @@ std::string convert_utf8_to_cp1252(const char* s) {
 	return convert_from_utf8(s, cp1252_wctomb);
 }
 
-std::string convert_utf8_to_cp1251(const char* s, char placeholder, std::vector<std::pair<size_t, std::string>>& unknown) {
-	return convert_from_utf8(s, cp1251_wctomb, placeholder, &unknown);
+bool convert_utf8_to_cp1251_strict(const char* s, std::string& out) {
+	std::vector<std::pair<size_t, std::string>> unknown;
+	out = convert_from_utf8(s, cp1251_wctomb, ' ', &unknown);
+	return unknown.empty();
 }
 
-std::string convert_utf8_to_cp1252(const char* s, char placeholder, std::vector<std::pair<size_t, std::string>>& unknown) {
-	return convert_from_utf8(s, cp1252_wctomb, placeholder, &unknown);
+bool convert_utf8_to_cp1252_strict(const char* s, std::string& out) {
+	std::vector<std::pair<size_t, std::string>> unknown;
+	out = convert_from_utf8(s, cp1252_wctomb, ' ', &unknown);
+	return unknown.empty();
 }
 
 

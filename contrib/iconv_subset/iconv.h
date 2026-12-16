@@ -17,10 +17,9 @@ extern std::string convert_cp1252_to_utf8(const std::string&);
 extern std::string convert_utf8_to_cp1251(const char* s);
 extern std::string convert_utf8_to_cp1252(const char* s);
 
-// characters that do not exist in the encoding are replaced by placeholder;
-// unknown gets (offset in the result, original utf8 bytes) for each of them
-extern std::string convert_utf8_to_cp1251(const char* s, char placeholder, std::vector<std::pair<size_t, std::string>>& unknown);
-extern std::string convert_utf8_to_cp1252(const char* s, char placeholder, std::vector<std::pair<size_t, std::string>>& unknown);
+// false if the string has a character that does not exist in the encoding (or an invalid utf-8 byte)
+extern bool convert_utf8_to_cp1251_strict(const char* s, std::string& out);
+extern bool convert_utf8_to_cp1252_strict(const char* s, std::string& out);
 
 // one character: the byte of a code point in the encoding, -1 if the encoding has no such character
 extern int unicode_to_cp1251(uint32_t code_point);

@@ -388,7 +388,7 @@ bool is_generic_alpha(BYTE x)
 	return is_english_alpha(x) || x >= 128;
 };
 
-bool is_URL_alpha(BYTE x)
+static bool is_URL_alpha(BYTE x)
 {
 	return (ASCII[x] & URL_CHAR) > 0;
 };
@@ -623,7 +623,7 @@ bool IsSuperEqualChar(BYTE ch1, BYTE ch2, MorphLanguageEnum langua)
 //============= General encoding functions ============
 //====================================================
 
-bool is_upper_vowel(BYTE x, MorphLanguageEnum Langua)
+static bool is_upper_vowel(BYTE x, MorphLanguageEnum Langua)
 {
 	switch (Langua)
 	{
@@ -907,21 +907,15 @@ std::string convert_from_utf8(const char* utf8str, const MorphLanguageEnum langu
 }
 
 
-std::string convert_from_utf8_keep_unknown(const char* utf8str, const MorphLanguageEnum langua, std::vector<std::pair<size_t, std::string>>& unknown) {
-	if (is_raw_utf8_language(langua)) {
-		return utf8str;
-	}
-	char placeholder = (char)unknown_char_placeholder(langua);
-	if (langua == morphRussian || langua == morphFioDisclosures) {
-		return convert_utf8_to_cp1251(utf8str, placeholder, unknown);
-	}
-	return convert_utf8_to_cp1252(utf8str, placeholder, unknown);
-}
-
 bool convert_from_utf8_strict(const std::string& utf8, const MorphLanguageEnum langua, std::string& single_byte) {
-	std::vector<std::pair<size_t, std::string>> unknown;
-	single_byte = convert_from_utf8_keep_unknown(utf8.c_str(), langua, unknown);
-	return unknown.empty();
+	if (is_raw_utf8_language(langua)) {
+		single_byte = utf8;
+		return true;
+	}
+	if (langua == morphRussian || langua == morphFioDisclosures) {
+		return convert_utf8_to_cp1251_strict(utf8.c_str(), single_byte);
+	}
+	return convert_utf8_to_cp1252_strict(utf8.c_str(), single_byte);
 }
 
 std::string convert_to_utf8(const std::string& str, const MorphLanguageEnum langua) {
