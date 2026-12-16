@@ -13,6 +13,7 @@
 // The classes of a character (a letter of the language, the case, a bracket, a punctuation mark...) are the classes of
 // its image, a byte of the alphabet tables of the morphology (single_byte_encoding.h):
 //  - a character of the code page of the language (cp1251 for Russian, cp1252 for German and English) -> its byte;
+//    except the no-break space U+00A0 -> ' ';
 //  - any other letter (Unicode letters and combining marks) -> unknown_char_placeholder(langua), a letter;
 //  - any other space -> ' ';
 //  - any other character (an emoji, a symbol, an invalid utf-8 byte) -> UnknownSymbolImage, a punctuation mark;

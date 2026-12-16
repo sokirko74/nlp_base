@@ -111,6 +111,11 @@ BYTE gra_image(char32_t c, MorphLanguageEnum langua) {
 	if (is_raw_utf8_language(langua)) {
 		return 0x80;
 	}
+	if (c == 0x00A0) {
+		// the no-break space is a space (its byte 0xA0 is a pseudo-graphic character of the tables, so "10 000" had
+		// a punctuation mark between the numbers and MAPost failed)
+		return ' ';
+	}
 	if (c < 0x10000) {
 		int16_t b = GetLanguageChars(langua).m_Images[c];
 		if (b >= 0) {
