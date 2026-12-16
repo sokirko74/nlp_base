@@ -120,12 +120,14 @@ void  CGraphanDicts::BuildOborot(const std::string& s, int OborotNo, bool bFixed
 
 			if (m_Language == morphRussian) {
 				// приравниваем "в контакте с" и "в контакте со"
+				// (before, the last two bytes of the utf-8 string were compared with " К", which has three bytes)
 				std::string q = " " + O.m_UnitStr;
-				q = q.substr(q.length() - 2, 2);
+				Trim(q);
+				MakeUpperUtf8(q);
 				// если заканчивается на предлог "с", "в" или "к"
-				if ((q == " К") || (q == " С") || (q == " В"))
+				if (endswith(" " + q, " К") || endswith(" " + q, " С") || endswith(" " + q, " В"))
 				{
-					O.m_UnitStr += "О";
+					O.m_UnitStr = q + "О";
 					_add_oborot(O);
 				};
 			}
