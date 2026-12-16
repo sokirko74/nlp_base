@@ -14,31 +14,32 @@ static bool uses_cp1251(MorphLanguageEnum langua) {
 // The characters of the code pages (cp1251 for Russian, cp1252 for German and English) that are not ASCII and
 // their classes. The classes come from the alphabet tables of the single-byte morphology, with their quirks: the
 // Cyrillic letters of cp1251 at the places of the Latin letters of cp1252 have English and German classes, the Latin
-// letters of cp1252 at the places of the Russian letters have Russian classes, some letters are pseudo-graphic
-// characters (Ё, the Ukrainian letters).
+// letters of cp1252 at the places of the Russian letters have Russian classes.
+// The other Cyrillic letters of cp1251 (Ukrainian, Belarusian, Serbian, Macedonian: І Ї Є Ґ Ў Ј Ђ Љ...) have the
+// Russian classes too.
 struct TCharClasses {
 	char32_t m_Char;
 	uint16_t m_Classes;
 };
 
 static const TCharClasses Cp1251Chars[] = {
-	{0x0402, gcPseudoGraph}, // 0x80 Ђ
-	{0x0403, 0}, // 0x81 Ѓ
+	{0x0402, gcRusUpper}, // 0x80 Ђ
+	{0x0403, gcRusUpper}, // 0x81 Ѓ
 	{0x201A, 0}, // 0x82 ‚
-	{0x0453, gcPseudoGraph}, // 0x83 ѓ
+	{0x0453, gcRusLower}, // 0x83 ѓ
 	{0x201E, 0}, // 0x84 „
 	{0x2026, gcSinglePunct}, // 0x85 …
 	{0x2020, gcPseudoGraph}, // 0x86 †
 	{0x2021, gcPseudoGraph}, // 0x87 ‡
 	{0x20AC, gcPseudoGraph}, // 0x88 €
 	{0x2030, gcPseudoGraph}, // 0x89 ‰
-	{0x0409, 0}, // 0x8A Љ
+	{0x0409, gcRusUpper}, // 0x8A Љ
 	{0x2039, gcPseudoGraph}, // 0x8B ‹
-	{0x040A, gcPseudoGraph}, // 0x8C Њ
-	{0x040C, gcPseudoGraph}, // 0x8D Ќ
-	{0x040B, gcPseudoGraph}, // 0x8E Ћ
-	{0x040F, gcPseudoGraph}, // 0x8F Џ
-	{0x0452, gcPseudoGraph}, // 0x90 ђ
+	{0x040A, gcRusUpper}, // 0x8C Њ
+	{0x040C, gcRusUpper}, // 0x8D Ќ
+	{0x040B, gcRusUpper}, // 0x8E Ћ
+	{0x040F, gcRusUpper}, // 0x8F Џ
+	{0x0452, gcRusLower}, // 0x90 ђ
 	{0x2018, gcPseudoGraph}, // 0x91 ‘
 	{0x2019, gcPseudoGraph}, // 0x92 ’
 	{0x201C, gcPseudoGraph}, // 0x93 “
@@ -47,43 +48,43 @@ static const TCharClasses Cp1251Chars[] = {
 	{0x2013, gcPseudoGraph}, // 0x96 –
 	{0x2014, gcPseudoGraph}, // 0x97 —
 	{0x2122, gcPseudoGraph}, // 0x99 ™
-	{0x0459, gcPseudoGraph}, // 0x9A љ
+	{0x0459, gcRusLower}, // 0x9A љ
 	{0x203A, gcPseudoGraph}, // 0x9B ›
-	{0x045A, gcPseudoGraph}, // 0x9C њ
-	{0x045C, gcPseudoGraph}, // 0x9D ќ
-	{0x045B, gcPseudoGraph}, // 0x9E ћ
-	{0x045F, gcPseudoGraph}, // 0x9F џ
-	{0x040E, gcPseudoGraph}, // 0xA1 Ў
-	{0x045E, gcPseudoGraph}, // 0xA2 ў
-	{0x0408, gcPseudoGraph}, // 0xA3 Ј
+	{0x045A, gcRusLower}, // 0x9C њ
+	{0x045C, gcRusLower}, // 0x9D ќ
+	{0x045B, gcRusLower}, // 0x9E ћ
+	{0x045F, gcRusLower}, // 0x9F џ
+	{0x040E, gcRusUpper}, // 0xA1 Ў
+	{0x045E, gcRusLower}, // 0xA2 ў
+	{0x0408, gcRusUpper}, // 0xA3 Ј
 	{0x00A4, gcPseudoGraph}, // 0xA4 ¤
-	{0x0490, gcPseudoGraph}, // 0xA5 Ґ
+	{0x0490, gcRusUpper}, // 0xA5 Ґ
 	{0x00A6, gcPseudoGraph}, // 0xA6 ¦
 	{0x00A7, gcPseudoGraph}, // 0xA7 §
-	{0x0401, gcRusUpper | gcPseudoGraph}, // 0xA8 Ё
+	{0x0401, gcRusUpper}, // 0xA8 Ё
 	{0x00A9, gcPseudoGraph}, // 0xA9 ©
-	{0x0404, gcPseudoGraph}, // 0xAA Є
+	{0x0404, gcRusUpper}, // 0xAA Є
 	{0x00AB, gcPseudoGraph}, // 0xAB «
 	{0x00AC, gcPseudoGraph}, // 0xAC ¬
 	{0x00AD, gcPseudoGraph}, // 0xAD 
 	{0x00AE, gcPseudoGraph}, // 0xAE ®
-	{0x0407, gcPseudoGraph}, // 0xAF Ї
+	{0x0407, gcRusUpper}, // 0xAF Ї
 	{0x00B0, gcPseudoGraph | gcSinglePunct}, // 0xB0 °
 	{0x00B1, gcPseudoGraph}, // 0xB1 ±
-	{0x0406, gcPseudoGraph}, // 0xB2 І
-	{0x0456, gcPseudoGraph}, // 0xB3 і
-	{0x0491, gcPseudoGraph}, // 0xB4 ґ
+	{0x0406, gcRusUpper}, // 0xB2 І
+	{0x0456, gcRusLower}, // 0xB3 і
+	{0x0491, gcRusLower}, // 0xB4 ґ
 	{0x00B5, gcGerUpper | gcGerLower | gcPseudoGraph}, // 0xB5 µ
 	{0x00B6, gcSinglePunct}, // 0xB6 ¶
 	{0x00B7, gcSinglePunct}, // 0xB7 ·
 	{0x0451, gcRusLower}, // 0xB8 ё
 	{0x2116, gcSinglePunct}, // 0xB9 №
-	{0x0454, gcPseudoGraph}, // 0xBA є
+	{0x0454, gcRusLower}, // 0xBA є
 	{0x00BB, gcPseudoGraph}, // 0xBB »
-	{0x0458, gcPseudoGraph}, // 0xBC ј
-	{0x0405, gcPseudoGraph}, // 0xBD Ѕ
-	{0x0455, gcPseudoGraph}, // 0xBE ѕ
-	{0x0457, gcPseudoGraph}, // 0xBF ї
+	{0x0458, gcRusLower}, // 0xBC ј
+	{0x0405, gcRusUpper}, // 0xBD Ѕ
+	{0x0455, gcRusLower}, // 0xBE ѕ
+	{0x0457, gcRusLower}, // 0xBF ї
 	{0x0410, gcRusUpper}, // 0xC0 А
 	{0x0411, gcRusUpper}, // 0xC1 Б
 	{0x0412, gcRusUpper | gcGerUpper | gcEngUpper}, // 0xC2 В
