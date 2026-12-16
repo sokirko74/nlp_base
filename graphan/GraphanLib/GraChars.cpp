@@ -25,9 +25,9 @@ struct TCharClasses {
 static const TCharClasses Cp1251Chars[] = {
 	{0x0402, gcRusUpper}, // 0x80 Ђ
 	{0x0403, gcRusUpper}, // 0x81 Ѓ
-	{0x201A, 0}, // 0x82 ‚
+	{0x201A, gcPseudoGraph}, // 0x82 ‚
 	{0x0453, gcRusLower}, // 0x83 ѓ
-	{0x201E, 0}, // 0x84 „
+	{0x201E, gcPseudoGraph}, // 0x84 „
 	{0x2026, gcSinglePunct}, // 0x85 …
 	{0x2020, gcPseudoGraph}, // 0x86 †
 	{0x2021, gcPseudoGraph}, // 0x87 ‡
@@ -153,9 +153,9 @@ static const TCharClasses Cp1251Chars[] = {
 
 static const TCharClasses Cp1252Chars[] = {
 	{0x20AC, gcPseudoGraph}, // 0x80 €
-	{0x201A, 0}, // 0x82 ‚
+	{0x201A, gcPseudoGraph}, // 0x82 ‚
 	{0x0192, gcPseudoGraph}, // 0x83 ƒ
-	{0x201E, 0}, // 0x84 „
+	{0x201E, gcPseudoGraph}, // 0x84 „
 	{0x2026, gcSinglePunct}, // 0x85 …
 	{0x2020, gcPseudoGraph}, // 0x86 †
 	{0x2021, gcPseudoGraph}, // 0x87 ‡
