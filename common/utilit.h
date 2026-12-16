@@ -162,6 +162,7 @@ extern bool IsUpperVowel(uint32_t u);
 extern bool FirstLetterIsUpper(const std::string& s);
 extern bool IsUnicodeAlpha(uint16_t u);
 uint32_t toupper_utf32(uint32_t c);
+uint32_t tolower_utf32(uint32_t c);
 bool CheckLanguage(const std::string& s, MorphLanguageEnum langua);
 
 

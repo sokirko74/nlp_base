@@ -1,4 +1,5 @@
 #include <string>
+#include <cstdint>
 #include <vector>
 #include <utility>
 
@@ -20,3 +21,10 @@ extern std::string convert_utf8_to_cp1252(const char* s);
 // unknown gets (offset in the result, original utf8 bytes) for each of them
 extern std::string convert_utf8_to_cp1251(const char* s, char placeholder, std::vector<std::pair<size_t, std::string>>& unknown);
 extern std::string convert_utf8_to_cp1252(const char* s, char placeholder, std::vector<std::pair<size_t, std::string>>& unknown);
+
+// one character: the byte of a code point in the encoding, -1 if the encoding has no such character
+extern int unicode_to_cp1251(uint32_t code_point);
+extern int unicode_to_cp1252(uint32_t code_point);
+// one character: the code point of a byte of the encoding, 0xFFFD for the unused bytes
+extern uint32_t cp1251_to_unicode(unsigned char c);
+extern uint32_t cp1252_to_unicode(unsigned char c);

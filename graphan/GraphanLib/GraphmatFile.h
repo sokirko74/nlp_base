@@ -71,10 +71,10 @@ class CGraphmatFile : public CUnitHolder {
 
     int FindSentenceStart(size_t WordNo, size_t EndPos) const;
 
-    void ReadToken(const char* in_str, CGraLine& token) const;
+    void ReadToken(const char32_t* in_str, CGraLine& token) const;
 
     bool IsWordByte(BYTE c) const;
-    size_t ReadWord(const char* s, CGraLine& token) const;
+    size_t ReadWord(const char32_t* s, CGraLine& token) const;
 
     void ReadIdents(CGraphanDicts* dicts, std::string path);
 

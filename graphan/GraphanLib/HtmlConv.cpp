@@ -7,6 +7,7 @@
 #include "HTMLConv.h"
 
 #include <stack>
+#include <unordered_map>
 
 /*
  * Return offset...
@@ -49,6 +50,18 @@ void HTML::addOffset(unsigned long off)
 /***************************************************************************
  * Very simple parser
  */
+// an html entity in utf-8 (before, a byte of cp1252, which broke the utf-8 text); empty for an unknown entity
+static std::string convert_html_entity_to_utf8(const std::string& entity) {
+	static const std::unordered_map<std::string, std::string> entities = {
+		{"amp", "&"}, {"lt", "<"}, {"gt", ">"}, {"nbsp", " "}, {"quot", "\""}, {"apos", "'"},
+		{"ouml", "ö"}, {"auml", "ä"}, {"uuml", "ü"}, {"Ouml", "Ö"}, {"Auml", "Ä"}, {"Uuml", "Ü"}, {"szlig", "ß"},
+		{"agrave", "à"}, {"egrave", "è"}, {"eacute", "é"},
+		{"laquo", "«"}, {"raquo", "»"}, {"ndash", "–"}, {"mdash", "—"}, {"hellip", "…"},
+	};
+	auto it = entities.find(entity);
+	return it == entities.end() ? std::string() : it->second;
+}
+
 std::string HTML::GetTextFromHTMLBuffer(const char* Buffer, size_t BufferLen)
 {
 	offsets.clear();
@@ -202,9 +215,9 @@ std::string HTML::GetTextFromHTMLBuffer(const char* Buffer, size_t BufferLen)
 
 					if (NotTextTags.empty())
 					{
-						BYTE ch = convert_html_entity_to_char(cur_amp);
-						if (ch != 0) {
-							result += ch;
+						std::string s = convert_html_entity_to_utf8(cur_amp);
+						if (!s.empty()) {
+							result += s;
 							addOffset(old_offset);
 						}
 					}

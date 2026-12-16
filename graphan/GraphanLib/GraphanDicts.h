@@ -30,9 +30,9 @@ public:
 
 	
 
-	std::vector<std::string> m_SpacedWords;
+	std::vector<std::u32string> m_SpacedWords;
 	void   ReadSpacedWords (std::string path);
-	const std::string& SearchSpacedWords(const char *In, BYTE& len) const;
+	const std::u32string& SearchSpacedWords(const char32_t* In, BYTE& len) const;
 
 
 
@@ -74,7 +74,7 @@ public:
     
     
 	StringVector m_KeyModifiers;
-	bool		IsRegisteredKeyModifier(const char* Str, size_t Len) const;
+	bool		IsRegisteredKeyModifier(const char32_t* Str, size_t Len) const;
 
 	StringVector m_Keys;
 	bool		ReadKeyboard(std::string FileName);

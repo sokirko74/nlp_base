@@ -918,6 +918,12 @@ std::string convert_from_utf8_keep_unknown(const char* utf8str, const MorphLangu
 	return convert_utf8_to_cp1252(utf8str, placeholder, unknown);
 }
 
+bool convert_from_utf8_strict(const std::string& utf8, const MorphLanguageEnum langua, std::string& single_byte) {
+	std::vector<std::pair<size_t, std::string>> unknown;
+	single_byte = convert_from_utf8_keep_unknown(utf8.c_str(), langua, unknown);
+	return unknown.empty();
+}
+
 std::string convert_to_utf8(const std::string& str, const MorphLanguageEnum langua) {
 	if (langua == morphGeneric || langua == morphURL) {
 		return str;
@@ -928,21 +934,5 @@ std::string convert_to_utf8(const std::string& str, const MorphLanguageEnum lang
 	return convert_cp1252_to_utf8(str);
 }
 
-BYTE convert_html_entity_to_char(const std::string& entity) {
-	if (entity == "amp") { return (BYTE)'&'; }
-	else if (entity == "lt") { return (BYTE)'<'; }
-	else if (entity == "gt") { return (BYTE)'>'; }
-	else if (entity == "nbsp") { return (BYTE)' '; }
-	else if (entity == "ouml") { return ouml; }
-	else if (entity == "auml") { return auml; }
-	else if (entity == "uuml") { return uuml; }
-	else if (entity == "Ouml") { return Ouml; }
-	else if (entity == "Auml") { return Auml; }
-	else if (entity == "Uuml") { return Uuml; }
-	else if (entity == "szlig") { return szlig; }
-	else if (entity == "agrave") { return agrave; }
-	else if (entity == "egrave") { return egrave; }
-	else if (entity == "eacute") { return eacute; }
-	else return 0;
-}
+
 

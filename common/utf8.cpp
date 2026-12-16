@@ -4097,7 +4097,7 @@ uint32_t toupper_utf32(uint32_t c)
 }
 
 
-inline uint32_t tolower_utf32(uint32_t c)
+uint32_t tolower_utf32(uint32_t c)
 {
 	if ((c >= 0x41) && (c <= 0x5a)) /* US ASCII */
 		return c + 0x20;

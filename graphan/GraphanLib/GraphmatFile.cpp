@@ -7,6 +7,7 @@
 #include "GraphanDicts.h"
 
 #include "HTMLConv.h"
+
 #include "abbrev.h"
 #include <time.h>
 #include <sys/timeb.h>
@@ -70,14 +71,14 @@ void CGraphmatFile::ReadIdents(CGraphanDicts* dicts, std::string path)
 		if (q.empty()) continue;
 		assert(q.length() < CriticalTokenLength);
 		MakeUpperUtf8(q);
-		std::string s8 = convert_from_utf8(q.c_str(), m_Language);
+		std::u32string s32 = utf8_to_u32(q);
 		size_t offset = 0;
 		CIdent idnt;
-		while (offset < s8.length())
+		while (offset < s32.length())
 		{
 			CGraLine token;
 			token.Initialize(m_Language, offset);
-			ReadToken(s8.c_str() + offset, token);
+			ReadToken(s32.c_str() + offset, token);
 			offset += token.GetTokenLength();
 			idnt.m_tokens.push_back(token);
 		}
@@ -144,22 +145,10 @@ void CGraphmatFile::LoadDicts (MorphLanguageEnum langua)
 	m_pDicts = pDicts;
 }
 
-size_t GetInternetAddressStarter(const char* s) {
-	if (!strncmp(s, "http://", strlen("http://"))) return strlen("http://");
-	if (!strncmp(s, "HTTP://", strlen("http://"))) return strlen("http://");
-
-	if (!strncmp(s, "ftp://", strlen("ftp://"))) return strlen("ftp://");
-	if (!strncmp(s, "FTP://", strlen("ftp://"))) return strlen("ftp://");
-
-	if (!strncmp(s, "ftp.", strlen("ftp."))) return strlen("ftp.");
-	if (!strncmp(s, "FTP.", strlen("ftp."))) return strlen("ftp.");
-
-	if (!strncmp(s, "www.", strlen("www."))) return strlen("www.");
-	if (!strncmp(s, "WWW.", strlen("www."))) return strlen("www.");
-
-	if (!strncmp(s, "www2.", strlen("www2."))) return strlen("www2.");
-	if (!strncmp(s, "WWW2.", strlen("www2."))) return strlen("www2.");
-
+size_t GetInternetAddressStarter(const char32_t* s) {
+	for (const char* prefix : { "http://", "HTTP://", "ftp://", "FTP://", "ftp.", "FTP.", "www.", "WWW.", "www2.", "WWW2." }) {
+		if (u32_starts_with(s, prefix)) return strlen(prefix);
+	}
 	return 0;
 }
 
@@ -171,12 +160,15 @@ bool CGraphmatFile::IsWordByte(BYTE c) const {
 	return is_alpha(c);
 }
 
-size_t CGraphmatFile::ReadWord(const char* s, CGraLine& token) const {
+// s is a null-terminated string of code points, the images of the characters (gra_image) are the bytes of the
+// code page of the language
+size_t CGraphmatFile::ReadWord(const char32_t* s, CGraLine& token) const {
 	bool bElectronicAddress = GetInternetAddressStarter(s) > 0;
+	auto image = [this](char32_t c) { return gra_image(c, m_Language); };
 	int i = 0;
 	for (i = 0; i < CriticalTokenLength; i++) {
 
-		if (IsWordByte((BYTE)s[i])) {
+		if (IsWordByte(image(s[i]))) {
 			if (i == 0) // prohibit apostrophe at the first position
 				if (s[i] == Apostrophe)
 					break;
@@ -184,7 +176,7 @@ size_t CGraphmatFile::ReadWord(const char* s, CGraLine& token) const {
 		};
 
 
-		if (isdigit((BYTE)s[i])) continue;
+		if (is_ascii_digit(s[i])) continue;
 
 		if (m_pDicts->IsRegisteredKeyModifier(s, i)) {
 			token.SetKeyModifier();
@@ -193,16 +185,16 @@ size_t CGraphmatFile::ReadWord(const char* s, CGraLine& token) const {
 
 		if (i > 0) {
 			if (s[i] == '-') { //  let an inner hyphen be part of the word, for example "test-test"
-				if ((i + 1 < CriticalTokenLength) && isdigit((BYTE)s[0]) && isdigit((BYTE)s[i + 1]) &&
-					isdigit((BYTE)s[i - 1])) // not ok for "1-2"
+				if ((i + 1 < CriticalTokenLength) && is_ascii_digit(s[0]) && is_ascii_digit(s[i + 1]) &&
+					is_ascii_digit(s[i - 1])) // not ok for "1-2"
 					break;
 				else continue;
 			}
 			if ((s[i] == '.') && (i + 1 < CriticalTokenLength)) {
-				if ((isdigit((BYTE)s[i - 1]) == isdigit((BYTE)s[i + 1]))
+				if ((is_ascii_digit(s[i - 1]) == is_ascii_digit(s[i + 1]))
 					&& ((m_Language != morphRussian)    // prohibit  "." as a word part  for Russian
-						|| !is_russian_alpha((BYTE)s[i - 1])  // for example: г.Самара, В.И.Ленин
-						|| !is_russian_alpha((BYTE)s[i + 1])
+						|| !is_russian_alpha(image(s[i - 1]))  // for example: г.Самара, В.И.Ленин
+						|| !is_russian_alpha(image(s[i + 1]))
 						)
 					)
 					continue; //  if "." delimits alphas or digits, let an inner full stops be part of the word, for example "www.lenta.ru" or 1.12.12
@@ -223,7 +215,7 @@ size_t CGraphmatFile::ReadWord(const char* s, CGraLine& token) const {
 		if (s[i] == '@') {
 			// sokirko@medialingua.ru
 			if (i + 1 < CriticalTokenLength) {
-				if (IsWordByte((BYTE)s[i + 1]) || isdigit((BYTE)s[i + 1])) {
+				if (IsWordByte(image(s[i + 1])) || is_ascii_digit(s[i + 1])) {
 					bElectronicAddress = true;
 					continue;
 				};
@@ -245,7 +237,7 @@ size_t CGraphmatFile::ReadWord(const char* s, CGraLine& token) const {
 	}
 	else {
 		// sequence "N%" is one token)
-		if ((BYTE)s[0] == 'N' && (BYTE)s[1] == '%') {
+		if (s[0] == 'N' && s[1] == '%') {
 			return 2;
 		};
 		if (bElectronicAddress)
@@ -255,18 +247,26 @@ size_t CGraphmatFile::ReadWord(const char* s, CGraLine& token) const {
 }
 
 
-// читает из буфера b в структуру 
-void CGraphmatFile::ReadToken(const char* in_str, CGraLine& token) const {
+// the legacy iswpunct of a char of the single-byte text: a byte >= 128 was a negative char, not a punctuation mark
+static bool is_ascii_punct(BYTE c) {
+	return c < 128 && std::iswpunct(c);
+}
+
+// читает из буфера b в структуру
+// in_str is a null-terminated string of code points; the images of the characters (gra_image) are the bytes of the
+// code page of the language
+void CGraphmatFile::ReadToken(const char32_t* in_str, CGraLine& token) const {
+	auto image = [this](char32_t c) { return gra_image(c, m_Language); };
 	// markup inserted by DDC into the text
-	if (in_str[0] == TextAreaEndMarker) {
+	if (in_str[0] == (char32_t)TextAreaEndMarker) {
 		token.MakeSpaces(1);
 		token.AddStatus(stTextAreaEnd);
 		return;
 	}
 	// a space token, the page number is stored in m_PageNumbers
-	if (in_str[0] == PageBreakMarker) {
+	if (in_str[0] == (char32_t)PageBreakMarker) {
 		size_t l = 1;
-		while (l < CriticalTokenLength && isdigit((BYTE)in_str[l])) l++;
+		while (l < CriticalTokenLength && is_ascii_digit(in_str[l])) l++;
 		token.MakeSpaces(l);
 		token.AddStatus(stPageBreak);
 		return;
@@ -274,19 +274,19 @@ void CGraphmatFile::ReadToken(const char* in_str, CGraLine& token) const {
 	if (in_str[0] == '<' || in_str[0] == '&') {
 		// end of paragraph, inserted by DDC after each <p> of an xml corpus: always a space token,
 		// a paragraph border only with m_bUseParagraphTagToDivide
-		if (!strncmp(in_str, "</p>", 4)) {
+		if (u32_starts_with(in_str, "</p>")) {
 			token.MakeSpaces(4);
 			if (m_bUseParagraphTagToDivide)
 				token.AddStatus(stParagraphTag);
 			return;
 		}
-		if (!strncmp(in_str, "<br>", 4) || !strncmp(in_str, "<BR>", 4)) {
+		if (u32_starts_with(in_str, "<br>") || u32_starts_with(in_str, "<BR>")) {
 			token.SetToken(stEOLN, in_str, 4, 1);
 			return;
 		}
-		if (!strncmp(in_str, "&nbsp;", 6) || !strncmp(in_str, "&NBSP;", 6)) {
+		if (u32_starts_with(in_str, "&nbsp;") || u32_starts_with(in_str, "&NBSP;")) {
 			size_t l = 0;
-			while (l + 6 < CriticalTokenLength && (!strncmp(in_str + l, "&nbsp;", 6) || !strncmp(in_str + l, "&NBSP;", 6))) l += 6;
+			while (l + 6 < CriticalTokenLength && (u32_starts_with(in_str + l, "&nbsp;") || u32_starts_with(in_str + l, "&NBSP;"))) l += 6;
 			token.MakeSpaces(l);
 			return;
 		}
@@ -298,7 +298,7 @@ void CGraphmatFile::ReadToken(const char* in_str, CGraLine& token) const {
 	BYTE len = 0;
 
 	/*  if a Bracket occurs ..*/
-	if (isbracket((BYTE)in_str[0])) {
+	if (isbracket(image(in_str[0]))) {
 		token.SetToken(stPunct, in_str, 1);
 		return;
 	}
@@ -313,7 +313,7 @@ void CGraphmatFile::ReadToken(const char* in_str, CGraLine& token) const {
 	(используется как конец предложения)
 	*/
 	// len is a BYTE: without the limit 256 equal chars wrap it to 0 and loop forever
-	while (len < CriticalTokenLength && ((BYTE)in_str[len] == '?' || (BYTE)in_str[len] == '!')) {
+	while (len < CriticalTokenLength && (in_str[len] == '?' || in_str[len] == '!')) {
 		len++;
 	}
 	if (len > 0) {
@@ -325,9 +325,9 @@ void CGraphmatFile::ReadToken(const char* in_str, CGraLine& token) const {
 	const bool raw_utf8 = is_raw_utf8_language(m_Language);
 	/* if it is a hard delimiter (repeat) */
 	while (len < CriticalTokenLength && (
-		((raw_utf8 && (BYTE)in_str[len] >= 128) || (BYTE)in_str[len] == unknown_char_placeholder(m_Language)) ? false :
-		(std::iswpunct(in_str[len])
-		|| is_pseudo_graph((BYTE)in_str[len]))
+		((raw_utf8 && image(in_str[len]) >= 128) || image(in_str[len]) == unknown_char_placeholder(m_Language)) ? false :
+		(is_ascii_punct(image(in_str[len]))
+		|| is_pseudo_graph(image(in_str[len])))
 		)
 		&& (in_str[len] == in_str[0])
 		)
@@ -341,28 +341,29 @@ void CGraphmatFile::ReadToken(const char* in_str, CGraLine& token) const {
 	}
 
 	/*  If it is not printable symbol and if the non-printable symbols should be filtered */
-	if (((BYTE)in_str[0] < 32)
+	BYTE first = image(in_str[0]);
+	if ((first < 32)
 		|| (!raw_utf8 && (
-		   ((BYTE)in_str[0] == cIonChar)
-		|| ((BYTE)in_str[0] == cNumberChar)
-		|| ((BYTE)in_str[0] == cPiChar)
-		|| ((BYTE)in_str[0] == cCompanyChar)
-		|| ((BYTE)in_str[0] == cEllipseChar)
+		   (first == cIonChar)
+		|| (first == cNumberChar)
+		|| (first == cPiChar)
+		|| (first == cCompanyChar)
+		|| (first == cEllipseChar)
 		))
 		)
 	{
 		token.SetToken(stPunct, in_str, 1);
-		if ((BYTE)in_str[0] == cParagraph)
+		if (first == cParagraph)
 			token.SetParagraphChar();
 		return;
 	}
 
-	if (is_spc_fill(in_str[1])) {
+	if (is_spc_fill(image(in_str[1]))) {
 		// spaced words "м а м а"  -> "мама   "
-		auto word  = m_pDicts->SearchSpacedWords(in_str, len);
+		auto& word  = m_pDicts->SearchSpacedWords(in_str, len);
 		if (len > 0) {
 			token.SetToken(0, word.c_str(), word.length(), len);
-			memset(const_cast<char*>(in_str) + word.length(), ' ', len - word.length());
+			std::fill(const_cast<char32_t*>(in_str) + word.length(), const_cast<char32_t*>(in_str) + len, U' ');
 			return;
 		}
 	}
@@ -383,8 +384,12 @@ void CGraphmatFile :: GraphmatMain ()
 		CGraLine token;
 		token.Initialize(m_Language, offset);
 		ReadToken(m_InputText.c_str() + offset, token);
-		if (token.IsPageBreak())
-			m_PageNumbers[(uint32_t)offset] = (uint32_t)strtoul(m_InputText.c_str() + offset + 1, nullptr, 10);
+		if (token.IsPageBreak()) {
+			uint32_t page_number = 0;
+			for (size_t i = offset + 1; i < m_InputText.length() && is_ascii_digit(m_InputText[i]); ++i)
+				page_number = page_number * 10 + (uint32_t)(m_InputText[i] - '0');
+			m_PageNumbers[(uint32_t)offset] = page_number;
+		}
 		offset += token.GetTokenLength();
 			
 		if	( !token.IsSingleSpaceToDelete() )

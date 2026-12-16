@@ -7,6 +7,7 @@ add_library(GraphanLib
         Consent.cpp
         Cs_hiera.cpp
         GraphanDicts.cpp
+        GraChars.cpp
         GraphmatFile.cpp
         HtmlConv.cpp
         Oborots.cpp
@@ -20,6 +21,7 @@ add_library(GraphanLib
         Consent.h
         graline.h
         GraphanDicts.h
+        GraChars.h
         GraphmatFile.h
         HTMLConv.h
         StdGraph.h

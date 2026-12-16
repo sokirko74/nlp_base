@@ -55,8 +55,11 @@ struct CGraphemOborot {
 
 class CGraLine {
 
+    // the token and its upper case (gra_make_upper) in utf-8
     std::string m_Token;
     std::string m_TokenUpper;
+    // the number of characters (code points) of m_Token
+    uint32_t m_CharCount;
     // длина  строки с учетом табуляции (screen length) и разрядки
     // Длина каждого конца строк - один символ.
     BYTE m_TokenScreenLength;
@@ -77,13 +80,20 @@ public:
 
     CGraLine();
 
+    // the number of characters (code points) of the token
     BYTE GetTokenLength() const;
     BYTE GetLettersCount() const;
 
+    // utf-8
     const std::string& GetToken() const;
     const std::string& GetTokenUpper() const;
-    std::string GetTokenUtf8() const;
-    std::string GetTokenUpperUtf8() const;
+    const std::string& GetTokenUtf8() const;
+    const std::string& GetTokenUpperUtf8() const;
+
+    // the first character of the token and the images (gra_image) of the first and the last characters
+    char32_t GetFirstChar() const;
+    BYTE GetFirstImage() const;
+    BYTE GetLastImage() const;
 
     BYTE GetScreenLength() const;
 
@@ -167,8 +177,6 @@ public:
 
     void AppendToken(const CGraLine &L);
 
-    void ReadWord(const char* in_str);
-
     bool IsSingleSpaceToDelete() const;
 
     void SetOborot(short oborotNo, bool fixed);
@@ -181,11 +189,15 @@ public:
     bool IsOneAlpha() const;
     bool IsComma() const;
     bool FirstUpper() const;
+    // the case of an image (gra_image)
     bool is_lowercase(int ch) const;
     bool is_uppercase(int ch) const;
-    bool ReadEolns(const char* in_str);
-    bool ReadSpaces(const char* in_str, int tab_size);
-    void SetToken(short status, const char* s, size_t len, BYTE screen_len=0);
+    // the case of a character
+    bool is_lowercase_char(char32_t c) const;
+    bool is_uppercase_char(char32_t c) const;
+    bool ReadEolns(const char32_t* in_str);
+    bool ReadSpaces(const char32_t* in_str, int tab_size);
+    void SetToken(short status, const char32_t* s, size_t len, BYTE screen_len=0);
     void SetStatus(short status);
     MorphLanguageEnum GetTokenLanguage() const;
     short  GetOborotNo() const;

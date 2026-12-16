@@ -306,8 +306,8 @@ int CGraphmatFile::DealReferences (size_t i,size_t HB)
    // п. 1 ст. 2 
    // п. 1.1 ст. 2
 
-   bool is_part_string =  (GetUnits()[i].GetTokenLength() == 1)  &&  (GetUnits()[i].GetToken()[0] == _R("ч")[0]);
-   bool is_bullet_string =  (GetUnits()[i].GetTokenLength() == 1)  &&  (GetUnits()[i].GetToken()[0] == _R("п")[0]);
+   bool is_part_string =  GetUnits()[i].IsString("ч");
+   bool is_bullet_string =  GetUnits()[i].IsString("п");
 
    if (!is_part_string && !is_bullet_string) return false;
 
@@ -337,7 +337,7 @@ int CGraphmatFile::DealReferences (size_t i,size_t HB)
    if ( (nt == HB) || ((nt -k) > 20)) return false;
 
    if	(		(GetUnits()[nt].GetTokenLength() != 2) 
-			|| _R("СТ") != GetUpperString(nt)
+			|| "СТ" != GetUpperString(nt)
 		) 
 	  return false;
 
@@ -731,6 +731,10 @@ bool CGraphmatFile :: FindKeySequence (const char* title, size_t i,size_t HB, si
 	size_t k=0;
 	bool OborotHasSpaceBefore = true;
 	bool TextHasSpaceBefore = true;
+	// the image (gra_image) of the k-th character of the token i
+	auto image_at = [this](size_t i, size_t k) {
+		return gra_image(utf8_to_u32(GetUnits()[i].GetToken())[k], m_Language);
+	};
 
 	do 
 	{
@@ -759,7 +763,7 @@ bool CGraphmatFile :: FindKeySequence (const char* title, size_t i,size_t HB, si
 	while	(		*title 
 				&&	(i < HB)
 				&&	!(GetUnits()[i].IsGrouped())
-				&&	IsSuperEqualChar ((unsigned char)*title,(unsigned char)GetUnits()[i].GetToken()[k], m_Language)
+				&&	IsSuperEqualChar ((unsigned char)*title, image_at(i, k), m_Language)
 				&&	(OborotHasSpaceBefore == TextHasSpaceBefore)
 			);
 
@@ -773,8 +777,8 @@ bool CGraphmatFile :: FindKeySequence (const char* title, size_t i,size_t HB, si
 
 bool CGraphmatFile::IsKey(size_t LB, size_t HB, size_t& GraLast) const
 {
-  int ch1 =  (unsigned char)GetUnits()[LB].GetToken()[0];
-  int ch2 =  (unsigned char)ReverseChar((unsigned char)GetUnits()[LB].GetToken()[0], m_Language);
+  int ch1 =  GetUnits()[LB].GetFirstImage();
+  int ch2 =  ReverseChar(GetUnits()[LB].GetFirstImage(), m_Language);
   GraLast = LB+1;
   if (std::iswpunct (ch1)) return false;  
 

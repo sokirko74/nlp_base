@@ -8,11 +8,13 @@
 #include  "graline.h"
 #include  "GraphmatFile.h"
 #include "GraphanDicts.h"
+#include "GraChars.h"
 
 
 CGraLine::CGraLine() {
     m_AuxDescriptors = 0;
     m_Descriptors = 0;
+    m_CharCount = 0;
     m_TokenScreenLength = 0;
     m_InputOffset = 0;
     m_OborotNo = -1;
@@ -20,25 +22,37 @@ CGraLine::CGraLine() {
 };
 
 BYTE CGraLine::GetTokenLength() const { 
-    return (BYTE)m_Token.length();
+    return (BYTE)m_CharCount;
 };
 
 BYTE CGraLine::GetLettersCount() const {
-    //todo: change when m_Token would be in different encoding
-    return (BYTE)m_Token.length();
+    return (BYTE)m_CharCount;
 };
 
 const std::string& CGraLine::GetToken() const { 
     return m_Token;
 };
 
-std::string CGraLine::GetTokenUtf8() const {
-    return convert_to_utf8(m_Token, m_Language);
+const std::string& CGraLine::GetTokenUtf8() const {
+    return m_Token;
 };
 
-std::string CGraLine::GetTokenUpperUtf8() const {
-    return convert_to_utf8(m_TokenUpper, m_Language);
+const std::string& CGraLine::GetTokenUpperUtf8() const {
+    return m_TokenUpper;
 };
+
+char32_t CGraLine::GetFirstChar() const {
+    size_t len;
+    return utf8_first_char(m_Token, len);
+}
+
+BYTE CGraLine::GetFirstImage() const {
+    return gra_image(GetFirstChar(), m_Language);
+}
+
+BYTE CGraLine::GetLastImage() const {
+    return gra_image(utf8_last_char(m_Token), m_Language);
+}
 
 void CGraLine::SetStatus(short status) {
     m_AuxDescriptors = status;
@@ -111,7 +125,7 @@ bool CGraLine::IsWordOrNumberOrAbbr() const {
 
 bool CGraLine::IsSingleSpaceToDelete() const {
     return (GetTokenLength() == 1)
-           && (GetToken()[0] == ' ') // we delete only space, leaving alone tabulations
+           && (GetFirstImage() == ' ') // we delete only space, leaving alone tabulations
            && (m_AuxDescriptors == stSpace); // this line means that there is no other meaning for this
     // space, for example, it prevents to consider a converted "</p" to be deleted
 };
@@ -122,6 +136,7 @@ void CGraLine::MakeSpaces(size_t spaces_count) {
     m_AuxDescriptors = stSpace;
     m_TokenScreenLength = (BYTE)spaces_count;
     m_Token = std::string(spaces_count, ' ');
+    m_CharCount = (uint32_t)spaces_count;
     m_TokenUpper = m_Token;
 };
 
@@ -146,12 +161,12 @@ bool CGraLine::IsEnglishName() const {
 bool  CGraLine::IsOneAlpha() const
 {
     return  ((HasDes(ORLE) || HasDes(OLLE)) && (GetTokenLength() == 1))
-        || ((GetTokenLength() == 1) && is_latin_alpha((unsigned char)GetToken()[0]));
+        || ((GetTokenLength() == 1) && is_latin_alpha(GetFirstImage()));
 };
 
 bool  CGraLine::IsComma() const
 {
-    return GetTokenLength() == 1 && GetToken()[0] == (BYTE)',';
+    return m_Token == ",";
 };
 
 
@@ -197,8 +212,9 @@ bool CGraLine::IsElectronicAddress() const {
     return (m_AuxDescriptors & stElectronicAddress) != 0;
 };
 
+// c is an image (gra_image), e.g. an ASCII character
 bool CGraLine::IsChar(int c) const {
-    return m_Token.length() == 1 && m_Token[0] == c;
+    return m_CharCount == 1 && GetFirstImage() == c;
 };
 
 bool CGraLine::is_lowercase(int ch) const
@@ -295,13 +311,14 @@ void CGraLine::AddStatus(uint16_t add_state) {
 void CGraLine::AppendToken(const CGraLine &t) {
     m_Token += t.m_Token;
     m_TokenUpper += t.m_TokenUpper;
+    m_CharCount += t.m_CharCount;
     m_TokenScreenLength += t.m_TokenScreenLength;
 };
 
 
 
 
-bool CGraLine::ReadEolns(const char* in_str) {
+bool CGraLine::ReadEolns(const char32_t* in_str) {
     assert (m_TokenScreenLength == 0);
     size_t len = 0;
     while (in_str[len] == '\r' && in_str[len + 1] == '\n' && len + 1 < CriticalTokenLength)
@@ -328,10 +345,10 @@ bool CGraLine::ReadEolns(const char* in_str) {
     return false;
 }
 
-bool CGraLine::ReadSpaces(const char* in_str, int tab_size) {
+bool CGraLine::ReadSpaces(const char32_t* in_str, int tab_size) {
     assert(m_TokenScreenLength == 0);
     size_t len = 0;
-    while (isnspace((BYTE)in_str[len])) {
+    while (isnspace(gra_image(in_str[len], m_Language))) {
         len++;
         m_TokenScreenLength += (in_str[len] == '\t') ? tab_size : 1;
     }
@@ -342,17 +359,14 @@ bool CGraLine::ReadSpaces(const char* in_str, int tab_size) {
     return false;
 }
 
-void CGraLine::SetToken(short status, const char * s, size_t len, BYTE screen_len) {
+void CGraLine::SetToken(short status, const char32_t* s, size_t len, BYTE screen_len) {
     assert(len > 0);
     if (len >= CriticalTokenLength) {
         len = CriticalTokenLength;
     }
-    m_Token = std::string(s, len);
-    m_TokenUpper = m_Token;
-    if (is_raw_utf8_language(m_Language))
-        MakeUpperUtf8(m_TokenUpper);
-    else
-        RmlMakeUpper(m_TokenUpper, m_Language);
+    m_Token = u32_to_utf8(s, len);
+    m_CharCount = (uint32_t)len;
+    m_TokenUpper = gra_make_upper(m_Token, m_Language);
     m_AuxDescriptors |= status;
     if (screen_len > 0)
         m_TokenScreenLength = screen_len;
@@ -403,6 +417,12 @@ std::string GetOborotRef(const CDictionary* oborDic, int oborotNo) {
 }
 
 
+// the characters of the graphematical lines for a space, a tabulation and an end of line (the bytes of cp1251 and
+// cp1252 GraphematicalSPACE, GraphematicalTAB and GraphematicalEOLN)
+const char32_t GraphematicalSpaceChar = 0x00A0;
+const char32_t GraphematicalTabChar = 0x0010;
+const char32_t GraphematicalEolnChar = 0x00B6;
+
 std::string CGraLine::GetGraphematicalLine(const CDictionary* oborDic) const
 {
     std::string result;
@@ -414,29 +434,27 @@ std::string CGraLine::GetGraphematicalLine(const CDictionary* oborDic) const
             result.append(m_Token);
         }
         else {
-            result.append(1, GraphematicalSPACE);
+            append_utf8(result, GraphematicalSpaceChar);
         }
     }
     else
     {
-        for (size_t k = 0; k < GetTokenLength(); ++k)
-            switch (GetToken()[k])
+        for (char32_t c : utf8_to_u32(m_Token))
+            switch (gra_image(c, m_Language))
             {
-            case ' ': result.append(1, GraphematicalSPACE); break;
-            case '\t': result.append(1, GraphematicalTAB); break;
-            case '\n': result.append(1, GraphematicalEOLN); break;
+            case ' ': append_utf8(result, GraphematicalSpaceChar); break;
+            case '\t': append_utf8(result, GraphematicalTabChar); break;
+            case '\n': append_utf8(result, GraphematicalEolnChar); break;
             case '\r':  break;
             default: assert(false); break;
             };
     };
 
-    result += Format("\t%zu %zu\t ", GetInputOffset(), GetTokenLength());
+    result += Format("\t%zu %zu\t ", (size_t)GetInputOffset(), (size_t)GetTokenLength());
 
     result += GetStringByDescriptors(GetDescriptors());
-    result = convert_to_utf8(result, m_Language);
     if (m_OborotNo != -1)
     {
-        // the titles of the dictionary are in utf-8
         result.append(" EXPR=" + GetOborotRef(oborDic, m_OborotNo));
     }
 
@@ -459,35 +477,50 @@ bool CGraLine::is_latin_alpha(int ch) const
 
 // в первой строке находятся латинские буквы, который могут быть заменены на
 // русские
-const static std::string latin_chars = "AaEe3KkMHOoPpCcyXxuT";
+const static std::u32string latin_chars = U"AaEe3KkMHOoPpCcyXxuT";
 
 // во второй строке находятся русские
-const static std::string russian_chars = _R("АаЕеЗКкМНОоРрСсуХхиТ");
+const static std::u32string russian_chars = U"АаЕеЗКкМНОоРрСсуХхиТ";
 
 
-BYTE force_rus_char(BYTE ch)
+static char32_t force_rus_char(char32_t ch)
 {
     size_t i = latin_chars.find(ch);
 
-    if (i == std::string::npos) return 0;
+    if (i == std::u32string::npos) return 0;
 
     return russian_chars[i];
 }
 
 
 
-std::string force_to_rus(const std::string& s)
+static std::u32string force_to_rus(const std::u32string& s)
 {
-    std::string res;
-    for (BYTE ch : s) {
-        if (ch < 128 && is_english_alpha(ch)) {
+    std::u32string res;
+    for (char32_t ch : s) {
+        if (ch < 128 && is_english_alpha((BYTE)ch)) {
             ch = force_rus_char(ch);
             if (ch == 0)
-                return "";
+                return U"";
         }
         res += ch;
     }
     return res;
+}
+
+// the case of a character: the image (gra_image), Unicode for the letters that are not in the code page
+bool CGraLine::is_lowercase_char(char32_t c) const {
+    BYTE image = gra_image(c, m_Language);
+    if (image == unknown_char_placeholder(m_Language) && !is_raw_utf8_language(m_Language))
+        return toupper_utf32(c) != c;
+    return is_lowercase(image);
+}
+
+bool CGraLine::is_uppercase_char(char32_t c) const {
+    BYTE image = gra_image(c, m_Language);
+    if (image == unknown_char_placeholder(m_Language) && !is_raw_utf8_language(m_Language))
+        return tolower_utf32(c) != c;
+    return is_uppercase(image);
 }
 
 void CGraLine::InitWordsAndNumbers(bool b_force_to_rus) {
@@ -497,24 +530,30 @@ void CGraLine::InitWordsAndNumbers(bool b_force_to_rus) {
         fl_up = false,  /* upper alpha */
         fl_decimal_number = false;
 
-    BYTE first_char = (BYTE)m_Token[0];
+    const std::u32string token = utf8_to_u32(m_Token);
+    const char32_t first_char = token[0];
 
     bool has_hyphen = false;
-    for (auto& c : m_Token)
+    for (char32_t c32 : token)
     {
+        BYTE c = gra_image(c32, m_Language);
         if (c == Apostrophe) continue;
         if (c == cHyphenChar) has_hyphen = true;
-        if ((BYTE)c == unknown_char_placeholder(m_Language) && !is_raw_utf8_language(m_Language))
+        if (c == unknown_char_placeholder(m_Language) && !is_raw_utf8_language(m_Language))
         {
-            // a character that does not exist in the single-byte encoding (e.g. Greek in a Russian text)
-            if (m_Language == morphRussian)
+            // a letter that is not in the code page (e.g. Greek or "é" in a Russian text, a stress mark)
+            if (is_unicode_combining_mark(c32))
+                ;
+            else if (is_unicode_latin_letter(c32))
+                fl_la = true;
+            else if (m_Language == morphRussian)
                 fl_ra = true;
             else
                 fl_la = true;
         }
         else if (m_Language == morphRussian)
         {
-            if (is_russian_alpha((BYTE)c))
+            if (is_russian_alpha(c))
                 fl_ra = true;
             else
                 if (is_latin_alpha(c))
@@ -523,7 +562,7 @@ void CGraLine::InitWordsAndNumbers(bool b_force_to_rus) {
         else
             fl_la = fl_la || is_latin_alpha(c);
 
-        fl_decimal_number = fl_decimal_number || isdigit((BYTE)c);
+        fl_decimal_number = fl_decimal_number || isdigit(c);
 
         if ((m_Language != morphGerman)
             || ((c != szlig) // ignore these symbols, they are equal in uppercase an in lowercase
@@ -531,8 +570,8 @@ void CGraLine::InitWordsAndNumbers(bool b_force_to_rus) {
                 )
             )
         {
-            fl_lw = fl_lw || is_lowercase((BYTE)c);
-            fl_up = fl_up || is_uppercase((BYTE)c);
+            fl_lw = fl_lw || is_lowercase_char(c32);
+            fl_up = fl_up || is_uppercase_char(c32);
         };
 
     }
@@ -546,7 +585,7 @@ void CGraLine::InitWordsAndNumbers(bool b_force_to_rus) {
                 SetDes(OUnk); // установить дескриптор "вопрос"
             else // попробовать привести слово к русскому алфав.
             {
-                auto s = force_to_rus(m_Token);
+                auto s = force_to_rus(token);
                 if (s.empty()) {
                     SetDes(OUnk);
                 }
@@ -567,11 +606,11 @@ void CGraLine::InitWordsAndNumbers(bool b_force_to_rus) {
         if (!fl_lw && fl_up)
             SetDes(OUp);
 
-        if (fl_lw && is_uppercase(first_char))
+        if (fl_lw && is_uppercase_char(first_char))
             SetDes(OUpLw);
     }
 
-    if (((BYTE)first_char == '\'') && m_Token.length() == 1)
+    if ((first_char == '\'') && m_CharCount == 1)
     {
         SetDes(ODel);
         SetDes(OPun);
@@ -584,10 +623,10 @@ void CGraLine::InitWordsAndNumbers(bool b_force_to_rus) {
     if (fl_decimal_number && (fl_ra || fl_la)) SetDes(ONumChar);
 
     {
-        size_t hyphen_index = m_Token.find("-");
-        size_t end = (hyphen_index == std::string::npos) ? m_Token.length() : hyphen_index;
-        auto end1 = m_Token.substr(0, end).find_first_not_of("ivxclIVXCL");
-        if (end1 == std::string::npos && m_Token.length() - end <= 3) {
+        size_t hyphen_index = token.find(U'-');
+        size_t end = (hyphen_index == std::u32string::npos) ? token.length() : hyphen_index;
+        auto end1 = token.substr(0, end).find_first_not_of(U"ivxclIVXCL");
+        if (end1 == std::u32string::npos && token.length() - end <= 3) {
             //Павла I-го
             SetDes(ORoman);
         }
@@ -629,15 +668,16 @@ void CGraLine::InitNonContextDescriptors(bool b_force_to_rus)
     {
         SetDes(OPun);
 
-        int BracketClassNo = isbracket((BYTE)m_Token[0]);
+        BYTE first = GetFirstImage();
+        int BracketClassNo = isbracket(first);
 
         if (BracketClassNo)
             SetDes((BracketClassNo == 1) ? OOpn : OCls);
         else
-            if ((BYTE)m_Token[0] == cHyphenChar)
+            if (first == cHyphenChar)
                 SetDes(OHyp);
 
-        if (m_Token.length() > 1)
+        if (m_CharCount > 1)
             SetDes(OPlu);
     }
     else {

@@ -101,7 +101,6 @@ static void NormalizeOborotStr(std::string& s_utf8)
 void CGraphanDicts::_add_oborot(CGraphemOborot o) {
 
 	NormalizeOborotStr(o.m_UnitStr);
-	o.m_UnitStr = convert_from_utf8(o.m_UnitStr.c_str(), m_Language);
 	if (find(m_Oborottos.begin(), m_Oborottos.end(), o.m_UnitStr) == m_Oborottos.end())
 		m_Oborottos.push_back(o);
 }
@@ -219,7 +218,7 @@ void BuildOborottosIndex(CGraphanDicts& C)
 			k = T[k];
 		}
 		if (c.m_TokenIds.empty()) {
-			throw CExpc("fail to build oborot %s", convert_to_utf8(c.m_UnitStr, C.m_Language));
+			throw CExpc("fail to build oborot %s", c.m_UnitStr);
 		}
 		C.m_OborottosFirstWordIndex[c.m_TokenIds[0]].push_back((uint16_t)OborotNo);
 	};

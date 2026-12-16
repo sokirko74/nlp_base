@@ -72,14 +72,14 @@ static std::string convert_from_utf8(const char* utfstring, widechar_to_multibyt
 		int count = utf8_mbtowc(0, 
 							    &unicode_char, 
 								(const unsigned char*)(utfstring + utfstring_offset),
-								single_byte_string.length() - output_buffer_offset);
-		if (RET_ILUNI == count) {
-			throw convert_exception("bad conversion: from utf8 to wide");
-		}
-		if (RET_TOOSMALL == count) {
-			throw convert_exception("bad conversion: not enough space");
-		}
+								utfstring_len - utfstring_offset);
 		size_t char_start = utfstring_offset;
+		if (count <= 0) {
+			// an invalid or incomplete utf-8 sequence (RET_ILSEQ, RET_TOOFEW): one byte is an unknown character
+			// (before, the offset did not move and the output buffer overflowed)
+			unicode_char = 0xFFFD;
+			count = 1;
+		}
 		utfstring_offset += count;
 
 		int result = converter_from_wide(0, 
@@ -116,4 +116,37 @@ std::string convert_utf8_to_cp1251(const char* s, char placeholder, std::vector<
 
 std::string convert_utf8_to_cp1252(const char* s, char placeholder, std::vector<std::pair<size_t, std::string>>& unknown) {
 	return convert_from_utf8(s, cp1252_wctomb, placeholder, &unknown);
+}
+
+
+static int unicode_to_single_byte(uint32_t code_point, widechar_to_multibyte converter_from_wide) {
+	unsigned char c;
+	if (converter_from_wide(0, &c, code_point, 1) != 1) {
+		return -1;
+	}
+	return c;
+}
+
+int unicode_to_cp1251(uint32_t code_point) {
+	return unicode_to_single_byte(code_point, cp1251_wctomb);
+}
+
+int unicode_to_cp1252(uint32_t code_point) {
+	return unicode_to_single_byte(code_point, cp1252_wctomb);
+}
+
+static uint32_t single_byte_to_unicode(unsigned char c, multibyte_to_widechar converter_to_wide) {
+	ucs4_t code_point;
+	if (converter_to_wide(0, &code_point, &c, 1) != 1) {
+		return 0xFFFD;
+	}
+	return code_point;
+}
+
+uint32_t cp1251_to_unicode(unsigned char c) {
+	return single_byte_to_unicode(c, cp1251_mbtowc);
+}
+
+uint32_t cp1252_to_unicode(unsigned char c) {
+	return single_byte_to_unicode(c, cp1252_mbtowc);
 }

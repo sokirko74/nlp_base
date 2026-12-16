@@ -51,19 +51,19 @@ bool  CConSent::IsSoft()   const
 inline bool CConSent::SetUsualLawDocumentDivision()
 {
 	const auto& t = m_GraFile->GetUnits()[m_HardGraphStartNo];
-	if (t.IsUpperString(_R("ГЛАВА")))
+	if (t.IsUpperString("ГЛАВА"))
 		m_UsualLawDocumentDivision = Chapter;
 	else
-		if (t.IsUpperString(_R("СТАТЬЯ")))
+		if (t.IsUpperString("СТАТЬЯ"))
 			m_UsualLawDocumentDivision = Article;
 		else
-			if (t.IsUpperString(_R("РАЗДЕЛ")))
+			if (t.IsUpperString("РАЗДЕЛ"))
 				m_UsualLawDocumentDivision = Section;
 			else
-				if (t.IsUpperString(_R("ПОДРАЗДЕЛ")))
+				if (t.IsUpperString("ПОДРАЗДЕЛ"))
 					m_UsualLawDocumentDivision = SubSection;
 				else
-					if (t.IsUpperString(_R("ЧАСТЬ")))
+					if (t.IsUpperString("ЧАСТЬ"))
 						m_UsualLawDocumentDivision = Part;
 					else
 						m_UsualLawDocumentDivision = None;

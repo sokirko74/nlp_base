@@ -71,6 +71,8 @@ inline BYTE unknown_char_placeholder(MorphLanguageEnum langua) {
 // unknown_char_placeholder(langua); unknown gets (offset in the result, original utf8) for each of them
 std::string convert_from_utf8_keep_unknown(const char* utf8str, const MorphLanguageEnum langua, std::vector<std::pair<size_t, std::string>>& unknown);
 std::string convert_to_utf8(const std::string& str, const MorphLanguageEnum langua);
+// a word for the morphology: false if the word has a character that does not exist in the single-byte encoding of langua
+bool convert_from_utf8_strict(const std::string& utf8, const MorphLanguageEnum langua, std::string& single_byte);
 
 
 extern void ConvertJO2Je(std::string& src);
@@ -87,5 +89,3 @@ inline std::string _R(const std::string& s) {
 }
 
 extern bool		IsSuperEqualChar(BYTE ch1, BYTE ch2, MorphLanguageEnum langua);
-extern BYTE		force_rus_char(BYTE ch);
-extern BYTE convert_html_entity_to_char(const std::string& entity);

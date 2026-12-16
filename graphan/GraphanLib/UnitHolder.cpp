@@ -14,7 +14,6 @@
 CUnitHolder::CUnitHolder()
 {
 	m_Language  = morphRussian;
-	m_bKeepUnknownChars = false;
 };
 
 void CUnitHolder::SetState (size_t LB, size_t HB, uint16_t state) 
@@ -118,8 +117,8 @@ size_t CUnitHolder::BSoft (size_t i) const
 bool CUnitHolder::IsQuestionOrExclamationMarks (size_t i) const 
 {
 	return   (    (m_Tokens[i].GetTokenLength() > 0)
-				&& (      ((unsigned  char)m_Tokens[i].GetToken()[0] == '?')
-					||  ((unsigned  char)m_Tokens[i].GetToken()[0] == '!')
+				&& (      (m_Tokens[i].GetToken()[0] == '?')
+					||  (m_Tokens[i].GetToken()[0] == '!')
 					)
 			);
 };
@@ -129,11 +128,11 @@ bool CUnitHolder::IsSentenceEndMark (size_t  i) const
 {
 	return			IsOneFullStop(i) 
 				|| IsQuestionOrExclamationMarks(i)
-				|| ((m_Tokens[i].GetTokenLength() == 1)  &&  ((BYTE)m_Tokens[i].GetToken()[0] == cEllipseChar))
+				|| ((m_Tokens[i].GetTokenLength() == 1)  &&  (m_Tokens[i].GetFirstImage() == cEllipseChar))
 				|| (
 						(m_Tokens[i].GetTokenLength() >1)
 					&&  (m_Tokens[i].GetTokenLength() <6)
-					&&  ((unsigned  char)m_Tokens[i].GetToken()[0] ==  '.')
+					&&  (m_Tokens[i].GetToken()[0] ==  '.')
 				)
 				|| m_Tokens[i].IsTextAreaEnd();
 };
@@ -141,7 +140,7 @@ bool CUnitHolder::IsSentenceEndMark (size_t  i) const
 bool CUnitHolder::IsOneCloseQuotationMark (size_t i) const
 {
 	if (i == 0) return false;
-	BYTE z = (BYTE)m_Tokens[i].GetToken()[0];
+	BYTE z = m_Tokens[i].GetFirstImage();
 	return	(m_Tokens[i].GetTokenLength() == 1)
 		&&	(	( z == (BYTE)'"')
 			||	( z == CloseQuoteMark1251)
@@ -150,7 +149,7 @@ bool CUnitHolder::IsOneCloseQuotationMark (size_t i) const
 
 bool CUnitHolder::IsOneOpenQuotationMark (size_t i) const
 {
-	BYTE z = (BYTE)m_Tokens[i].GetToken()[0];
+	BYTE z = m_Tokens[i].GetFirstImage();
 	return     (m_Tokens[i].GetTokenLength() == 1)
 		&& (     (z == (BYTE)'"')
 			|| (z ==OpenQuoteMark1251)
@@ -229,15 +228,7 @@ BYTE	CUnitHolder::GetTokenLength(uint32_t LineNo) const
 
 void	CUnitHolder::InitInputText(const std::string& utfString)
 {
-	std::vector<std::pair<size_t, std::string>> unknown;
-	m_UnknownChars.clear();
-	if (m_bKeepUnknownChars)
-		m_InputText = convert_from_utf8_keep_unknown(utfString.c_str(), m_Language, unknown);
-	else
-		m_InputText = convert_from_utf8(utfString.c_str(), m_Language);
-	for (auto& u : unknown) {
-		m_UnknownChars[(uint32_t)u.first] = u.second;
-	}
+	m_InputText = utf8_to_u32(utfString);
 
 	// the offsets of the graphematical lines are uint32_t; the limit only protects the memory
 	// (several dozens of bytes per token)
@@ -247,7 +238,7 @@ void	CUnitHolder::InitInputText(const std::string& utfString)
 	};
 
 	// to process it as a null-terminated string
-	std::replace(m_InputText.begin(), m_InputText.end(), '\x0', '\x1');
+	std::replace(m_InputText.begin(), m_InputText.end(), U'\x0', U'\x1');
 };
 
 
@@ -274,28 +265,8 @@ const std::vector<CGraLine>& CUnitHolder::GetUnits() const
 	return m_Tokens; 
 };
 
-std::string CUnitHolder::GetTokenUtf8(size_t line_no) const {
-	const CGraLine& t = m_Tokens[line_no];
-	if (m_UnknownChars.empty()) {
-		return t.GetTokenUtf8();
-	}
-	const std::string& s = t.GetToken();
-	const char placeholder = (char)unknown_char_placeholder(m_Language);
-	if (s.find(placeholder) == std::string::npos) {
-		return t.GetTokenUtf8();
-	}
-	std::string result, part;
-	for (size_t i = 0; i < s.length(); i++) {
-		auto it = (s[i] == placeholder) ? m_UnknownChars.find(t.GetInputOffset() + (uint32_t)i) : m_UnknownChars.end();
-		if (it == m_UnknownChars.end()) {
-			part += s[i];
-			continue;
-		}
-		result += convert_to_utf8(part, m_Language);
-		part.clear();
-		result += it->second;
-	}
-	return result + convert_to_utf8(part, m_Language);
+const std::string& CUnitHolder::GetTokenUtf8(size_t line_no) const {
+	return m_Tokens[line_no].GetToken();
 }
 
 void	CUnitHolder::ClearPairDescriptors(size_t start_token_no, size_t end_token_no)

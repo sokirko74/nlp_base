@@ -8,32 +8,6 @@
 #include "GraphanDicts.h"
 #include "nlp_base/common/util_classes.h"
 
-struct CStrToCompare {
-	MorphLanguageEnum	m_Language;
-	const char* m_Str;
-	size_t				m_StrLen;
-
-	CStrToCompare(MorphLanguageEnum	 Language, const char* Str, size_t StrLen)
-	{
-		m_Str = Str;
-		m_StrLen = StrLen;
-		m_Language = Language;
-	};
-
-	CStrToCompare(const CGraphmatFile* pParent, size_t LineNo, bool bCaseSensitive)
-	{
-		if (bCaseSensitive)
-			m_Str = pParent->GetUnits()[LineNo].GetToken().c_str();
-		else
-			m_Str = pParent->GetUpperString(LineNo).c_str();
-
-
-		m_StrLen = pParent->GetUnits()[LineNo].GetTokenLength();
-		m_Language = pParent->m_Language;
-	};
-
-};
-
 bool CAbbrevItem::operator == (const CAbbrevItem X) const
 {
 	return		(m_ItemStr == X.m_ItemStr);
@@ -58,19 +32,6 @@ inline bool AbbrevIsEqualToString(const CAbbrevItem& X, const CGraLine& token)
 	return true;
 };
 
-bool AbbrevIsGreaterThanString(const CAbbrevItem& X, const CStrToCompare& Str)
-{
-	size_t min_len = (X.m_ItemStr.length() < Str.m_StrLen) ? X.m_ItemStr.length() : Str.m_StrLen;
-
-	int t = strncmp(X.m_ItemStr.c_str(), Str.m_Str, min_len);
-
-	return		(t > 0)
-		|| ((t == 0)
-			&& (X.m_ItemStr.length() > Str.m_StrLen)
-			);
-};
-
-
 std::string NumberPlace = "/:D";
 
 static void ReadAbbrevationsFromOneFile(std::string path, std::unordered_multimap<std::string, CAbbrev>& V, MorphLanguageEnum langua)
@@ -89,7 +50,7 @@ static void ReadAbbrevationsFromOneFile(std::string path, std::unordered_multima
 				line.erase(index);
 		};
 		if (line.empty()) continue;
-		auto s = convert_from_utf8(MakeUpperUtf8(line).c_str(), langua);
+		auto s = MakeUpperUtf8(line);
 
 		CAbbrev Abbrev;
 		for (auto& item_str : split_string(s, ' '))

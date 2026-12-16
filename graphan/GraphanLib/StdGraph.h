@@ -13,4 +13,5 @@
 
 
 #include "nlp_base/dicts/StructDictLib/Ross.h"
+#include "GraChars.h"
 

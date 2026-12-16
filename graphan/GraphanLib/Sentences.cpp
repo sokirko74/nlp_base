@@ -88,7 +88,7 @@ static void SetSentMarkers (CGraphmatFile& F, const size_t PreviousSentEnd, cons
 		for (size_t j=PreviousSentEnd; j < NewSentStart;  j++)
 		{
 			if (F.HasDescr(j, OOpn))
-				SentenceOpenBracket = F.GetUnits()[j].GetToken()[0];
+				SentenceOpenBracket = F.GetUnits()[j].GetFirstImage();
 			if ( F.IsOneOpenQuotationMark(j) )
 				bSentenceQuotationMarks = true;
 
@@ -234,7 +234,7 @@ void CGraphmatFile::DealSentBreaker ()
 		if (HasDescr(WordNo, OOpn))
 		{
 			//  we have found an inner open bracket
-			InnerOpenBracket = GetUnits()[WordNo].GetToken()[0];
+			InnerOpenBracket = GetUnits()[WordNo].GetFirstImage();
 		};
 
 		if (InnerOpenBracket != 0)

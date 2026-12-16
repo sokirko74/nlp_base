@@ -36,7 +36,7 @@ void CGraphanDicts::ReadENames(std::string path)
 	{
 		Trim(s);
 		if (s.empty()) continue;
-		m_EnglishNames.insert(convert_from_utf8(s.c_str(), m_Language));
+		m_EnglishNames.insert(s);
 	};
 	inp.close();
 };
@@ -52,7 +52,7 @@ void CGraphanDicts::ReadSpacedWords(std::string path)
 	while (std::getline(inp, line))
 	{
 		Trim(line);
-		m_SpacedWords.push_back(convert_from_utf8(line.c_str(), m_Language));
+		m_SpacedWords.push_back(utf8_to_u32(line));
 	};
 }
 
@@ -64,11 +64,12 @@ bool CGraphanDicts::IsFileExtension(const std::string& s) const
 };
 
 
-bool CGraphanDicts::IsRegisteredKeyModifier(const char* Str, size_t Len) const
+// the key modifiers are ASCII
+bool CGraphanDicts::IsRegisteredKeyModifier(const char32_t* Str, size_t Len) const
 {
 	for (long i = 0; i < m_KeyModifiers.size(); i++)
 		if (    (m_KeyModifiers[i].length() == Len)
-			&& !strncmp(m_KeyModifiers[i].c_str(), Str, Len)
+			&& u32_starts_with(Str, m_KeyModifiers[i].c_str())
 			)
 			return true;
 
@@ -76,15 +77,16 @@ bool CGraphanDicts::IsRegisteredKeyModifier(const char* Str, size_t Len) const
 };
 
 
-static bool StrSpacingCompare(MorphLanguageEnum langua, const std::string& word, const char* text, BYTE& spaced_length)
+static bool StrSpacingCompare(MorphLanguageEnum langua, const std::u32string& word, const char32_t* text, BYTE& spaced_length)
 {
 	int spaces_count = 1;
+	auto image = [langua](char32_t c) { return gra_image(c, langua); };
 
 	// после первой буквы должна идти  разрядка
-	if (!is_spc_fill((BYTE)text[1])) return false;
+	if (!is_spc_fill(image(text[1]))) return false;
 
 	//  разрядка может быть в два пробела 
-	if (is_spc_fill((BYTE)text[2])) {
+	if (is_spc_fill(image(text[2]))) {
 		spaces_count = 2;
 	}
 
@@ -93,10 +95,10 @@ static bool StrSpacingCompare(MorphLanguageEnum langua, const std::string& word,
 	{
 		if (i > 0)
 			for (size_t k = 0; k < spaces_count; ++k) {
-				if (!is_spc_fill((BYTE)text[i   + spaces_count * (i - 1) + k ])) 
+				if (!is_spc_fill(image(text[i   + spaces_count * (i - 1) + k ]))) 
 					return false;
 			}
-		if (!IsSuperEqualChar((BYTE)word[i], (BYTE)text[i + spaces_count * i], langua))
+		if (!IsSuperEqualChar(image(word[i]), image(text[i + spaces_count * i]), langua))
 			return false;
 	}
 
@@ -107,8 +109,8 @@ static bool StrSpacingCompare(MorphLanguageEnum langua, const std::string& word,
 };
 
 
-const std::string empty_string;
-const std::string& CGraphanDicts::SearchSpacedWords(const char* In, BYTE& len) const
+const std::u32string empty_string;
+const std::u32string& CGraphanDicts::SearchSpacedWords(const char32_t* In, BYTE& len) const
 {
 	for (auto& s: m_SpacedWords)
 		if (StrSpacingCompare(m_Language, s, In, len))

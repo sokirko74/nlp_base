@@ -13,25 +13,19 @@ class CUnitHolder
 {
 protected: 
 	std::vector<CGraLine> m_Tokens;
-	std::string	m_InputText;
+	// the input text as code points (an offset of a token is the number of code points before it)
+	std::u32string	m_InputText;
 	std::map<uint32_t, uint32_t> m_PageNumbers;  // input offset of a page break token -> page number
-	// characters of the utf8 input that do not exist in the single-byte encoding of m_Language:
-	// input offset of their placeholder (unknown_char_placeholder()) -> original utf8 character
-	std::unordered_map<uint32_t, std::string> m_UnknownChars;
 	CGraLine& GetUnit(size_t UnitNo);
 
 public:
 	const std::vector<CGraLine>& GetUnits() const;
-	// the token in utf8, with the original characters for placeholders of unknown characters
-	std::string GetTokenUtf8(size_t line_no) const;
+	// the token in utf8 (= GetToken(line_no))
+	const std::string& GetTokenUtf8(size_t line_no) const;
 	// page number of a page break token (PageBreakMarker "13"), UnknownPageNumber otherwise
 	uint32_t GetPageNumber(size_t line_no) const;
 
 	MorphLanguageEnum		m_Language;
-	// keep characters of the utf8 input that do not exist in the single-byte encoding (as placeholders,
-	// restored by GetTokenUtf8(line_no)); default: they become spaces. Note that CGraLine::GetTokenUtf8()
-	// cannot convert a placeholder, use CUnitHolder::GetTokenUtf8(line_no) in this mode.
-	bool	m_bKeepUnknownChars;
 
 	CUnitHolder();
 	// graphematical descriptors
