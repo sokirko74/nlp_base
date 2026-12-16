@@ -67,7 +67,7 @@ static bool CheckComma (CGraphmatFile& F, size_t Sent1No, size_t Sent2No)
 
 */
 
-static void SetSentMarkers (CGraphmatFile& F, const size_t PreviousSentEnd, const size_t NewSentStart , char32_t& SentenceOpenBracket, bool& bSentenceQuotationMarks, uint32_t& StartSentenceOffset)
+static void SetSentMarkers (CGraphmatFile& F, const size_t PreviousSentEnd, const size_t NewSentStart , char32_t& SentenceOpenBracket, bool& bSentenceQuotationMarks, std::u32string& InnerQuotes, uint32_t& StartSentenceOffset)
 {	
 	if (PreviousSentEnd >= NewSentStart)
 	{
@@ -77,6 +77,7 @@ static void SetSentMarkers (CGraphmatFile& F, const size_t PreviousSentEnd, cons
 
 	size_t EndPos = F.GetUnits().size();
 	bSentenceQuotationMarks = false;
+	InnerQuotes.clear();
 
 	if (   (NewSentStart < EndPos) 
 		&& (PreviousSentEnd < EndPos)) 
@@ -89,8 +90,10 @@ static void SetSentMarkers (CGraphmatFile& F, const size_t PreviousSentEnd, cons
 		{
 			if (F.HasDescr(j, OOpn))
 				SentenceOpenBracket = F.GetUnits()[j].GetFirstChar();
-			if ( F.IsOneOpenQuotationMark(j) )
+			if (F.GetUnits()[j].IsChar('"'))
 				bSentenceQuotationMarks = true;
+			else if (F.GetUnits()[j].IsChar(U'«') || F.GetUnits()[j].IsChar(U'„') || F.GetUnits()[j].IsChar(U'“'))
+				InnerQuotes.push_back(F.GetUnits()[j].GetFirstChar());
 
 		};
 	};      
@@ -205,9 +208,14 @@ void CGraphmatFile::DealSentBreaker ()
 	char32_t InnerOpenBracket = 0;
 
 	/*
-	true, if before sentence was a quotation mark.
+	true, if before sentence was a quotation mark " (it is open and close, a close " inverts it)
 	*/
 	bool bSentenceQuotationMarks = false;
+
+	/*
+	the open quotation marks « „ “ before the sentence and inside the sentence that are not closed yet
+	*/
+	std::u32string InnerQuotes;
 
 	/*
 		the byte offset of the start sentence. It used to limit the size of sentences.
@@ -220,7 +228,7 @@ void CGraphmatFile::DealSentBreaker ()
 	long CountOfSentence = 0;
 
 	long FirstSentStart = PPunctOrSoft (1, EndPos);
-	SetSentMarkers(*this, 0, FirstSentStart, SentenceOpenBracket, bSentenceQuotationMarks, StartSentenceOffset);
+	SetSentMarkers(*this, 0, FirstSentStart, SentenceOpenBracket, bSentenceQuotationMarks, InnerQuotes, StartSentenceOffset);
 
 	
 	// going through the input text, 
@@ -244,16 +252,27 @@ void CGraphmatFile::DealSentBreaker ()
 				InnerOpenBracket = 0;
 			}
 
-		if (IsOneCloseQuotationMark(WordNo))
 		{
-			bSentenceQuotationMarks = !bSentenceQuotationMarks;
-		};
+			const CGraLine& U = GetUnits()[WordNo];
+			char32_t inner_open = InnerQuotes.empty() ? 0 : InnerQuotes.back();
+			if (U.IsChar(U'«') || U.IsChar(U'„'))
+				InnerQuotes.push_back(U.GetFirstChar());
+			else if ((U.IsChar(U'»') && inner_open == U'«')
+				|| (U.IsChar(U'“') && inner_open == U'„')
+				|| (U.IsChar(U'”') && inner_open == U'“'))
+				InnerQuotes.pop_back();
+			else if (U.IsChar(U'“'))
+				// the open quotation mark of “...” (a close one would close „ before the sentence)
+				InnerQuotes.push_back(U'“');
+			else if (U.IsChar('"'))
+				bSentenceQuotationMarks = !bSentenceQuotationMarks;
+		}
 
 		// =========   Paragraph  delimiter ===============
 		if (  HasDescr (WordNo, OPar) && (CountOfSentence>0))
 		{
 			size_t End = FindSentEndAfterParagraph(*this, WordNo - 1, EndPos);
-			SetSentMarkers(*this, End, WordNo, SentenceOpenBracket, bSentenceQuotationMarks, StartSentenceOffset);
+			SetSentMarkers(*this, End, WordNo, SentenceOpenBracket, bSentenceQuotationMarks, InnerQuotes, StartSentenceOffset);
 			// no more search for  a close bracket!
 			InnerOpenBracket = 0;
 			CountOfSentence++;
@@ -272,7 +291,7 @@ void CGraphmatFile::DealSentBreaker ()
 			size_t StartSent = PSoft (WordNo+1, EndPos);
 			if ( StartSent == EndPos) continue;
 			size_t End = FindSentEndAfterParagraph(*this, StartSent-1, EndPos);
-			SetSentMarkers(*this, End, StartSent, SentenceOpenBracket, bSentenceQuotationMarks, StartSentenceOffset);
+			SetSentMarkers(*this, End, StartSent, SentenceOpenBracket, bSentenceQuotationMarks, InnerQuotes, StartSentenceOffset);
 			InnerOpenBracket = 0;
 			CountOfSentence++;
 			WordNo = StartSent - 1;
@@ -302,7 +321,7 @@ void CGraphmatFile::DealSentBreaker ()
 
 			if (CheckComma(*this, WordNo, StartSent) && CheckSentenceStart(StartSent, EndPos))
 			{
-				SetSentMarkers(*this, WordNo, StartSent, SentenceOpenBracket, bSentenceQuotationMarks, StartSentenceOffset);
+				SetSentMarkers(*this, WordNo, StartSent, SentenceOpenBracket, bSentenceQuotationMarks, InnerQuotes, StartSentenceOffset);
 				WordNo = StartSent-1;
 				CountOfSentence++;
 			};
@@ -362,10 +381,10 @@ void CGraphmatFile::DealSentBreaker ()
 					)
 				SentEnd = i;
 			};
-			if (bSentenceQuotationMarks)
+			if (bSentenceQuotationMarks || !InnerQuotes.empty())
 			{
-				// if the sentence was started with a quotation mark and terminates with a quotation mark
-				//  then the close quotation mark should be the end of the sentence
+				// if the sentence has an open quotation mark that is not closed (before the sentence or inside it)
+				// and terminates with a quotation mark, then the close quotation mark should be the end of the sentence
 				size_t i = PassSpace(SentEnd+1, EndPos);
 				if	(		( i<EndPos)
 						&&	IsOneCloseQuotationMark(i)
@@ -379,7 +398,7 @@ void CGraphmatFile::DealSentBreaker ()
 					continue;
 			
 			
-			SetSentMarkers(*this, SentEnd, (size_t)StartSent, SentenceOpenBracket, bSentenceQuotationMarks, StartSentenceOffset);
+			SetSentMarkers(*this, SentEnd, (size_t)StartSent, SentenceOpenBracket, bSentenceQuotationMarks, InnerQuotes, StartSentenceOffset);
 			
 			WordNo = StartSent-1;
 
@@ -398,7 +417,7 @@ void CGraphmatFile::DealSentBreaker ()
 			// SentEnd  cannot be at the same graphematical line 
 			size_t StartSent = PSoft(WordNo+1, EndPos);
 			if (   StartSent == EndPos ) continue; //  the end of file  has a special processing
-			SetSentMarkers(*this, WordNo, StartSent, SentenceOpenBracket, bSentenceQuotationMarks, StartSentenceOffset);
+			SetSentMarkers(*this, WordNo, StartSent, SentenceOpenBracket, bSentenceQuotationMarks, InnerQuotes, StartSentenceOffset);
 			
 			CountOfSentence++;
 			InnerOpenBracket = 0;
@@ -413,6 +432,6 @@ void CGraphmatFile::DealSentBreaker ()
 	I go to the forest (!)
 	Here the close bracket will be marked with OSentEnd, (not "!")
 	*/
-	SetSentMarkers(*this, BSoft(EndPos), EndPos, SentenceOpenBracket, bSentenceQuotationMarks, StartSentenceOffset);
+	SetSentMarkers(*this, BSoft(EndPos), EndPos, SentenceOpenBracket, bSentenceQuotationMarks, InnerQuotes, StartSentenceOffset);
 };
 

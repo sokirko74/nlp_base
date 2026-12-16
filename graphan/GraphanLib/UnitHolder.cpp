@@ -144,6 +144,8 @@ bool CUnitHolder::IsOneCloseQuotationMark (size_t i) const
 	return	(m_Tokens[i].GetTokenLength() == 1)
 		&&	(	( z == '"')
 			||	( z == U'»')
+			||	( z == U'”')
+			||	( z == U'“')  // the close quotation mark of „...“ (and the open one of “...”)
 		); 
 };
 
@@ -153,6 +155,8 @@ bool CUnitHolder::IsOneOpenQuotationMark (size_t i) const
 	return     (m_Tokens[i].GetTokenLength() == 1)
 		&& (     (z == '"')
 			|| (z == U'«')
+			|| (z == U'„')
+			|| (z == U'“')  // the open quotation mark of “...” (and the close one of „...“)
 			); 
 };
 
