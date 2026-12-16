@@ -473,7 +473,7 @@ void CGraphmatFile::WriteGraphMat(std::string filename) const
 
 	for (auto& unit : GetUnits())
 	{
-		outp << unit.GetGraphematicalLine() << "\n";
+		outp << unit.GetGraphematicalLine(GetOborDic()) << "\n";
 	};
 }
 

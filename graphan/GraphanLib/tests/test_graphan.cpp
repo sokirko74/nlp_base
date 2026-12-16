@@ -8,7 +8,7 @@ CGraphmatFile ger;
 
 void print_results(CGraphmatFile& g) {
 	for (auto& u : g.GetUnits()) {
-		std::cerr << u.GetGraphematicalLine() << "\n";
+		std::cerr << u.GetGraphematicalLine(g.GetOborDic()) << "\n";
 	}
 }
 
@@ -98,7 +98,7 @@ TEST_CASE("test_puncts") {
 TEST_CASE("test_idents") {
 	rus.LoadStringToGraphan("c++");
 	CHECK(1 == rus.GetUnits().size());
-	auto gra = rus.GetUnits()[0].GetGraphematicalLine();
+	auto gra = rus.GetUnits()[0].GetGraphematicalLine(rus.GetOborDic());
 	auto canon = "c++\t0 3\t LLE aa";
 	CHECK(canon == gra);
 	rus.LoadStringToGraphan("бит/с OS/2 peer-to-peer");
@@ -139,7 +139,7 @@ TEST_CASE("test_basic") {
 	CHECK("мама" == rus.GetTokenUtf8(0));
 	CHECK("мыла" == rus.GetTokenUtf8(1));
 	CHECK("раму" == rus.GetTokenUtf8(2));
-	auto s = rus.GetUnits()[0].GetGraphematicalLine();
+	auto s = rus.GetUnits()[0].GetGraphematicalLine(rus.GetOborDic());
 	std::string canon = "мама\t0 4\t RLE aa";
 	CHECK(canon == s);
 }
@@ -245,18 +245,18 @@ TEST_CASE("test_abbr") {
 	check_abbr(ger, "Dr . L . Fleck", true);
 }
 
-void check_oborot(std::string s) {
+void check_oborot(std::string s, std::string ref) {
 	rus.LoadStringToGraphan(s);
 	auto m = Format("oborot \"%s\" is not recognized", s.c_str());
 	CHECK_MESSAGE(rus.GetUnits()[0].HasDes(OEXPR1), m);
 	CHECK_MESSAGE(rus.GetUnits().back().HasDes(OEXPR2), m);
-	std::string gra = rus.GetUnits()[0].GetGraphematicalLine();
-	CHECK(gra.find("EXPR_NO") != std::string::npos);
+	std::string gra = rus.GetUnits()[0].GetGraphematicalLine(rus.GetOborDic());
+	CHECK_MESSAGE(gra.find(" EXPR=" + ref) != std::string::npos, gra);
 }
 
 TEST_CASE("test_oborot") {
-	check_oborot("потому что");
-	check_oborot("Т.Е.");
+	check_oborot("потому что", "потому_что_1");
+	check_oborot("Т.Е.", "т.е._1");
 }
 
 void check_reference(std::string s) {
@@ -311,7 +311,7 @@ TEST_CASE("test_english") {
 	eng.LoadDicts(morphEnglish);
 	eng.LoadStringToGraphan(s);
 	CHECK(6 == eng.GetUnits().size());
-	auto res = eng.GetUnits().back().GetGraphematicalLine();
+	auto res = eng.GetUnits().back().GetGraphematicalLine(eng.GetOborDic());
 	eng.WriteGraphMat("test.gra");
 	CHECK(".\t29 1\t PUN CS? SENT_END" == res);
 }

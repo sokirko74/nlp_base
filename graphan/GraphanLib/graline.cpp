@@ -391,7 +391,19 @@ std::string CGraLine::GetStringByDescriptors(uint64_t descriptors) {
 
 }
 
-std::string CGraLine::GetGraphematicalLine() const
+std::string GetOborotRef(const CDictionary* oborDic, int oborotNo) {
+    if (oborDic == nullptr || oborotNo < 0 || oborotNo >= (int)oborDic->GetUnitsSize()) {
+        return Format("%i", oborotNo);
+    }
+    std::string title = oborDic->GetEntryStr(oborotNo);
+    for (auto& ch : title) {
+        if (ch == ' ') ch = '_';
+    }
+    return Format("%s_%i", title.c_str(), oborDic->GetUnitMeanNum(oborotNo));
+}
+
+
+std::string CGraLine::GetGraphematicalLine(const CDictionary* oborDic) const
 {
     std::string result;
 
@@ -421,16 +433,18 @@ std::string CGraLine::GetGraphematicalLine() const
     result += Format("\t%zu %zu\t ", GetInputOffset(), GetTokenLength());
 
     result += GetStringByDescriptors(GetDescriptors());
+    result = convert_to_utf8(result, m_Language);
     if (m_OborotNo != -1)
     {
-        result.append(Format(" EXPR_NO%zu", m_OborotNo));
+        // the titles of the dictionary are in utf-8
+        result.append(" EXPR=" + GetOborotRef(oborDic, m_OborotNo));
     }
 
     if (IsParagraphTag())
     {
         result.append(" PARTAG");
     }
-    return convert_to_utf8(result, m_Language);
+    return result;
 };
 
 bool CGraLine::is_latin_alpha(int ch) const

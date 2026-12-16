@@ -6,6 +6,12 @@
 #include  "nlp_base/common/utilit.h"
 #include  "nlp_base/common/gra_descr.h"
 
+class CDictionary;
+
+// The reference to an oborot article in the output files (.gra, .mapost): TITLE_SENSE of the Obor dictionary, the spaces
+// replaced by '_', in utf-8 (без_сомнения_1). Unlike the unit number, it does not change when articles are added to the dictionary.
+std::string GetOborotRef(const CDictionary* oborDic, int oborotNo);
+
 // bits for CGraLine::m_AuxDescriptors
 const uint16_t stSpace = 1;
 const uint16_t stEOLN = 2;
@@ -167,7 +173,7 @@ public:
 
     void SetOborot(short oborotNo, bool fixed);
 
-    std::string GetGraphematicalLine() const;
+    std::string GetGraphematicalLine(const CDictionary* oborDic) const;
 
     void InitNonContextDescriptors(bool _force_to_rus);
 
