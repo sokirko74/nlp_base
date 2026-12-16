@@ -152,25 +152,24 @@ size_t GetInternetAddressStarter(const char32_t* s) {
 	return 0;
 }
 
-bool CGraphmatFile::IsWordByte(BYTE c) const {
+bool CGraphmatFile::IsWordChar(char32_t c) const {
 	if (is_raw_utf8_language(m_Language))
-		return c >= 128 || is_english_alpha(c);
-	if (c == unknown_char_placeholder(m_Language))
-		return true;  // a character that does not exist in the single-byte encoding
-	return is_alpha(c);
+		return c >= 128 || gra_is_english_alpha(c, m_Language);
+	if (gra_is_unknown_letter(c, m_Language))
+		return true;  // a letter that is not in the code page
+	// the Russian or German classes: the letters of the both code pages and the quirks of the tables
+	return gra_has_class(c, m_Language, gcRusUpper | gcRusLower | gcGerUpper | gcGerLower);
 }
 
-// s is a null-terminated string of code points, the images of the characters (gra_image) are the bytes of the
-// code page of the language
+// s is a null-terminated string of code points
 size_t CGraphmatFile::ReadWord(const char32_t* s, CGraLine& token) const {
 	bool bElectronicAddress = GetInternetAddressStarter(s) > 0;
-	auto image = [this](char32_t c) { return gra_image(c, m_Language); };
 	int i = 0;
 	for (i = 0; i < CriticalTokenLength; i++) {
 
-		if (IsWordByte(image(s[i]))) {
+		if (IsWordChar(s[i])) {
 			if (i == 0) // prohibit apostrophe at the first position
-				if (s[i] == Apostrophe)
+				if (s[i] == '\'')
 					break;
 			continue;
 		};
@@ -193,8 +192,8 @@ size_t CGraphmatFile::ReadWord(const char32_t* s, CGraLine& token) const {
 			if ((s[i] == '.') && (i + 1 < CriticalTokenLength)) {
 				if ((is_ascii_digit(s[i - 1]) == is_ascii_digit(s[i + 1]))
 					&& ((m_Language != morphRussian)    // prohibit  "." as a word part  for Russian
-						|| !is_russian_alpha(image(s[i - 1]))  // for example: г.Самара, В.И.Ленин
-						|| !is_russian_alpha(image(s[i + 1]))
+						|| !gra_is_russian_alpha(s[i - 1], m_Language)  // for example: г.Самара, В.И.Ленин
+						|| !gra_is_russian_alpha(s[i + 1], m_Language)
 						)
 					)
 					continue; //  if "." delimits alphas or digits, let an inner full stops be part of the word, for example "www.lenta.ru" or 1.12.12
@@ -215,7 +214,7 @@ size_t CGraphmatFile::ReadWord(const char32_t* s, CGraLine& token) const {
 		if (s[i] == '@') {
 			// sokirko@medialingua.ru
 			if (i + 1 < CriticalTokenLength) {
-				if (IsWordByte(image(s[i + 1])) || is_ascii_digit(s[i + 1])) {
+				if (IsWordChar(s[i + 1]) || is_ascii_digit(s[i + 1])) {
 					bElectronicAddress = true;
 					continue;
 				};
@@ -247,16 +246,9 @@ size_t CGraphmatFile::ReadWord(const char32_t* s, CGraLine& token) const {
 }
 
 
-// the legacy iswpunct of a char of the single-byte text: a byte >= 128 was a negative char, not a punctuation mark
-static bool is_ascii_punct(BYTE c) {
-	return c < 128 && std::iswpunct(c);
-}
-
 // читает из буфера b в структуру
-// in_str is a null-terminated string of code points; the images of the characters (gra_image) are the bytes of the
-// code page of the language
+// in_str is a null-terminated string of code points
 void CGraphmatFile::ReadToken(const char32_t* in_str, CGraLine& token) const {
-	auto image = [this](char32_t c) { return gra_image(c, m_Language); };
 	// markup inserted by DDC into the text
 	if (in_str[0] == (char32_t)TextAreaEndMarker) {
 		token.MakeSpaces(1);
@@ -298,7 +290,7 @@ void CGraphmatFile::ReadToken(const char32_t* in_str, CGraLine& token) const {
 	BYTE len = 0;
 
 	/*  if a Bracket occurs ..*/
-	if (isbracket(image(in_str[0]))) {
+	if (gra_bracket(in_str[0])) {
 		token.SetToken(stPunct, in_str, 1);
 		return;
 	}
@@ -322,13 +314,9 @@ void CGraphmatFile::ReadToken(const char32_t* in_str, CGraLine& token) const {
 	}
 
 
-	const bool raw_utf8 = is_raw_utf8_language(m_Language);
 	/* if it is a hard delimiter (repeat) */
-	while (len < CriticalTokenLength && (
-		((raw_utf8 && image(in_str[len]) >= 128) || image(in_str[len]) == unknown_char_placeholder(m_Language)) ? false :
-		(is_ascii_punct(image(in_str[len]))
-		|| is_pseudo_graph(image(in_str[len])))
-		)
+	while (len < CriticalTokenLength
+		&& (is_ascii_punct(in_str[len]) || gra_is_pseudo_graph(in_str[len], m_Language))
 		&& (in_str[len] == in_str[0])
 		)
 	{
@@ -341,15 +329,10 @@ void CGraphmatFile::ReadToken(const char32_t* in_str, CGraLine& token) const {
 	}
 
 	/*  If it is not printable symbol and if the non-printable symbols should be filtered */
-	BYTE first = image(in_str[0]);
+	char32_t first = in_str[0];
 	if ((first < 32)
-		|| (!raw_utf8 && (
-		   (first == cIonChar)
-		|| (first == cNumberChar)
-		|| (first == cPiChar)
-		|| (first == cCompanyChar)
-		|| (first == cEllipseChar)
-		))
+		|| gra_is_unknown_symbol(first, m_Language)
+		|| gra_is_single_punct(first, m_Language)
 		)
 	{
 		token.SetToken(stPunct, in_str, 1);
@@ -358,7 +341,7 @@ void CGraphmatFile::ReadToken(const char32_t* in_str, CGraLine& token) const {
 		return;
 	}
 
-	if (is_spc_fill(image(in_str[1]))) {
+	if (gra_is_spc_fill(in_str[1], m_Language)) {
 		// spaced words "м а м а"  -> "мама   "
 		auto& word  = m_pDicts->SearchSpacedWords(in_str, len);
 		if (len > 0) {

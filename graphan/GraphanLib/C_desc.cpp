@@ -701,7 +701,7 @@ void CGraphmatFile::DealExtensionsAndLocalFileNames(size_t LB, size_t  HB)
 		size_t l = GetUnits()[StartToken-1].GetTokenLength();
 		if (		(l==2)
 				&&	(BYTE)s[1] == ':' 
-				&&	is_english_alpha((BYTE)s[0])
+				&&	gra_is_english_alpha((BYTE)s[0], m_Language)
 			)
 		{
 			/* найдена цепочка c:\test.txt  к - может указывать на первую строку файла*/
@@ -731,9 +731,9 @@ bool CGraphmatFile :: FindKeySequence (const char* title, size_t i,size_t HB, si
 	size_t k=0;
 	bool OborotHasSpaceBefore = true;
 	bool TextHasSpaceBefore = true;
-	// the image (gra_image) of the k-th character of the token i
-	auto image_at = [this](size_t i, size_t k) {
-		return gra_image(utf8_to_u32(GetUnits()[i].GetToken())[k], m_Language);
+	// the k-th character of the token i
+	auto char_at = [this](size_t i, size_t k) {
+		return utf8_to_u32(GetUnits()[i].GetToken())[k];
 	};
 
 	do 
@@ -763,7 +763,7 @@ bool CGraphmatFile :: FindKeySequence (const char* title, size_t i,size_t HB, si
 	while	(		*title 
 				&&	(i < HB)
 				&&	!(GetUnits()[i].IsGrouped())
-				&&	IsSuperEqualChar ((unsigned char)*title, image_at(i, k), m_Language)
+				&&	gra_super_equal_char ((unsigned char)*title, char_at(i, k))
 				&&	(OborotHasSpaceBefore == TextHasSpaceBefore)
 			);
 
@@ -777,10 +777,11 @@ bool CGraphmatFile :: FindKeySequence (const char* title, size_t i,size_t HB, si
 
 bool CGraphmatFile::IsKey(size_t LB, size_t HB, size_t& GraLast) const
 {
-  int ch1 =  GetUnits()[LB].GetFirstImage();
-  int ch2 =  ReverseChar(GetUnits()[LB].GetFirstImage(), m_Language);
+  // the titles of the keys are ASCII
+  char32_t ch1 =  GetUnits()[LB].GetFirstChar();
+  char32_t ch2 =  (ch1 >= 'a' && ch1 <= 'z') ? ch1 - 'a' + 'A' : (ch1 >= 'A' && ch1 <= 'Z') ? ch1 - 'A' + 'a' : ch1;
   GraLast = LB+1;
-  if (std::iswpunct (ch1)) return false;  
+  if (is_ascii_punct (ch1)) return false;  
 
   long i=0;
   for (; i < m_pDicts->m_Keys.size(); i++)

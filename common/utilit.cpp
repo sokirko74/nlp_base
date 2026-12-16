@@ -445,32 +445,6 @@ std::string& Trim (std::string& str)
 
 
 
-const std::string open_brackets = "{[(<";
-const std::string close_brackets = "}])>";
-const std::string all_brackets = open_brackets+close_brackets;
-
-
-int isbracket  (BYTE x)
-{
-	if (open_brackets.find(x) != std::string::npos)	return 1; //открывающие скобки
-	if (close_brackets.find(x) != std::string::npos)	return 2; // закрывающие
-	return 0; 
-}
-
-// выдает соответствующую скобку 
-size_t dual_bracket (BYTE x)
-{
-	size_t i = all_brackets.find(x);
-	if (i == std::string::npos) return x;
-	size_t s = open_brackets.length();
-	if (i >= s)
-		return all_brackets[i-s];
-	else
-		return all_brackets[i+s];
-}
-
-
-
 // ============     CShortString and  CShortStringHolder =========================
 
 CShortString::CShortString(std::vector<char>::const_iterator pData)
@@ -731,18 +705,6 @@ std::string LoadFileToString(std::string path, bool convert_zero_to_one)
 	return s;
 };
 
-bool is_pseudo_graph(BYTE x)
-{
-	return  (x==134) 
-		  ||(x==135) 
-		  ||(x==128) 
-		  ||(x==131) 
-		  ||(x==136) 
-		  ||(x==137) 
-		  ||((x>=139) && (x<=175))
-		  ||((x>=176) && (x<=181))
-		  ||((x>=186) && (x<=191));
-};
 
 
 // ======================== CExcp ================

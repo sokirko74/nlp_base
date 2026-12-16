@@ -73,7 +73,7 @@ class CGraLine {
     // memory optimization
     short m_OborotNo;
 
-    bool is_latin_alpha(int ch) const;
+    bool is_latin_alpha(char32_t c) const;
 
     void InitWordsAndNumbers(bool b_force_to_rus);
 public:
@@ -90,10 +90,9 @@ public:
     const std::string& GetTokenUtf8() const;
     const std::string& GetTokenUpperUtf8() const;
 
-    // the first character of the token and the images (gra_image) of the first and the last characters
+    // the first and the last characters of the token
     char32_t GetFirstChar() const;
-    BYTE GetFirstImage() const;
-    BYTE GetLastImage() const;
+    char32_t GetLastChar() const;
 
     BYTE GetScreenLength() const;
 
@@ -131,7 +130,8 @@ public:
 
     bool IsKeyModifier() const;
 
-    bool IsChar(int c) const;
+    // the token is one character c
+    bool IsChar(char32_t c) const;
 
     bool IsAsterisk() const;
 
@@ -189,9 +189,6 @@ public:
     bool IsOneAlpha() const;
     bool IsComma() const;
     bool FirstUpper() const;
-    // the case of an image (gra_image)
-    bool is_lowercase(int ch) const;
-    bool is_uppercase(int ch) const;
     // the case of a character
     bool is_lowercase_char(char32_t c) const;
     bool is_uppercase_char(char32_t c) const;

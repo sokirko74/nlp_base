@@ -73,7 +73,7 @@ class CGraphmatFile : public CUnitHolder {
 
     void ReadToken(const char32_t* in_str, CGraLine& token) const;
 
-    bool IsWordByte(BYTE c) const;
+    bool IsWordChar(char32_t c) const;
     size_t ReadWord(const char32_t* s, CGraLine& token) const;
 
     void ReadIdents(CGraphanDicts* dicts, std::string path);

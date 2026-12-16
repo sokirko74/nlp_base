@@ -255,12 +255,13 @@ void SetDepthOfBullet (CConSent& C)
 // =========  Условие, что две МЕ  начинаются с буквы одинакового регистра
 bool HaveEquCase (const CConSent& CS1, const CConSent& CS2)
 {
-   int ch1 = CS1.FirstChar();
-   int ch2 = CS2.FirstChar();
-   if (is_russian_lower(ch1) && is_russian_lower(ch2)) return true;
-   if (is_russian_upper(ch1) && is_russian_upper(ch2)) return true;
-   if (is_german_lower(ch1) && is_german_lower(ch2)) return true;
-   if (is_german_upper(ch1) && is_german_upper(ch2)) return true;
+   MorphLanguageEnum l = CS1.m_GraFile->m_Language;
+   char32_t ch1 = CS1.FirstChar();
+   char32_t ch2 = CS2.FirstChar();
+   if (gra_is_russian_lower(ch1, l) && gra_is_russian_lower(ch2, l)) return true;
+   if (gra_is_russian_upper(ch1, l) && gra_is_russian_upper(ch2, l)) return true;
+   if (gra_is_german_lower(ch1, l) && gra_is_german_lower(ch2, l)) return true;
+   if (gra_is_german_upper(ch1, l) && gra_is_german_upper(ch2, l)) return true;
    return false;
 
 }
@@ -270,16 +271,17 @@ bool HaveEquCase (const CConSent& CS1, const CConSent& CS2)
 bool SimilarBullets (const CConSent& CS1, const CConSent& CS2)
  {
    assert  (CS1.IsBullet() && CS2.IsBullet());
-   int ch1 = CS1.FirstChar();
-   int ch2 = CS2.FirstChar();
+   MorphLanguageEnum l = CS1.m_GraFile->m_Language;
+   char32_t ch1 = CS1.FirstChar();
+   char32_t ch2 = CS2.FirstChar();
    if  ( (ch1 ==  '-') &&  (ch2 ==  '-')) return true;
    if ((CS1.m_BulletDepth !=  CS2.m_BulletDepth) ) return false;
    if (CS1.m_BulletLastDelim !=  CS2.m_BulletLastDelim) return false;
    if (ch2+1 == ch1)  return true;
    
-   if (isdigit(ch1) && isdigit(ch2)) return true;
-   if (is_lower_roman_digit(ch1) && is_lower_roman_digit(ch2)) return true;
-   if (is_upper_roman_digit(ch1) && is_upper_roman_digit(ch2)) return true;
+   if (is_ascii_digit(ch1) && is_ascii_digit(ch2)) return true;
+   if (gra_is_lower_roman_digit(ch1, l) && gra_is_lower_roman_digit(ch2, l)) return true;
+   if (gra_is_upper_roman_digit(ch1, l) && gra_is_upper_roman_digit(ch2, l)) return true;
    assert (CS2.m_StartNo < CS1.m_StartNo);
 
    if (   CS2.FirstUnit().IsString ("1") 
@@ -458,17 +460,17 @@ inline bool TestHeadinfLeftMargin(int x)
 
 /* если последний символ данного кусочка текста, не может заканчиваить
    имя документа */
-inline bool TestHeadingLastLetter (int  ch)
+inline bool TestHeadingLastLetter (char32_t ch)
 {
-    return strchr(",;:'<>?`-\0",ch) == NULL;
+    return ch >= 128 || strchr(",;:'<>?`-\0",(int)ch) == NULL;
 }
 
 
 /* если первый символ данного кусочка текста, не может начинать
       имя документа */
-inline bool TestHeadingFirstLetter (int ch, const CGraphmatFile* GraFile) 
+inline bool TestHeadingFirstLetter (char32_t ch, const CGraphmatFile* GraFile) 
 {
-	return (strchr("-;({\0", ch) == NULL) && !is_lower_alpha(ch, GraFile->m_Language);
+	return (ch >= 128 || strchr("-;({\0", (int)ch) == NULL) && !gra_is_lower_alpha(ch, GraFile->m_Language);
 }
 
 
@@ -484,7 +486,7 @@ void FindHeadings (CSList& List)
   for (; SentNo < List.size()-1; SentNo++)
 	 if (List[SentNo].m_Type == CS_Undef)   // если оно еще не было определено
 	  if (   (List[SentNo].m_bFirstUpper != false) 
-		  || isdigit (List[SentNo].FirstChar()) 
+		  || is_ascii_digit (List[SentNo].FirstChar()) 
 		  || List[0].GetUnit(List[SentNo].m_HardGraphStartNo).IsParagraphChar()
 		 )
 		if (     (List[SentNo].m_UpperRubiconType == rELine)

@@ -46,12 +46,8 @@ char32_t CGraLine::GetFirstChar() const {
     return utf8_first_char(m_Token, len);
 }
 
-BYTE CGraLine::GetFirstImage() const {
-    return gra_image(GetFirstChar(), m_Language);
-}
-
-BYTE CGraLine::GetLastImage() const {
-    return gra_image(utf8_last_char(m_Token), m_Language);
+char32_t CGraLine::GetLastChar() const {
+    return utf8_last_char(m_Token);
 }
 
 void CGraLine::SetStatus(short status) {
@@ -125,7 +121,7 @@ bool CGraLine::IsWordOrNumberOrAbbr() const {
 
 bool CGraLine::IsSingleSpaceToDelete() const {
     return (GetTokenLength() == 1)
-           && (GetFirstImage() == ' ') // we delete only space, leaving alone tabulations
+           && gra_is_space(GetFirstChar(), m_Language) && (GetFirstChar() != '\t') // we delete only space, leaving alone tabulations
            && (m_AuxDescriptors == stSpace); // this line means that there is no other meaning for this
     // space, for example, it prevents to consider a converted "</p" to be deleted
 };
@@ -161,7 +157,7 @@ bool CGraLine::IsEnglishName() const {
 bool  CGraLine::IsOneAlpha() const
 {
     return  ((HasDes(ORLE) || HasDes(OLLE)) && (GetTokenLength() == 1))
-        || ((GetTokenLength() == 1) && is_latin_alpha(GetFirstImage()));
+        || ((GetTokenLength() == 1) && is_latin_alpha(GetFirstChar()));
 };
 
 bool  CGraLine::IsComma() const
@@ -212,35 +208,12 @@ bool CGraLine::IsElectronicAddress() const {
     return (m_AuxDescriptors & stElectronicAddress) != 0;
 };
 
-// c is an image (gra_image), e.g. an ASCII character
-bool CGraLine::IsChar(int c) const {
-    return m_CharCount == 1 && GetFirstImage() == c;
-};
-
-bool CGraLine::is_lowercase(int ch) const
-{
-    if (is_raw_utf8_language(m_Language))
-        return is_generic_lower((BYTE)ch);
-    if (m_Language == morphGerman)
-        return is_german_lower(ch);
-    else
-        return is_russian_lower(ch) || is_english_lower(ch);
-
-};
-
-bool CGraLine::is_uppercase(int ch) const
-{
-    if (is_raw_utf8_language(m_Language))
-        return is_generic_upper((BYTE)ch);
-    if (m_Language == morphGerman)
-        return is_german_upper(ch);
-    else
-        return is_russian_upper(ch) || is_english_upper(ch);
-
+bool CGraLine::IsChar(char32_t c) const {
+    return m_CharCount == 1 && GetFirstChar() == c;
 };
 
 bool CGraLine::IsAsterisk() const {
-    return IsChar((unsigned char) '*') || IsChar(149);
+    return IsChar('*') || IsChar(U'•');
 };
 
 bool CGraLine::HasSingleSpaceAfter() const { return (m_AuxDescriptors & stSingleSpaceAfter) > 0; };
@@ -348,7 +321,7 @@ bool CGraLine::ReadEolns(const char32_t* in_str) {
 bool CGraLine::ReadSpaces(const char32_t* in_str, int tab_size) {
     assert(m_TokenScreenLength == 0);
     size_t len = 0;
-    while (isnspace(gra_image(in_str[len], m_Language))) {
+    while (gra_is_space(in_str[len], m_Language)) {
         len++;
         m_TokenScreenLength += (in_str[len] == '\t') ? tab_size : 1;
     }
@@ -366,7 +339,7 @@ void CGraLine::SetToken(short status, const char32_t* s, size_t len, BYTE screen
     }
     m_Token = u32_to_utf8(s, len);
     m_CharCount = (uint32_t)len;
-    m_TokenUpper = gra_make_upper(m_Token, m_Language);
+    m_TokenUpper = gra_make_upper(m_Token);
     m_AuxDescriptors |= status;
     if (screen_len > 0)
         m_TokenScreenLength = screen_len;
@@ -439,14 +412,11 @@ std::string CGraLine::GetGraphematicalLine(const CDictionary* oborDic) const
     else
     {
         for (char32_t c : utf8_to_u32(m_Token))
-            switch (gra_image(c, m_Language))
-            {
-            case ' ': append_utf8(result, GraphematicalSpaceChar); break;
-            case '\t': append_utf8(result, GraphematicalTabChar); break;
-            case '\n': append_utf8(result, GraphematicalEolnChar); break;
-            case '\r':  break;
-            default: assert(false); break;
-            };
+            if (c == '\t') append_utf8(result, GraphematicalTabChar);
+            else if (c == '\n') append_utf8(result, GraphematicalEolnChar);
+            else if (c == '\r') ;
+            else if (gra_is_space(c, m_Language)) append_utf8(result, GraphematicalSpaceChar);
+            else assert(false);
     };
 
     result += Format("\t%zu %zu\t ", (size_t)GetInputOffset(), (size_t)GetTokenLength());
@@ -464,14 +434,14 @@ std::string CGraLine::GetGraphematicalLine(const CDictionary* oborDic) const
     return result;
 };
 
-bool CGraLine::is_latin_alpha(int ch) const
+bool CGraLine::is_latin_alpha(char32_t c) const
 {
     if (is_raw_utf8_language(m_Language))
-        return is_generic_alpha((BYTE)ch);
+        return c >= 128 || gra_is_english_alpha(c, m_Language);
     if (m_Language == morphGerman)
-        return is_german_alpha(ch);
+        return gra_is_german_alpha(c, m_Language);
     else
-        return is_english_alpha(ch);
+        return gra_is_english_alpha(c, m_Language);
 };
 
 // в первой строке находятся латинские буквы, который могут быть заменены на
@@ -497,7 +467,7 @@ static std::u32string force_to_rus(const std::u32string& s)
 {
     std::u32string res;
     for (char32_t ch : s) {
-        if (ch < 128 && is_english_alpha((BYTE)ch)) {
+        if ((ch >= 'a' && ch <= 'z') || (ch >= 'A' && ch <= 'Z')) {
             ch = force_rus_char(ch);
             if (ch == 0)
                 return U"";
@@ -507,19 +477,25 @@ static std::u32string force_to_rus(const std::u32string& s)
     return res;
 }
 
-// the case of a character: the image (gra_image), Unicode for the letters that are not in the code page
+// the case of a character: the classes of the code page, Unicode for the letters that are not in the code page
 bool CGraLine::is_lowercase_char(char32_t c) const {
-    BYTE image = gra_image(c, m_Language);
-    if (image == unknown_char_placeholder(m_Language) && !is_raw_utf8_language(m_Language))
+    if (is_raw_utf8_language(m_Language))
+        return c >= 128 || gra_is_english_lower(c, m_Language);
+    if (gra_is_unknown_letter(c, m_Language))
         return toupper_utf32(c) != c;
-    return is_lowercase(image);
+    if (m_Language == morphGerman)
+        return gra_is_german_lower(c, m_Language);
+    return gra_has_class(c, m_Language, gcRusLower | gcEngLower);
 }
 
 bool CGraLine::is_uppercase_char(char32_t c) const {
-    BYTE image = gra_image(c, m_Language);
-    if (image == unknown_char_placeholder(m_Language) && !is_raw_utf8_language(m_Language))
+    if (is_raw_utf8_language(m_Language))
+        return gra_is_english_upper(c, m_Language);
+    if (gra_is_unknown_letter(c, m_Language))
         return tolower_utf32(c) != c;
-    return is_uppercase(image);
+    if (m_Language == morphGerman)
+        return gra_is_german_upper(c, m_Language);
+    return gra_has_class(c, m_Language, gcRusUpper | gcEngUpper);
 }
 
 void CGraLine::InitWordsAndNumbers(bool b_force_to_rus) {
@@ -533,17 +509,16 @@ void CGraLine::InitWordsAndNumbers(bool b_force_to_rus) {
     const char32_t first_char = token[0];
 
     bool has_hyphen = false;
-    for (char32_t c32 : token)
+    for (char32_t c : token)
     {
-        BYTE c = gra_image(c32, m_Language);
-        if (c == Apostrophe) continue;
-        if (c == cHyphenChar) has_hyphen = true;
-        if (c == unknown_char_placeholder(m_Language) && !is_raw_utf8_language(m_Language))
+        if (c == '\'') continue;
+        if (c == '-') has_hyphen = true;
+        if (gra_is_unknown_letter(c, m_Language))
         {
             // a letter that is not in the code page (e.g. Greek or "é" in a Russian text, a stress mark)
-            if (is_unicode_combining_mark(c32))
+            if (is_unicode_combining_mark(c))
                 ;
-            else if (is_unicode_latin_letter(c32))
+            else if (is_unicode_latin_letter(c))
                 fl_la = true;
             else if (m_Language == morphRussian)
                 fl_ra = true;
@@ -552,7 +527,7 @@ void CGraLine::InitWordsAndNumbers(bool b_force_to_rus) {
         }
         else if (m_Language == morphRussian)
         {
-            if (is_russian_alpha(c))
+            if (gra_is_russian_alpha(c, m_Language))
                 fl_ra = true;
             else
                 if (is_latin_alpha(c))
@@ -561,16 +536,16 @@ void CGraLine::InitWordsAndNumbers(bool b_force_to_rus) {
         else
             fl_la = fl_la || is_latin_alpha(c);
 
-        fl_decimal_number = fl_decimal_number || isdigit(c);
+        fl_decimal_number = fl_decimal_number || is_ascii_digit(c);
 
         if ((m_Language != morphGerman)
-            || ((c != szlig) // ignore these symbols, they are equal in uppercase an in lowercase
-                && (c != Nu)
+            || ((c != U'ß') // ignore these symbols, they are equal in uppercase an in lowercase
+                && (c != U'µ')
                 )
             )
         {
-            fl_lw = fl_lw || is_lowercase_char(c32);
-            fl_up = fl_up || is_uppercase_char(c32);
+            fl_lw = fl_lw || is_lowercase_char(c);
+            fl_up = fl_up || is_uppercase_char(c);
         };
 
     }
@@ -667,13 +642,13 @@ void CGraLine::InitNonContextDescriptors(bool b_force_to_rus)
     {
         SetDes(OPun);
 
-        BYTE first = GetFirstImage();
-        int BracketClassNo = isbracket(first);
+        char32_t first = GetFirstChar();
+        int BracketClassNo = gra_bracket(first);
 
         if (BracketClassNo)
             SetDes((BracketClassNo == 1) ? OOpn : OCls);
         else
-            if (first == cHyphenChar)
+            if (first == '-')
                 SetDes(OHyp);
 
         if (m_CharCount > 1)

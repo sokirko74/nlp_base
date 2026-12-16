@@ -67,7 +67,7 @@ static bool CheckComma (CGraphmatFile& F, size_t Sent1No, size_t Sent2No)
 
 */
 
-static void SetSentMarkers (CGraphmatFile& F, const size_t PreviousSentEnd, const size_t NewSentStart , BYTE& SentenceOpenBracket, bool& bSentenceQuotationMarks, uint32_t& StartSentenceOffset)
+static void SetSentMarkers (CGraphmatFile& F, const size_t PreviousSentEnd, const size_t NewSentStart , char32_t& SentenceOpenBracket, bool& bSentenceQuotationMarks, uint32_t& StartSentenceOffset)
 {	
 	if (PreviousSentEnd >= NewSentStart)
 	{
@@ -88,7 +88,7 @@ static void SetSentMarkers (CGraphmatFile& F, const size_t PreviousSentEnd, cons
 		for (size_t j=PreviousSentEnd; j < NewSentStart;  j++)
 		{
 			if (F.HasDescr(j, OOpn))
-				SentenceOpenBracket = F.GetUnits()[j].GetFirstImage();
+				SentenceOpenBracket = F.GetUnits()[j].GetFirstChar();
 			if ( F.IsOneOpenQuotationMark(j) )
 				bSentenceQuotationMarks = true;
 
@@ -192,7 +192,7 @@ void CGraphmatFile::DealSentBreaker ()
 		otherwize it is 0.
 		
 	*/
-	BYTE SentenceOpenBracket = 0;
+	char32_t SentenceOpenBracket = 0;
 
 	/*
 		if  InnerOpenBracket!=0, then we have found an open  bracket inside the sentence,
@@ -202,7 +202,7 @@ void CGraphmatFile::DealSentBreaker ()
 		a paragraph break then we std::set an end of sentence.
 		According to this  rule, in the example "Test (test. test)  Мама." the procedure finds only  two sentences.
 	*/
-	BYTE InnerOpenBracket = 0;
+	char32_t InnerOpenBracket = 0;
 
 	/*
 	true, if before sentence was a quotation mark.
@@ -234,11 +234,11 @@ void CGraphmatFile::DealSentBreaker ()
 		if (HasDescr(WordNo, OOpn))
 		{
 			//  we have found an inner open bracket
-			InnerOpenBracket = GetUnits()[WordNo].GetFirstImage();
+			InnerOpenBracket = GetUnits()[WordNo].GetFirstChar();
 		};
 
 		if (InnerOpenBracket != 0)
-			if (GetUnits()[WordNo].IsChar(dual_bracket(InnerOpenBracket)  )  )
+			if (GetUnits()[WordNo].IsChar(gra_dual_bracket(InnerOpenBracket)  )  )
 			{
 				//  we have found a match for the inner open bracket
 				InnerOpenBracket = 0;
@@ -287,7 +287,7 @@ void CGraphmatFile::DealSentBreaker ()
 		// =========   Sentence bracket ===============
 
 		if  (      (SentenceOpenBracket != 0)
-				&& GetUnits()[WordNo].IsChar(dual_bracket(SentenceOpenBracket) )
+				&& GetUnits()[WordNo].IsChar(gra_dual_bracket(SentenceOpenBracket) )
 			)
 		{
 			/*
@@ -358,7 +358,7 @@ void CGraphmatFile::DealSentBreaker ()
 				*/
 				size_t i = PassSpace(WordNo+1, EndPos);
 				if	(	( i<EndPos)
-					&&	GetUnits()[i].IsChar(dual_bracket(InnerOpenBracket) )
+					&&	GetUnits()[i].IsChar(gra_dual_bracket(InnerOpenBracket) )
 					)
 				SentEnd = i;
 			};

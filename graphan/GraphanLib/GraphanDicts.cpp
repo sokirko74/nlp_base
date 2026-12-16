@@ -80,13 +80,11 @@ bool CGraphanDicts::IsRegisteredKeyModifier(const char32_t* Str, size_t Len) con
 static bool StrSpacingCompare(MorphLanguageEnum langua, const std::u32string& word, const char32_t* text, BYTE& spaced_length)
 {
 	int spaces_count = 1;
-	auto image = [langua](char32_t c) { return gra_image(c, langua); };
-
 	// после первой буквы должна идти  разрядка
-	if (!is_spc_fill(image(text[1]))) return false;
+	if (!gra_is_spc_fill(text[1], langua)) return false;
 
 	//  разрядка может быть в два пробела 
-	if (is_spc_fill(image(text[2]))) {
+	if (gra_is_spc_fill(text[2], langua)) {
 		spaces_count = 2;
 	}
 
@@ -95,10 +93,10 @@ static bool StrSpacingCompare(MorphLanguageEnum langua, const std::u32string& wo
 	{
 		if (i > 0)
 			for (size_t k = 0; k < spaces_count; ++k) {
-				if (!is_spc_fill(image(text[i   + spaces_count * (i - 1) + k ]))) 
+				if (!gra_is_spc_fill(text[i   + spaces_count * (i - 1) + k ], langua)) 
 					return false;
 			}
-		if (!IsSuperEqualChar(image(word[i]), image(text[i + spaces_count * i]), langua))
+		if (!gra_super_equal_char(word[i], text[i + spaces_count * i]))
 			return false;
 	}
 

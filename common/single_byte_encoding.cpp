@@ -11,14 +11,6 @@ const BYTE RussianUpperA = 192;
 const BYTE RussianUpperE = 197;
 const BYTE RussianLowerA = 224;
 const BYTE RussianLowerE = 229;
-const BYTE RussianLowerK = 234;
-const BYTE RussianLowerM = 236;
-const BYTE RussianLowerN = 237;
-const BYTE RussianLowerO = 238;
-const BYTE RussianLowerR = 240;
-const BYTE RussianLowerS = 241;
-const BYTE RussianLowerU = 243;
-const BYTE RussianLowerX = 245;
 
 // windows-1252  (ISO/IEC 8859-1)
 const BYTE Azirkun = 194;
@@ -46,71 +38,66 @@ const BYTE uzirkun = 251;
 const BYTE uuml = 252;
 
 
-const uint16_t fWordDelim = 1;
 const uint16_t RusUpper = 2;
 const uint16_t RusLower = 4;
 const uint16_t GerUpper = 8;
 const uint16_t GerLower = 16;
 const uint16_t EngUpper = 32;
 const uint16_t EngLower = 64;
-const uint16_t OpnBrck = 128;
-const uint16_t ClsBrck = 256;
-const uint16_t UpRomDigits = 512;
-const uint16_t LwRomDigits = 1024;
 const uint16_t LatinVowel = 2048;
 const uint16_t RussianVowel = 4096;
 const uint16_t URL_CHAR = 8192;
 
 
 const uint16_t ASCII[256] = {
-	/*null (nul)*/                                     fWordDelim,
-	/*start of heading (soh)*/                         fWordDelim,
-	/*start of text (stx)*/                            fWordDelim,
-	/*end of text (etx)*/                              fWordDelim,
-	/*end of transmission (eot)*/                      fWordDelim,
-	/*enquiry (enq)*/                                  fWordDelim,
-	/*acknowledge (ack)*/                              fWordDelim,
-	/*bell (bel)*/                                     fWordDelim,
-	/*backspace (bs)*/                                 fWordDelim,
-	/*character tabulation (ht)*/                      fWordDelim,
-	/*line feed (lf)*/                                 fWordDelim,
-	/*line tabulation (vt)*/                           fWordDelim,
-	/*form feed (ff)*/                                 fWordDelim,
-	/*carriage return (cr)*/                           fWordDelim,
-	/*shift out (so)*/                                 fWordDelim,
-	/*shift in (si)*/                                  fWordDelim,
-	/*datalink escape (dle)*/                          fWordDelim,
-	/*device control one (dc1)*/                       fWordDelim,
-	/*device control two (dc2)*/                       fWordDelim,
-	/*device control three (dc3)*/                     fWordDelim,
-	/*device control four (dc4)*/                      fWordDelim,
-	/*negative acknowledge (nak)*/                     fWordDelim,
-	/*syncronous idle (syn)*/                          fWordDelim,
-	/*end of transmission block (etb)*/                fWordDelim,
-	/*cancel (can)*/                                   fWordDelim,
-	/*end of medium (em)*/                             fWordDelim,
-	/*substitute (sub)*/                               fWordDelim,
-	/*escape (esc)*/                                   fWordDelim,
-	/*file separator (is4)*/                           fWordDelim,
-	/*group separator (is3)*/                          fWordDelim,
-	/*record separator (is2)*/                         fWordDelim,
-	/*unit separator (is1)*/                           fWordDelim,
-	/*space ' '*/                                      fWordDelim,
-	/*exclamation mark '!'*/                           fWordDelim | URL_CHAR,
-	/*quotation mark '"'*/                             fWordDelim,
-	/*number sign '#'*/                                fWordDelim,
-	/*dollar sign '$'*/                                fWordDelim | URL_CHAR,
-	/*percent sign '%'*/                               fWordDelim | URL_CHAR,
-	/*ampersand '&'*/                                  fWordDelim | URL_CHAR,
-	/*apostrophe '''*/                                 fWordDelim | RusUpper | RusLower, // твердый знак в виде апострофа
-	/*left parenthesis '('*/                           fWordDelim | OpnBrck | URL_CHAR,
-	/*right parenthesis ')'*/                          fWordDelim | ClsBrck | URL_CHAR,
-	/*asterisk '*'*/                                   fWordDelim | URL_CHAR,
-	/*plus sign '+'*/                                  fWordDelim | URL_CHAR,
-	/*comma ','*/                                      fWordDelim | URL_CHAR,
-	/*hyphen-minus '-'*/                               fWordDelim | URL_CHAR,
-	/*full stop '.'*/                                  fWordDelim | URL_CHAR,
-	/*solidus '/'*/                                    fWordDelim | URL_CHAR,
+	/*null (nul)*/                                     0,
+	/*start of heading (soh)*/                         0,
+	/*start of text (stx)*/                            0,
+	/*end of text (etx)*/                              0,
+	/*end of transmission (eot)*/                      0,
+	/*enquiry (enq)*/                                  0,
+	/*acknowledge (ack)*/                              0,
+	/*bell (bel)*/                                     0,
+	/*backspace (bs)*/                                 0,
+	/*character tabulation (ht)*/                      0,
+	/*line feed (lf)*/                                 0,
+	/*line tabulation (vt)*/                           0,
+	/*form feed (ff)*/                                 0,
+	/*carriage return (cr)*/                           0,
+	/*shift out (so)*/                                 0,
+	/*shift in (si)*/                                  0,
+	/*datalink escape (dle)*/                          0,
+	/*device control one (dc1)*/                       0,
+	/*device control two (dc2)*/                       0,
+	/*device control three (dc3)*/                     0,
+	/*device control four (dc4)*/                      0,
+	/*negative acknowledge (nak)*/                     0,
+	/*syncronous idle (syn)*/                          0,
+	/*end of transmission block (etb)*/                0,
+	/*cancel (can)*/                                   0,
+	/*end of medium (em)*/                             0,
+	/*substitute (sub)*/                               0,
+	/*escape (esc)*/                                   0,
+	/*file separator (is4)*/                           0,
+	/*group separator (is3)*/                          0,
+	/*record separator (is2)*/                         0,
+	/*unit separator (is1)*/                           0,
+	/*space ' '*/                                      0,
+	/*exclamation mark '!'*/                           URL_CHAR,
+	/*quotation mark '"'*/                             0,
+	/*number sign '#'*/                                0,
+	/*dollar sign '$'*/                                URL_CHAR,
+	/*percent sign '%'*/                               URL_CHAR,
+	/*ampersand '&'*/                                  URL_CHAR,
+	/*apostrophe '''*/                                 RusUpper | RusLower, // твердый знак в виде апострофа
+	/*left parenthesis '('*/                           URL_CHAR,
+	/*right parenthesis ')'*/                          URL_CHAR,
+	/*asterisk '*'*/                                   URL_CHAR,
+	/*plus sign '+'*/                                  URL_CHAR,
+	/*comma ','*/                                      URL_CHAR,
+	/*hyphen-minus '-'*/                               URL_CHAR,
+	/*full stop '.'*/                                  URL_CHAR,
+	/*solidus '/'*/                                    URL_CHAR,
 	/*digit zero '0'*/                                 URL_CHAR,
 	/*digit one '1'*/                                  URL_CHAR,
 	/*digit two '2'*/                                  URL_CHAR,
@@ -121,13 +108,13 @@ const uint16_t ASCII[256] = {
 	/*digit seven '7'*/                                URL_CHAR,
 	/*digit eight '8'*/                                URL_CHAR,
 	/*digit nine '9'*/                                 URL_CHAR,
-	/*colon ':'*/                                      fWordDelim | URL_CHAR,
-	/*semicolon ';'*/                                  fWordDelim | URL_CHAR,
-	/*less-than sign '<'*/                             fWordDelim | OpnBrck,
-	/*equals sign '='*/                                fWordDelim | URL_CHAR,
-	/*greater-than sign '>'*/                          fWordDelim | ClsBrck,
-	/*question mark '?'*/                              fWordDelim | URL_CHAR,
-	/*commercial at '@'*/                              fWordDelim | URL_CHAR,
+	/*colon ':'*/                                      URL_CHAR,
+	/*semicolon ';'*/                                  URL_CHAR,
+	/*less-than sign '<'*/                             0,
+	/*equals sign '='*/                                URL_CHAR,
+	/*greater-than sign '>'*/                          0,
+	/*question mark '?'*/                              URL_CHAR,
+	/*commercial at '@'*/                              URL_CHAR,
 	/*latin capital letter a 'A'*/                     GerUpper | EngUpper | LatinVowel,
 	/*latin capital letter b 'B'*/                     GerUpper | EngUpper,
 	/*latin capital letter c 'C'*/                     GerUpper | EngUpper,
@@ -136,10 +123,10 @@ const uint16_t ASCII[256] = {
 	/*latin capital letter f 'F'*/                     GerUpper | EngUpper,
 	/*latin capital letter g 'G'*/                     GerUpper | EngUpper,
 	/*latin capital letter h 'H'*/                     GerUpper | EngUpper,
-	/*latin capital letter i 'I'*/                     GerUpper | EngUpper | UpRomDigits | LatinVowel,
+	/*latin capital letter i 'I'*/                     GerUpper | EngUpper | LatinVowel,
 	/*latin capital letter j 'J'*/                     GerUpper | EngUpper,
 	/*latin capital letter k 'K'*/                     GerUpper | EngUpper,
-	/*latin capital letter l 'L'*/                     GerUpper | EngUpper | UpRomDigits,
+	/*latin capital letter l 'L'*/                     GerUpper | EngUpper,
 	/*latin capital letter m 'M'*/                     GerUpper | EngUpper,
 	/*latin capital letter n 'N'*/                     GerUpper | EngUpper,
 	/*latin capital letter o 'O'*/                     GerUpper | EngUpper | LatinVowel,
@@ -149,17 +136,17 @@ const uint16_t ASCII[256] = {
 	/*latin capital letter s 'S'*/                     GerUpper | EngUpper,
 	/*latin capital letter t 'T'*/                     GerUpper | EngUpper,
 	/*latin capital letter u 'U'*/                     GerUpper | EngUpper | LatinVowel,
-	/*latin capital letter v 'V'*/                     GerUpper | EngUpper | UpRomDigits,
+	/*latin capital letter v 'V'*/                     GerUpper | EngUpper,
 	/*latin capital letter w 'W'*/                     GerUpper | EngUpper,
-	/*latin capital letter x 'X'*/                     GerUpper | EngUpper | UpRomDigits,
+	/*latin capital letter x 'X'*/                     GerUpper | EngUpper,
 	/*latin capital letter y 'Y'*/                     GerUpper | EngUpper,
 	/*latin capital letter z 'Z'*/                     GerUpper | EngUpper,
-	/*left square bracket '['*/                        fWordDelim | OpnBrck,
-	/*reverse solidus '\'*/                            fWordDelim,
-	/*right square bracket ']'*/                       fWordDelim | ClsBrck,
-	/*circumflex accent '^'*/                          fWordDelim,
-	/*low line '_'*/                                   fWordDelim,
-	/*grave accent '`'*/                               fWordDelim,
+	/*left square bracket '['*/                        0,
+	/*reverse solidus '\'*/                            0,
+	/*right square bracket ']'*/                       0,
+	/*circumflex accent '^'*/                          0,
+	/*low line '_'*/                                   0,
+	/*grave accent '`'*/                               0,
 	/*latin small letter a 'a'*/                       GerLower | EngLower | LatinVowel | URL_CHAR,
 	/*latin small letter b 'b'*/                       GerLower | EngLower | URL_CHAR,
 	/*latin small letter c 'c'*/                       GerLower | EngLower | URL_CHAR,
@@ -168,10 +155,10 @@ const uint16_t ASCII[256] = {
 	/*latin small letter f 'f'*/                       GerLower | EngLower | URL_CHAR,
 	/*latin small letter g 'g'*/                       GerLower | EngLower | URL_CHAR,
 	/*latin small letter h 'h'*/                       GerLower | EngLower | URL_CHAR,
-	/*latin small letter i 'i'*/                       GerLower | EngLower | LwRomDigits | LatinVowel | URL_CHAR,
+	/*latin small letter i 'i'*/                       GerLower | EngLower | LatinVowel | URL_CHAR,
 	/*latin small letter j 'j'*/                       GerLower | EngLower | URL_CHAR,
 	/*latin small letter k 'k'*/                       GerLower | EngLower | URL_CHAR,
-	/*latin small letter l 'l'*/                       GerLower | EngLower | LwRomDigits | URL_CHAR,
+	/*latin small letter l 'l'*/                       GerLower | EngLower | URL_CHAR,
 	/*latin small letter m 'm'*/                       GerLower | EngLower | URL_CHAR,
 	/*latin small letter n 'n'*/                       GerLower | EngLower | URL_CHAR,
 	/*latin small letter o 'o'*/                       GerLower | EngLower | LatinVowel | URL_CHAR,
@@ -181,80 +168,80 @@ const uint16_t ASCII[256] = {
 	/*latin small letter s 's'*/                       GerLower | EngLower | URL_CHAR,
 	/*latin small letter t 't'*/                       GerLower | EngLower | URL_CHAR,
 	/*latin small letter u 'u'*/                       GerLower | EngLower | LatinVowel | URL_CHAR,
-	/*latin small letter v 'v'*/                       GerLower | EngLower | LwRomDigits | URL_CHAR,
+	/*latin small letter v 'v'*/                       GerLower | EngLower | URL_CHAR,
 	/*latin small letter w 'w'*/                       GerLower | EngLower | URL_CHAR,
-	/*latin small letter x 'x'*/                       GerLower | EngLower | LwRomDigits | URL_CHAR,
+	/*latin small letter x 'x'*/                       GerLower | EngLower | URL_CHAR,
 	/*latin small letter y 'y'*/                       GerLower | EngLower | URL_CHAR,
 	/*latin small letter z 'z'*/                       GerLower | EngLower | URL_CHAR,
-	/*left curly bracket '{'*/                         fWordDelim | OpnBrck,
-	/*vertical line '|'*/                              fWordDelim,
-	/*right curly bracket '}'*/                        fWordDelim | ClsBrck,
-	/*tilde '~'*/                                      fWordDelim,
+	/*left curly bracket '{'*/                         0,
+	/*vertical line '|'*/                              0,
+	/*right curly bracket '}'*/                        0,
+	/*tilde '~'*/                                      0,
 	/*delete ''*/                                     0,
-	/*padding character (pad) '_'*/                    fWordDelim,
+	/*padding character (pad) '_'*/                    0,
 	/*high octet preset (hop) '_'*/                    0,
 	/*break permitted here (bph) '''*/                 0,
-	/*no break here (nbh) '_'*/                        fWordDelim,
+	/*no break here (nbh) '_'*/                        0,
 	/*index (ind) '"'*/                                0,
-	/*next line (nel) ':'*/                            fWordDelim,
-	/*start of selected area (ssa) '+'*/               fWordDelim,
-	/*end of selected area (esa) '+'*/                 fWordDelim,
-	/*character tabulation std::set (hts) '_'*/             fWordDelim,
-	/*character tabulation with justification (htj) '%'*/ fWordDelim,
+	/*next line (nel) ':'*/                            0,
+	/*start of selected area (ssa) '+'*/               0,
+	/*end of selected area (esa) '+'*/                 0,
+	/*character tabulation std::set (hts) '_'*/             0,
+	/*character tabulation with justification (htj) '%'*/ 0,
 	/*line tabulation std::set (vts) '_'*/                  0,
-	/*partial line forward (pld) '<'*/                 fWordDelim,
-	/*partial line backward (plu) '_'*/                fWordDelim,
-	/*reverse line feed (ri) '_'*/                     fWordDelim,
-	/*single-shift two (ss2) '_'*/                     fWordDelim,
-	/*single-shift three (ss3) '_'*/                   fWordDelim,
-	/*device control std::string (dcs) '_'*/                fWordDelim,
-	/*private use one (pu1) '''*/                      fWordDelim,
-	/*private use two (pu2) '''*/                      fWordDelim,
-	/*std::set transmit state (sts) '"'*/                   fWordDelim,
-	/*cancel character (cch) '"'*/                     fWordDelim,
-	/*message waiting (mw) ''*/                       fWordDelim,
-	/*start of guarded area (spa) '-'*/                fWordDelim,
-	/*end of guarded area (epa) '-'*/                  fWordDelim,
-	/*start of std::string (sos) '_'*/                      fWordDelim,
-	/*single graphic character introducer (sgci) 'T'*/ fWordDelim,
-	/*single character introducer (sci) '_'*/          fWordDelim,
-	/*control sequence introducer (csi) '>'*/          fWordDelim,
-	/*std::string terminator (st) '_'*/                     fWordDelim,
-	/*operating system command (osc) '_'*/             fWordDelim,
-	/*privacy message (pm) '_'*/                       fWordDelim,
-	/*application program command (apc) '_'*/          fWordDelim,
-	/*no-break space ' '*/                             fWordDelim,
-	/*inverted exclamation mark 'Ў'*/                  fWordDelim,
-	/*cent sign 'ў'*/                                  fWordDelim,
-	/*pound sign '_'*/                                 fWordDelim,
-	/*currency sign '¤'*/                              fWordDelim,
-	/*yen sign '_'*/                                   fWordDelim,
-	/*broken bar '¦'*/                                 fWordDelim,
-	/*section sign '§'*/                               fWordDelim,
-	/*diaeresis 'Ё'*/                                  fWordDelim | RusUpper | RussianVowel,
-	/*copyright sign 'c'*/                             fWordDelim,
-	/*feminine ordinal indicator 'Є'*/                 fWordDelim,
-	/*left pointing double angle quotation mark '<'*/  fWordDelim,
-	/*not sign '¬'*/                                   fWordDelim,
-	/*soft hyphen '-'*/                                fWordDelim,
-	/*registered sign 'R'*/                            fWordDelim,
-	/*macron 'Ї'*/                                     fWordDelim,
-	/*degree sign '°'*/                                fWordDelim,
-	/*plus-minus sign '+'*/                            fWordDelim,
-	/*superscript two '_'*/                            fWordDelim,
-	/*superscript three '_'*/                          fWordDelim,
-	/*acute '_'*/                                      fWordDelim,
-	/*micro sign 'ч'*/                                 fWordDelim | GerLower | GerUpper,
-	/*pilcrow sign '¶'*/                               fWordDelim,
-	/*middle dot '·'*/                                 fWordDelim,
+	/*partial line forward (pld) '<'*/                 0,
+	/*partial line backward (plu) '_'*/                0,
+	/*reverse line feed (ri) '_'*/                     0,
+	/*single-shift two (ss2) '_'*/                     0,
+	/*single-shift three (ss3) '_'*/                   0,
+	/*device control std::string (dcs) '_'*/                0,
+	/*private use one (pu1) '''*/                      0,
+	/*private use two (pu2) '''*/                      0,
+	/*std::set transmit state (sts) '"'*/                   0,
+	/*cancel character (cch) '"'*/                     0,
+	/*message waiting (mw) ''*/                       0,
+	/*start of guarded area (spa) '-'*/                0,
+	/*end of guarded area (epa) '-'*/                  0,
+	/*start of std::string (sos) '_'*/                      0,
+	/*single graphic character introducer (sgci) 'T'*/ 0,
+	/*single character introducer (sci) '_'*/          0,
+	/*control sequence introducer (csi) '>'*/          0,
+	/*std::string terminator (st) '_'*/                     0,
+	/*operating system command (osc) '_'*/             0,
+	/*privacy message (pm) '_'*/                       0,
+	/*application program command (apc) '_'*/          0,
+	/*no-break space ' '*/                             0,
+	/*inverted exclamation mark 'Ў'*/                  0,
+	/*cent sign 'ў'*/                                  0,
+	/*pound sign '_'*/                                 0,
+	/*currency sign '¤'*/                              0,
+	/*yen sign '_'*/                                   0,
+	/*broken bar '¦'*/                                 0,
+	/*section sign '§'*/                               0,
+	/*diaeresis 'Ё'*/                                  RusUpper | RussianVowel,
+	/*copyright sign 'c'*/                             0,
+	/*feminine ordinal indicator 'Є'*/                 0,
+	/*left pointing double angle quotation mark '<'*/  0,
+	/*not sign '¬'*/                                   0,
+	/*soft hyphen '-'*/                                0,
+	/*registered sign 'R'*/                            0,
+	/*macron 'Ї'*/                                     0,
+	/*degree sign '°'*/                                0,
+	/*plus-minus sign '+'*/                            0,
+	/*superscript two '_'*/                            0,
+	/*superscript three '_'*/                          0,
+	/*acute '_'*/                                      0,
+	/*micro sign 'ч'*/                                 GerLower | GerUpper,
+	/*pilcrow sign '¶'*/                               0,
+	/*middle dot '·'*/                                 0,
 	/*cedilla 'ё'*/                                    RusLower | RussianVowel,
-	/*superscript one '№'*/                            fWordDelim,
-	/*masculine ordinal indicator 'є'*/                fWordDelim,
-	/*right pointing double angle quotation mark '>'*/ fWordDelim,
-	/*vulgar fraction one quarter '_'*/                fWordDelim,
-	/*vulgar fraction one half '_'*/                   fWordDelim,
-	/*vulgar fraction three quarters '_'*/             fWordDelim,
-	/*inverted question mark 'ї'*/                     fWordDelim,
+	/*superscript one '№'*/                            0,
+	/*masculine ordinal indicator 'є'*/                0,
+	/*right pointing double angle quotation mark '>'*/ 0,
+	/*vulgar fraction one quarter '_'*/                0,
+	/*vulgar fraction one half '_'*/                   0,
+	/*vulgar fraction three quarters '_'*/             0,
+	/*inverted question mark 'ї'*/                     0,
 	/*latin capital letter a with grave 'А'*/          RusUpper | RussianVowel,
 	/*latin capital letter a with acute 'Б'*/          RusUpper,
 	/*latin capital letter a with circumflex 'В'*/     RusUpper | GerUpper | EngUpper | LatinVowel,
@@ -279,7 +266,7 @@ const uint16_t ASCII[256] = {
 	/*latin capital letter o with tilde 'Х'*/          RusUpper,
 	/*latin capital letter o with diaeresis 'Ц'*/      RusUpper | GerUpper | EngUpper | LatinVowel,
 	/*multiplication sign 'Ч'*/                        RusUpper,
-	/*latin capital letter o with stroke 'Ш'*/         RusUpper | UpRomDigits,
+	/*latin capital letter o with stroke 'Ш'*/         RusUpper,
 	/*latin capital letter u with grave 'Щ'*/          RusUpper,
 	/*latin capital letter u with acute 'Ъ'*/          RusUpper,
 	/*latin capital letter u with circumflex 'Ы'*/     RusUpper | GerUpper | EngUpper | LatinVowel | RussianVowel,
@@ -322,68 +309,31 @@ const uint16_t ASCII[256] = {
 };
 
 
-BYTE convert_latin_char_similar_russian_lower_char(BYTE ch) {
-	switch (ch) {
-	case 'a': return RussianLowerA;
-	case 'A': return RussianLowerA;
-	case 'e': return RussianLowerE;
-	case 'E': return RussianLowerE;
-	case 'k': return RussianLowerK;
-	case 'K': return RussianLowerK;
-	case 'M': return RussianLowerM;
-		//case 'm' : return RussianLowerM; //latin lower m  looks different
-	case 'H': return RussianLowerN;
-	case 'o': return RussianLowerO;
-	case 'O': return RussianLowerO;
-	case '0': return RussianLowerO;
-	case 'p': return RussianLowerR;
-	case 'P': return RussianLowerR;
-	case 'C': return RussianLowerS;
-	case 'c': return RussianLowerS;
-	case 'y': return RussianLowerU;
-	case 'Y': return RussianLowerU;
-	case 'X': return RussianLowerX;
-	case 'x': return RussianLowerX;
-	default: return ch;
-	}
-}
 
 
 
-bool is_upper_roman_digit(BYTE ch)
-{
-	return	(ASCII[ch] & UpRomDigits) > 0;
-}
 
-bool is_lower_roman_digit(BYTE ch)
-{
-	return (ASCII[ch] & LwRomDigits) > 0;
-}
 
 
 //  =============  Punctuation Letters ======================
-bool is_spc_fill(BYTE x)
-{
-	return ((x) == ' ' || (x) == '_');
-};
 
 //====================================================
 //============= ENGLISH                   ============
 //====================================================
 
 
-bool is_generic_upper(BYTE x)
+static bool is_generic_upper(BYTE x)
 {
 	// why ,,
 	return		(ASCII[x] & EngUpper) > 0;
 };
 
-bool is_generic_lower(BYTE x)
+static bool is_generic_lower(BYTE x)
 {
 	return		(ASCII[x] & EngLower) > 0 || x >= 128;
 };
 
-bool is_generic_alpha(BYTE x)
+static bool is_generic_alpha(BYTE x)
 {
 	return is_english_alpha(x) || x >= 128;
 };
@@ -399,30 +349,25 @@ bool is_english_upper(BYTE x)
 	return		(ASCII[x] & EngUpper) > 0;
 };
 
-bool is_english_upper_vowel(BYTE x)
+static bool is_english_upper_vowel(BYTE x)
 {
 	return			((ASCII[x] & EngUpper) > 0)
 		&& ((ASCII[x] & LatinVowel) > 0);
 };
 
 
-bool is_english_lower(BYTE x)
+static bool is_english_lower(BYTE x)
 {
 	return		(ASCII[x] & EngLower) > 0;
 };
 
-bool is_english_lower_vowel(BYTE x)
-{
-	return			((ASCII[x] & EngLower) > 0)
-		&& ((ASCII[x] & LatinVowel) > 0);
-};
 
 bool is_english_alpha(BYTE x)
 {
 	return is_english_lower(x) || is_english_upper(x);
 };
 
-BYTE etoupper(BYTE ch)
+static BYTE etoupper(BYTE ch)
 {
 	if (ch >= (BYTE)'a' && ch <= (BYTE)'z')
 		return ch -= 'a' - 'A';
@@ -442,7 +387,7 @@ BYTE etoupper(BYTE ch)
 };
 
 
-BYTE etolower(BYTE ch)
+static BYTE etolower(BYTE ch)
 {
 	if (ch >= (BYTE)'A' && ch <= (BYTE)'Z')
 		return ch += 'a' - 'A';
@@ -466,35 +411,30 @@ BYTE etolower(BYTE ch)
 //============= GERMAN                  ============
 //====================================================
 
-bool is_german_upper(BYTE x)
+static bool is_german_upper(BYTE x)
 {
 	return		(ASCII[x] & GerUpper) > 0;
 };
 
-bool is_german_lower(BYTE x)
+static bool is_german_lower(BYTE x)
 {
 	return		(ASCII[x] & GerLower) > 0;
 };
 
-bool is_german_lower_vowel(BYTE x)
-{
-	return			(ASCII[x] & GerLower)
-		&& (ASCII[x] & LatinVowel);
-};
 
-bool is_german_upper_vowel(BYTE x)
+static bool is_german_upper_vowel(BYTE x)
 {
 	return			(ASCII[x] & GerUpper)
 		&& (ASCII[x] & LatinVowel);
 
 };
 
-bool is_german_alpha(BYTE x)
+static bool is_german_alpha(BYTE x)
 {
 	return is_german_lower(x) || is_german_upper(x);
 };
 
-BYTE gtoupper(BYTE ch)
+static BYTE gtoupper(BYTE ch)
 {
 	if (is_english_lower(ch))
 		return etoupper(ch);
@@ -508,7 +448,7 @@ BYTE gtoupper(BYTE ch)
 		};
 };
 
-BYTE gtolower(BYTE ch)
+static BYTE gtolower(BYTE ch)
 {
 	if (is_english_upper(ch))
 		return etolower(ch);
@@ -526,51 +466,33 @@ BYTE gtolower(BYTE ch)
 //============= RUSSIAN                  ============
 //====================================================
 
-bool is_russian_upper(BYTE x)
+static bool is_russian_upper(BYTE x)
 {
 	return		(ASCII[x] & RusUpper) > 0;
 };
 
-bool is_russian_lower(BYTE x)
+static bool is_russian_lower(BYTE x)
 {
 	return		(ASCII[x] & RusLower) > 0;
 };
 
-bool is_russian_lower_vowel(BYTE x)
-{
-	return			((ASCII[x] & RusLower) > 0)
-		&& ((ASCII[x] & RussianVowel) > 0);
-
-};
-bool is_russian_upper_vowel(BYTE x)
+static bool is_russian_upper_vowel(BYTE x)
 {
 	return			((ASCII[x] & RusUpper) > 0)
 		&& ((ASCII[x] & RussianVowel) > 0);
 };
 
-bool is_russian_lower_consonant(BYTE x)
-{
-	return !is_russian_lower_vowel(x) && is_russian_lower(x);
-}
-bool is_russian_upper_consonant(BYTE x)
-{
-	return !is_russian_upper_vowel(x) && is_russian_upper(x);
-}
-bool is_russian_consonant(BYTE x)
-{
-	return is_russian_lower_consonant(x) || is_russian_upper_consonant(x);
-}
 
 
-bool is_russian_alpha(BYTE x)
+static bool is_russian_alpha(BYTE x)
 {
 	return is_russian_lower(x) || is_russian_upper(x);
 };
 
-BYTE rtoupper(BYTE ch)
+static BYTE rtoupper(BYTE ch)
 {
 	if (ch == LowerJO) return UpperJO;
-	if (ch == Apostrophe) return Apostrophe;
+	if (ch == '\'') return '\'';
 
 	if (is_russian_lower(ch))
 		return  ch - (RussianLowerA - RussianUpperA);
@@ -578,10 +500,10 @@ BYTE rtoupper(BYTE ch)
 		return ch;
 };
 
-BYTE rtolower(BYTE ch)
+static BYTE rtolower(BYTE ch)
 {
 	if (ch == UpperJO) return LowerJO;
-	if (ch == Apostrophe) return Apostrophe;
+	if (ch == '\'') return '\'';
 
 	if (is_russian_upper(ch))
 		return ch + RussianLowerA - RussianUpperA;
@@ -592,30 +514,6 @@ BYTE rtolower(BYTE ch)
 
 // ================== IsSuperEqualChar проверяет, что символы равны с точностью до регистра
 //  и с точностью до "языка", m.е. латинское "a" будет равно  русскому "а".
-bool IsSuperEqualChar(BYTE ch1, BYTE ch2, MorphLanguageEnum langua)
-{
-	if ((ch1 == ch2)
-		|| (ch1 == ReverseChar(ch2, langua))
-		)
-		return true;
-
-	ch1 = convert_latin_char_similar_russian_lower_char(ch1);
-	ch2 = convert_latin_char_similar_russian_lower_char(ch2);
-
-	if (is_russian_upper(ch1))
-		ch1 = rtolower(ch1);
-
-	if (is_russian_upper(ch2))
-		ch2 = rtolower(ch2);
-
-	if (is_english_upper(ch1))
-		ch1 = tolower(ch1);
-
-	if (is_english_upper(ch2))
-		ch2 = tolower(ch2);
-
-	return ch1 == ch2;
-}
 
 
 
@@ -682,10 +580,6 @@ bool is_upper_alpha(BYTE x, MorphLanguageEnum Langua)
 	return false;
 };
 
-bool isnspace(BYTE x)
-{
-	return x == ' ' || x == '\t';
-};
 
 
 
@@ -735,42 +629,14 @@ BYTE ReverseChar(BYTE ch, MorphLanguageEnum langua)
 };
 
 
-bool is_arab_digit(BYTE c)
-{
-	return isdigit(c) != 0;
-}
 
 
 
 
 // конвертирует из прописные  кириллицы в строчную
-std::string& EngRusMakeLower(std::string& word)
-{
-	size_t len = word.length();
-
-	for (size_t i = 0; i < len; i++)
-		if (is_russian_upper((BYTE)word[i]))
-			word[i] = rtolower((BYTE)word[i]);
-		else
-			word[i] = etolower((BYTE)word[i]);
-
-	return word;
-}
 
 
 // конвертирует из прописные  кириллицы в строчную
-char* EngRusMakeLower(char* word)
-{
-	if (word == 0) return 0;
-	size_t len = strlen(word);
-	for (size_t i = 0; i < len; i++)
-		if (is_russian_upper((BYTE)word[i]))
-			word[i] = rtolower((BYTE)word[i]);
-		else
-			word[i] = etolower((BYTE)word[i]);
-
-	return word;
-}
 
 template <class T, class Pred, class Conv>
 T& RegisterConverter(T& word, size_t Len, Pred P, Conv C)
@@ -845,6 +711,11 @@ bool is_alpha(BYTE x, MorphLanguageEnum langua)
 	assert(false);
 	return false;
 };
+
+static bool is_arab_digit(BYTE c)
+{
+	return c >= '0' && c <= '9';
+}
 
 bool CheckLanguageSingleByte(const char* word, MorphLanguageEnum langua)
 {

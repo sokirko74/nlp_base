@@ -128,7 +128,7 @@ bool CUnitHolder::IsSentenceEndMark (size_t  i) const
 {
 	return			IsOneFullStop(i) 
 				|| IsQuestionOrExclamationMarks(i)
-				|| ((m_Tokens[i].GetTokenLength() == 1)  &&  (m_Tokens[i].GetFirstImage() == cEllipseChar))
+				|| ((m_Tokens[i].GetTokenLength() == 1)  &&  (m_Tokens[i].GetFirstChar() == U'…'))
 				|| (
 						(m_Tokens[i].GetTokenLength() >1)
 					&&  (m_Tokens[i].GetTokenLength() <6)
@@ -140,19 +140,19 @@ bool CUnitHolder::IsSentenceEndMark (size_t  i) const
 bool CUnitHolder::IsOneCloseQuotationMark (size_t i) const
 {
 	if (i == 0) return false;
-	BYTE z = m_Tokens[i].GetFirstImage();
+	char32_t z = m_Tokens[i].GetFirstChar();
 	return	(m_Tokens[i].GetTokenLength() == 1)
-		&&	(	( z == (BYTE)'"')
-			||	( z == CloseQuoteMark1251)
+		&&	(	( z == '"')
+			||	( z == U'»')
 		); 
 };
 
 bool CUnitHolder::IsOneOpenQuotationMark (size_t i) const
 {
-	BYTE z = m_Tokens[i].GetFirstImage();
+	char32_t z = m_Tokens[i].GetFirstChar();
 	return     (m_Tokens[i].GetTokenLength() == 1)
-		&& (     (z == (BYTE)'"')
-			|| (z ==OpenQuoteMark1251)
+		&& (     (z == '"')
+			|| (z == U'«')
 			); 
 };
 

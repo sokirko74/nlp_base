@@ -3,43 +3,16 @@
 #include "../contrib/iconv_subset/iconv.h"
 #include "vector"
 
-// single byte chars for Graphan
-const BYTE cParagraph    = (BYTE) 21;
-const BYTE Apostrophe    = (BYTE) 39;
-const BYTE cHyphenChar   = (BYTE) 45;
-
-// important char of windows-1252
-const BYTE Nu = 181;
-const BYTE szlig = 223;
-
-// windows-1251
-const BYTE cEllipseChar  = (BYTE) 133;
-const BYTE OpenQuoteMark1251  = (BYTE) 171;
-const BYTE cCompanyChar  = (BYTE) 176;
-const BYTE cPiChar       = (BYTE) 182;
-const BYTE cIonChar      = (BYTE) 183;
-const BYTE cNumberChar   = (BYTE) 185;
-const BYTE CloseQuoteMark1251  = (BYTE) 187;
-
-
+// The single-byte encodings of the morphology dictionaries: cp1251 for Russian, cp1252 for German and English.
+// The graphematics works on code points (graphan/GraphanLib/GraChars.h).
 
 extern  bool is_english_upper(BYTE x);
-extern  bool is_english_lower(BYTE x);
-extern  bool is_german_upper(BYTE x);
-extern  bool is_german_lower(BYTE x);
-extern  bool is_russian_upper(BYTE x);
-extern  bool is_russian_lower(BYTE x);
 
 extern  bool is_upper_consonant(BYTE x, MorphLanguageEnum Langua);
 
 extern  bool is_english_alpha(BYTE x);
-extern  bool is_russian_alpha(BYTE x);
-extern  bool is_german_alpha(BYTE x);
 
 extern  bool is_alpha(BYTE x);
-extern  bool is_generic_alpha(BYTE x);   // english letter or any byte >= 128
-extern  bool is_generic_lower(BYTE x);
-extern  bool is_generic_upper(BYTE x);
 extern  bool is_lower_alpha(BYTE x, MorphLanguageEnum langua);
 extern  bool is_upper_alpha(BYTE x, MorphLanguageEnum langua);
 
@@ -57,11 +30,6 @@ extern bool IsRussian(const char* word);                // CheckLanguageSingleBy
 // morphGeneric/morphURL texts are kept as raw utf8 bytes (no single-byte conversion, every byte >= 128 is a letter)
 inline bool is_raw_utf8_language(MorphLanguageEnum langua) { return langua == morphGeneric || langua == morphURL; }
 std::string convert_from_utf8(const char* utf8str, const MorphLanguageEnum langua);
-// placeholder for characters that do not exist in the single-byte encoding of langua
-// (0x98 is unused in cp1251, 0x81 is unused in cp1252)
-inline BYTE unknown_char_placeholder(MorphLanguageEnum langua) {
-	return (langua == morphRussian || langua == morphFioDisclosures) ? 0x98 : 0x81;
-}
 std::string convert_to_utf8(const std::string& str, const MorphLanguageEnum langua);
 // a word for the morphology: false if the word has a character that does not exist in the single-byte encoding of langua
 bool convert_from_utf8_strict(const std::string& utf8, const MorphLanguageEnum langua, std::string& single_byte);
@@ -80,4 +48,3 @@ inline std::string _R(const std::string& s) {
 	return _R(s.c_str());
 }
 
-extern bool		IsSuperEqualChar(BYTE ch1, BYTE ch2, MorphLanguageEnum langua);

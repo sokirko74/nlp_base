@@ -3,43 +3,305 @@
 
 #include "GraChars.h"
 
-#include <array>
-#include <memory>
-#include <mutex>
+#include <cwctype>
+#include <vector>
 
 
 static bool uses_cp1251(MorphLanguageEnum langua) {
 	return langua == morphRussian || langua == morphFioDisclosures;
 }
 
-namespace {
-	// the tables of a language: the images of the code points of the Basic Multilingual Plane and the upper case of the images
-	struct TLanguageChars {
-		std::vector<int16_t> m_Images; // -1: not in the code page
-		std::array<BYTE, 256> m_Upper;
+// The characters of the code pages (cp1251 for Russian, cp1252 for German and English) that are not ASCII and
+// their classes. The classes come from the alphabet tables of the single-byte morphology, with their quirks: the
+// Cyrillic letters of cp1251 at the places of the Latin letters of cp1252 have English and German classes, the Latin
+// letters of cp1252 at the places of the Russian letters have Russian classes, some letters are pseudo-graphic
+// characters (Ё, the Ukrainian letters).
+struct TCharClasses {
+	char32_t m_Char;
+	uint16_t m_Classes;
+};
 
-		explicit TLanguageChars(MorphLanguageEnum langua) : m_Images(0x10000, -1) {
-			bool cp1251 = uses_cp1251(langua);
-			for (uint32_t c = 0; c < 0x10000; ++c) {
-				int b = cp1251 ? unicode_to_cp1251(c) : unicode_to_cp1252(c);
-				if (b >= 0) {
-					m_Images[c] = (int16_t)b;
-				}
+static const TCharClasses Cp1251Chars[] = {
+	{0x0402, gcPseudoGraph}, // 0x80 Ђ
+	{0x0403, 0}, // 0x81 Ѓ
+	{0x201A, 0}, // 0x82 ‚
+	{0x0453, gcPseudoGraph}, // 0x83 ѓ
+	{0x201E, 0}, // 0x84 „
+	{0x2026, gcSinglePunct}, // 0x85 …
+	{0x2020, gcPseudoGraph}, // 0x86 †
+	{0x2021, gcPseudoGraph}, // 0x87 ‡
+	{0x20AC, gcPseudoGraph}, // 0x88 €
+	{0x2030, gcPseudoGraph}, // 0x89 ‰
+	{0x0409, 0}, // 0x8A Љ
+	{0x2039, gcPseudoGraph}, // 0x8B ‹
+	{0x040A, gcPseudoGraph}, // 0x8C Њ
+	{0x040C, gcPseudoGraph}, // 0x8D Ќ
+	{0x040B, gcPseudoGraph}, // 0x8E Ћ
+	{0x040F, gcPseudoGraph}, // 0x8F Џ
+	{0x0452, gcPseudoGraph}, // 0x90 ђ
+	{0x2018, gcPseudoGraph}, // 0x91 ‘
+	{0x2019, gcPseudoGraph}, // 0x92 ’
+	{0x201C, gcPseudoGraph}, // 0x93 “
+	{0x201D, gcPseudoGraph}, // 0x94 ”
+	{0x2022, gcPseudoGraph}, // 0x95 •
+	{0x2013, gcPseudoGraph}, // 0x96 –
+	{0x2014, gcPseudoGraph}, // 0x97 —
+	{0x2122, gcPseudoGraph}, // 0x99 ™
+	{0x0459, gcPseudoGraph}, // 0x9A љ
+	{0x203A, gcPseudoGraph}, // 0x9B ›
+	{0x045A, gcPseudoGraph}, // 0x9C њ
+	{0x045C, gcPseudoGraph}, // 0x9D ќ
+	{0x045B, gcPseudoGraph}, // 0x9E ћ
+	{0x045F, gcPseudoGraph}, // 0x9F џ
+	{0x040E, gcPseudoGraph}, // 0xA1 Ў
+	{0x045E, gcPseudoGraph}, // 0xA2 ў
+	{0x0408, gcPseudoGraph}, // 0xA3 Ј
+	{0x00A4, gcPseudoGraph}, // 0xA4 ¤
+	{0x0490, gcPseudoGraph}, // 0xA5 Ґ
+	{0x00A6, gcPseudoGraph}, // 0xA6 ¦
+	{0x00A7, gcPseudoGraph}, // 0xA7 §
+	{0x0401, gcRusUpper | gcPseudoGraph}, // 0xA8 Ё
+	{0x00A9, gcPseudoGraph}, // 0xA9 ©
+	{0x0404, gcPseudoGraph}, // 0xAA Є
+	{0x00AB, gcPseudoGraph}, // 0xAB «
+	{0x00AC, gcPseudoGraph}, // 0xAC ¬
+	{0x00AD, gcPseudoGraph}, // 0xAD 
+	{0x00AE, gcPseudoGraph}, // 0xAE ®
+	{0x0407, gcPseudoGraph}, // 0xAF Ї
+	{0x00B0, gcPseudoGraph | gcSinglePunct}, // 0xB0 °
+	{0x00B1, gcPseudoGraph}, // 0xB1 ±
+	{0x0406, gcPseudoGraph}, // 0xB2 І
+	{0x0456, gcPseudoGraph}, // 0xB3 і
+	{0x0491, gcPseudoGraph}, // 0xB4 ґ
+	{0x00B5, gcGerUpper | gcGerLower | gcPseudoGraph}, // 0xB5 µ
+	{0x00B6, gcSinglePunct}, // 0xB6 ¶
+	{0x00B7, gcSinglePunct}, // 0xB7 ·
+	{0x0451, gcRusLower}, // 0xB8 ё
+	{0x2116, gcSinglePunct}, // 0xB9 №
+	{0x0454, gcPseudoGraph}, // 0xBA є
+	{0x00BB, gcPseudoGraph}, // 0xBB »
+	{0x0458, gcPseudoGraph}, // 0xBC ј
+	{0x0405, gcPseudoGraph}, // 0xBD Ѕ
+	{0x0455, gcPseudoGraph}, // 0xBE ѕ
+	{0x0457, gcPseudoGraph}, // 0xBF ї
+	{0x0410, gcRusUpper}, // 0xC0 А
+	{0x0411, gcRusUpper}, // 0xC1 Б
+	{0x0412, gcRusUpper | gcGerUpper | gcEngUpper}, // 0xC2 В
+	{0x0413, gcRusUpper}, // 0xC3 Г
+	{0x0414, gcRusUpper | gcGerUpper}, // 0xC4 Д
+	{0x0415, gcRusUpper}, // 0xC5 Е
+	{0x0416, gcRusUpper}, // 0xC6 Ж
+	{0x0417, gcRusUpper | gcGerUpper | gcEngUpper}, // 0xC7 З
+	{0x0418, gcRusUpper | gcGerUpper | gcEngUpper}, // 0xC8 И
+	{0x0419, gcRusUpper | gcGerUpper | gcEngUpper}, // 0xC9 Й
+	{0x041A, gcRusUpper | gcGerUpper | gcEngUpper}, // 0xCA К
+	{0x041B, gcRusUpper}, // 0xCB Л
+	{0x041C, gcRusUpper}, // 0xCC М
+	{0x041D, gcRusUpper}, // 0xCD Н
+	{0x041E, gcRusUpper}, // 0xCE О
+	{0x041F, gcRusUpper}, // 0xCF П
+	{0x0420, gcRusUpper}, // 0xD0 Р
+	{0x0421, gcRusUpper | gcGerUpper | gcEngUpper}, // 0xD1 С
+	{0x0422, gcRusUpper}, // 0xD2 Т
+	{0x0423, gcRusUpper}, // 0xD3 У
+	{0x0424, gcRusUpper | gcGerUpper | gcEngUpper}, // 0xD4 Ф
+	{0x0425, gcRusUpper}, // 0xD5 Х
+	{0x0426, gcRusUpper | gcGerUpper | gcEngUpper}, // 0xD6 Ц
+	{0x0427, gcRusUpper}, // 0xD7 Ч
+	{0x0428, gcRusUpper | gcUpRoman}, // 0xD8 Ш
+	{0x0429, gcRusUpper}, // 0xD9 Щ
+	{0x042A, gcRusUpper}, // 0xDA Ъ
+	{0x042B, gcRusUpper | gcGerUpper | gcEngUpper}, // 0xDB Ы
+	{0x042C, gcRusUpper | gcGerUpper}, // 0xDC Ь
+	{0x042D, gcRusUpper}, // 0xDD Э
+	{0x042E, gcRusUpper}, // 0xDE Ю
+	{0x042F, gcRusUpper | gcGerUpper | gcGerLower}, // 0xDF Я
+	{0x0430, gcRusLower}, // 0xE0 а
+	{0x0431, gcRusLower}, // 0xE1 б
+	{0x0432, gcRusLower | gcGerLower | gcEngLower}, // 0xE2 в
+	{0x0433, gcRusLower}, // 0xE3 г
+	{0x0434, gcRusLower | gcGerLower}, // 0xE4 д
+	{0x0435, gcRusLower}, // 0xE5 е
+	{0x0436, gcRusLower}, // 0xE6 ж
+	{0x0437, gcRusLower | gcGerLower | gcEngLower}, // 0xE7 з
+	{0x0438, gcRusLower | gcGerLower | gcEngLower}, // 0xE8 и
+	{0x0439, gcRusLower | gcGerLower | gcEngLower}, // 0xE9 й
+	{0x043A, gcRusLower | gcGerLower | gcEngLower}, // 0xEA к
+	{0x043B, gcRusLower}, // 0xEB л
+	{0x043C, gcRusLower}, // 0xEC м
+	{0x043D, gcRusLower}, // 0xED н
+	{0x043E, gcRusLower}, // 0xEE о
+	{0x043F, gcRusLower}, // 0xEF п
+	{0x0440, gcRusLower}, // 0xF0 р
+	{0x0441, gcRusLower | gcGerLower | gcEngLower}, // 0xF1 с
+	{0x0442, gcRusLower}, // 0xF2 т
+	{0x0443, gcRusLower}, // 0xF3 у
+	{0x0444, gcRusLower | gcGerLower | gcEngLower}, // 0xF4 ф
+	{0x0445, gcRusLower}, // 0xF5 х
+	{0x0446, gcRusLower | gcGerLower | gcEngLower}, // 0xF6 ц
+	{0x0447, gcRusLower}, // 0xF7 ч
+	{0x0448, gcRusLower}, // 0xF8 ш
+	{0x0449, gcRusLower}, // 0xF9 щ
+	{0x044A, gcRusLower}, // 0xFA ъ
+	{0x044B, gcRusLower | gcGerLower | gcEngLower}, // 0xFB ы
+	{0x044C, gcRusLower | gcGerLower}, // 0xFC ь
+	{0x044D, gcRusLower}, // 0xFD э
+	{0x044E, gcRusLower}, // 0xFE ю
+	{0x044F, gcRusLower}, // 0xFF я
+};
+
+static const TCharClasses Cp1252Chars[] = {
+	{0x20AC, gcPseudoGraph}, // 0x80 €
+	{0x201A, 0}, // 0x82 ‚
+	{0x0192, gcPseudoGraph}, // 0x83 ƒ
+	{0x201E, 0}, // 0x84 „
+	{0x2026, gcSinglePunct}, // 0x85 …
+	{0x2020, gcPseudoGraph}, // 0x86 †
+	{0x2021, gcPseudoGraph}, // 0x87 ‡
+	{0x02C6, gcPseudoGraph}, // 0x88 ˆ
+	{0x2030, gcPseudoGraph}, // 0x89 ‰
+	{0x0160, 0}, // 0x8A Š
+	{0x2039, gcPseudoGraph}, // 0x8B ‹
+	{0x0152, gcPseudoGraph}, // 0x8C Œ
+	{0x017D, gcPseudoGraph}, // 0x8E Ž
+	{0x2018, gcPseudoGraph}, // 0x91 ‘
+	{0x2019, gcPseudoGraph}, // 0x92 ’
+	{0x201C, gcPseudoGraph}, // 0x93 “
+	{0x201D, gcPseudoGraph}, // 0x94 ”
+	{0x2022, gcPseudoGraph}, // 0x95 •
+	{0x2013, gcPseudoGraph}, // 0x96 –
+	{0x2014, gcPseudoGraph}, // 0x97 —
+	{0x02DC, gcPseudoGraph}, // 0x98 ˜
+	{0x2122, gcPseudoGraph}, // 0x99 ™
+	{0x0161, gcPseudoGraph}, // 0x9A š
+	{0x203A, gcPseudoGraph}, // 0x9B ›
+	{0x0153, gcPseudoGraph}, // 0x9C œ
+	{0x017E, gcPseudoGraph}, // 0x9E ž
+	{0x0178, gcPseudoGraph}, // 0x9F Ÿ
+	{0x00A1, gcPseudoGraph}, // 0xA1 ¡
+	{0x00A2, gcPseudoGraph}, // 0xA2 ¢
+	{0x00A3, gcPseudoGraph}, // 0xA3 £
+	{0x00A4, gcPseudoGraph}, // 0xA4 ¤
+	{0x00A5, gcPseudoGraph}, // 0xA5 ¥
+	{0x00A6, gcPseudoGraph}, // 0xA6 ¦
+	{0x00A7, gcPseudoGraph}, // 0xA7 §
+	{0x00A8, gcRusUpper | gcPseudoGraph}, // 0xA8 ¨
+	{0x00A9, gcPseudoGraph}, // 0xA9 ©
+	{0x00AA, gcPseudoGraph}, // 0xAA ª
+	{0x00AB, gcPseudoGraph}, // 0xAB «
+	{0x00AC, gcPseudoGraph}, // 0xAC ¬
+	{0x00AD, gcPseudoGraph}, // 0xAD 
+	{0x00AE, gcPseudoGraph}, // 0xAE ®
+	{0x00AF, gcPseudoGraph}, // 0xAF ¯
+	{0x00B0, gcPseudoGraph | gcSinglePunct}, // 0xB0 °
+	{0x00B1, gcPseudoGraph}, // 0xB1 ±
+	{0x00B2, gcPseudoGraph}, // 0xB2 ²
+	{0x00B3, gcPseudoGraph}, // 0xB3 ³
+	{0x00B4, gcPseudoGraph}, // 0xB4 ´
+	{0x00B5, gcGerUpper | gcGerLower | gcPseudoGraph}, // 0xB5 µ
+	{0x00B6, gcSinglePunct}, // 0xB6 ¶
+	{0x00B7, gcSinglePunct}, // 0xB7 ·
+	{0x00B8, gcRusLower}, // 0xB8 ¸
+	{0x00B9, gcSinglePunct}, // 0xB9 ¹
+	{0x00BA, gcPseudoGraph}, // 0xBA º
+	{0x00BB, gcPseudoGraph}, // 0xBB »
+	{0x00BC, gcPseudoGraph}, // 0xBC ¼
+	{0x00BD, gcPseudoGraph}, // 0xBD ½
+	{0x00BE, gcPseudoGraph}, // 0xBE ¾
+	{0x00BF, gcPseudoGraph}, // 0xBF ¿
+	{0x00C0, gcRusUpper}, // 0xC0 À
+	{0x00C1, gcRusUpper}, // 0xC1 Á
+	{0x00C2, gcRusUpper | gcGerUpper | gcEngUpper}, // 0xC2 Â
+	{0x00C3, gcRusUpper}, // 0xC3 Ã
+	{0x00C4, gcRusUpper | gcGerUpper}, // 0xC4 Ä
+	{0x00C5, gcRusUpper}, // 0xC5 Å
+	{0x00C6, gcRusUpper}, // 0xC6 Æ
+	{0x00C7, gcRusUpper | gcGerUpper | gcEngUpper}, // 0xC7 Ç
+	{0x00C8, gcRusUpper | gcGerUpper | gcEngUpper}, // 0xC8 È
+	{0x00C9, gcRusUpper | gcGerUpper | gcEngUpper}, // 0xC9 É
+	{0x00CA, gcRusUpper | gcGerUpper | gcEngUpper}, // 0xCA Ê
+	{0x00CB, gcRusUpper}, // 0xCB Ë
+	{0x00CC, gcRusUpper}, // 0xCC Ì
+	{0x00CD, gcRusUpper}, // 0xCD Í
+	{0x00CE, gcRusUpper}, // 0xCE Î
+	{0x00CF, gcRusUpper}, // 0xCF Ï
+	{0x00D0, gcRusUpper}, // 0xD0 Ð
+	{0x00D1, gcRusUpper | gcGerUpper | gcEngUpper}, // 0xD1 Ñ
+	{0x00D2, gcRusUpper}, // 0xD2 Ò
+	{0x00D3, gcRusUpper}, // 0xD3 Ó
+	{0x00D4, gcRusUpper | gcGerUpper | gcEngUpper}, // 0xD4 Ô
+	{0x00D5, gcRusUpper}, // 0xD5 Õ
+	{0x00D6, gcRusUpper | gcGerUpper | gcEngUpper}, // 0xD6 Ö
+	{0x00D7, gcRusUpper}, // 0xD7 ×
+	{0x00D8, gcRusUpper | gcUpRoman}, // 0xD8 Ø
+	{0x00D9, gcRusUpper}, // 0xD9 Ù
+	{0x00DA, gcRusUpper}, // 0xDA Ú
+	{0x00DB, gcRusUpper | gcGerUpper | gcEngUpper}, // 0xDB Û
+	{0x00DC, gcRusUpper | gcGerUpper}, // 0xDC Ü
+	{0x00DD, gcRusUpper}, // 0xDD Ý
+	{0x00DE, gcRusUpper}, // 0xDE Þ
+	{0x00DF, gcRusUpper | gcGerUpper | gcGerLower}, // 0xDF ß
+	{0x00E0, gcRusLower}, // 0xE0 à
+	{0x00E1, gcRusLower}, // 0xE1 á
+	{0x00E2, gcRusLower | gcGerLower | gcEngLower}, // 0xE2 â
+	{0x00E3, gcRusLower}, // 0xE3 ã
+	{0x00E4, gcRusLower | gcGerLower}, // 0xE4 ä
+	{0x00E5, gcRusLower}, // 0xE5 å
+	{0x00E6, gcRusLower}, // 0xE6 æ
+	{0x00E7, gcRusLower | gcGerLower | gcEngLower}, // 0xE7 ç
+	{0x00E8, gcRusLower | gcGerLower | gcEngLower}, // 0xE8 è
+	{0x00E9, gcRusLower | gcGerLower | gcEngLower}, // 0xE9 é
+	{0x00EA, gcRusLower | gcGerLower | gcEngLower}, // 0xEA ê
+	{0x00EB, gcRusLower}, // 0xEB ë
+	{0x00EC, gcRusLower}, // 0xEC ì
+	{0x00ED, gcRusLower}, // 0xED í
+	{0x00EE, gcRusLower}, // 0xEE î
+	{0x00EF, gcRusLower}, // 0xEF ï
+	{0x00F0, gcRusLower}, // 0xF0 ð
+	{0x00F1, gcRusLower | gcGerLower | gcEngLower}, // 0xF1 ñ
+	{0x00F2, gcRusLower}, // 0xF2 ò
+	{0x00F3, gcRusLower}, // 0xF3 ó
+	{0x00F4, gcRusLower | gcGerLower | gcEngLower}, // 0xF4 ô
+	{0x00F5, gcRusLower}, // 0xF5 õ
+	{0x00F6, gcRusLower | gcGerLower | gcEngLower}, // 0xF6 ö
+	{0x00F7, gcRusLower}, // 0xF7 ÷
+	{0x00F8, gcRusLower}, // 0xF8 ø
+	{0x00F9, gcRusLower}, // 0xF9 ù
+	{0x00FA, gcRusLower}, // 0xFA ú
+	{0x00FB, gcRusLower | gcGerLower | gcEngLower}, // 0xFB û
+	{0x00FC, gcRusLower | gcGerLower}, // 0xFC ü
+	{0x00FD, gcRusLower}, // 0xFD ý
+	{0x00FE, gcRusLower}, // 0xFE þ
+	{0x00FF, gcRusLower}, // 0xFF ÿ
+};
+
+namespace {
+	// the classes of the code points of the Basic Multilingual Plane for a code page, 0 if not in the code page
+	struct TCodePageClasses {
+		std::vector<uint16_t> m_Classes;
+
+		template<size_t N>
+		explicit TCodePageClasses(const TCharClasses(&chars)[N]) : m_Classes(0x10000, 0) {
+			for (char32_t c = 0; c < 128; ++c) {
+				uint16_t& r = m_Classes[c];
+				r = gcCodePage;
+				if (c >= 'A' && c <= 'Z') r |= gcGerUpper | gcEngUpper;
+				if (c >= 'a' && c <= 'z') r |= gcGerLower | gcEngLower;
+				if (c == 'I' || c == 'V' || c == 'X' || c == 'L') r |= gcUpRoman;
+				if (c == 'i' || c == 'v' || c == 'x' || c == 'l') r |= gcLwRoman;
+				// the apostrophe can be the hard sign in Russian texts: "об'ём"
+				if (c == '\'') r |= gcRusUpper | gcRusLower;
 			}
-			for (size_t b = 0; b < 256; ++b) {
-				std::string s(1, (char)b);
-				RmlMakeUpper(s, langua);
-				m_Upper[b] = (BYTE)s[0];
+			for (const auto& c : chars) {
+				m_Classes[c.m_Char] = c.m_Classes | gcCodePage;
 			}
 		}
 	};
 
-	const TLanguageChars& GetLanguageChars(MorphLanguageEnum langua) {
-		static std::array<std::unique_ptr<TLanguageChars>, 16> tables;
-		static std::array<std::once_flag, 16> flags;
-		size_t i = (size_t)langua & 15;
-		std::call_once(flags[i], [&]() { tables[i] = std::make_unique<TLanguageChars>(langua); });
-		return *tables[i];
+	const std::vector<uint16_t>& GetCodePageClasses(MorphLanguageEnum langua) {
+		static const TCodePageClasses cp1251(Cp1251Chars);
+		static const TCodePageClasses cp1252(Cp1252Chars);
+		return uses_cp1251(langua) ? cp1251.m_Classes : cp1252.m_Classes;
 	}
 }
 
@@ -104,38 +366,91 @@ static bool is_unicode_space(char32_t c) {
 }
 
 
-BYTE gra_image(char32_t c, MorphLanguageEnum langua) {
-	if (c < 0x80) {
-		return (BYTE)c;
-	}
+uint16_t gra_classes(char32_t c, MorphLanguageEnum langua) {
 	if (is_raw_utf8_language(langua)) {
-		return 0x80;
+		return (c < 128) ? GetCodePageClasses(morphEnglish)[c] : 0;
 	}
 	if (c == 0x00A0) {
-		// the no-break space is a space (its byte 0xA0 is a pseudo-graphic character of the tables, so "10 000" had
-		// a punctuation mark between the numbers and MAPost failed)
-		return ' ';
+		// the no-break space is a space (it was a pseudo-graphic character of the tables, so "10 000" had a
+		// punctuation mark between the numbers and MAPost failed)
+		return gcCodePage;
 	}
-	if (c < 0x10000) {
-		int16_t b = GetLanguageChars(langua).m_Images[c];
-		if (b >= 0) {
-			return (BYTE)b;
-		}
-	}
-	if (is_unicode_letter(c)) {
-		return unknown_char_placeholder(langua);
-	}
-	if (is_unicode_space(c)) {
-		return ' ';
-	}
-	return UnknownSymbolImage;
+	return (c < 0x10000) ? GetCodePageClasses(langua)[c] : 0;
 }
 
-char32_t gra_code_point(BYTE image, MorphLanguageEnum langua) {
-	if (image < 0x80 || is_raw_utf8_language(langua)) {
-		return image;
+bool gra_is_lower_alpha(char32_t c, MorphLanguageEnum langua) {
+	switch (langua) {
+	case morphFioDisclosures:
+	case morphRussian: return gra_is_russian_lower(c, langua);
+	case morphEnglish: return gra_is_english_lower(c, langua);
+	case morphGerman: return gra_is_german_lower(c, langua);
+	case morphGeneric: return c >= 128 || gra_is_english_lower(c, langua);
+	default: return false;
 	}
-	return uses_cp1251(langua) ? cp1251_to_unicode(image) : cp1252_to_unicode(image);
+}
+
+bool gra_is_unknown_letter(char32_t c, MorphLanguageEnum langua) {
+	return !is_raw_utf8_language(langua) && (gra_classes(c, langua) & gcCodePage) == 0 && is_unicode_letter(c);
+}
+
+bool gra_is_space(char32_t c, MorphLanguageEnum langua) {
+	if (c == ' ' || c == '\t') {
+		return true;
+	}
+	return !is_raw_utf8_language(langua) && is_unicode_space(c) && !is_unicode_letter(c);
+}
+
+bool gra_is_unknown_symbol(char32_t c, MorphLanguageEnum langua) {
+	return !is_raw_utf8_language(langua) && (gra_classes(c, langua) & gcCodePage) == 0 && !is_unicode_letter(c)
+		&& !is_unicode_space(c);
+}
+
+bool is_ascii_punct(char32_t c) {
+	return c < 128 && std::iswpunct(c);
+}
+
+static const std::u32string OpenBrackets = U"{[(<";
+static const std::u32string CloseBrackets = U"}])>";
+
+int gra_bracket(char32_t c) {
+	if (c == 0) return 0;
+	if (OpenBrackets.find(c) != std::u32string::npos) return 1;
+	if (CloseBrackets.find(c) != std::u32string::npos) return 2;
+	return 0;
+}
+
+char32_t gra_dual_bracket(char32_t c) {
+	size_t i = OpenBrackets.find(c);
+	if (i != std::u32string::npos) return CloseBrackets[i];
+	i = CloseBrackets.find(c);
+	if (i != std::u32string::npos) return OpenBrackets[i];
+	return c;
+}
+
+// a Latin letter (or a digit) that looks like a Russian letter -> the Russian lowercase letter
+static char32_t latin_char_similar_russian_lower_char(char32_t c) {
+	switch (c) {
+	case 'a': case 'A': return U'а';
+	case 'e': case 'E': return U'е';
+	case 'k': case 'K': return U'к';
+	case 'M': return U'м'; // the Latin lowercase m looks different
+	case 'H': return U'н';
+	case 'o': case 'O': case '0': return U'о';
+	case 'p': case 'P': return U'р';
+	case 'C': case 'c': return U'с';
+	case 'y': case 'Y': return U'у';
+	case 'X': case 'x': return U'х';
+	default: return c;
+	}
+}
+
+bool gra_super_equal_char(char32_t c1, char32_t c2) {
+	if (c1 == c2 || tolower_utf32(c1) == tolower_utf32(c2)) {
+		return true;
+	}
+	c1 = latin_char_similar_russian_lower_char(c1);
+	c2 = latin_char_similar_russian_lower_char(c2);
+	return tolower_utf32(c1) == tolower_utf32(c2);
 }
 
 
@@ -262,22 +577,7 @@ bool u32_starts_with(const char32_t* s, const char* prefix) {
 	return true;
 }
 
-std::string gra_make_upper(const std::string& utf8, MorphLanguageEnum langua) {
-	if (is_raw_utf8_language(langua)) {
-		std::string r = utf8;
-		return MakeUpperUtf8(r);
-	}
-	const auto& chars = GetLanguageChars(langua);
-	std::string r;
-	r.reserve(utf8.length());
-	for (char32_t c : utf8_to_u32(utf8)) {
-		int16_t b = (c < 0x10000) ? chars.m_Images[c] : -1;
-		if (b >= 0) {
-			append_utf8(r, gra_code_point(chars.m_Upper[(BYTE)b], langua));
-		}
-		else {
-			append_utf8(r, (char32_t)toupper_utf32(c));
-		}
-	}
-	return r;
+std::string gra_make_upper(const std::string& utf8) {
+	std::string r = utf8;
+	return MakeUpperUtf8(r);
 }

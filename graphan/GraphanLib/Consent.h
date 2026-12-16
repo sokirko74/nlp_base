@@ -153,9 +153,9 @@ struct CConSent {
 		m_GraFile = _GraFile;
 	};
 
-	// the images (gra_image) of the last and the first characters
-	BYTE LastChar () const { return GetUnit(m_HardGraphEndNo).GetLastImage(); };
-	BYTE FirstChar ()	const { return GetUnit(m_HardGraphStartNo).GetFirstImage(); }; 
+	// the last and the first characters
+	char32_t LastChar () const { return GetUnit(m_HardGraphEndNo).GetLastChar(); };
+	char32_t FirstChar ()	const { return GetUnit(m_HardGraphStartNo).GetFirstChar(); }; 
 	const CGraLine&     FirstUnit ()	 const { return GetUnit(m_HardGraphStartNo); };
 	const CGraLine&     LastUnit ()	const { return GetUnit(m_HardGraphEndNo); };
 
