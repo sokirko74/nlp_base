@@ -777,7 +777,7 @@ void  WriteXmlMacSyn (const std::vector<CConSent>& CSL, const  char* Filename)
   
   FILE * fp = fopen (Filename, "wb");
   if (!fp) return;
-  fprintf (fp, "<?xml version=\"1.0\" encoding=\"windows-1251\" ?>\r\n");
+  fprintf (fp, "<?xml version=\"1.0\" encoding=\"UTF-8\" ?>\r\n");
   PrintXmlSubtree(CSL, fp, 0);
   fclose (fp);
 };	

@@ -8393,7 +8393,13 @@ bool FirstLetterIsUpper(const std::string& s) {
 	return tolower_utf32(c) != c; // if it can be lowercased then it is uppercased
 }
 
+#if WCHAR_MAX > 0xFFFF
+// a wchar_t is a code point (Linux); before, it was a UTF-16 unit, a character outside the BMP (an emoji) was two surrogates
+std::wstring_convert<std::codecvt_utf8<wchar_t>> conv_utf8_wstring;
+#else
+// a 16-bit wchar_t (Windows): UTF-16
 std::wstring_convert<std::codecvt_utf8_utf16<wchar_t>> conv_utf8_wstring;
+#endif
 
 std::wstring utf8_to_wstring(const std::string& s_utf8)
 {

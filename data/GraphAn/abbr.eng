@@ -1,4 +1,4 @@
-//  …ach token in this file should be  separated by a space. Otherwise it 
+//  Each token in this file should be  separated by a space. Otherwise it 
 // would not be recognized as an abbreviation. For example:
 // Mr. 
 // would  be treated as one token, while Graphan module divides it into

@@ -86,6 +86,16 @@ TEST_CASE("check_utf16") {
 	CHECK(s == rus_utf8);
 }
 
+TEST_CASE("wstring_outside_bmp") {
+	std::string s = "a\xF0\x9F\x98\x80" "b";   // a😀b
+	std::wstring w = utf8_to_wstring(s);
+	if (sizeof(wchar_t) == 4) {
+		CHECK(w.length() == 3);
+		CHECK((uint32_t)w[1] == 0x1F600);
+	}
+	CHECK(wstring_to_utf8(w) == s);
+}
+
 TEST_CASE("check_punct") {
 	std::string puncts = "!\"#$%&'()*+,-./:;<=>?@[]^_`{|}";
 	for (auto i : puncts) {
