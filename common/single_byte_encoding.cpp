@@ -734,6 +734,18 @@ bool CheckLanguageSingleByte(const char* word, MorphLanguageEnum langua)
 	return true;
 }
 
+bool IsMorphAlphabetWord(const std::string& utf8, MorphLanguageEnum langua)
+{
+	std::string s8;
+	return convert_from_utf8_strict(utf8, langua, s8) && CheckLanguageSingleByte(s8.c_str(), langua);
+}
+
+bool IsMorphAlphabetCapital(const std::string& utf8, MorphLanguageEnum langua)
+{
+	std::string s8;
+	return convert_from_utf8_strict(utf8, langua, s8) && !s8.empty() && is_upper_alpha((BYTE)s8[0], langua);
+}
+
 bool IsRussian(const char* word)
 {
 	return CheckLanguageSingleByte(word, morphRussian);

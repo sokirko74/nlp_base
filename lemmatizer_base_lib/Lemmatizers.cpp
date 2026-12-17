@@ -328,6 +328,16 @@ void CLemmatizer::predict_hyphen_word(std::string& wordform, bool capital, std::
     }
 }
 
+bool CLemmatizer::CreateParadigmCollectionUtf8(bool bNorm, const std::string& word_utf8, bool bUsePrediction, std::vector<CFormInfo>& Result, bool bSort) const
+{
+    Result.clear();
+    std::string s8;
+    if (!convert_from_utf8_strict(word_utf8, GetLanguage(), s8) || s8.empty()) {
+        return false;
+    }
+    return CreateParadigmCollection(bNorm, s8, is_upper_alpha((BYTE)s8[0], GetLanguage()), bUsePrediction, Result, bSort);
+}
+
 bool CLemmatizer::CreateParadigmCollection(bool bNorm, std::string& word_str, bool capital, bool bUsePrediction, std::vector<CFormInfo>& Result, bool bSort) const
 {
     Result.clear();

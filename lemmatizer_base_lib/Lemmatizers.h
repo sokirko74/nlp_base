@@ -76,6 +76,10 @@ public:
     // bSort sorts the homonyms (see CFormInfo::operator<), otherwise their order depends on the numbers of flexia models
     bool CreateParadigmCollection(bool bNorm, std::string &WordStr, bool capital, bool bUsePrediction,
                                   std::vector<CFormInfo> &Result, bool bSort=true) const;
+    // the same for a utf-8 word; capital is the case of the first letter in the alphabet of the morphology (a Latin
+    // capital letter is not capital for Russian); false if the word has a character outside the code page
+    bool CreateParadigmCollectionUtf8(bool bNorm, const std::string &word_utf8, bool bUsePrediction,
+                                      std::vector<CFormInfo> &Result, bool bSort=true) const;
     bool GetAllAncodesAndLemmasQuick(std::string &InputWordStr, bool capital, char *OutBuffer, size_t MaxBufferSize,
                                      bool bUsePrediction) const;
     bool CreateParadigmFromID(uint32_t id, CFormInfo &Result) const;

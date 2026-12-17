@@ -26,6 +26,11 @@ extern bool is_alpha(BYTE x, MorphLanguageEnum langua);
 // cf. CheckLanguage(std::string), which expects utf8
 extern bool CheckLanguageSingleByte(const char* word, MorphLanguageEnum langua);
 extern bool IsRussian(const char* word);                // CheckLanguageSingleByte(word, morphRussian)
+// a utf-8 word of the letters of langua in the alphabet of the morphology (or '-'), cf. CheckLanguageSingleByte
+extern bool IsMorphAlphabetWord(const std::string& utf8, MorphLanguageEnum langua);
+// the first character of a utf-8 word is an uppercase letter of langua in the alphabet of the morphology (a Latin
+// capital letter is not capital for Russian), as the lemmatizer takes it
+extern bool IsMorphAlphabetCapital(const std::string& utf8, MorphLanguageEnum langua);
 
 // morphGeneric/morphURL texts are kept as raw utf8 bytes (no single-byte conversion, every byte >= 128 is a letter)
 inline bool is_raw_utf8_language(MorphLanguageEnum langua) { return langua == morphGeneric || langua == morphURL; }
