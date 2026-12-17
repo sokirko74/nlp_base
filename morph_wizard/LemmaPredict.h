@@ -20,11 +20,11 @@ struct CPredictSuffix
 
     bool operator  < (const  CPredictSuffix& X) const;
     bool operator  == (const  CPredictSuffix& X) const;
-    std::string getCommonGrammemsUtf8();
+    std::string getCommonGrammems();
     size_t getFreq() { return m_Frequence;}
     size_t getFlexiaModelNo() { return m_FlexiaModelNo; }
     size_t getFormsCount() const;
-    std::string getSLF_Utf8(std::string lemm);
+    std::string getSLF(std::string lemm);
     std::string getWiktionaryTemplateRef();
 };
 

@@ -355,7 +355,7 @@ TEST_CASE("slf_export_import") {
 	out.m_Session.m_UserName = "алексей";
 	out.m_Session.m_SessionStart = "10:00, 28 October 2026";
 	out.m_Session.m_LastSessionSave = "11:00, 28 October 2026";
-	std::string dump = out.ToStringUtf8();
+	std::string dump = out.ToString();
 	CHECK(dump.find("слово'") != std::string::npos);
 
 	auto tmp_path = fs::path(TEST_FOLDER) / "export.slf";

@@ -121,7 +121,7 @@ void parse_slf(const CAgramtab* gramtab, const std::string& s, std::string& lemm
         if (gramcode.empty())
             throw CExpc("Error! Wrong morphological annotation(%s)", pos_and_grammems.c_str());
 
-        MakeUpperUtf8(form);
+        MakeUpper(form);
         BYTE accent = get_accented_vowels_index(form, aux_accent_offset);
 
         std::string Prefix;

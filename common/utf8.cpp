@@ -8202,7 +8202,7 @@ size_t CharLenUtf8(const unsigned char* pUtf8)
 	return ztNumUtf8Chars;
 }
 
-std::string& MakeUpperUtf8(std::string& s_utf8) {
+std::string& MakeUpper(std::string& s_utf8) {
 	std::u32string s32 = conv_utf8_utf32.from_bytes(s_utf8);
 	std::transform(s32.cbegin(), s32.cend(),
 		s32.begin(), // write to the same location
@@ -8211,7 +8211,7 @@ std::string& MakeUpperUtf8(std::string& s_utf8) {
 	return s_utf8;
 }
 
-std::string& MakeLowerUtf8(std::string& s_utf8) {
+std::string& MakeLower(std::string& s_utf8) {
 	std::u32string s32 = conv_utf8_utf32.from_bytes(s_utf8);
 	std::transform(s32.cbegin(), s32.cend(),
 		s32.begin(), // write to the same location
@@ -8220,7 +8220,7 @@ std::string& MakeLowerUtf8(std::string& s_utf8) {
 	return s_utf8;
 }
 
-std::string& MakeTitleUtf8(std::string& s_utf8) {
+std::string& MakeTitle(std::string& s_utf8) {
 	if (s_utf8.empty()) {
 		return s_utf8;
 	}
@@ -8237,21 +8237,21 @@ size_t CountLettersInUtf8(const std::string& s_utf8) {
 	return conv_utf8_utf32.from_bytes(s_utf8).length();
 }
 
-bool IsUnicodeRussian(uint16_t u) {
+bool IsRussianLetter(uint32_t u) {
 	return (U'А' <= u  && u <= U'я') || u == U'ё' || u == U'Ё';
 };
 
 
-bool IsUnicodeRussianLower(uint16_t u) {
+bool IsRussianLowerLetter(uint32_t u) {
 	return (U'а' <= u && u  <= U'я') || u == U'ё';
 }
 
-bool IsUnicodeEnglish(uint16_t u) {
-	return ('A' <= u && u <= 'z');
+bool IsEnglishLetter(uint32_t u) {
+	return ('A' <= u && u <= 'Z') || ('a' <= u && u <= 'z');   //-- before, 'A'..'z' also took the brackets, ^, _ and the backquote
 }
 
-bool IsUnicodeGerman(uint16_t u) {
-	if (IsUnicodeEnglish(u)) return true;
+bool IsGermanLetter(uint32_t u) {
+	if (IsEnglishLetter(u)) return true;
 	switch (u) {
 		case U'Ä': return true;
 		case U'Ö': return true;
@@ -8265,14 +8265,14 @@ bool IsUnicodeGerman(uint16_t u) {
 	}
 }
 
-bool IsUnicodeAlpha(uint16_t u) {
-	return IsUnicodeRussian(u) || IsUnicodeGerman(u);
+bool IsRussianOrGermanLetter(uint32_t u) {
+	return IsRussianLetter(u) || IsGermanLetter(u);
 }
 
-typedef bool (*unicode_check_pred)(uint16_t u);
+typedef bool (*letter_pred)(uint32_t u);
 
-template <unicode_check_pred C>
-bool CheckLettersUtf8(const std::string& s_utf8) {
+template <letter_pred C>
+bool CheckLetters(const std::string& s_utf8) {
 	if (s_utf8.empty()) {
 		return false;
 	}
@@ -8285,8 +8285,8 @@ bool CheckLettersUtf8(const std::string& s_utf8) {
 	return it == s32.end() && s32.back() != '-';
 };
 
-template<unicode_check_pred C>
-bool FindInUtf8(const std::string& s_utf8) {
+template<letter_pred C>
+bool FindLetter(const std::string& s_utf8) {
 	if (s_utf8.empty()) {
 		return false;
 	}
@@ -8295,31 +8295,31 @@ bool FindInUtf8(const std::string& s_utf8) {
 	return it != s32.end();
 };
 
-template bool CheckLettersUtf8<IsUnicodeRussian>(const std::string& s);
-template bool CheckLettersUtf8<IsUnicodeRussianLower>(const std::string& s);
-template bool FindInUtf8<IsUnicodeRussian>(const std::string& s);
+template bool CheckLetters<IsRussianLetter>(const std::string& s);
+template bool CheckLetters<IsRussianLowerLetter>(const std::string& s);
+template bool FindLetter<IsRussianLetter>(const std::string& s);
 
-bool CheckRussianUtf8(const std::string& s) {
-	return CheckLettersUtf8<IsUnicodeRussian>(s);
+bool IsRussianWord(const std::string& s) {
+	return CheckLetters<IsRussianLetter>(s);
 }
 
-bool CheckRussianLowerUtf8(const std::string& s) {
-	return CheckLettersUtf8<IsUnicodeRussianLower>(s);
+bool IsRussianLowerWord(const std::string& s) {
+	return CheckLetters<IsRussianLowerLetter>(s);
 }
 
-bool ContainsRussianUtf8(const std::string& s) {
-	return FindInUtf8<IsUnicodeRussian>(s);
+bool ContainsRussianLetter(const std::string& s) {
+	return FindLetter<IsRussianLetter>(s);
 }
 
-bool CheckEnglishUtf8(const std::string& s) {
-	return CheckLettersUtf8<IsUnicodeEnglish>(s);
+bool IsEnglishWord(const std::string& s) {
+	return CheckLetters<IsEnglishLetter>(s);
 }
 
-bool CheckGermanUtf8(const std::string& s) {
-	return CheckLettersUtf8<IsUnicodeGerman>(s);
+bool IsGermanWord(const std::string& s) {
+	return CheckLetters<IsGermanLetter>(s);
 }
 
-bool IsUnicodeUpperGermanVowel(uint32_t u) {
+bool IsUpperGermanVowel(uint32_t u) {
 	switch (u) {
 	case U'Ä': 
 	case U'Ö': 
@@ -8333,7 +8333,7 @@ bool IsUnicodeUpperGermanVowel(uint32_t u) {
 	}
 }
 
-bool IsUnicodeUpperEnglishVowel(uint32_t u) {
+bool IsUpperEnglishVowel(uint32_t u) {
 	switch (u) {
 	case U'A': 
 	case U'E': 
@@ -8344,7 +8344,7 @@ bool IsUnicodeUpperEnglishVowel(uint32_t u) {
 	}
 }
 
-bool IsUnicodeUpperRussianVowel(uint32_t u) {
+bool IsUpperRussianVowel(uint32_t u) {
 	switch (u) {
 	case U'Е': 
 	case U'Ы': 
@@ -8361,10 +8361,10 @@ bool IsUnicodeUpperRussianVowel(uint32_t u) {
 }
 
 bool IsUpperVowel(uint32_t u) {
-	return IsUnicodeUpperRussianVowel(u) || IsUnicodeUpperGermanVowel(u) || IsUnicodeUpperEnglishVowel(u);
+	return IsUpperRussianVowel(u) || IsUpperGermanVowel(u) || IsUpperEnglishVowel(u);
 }
 
-uint32_t GetFirstUnicodeLetterFromUtf8 (const std::string& s) {
+uint32_t GetFirstChar (const std::string& s) {
 	if (s.empty()) {
 		return 0;
 	}
@@ -8389,7 +8389,7 @@ uint32_t GetFirstUnicodeLetterFromUtf8 (const std::string& s) {
 }
 
 bool FirstLetterIsUpper(const std::string& s) {
-	uint32_t c = GetFirstUnicodeLetterFromUtf8(s);
+	uint32_t c = GetFirstChar(s);
 	return tolower_utf32(c) != c; // if it can be lowercased then it is uppercased
 }
 
@@ -8414,9 +8414,9 @@ std::string wstring_to_utf8(const std::wstring& wstr)
 bool CheckLanguage(const std::string& s, MorphLanguageEnum langua) {
 	switch (langua) {
 		case morphFioDisclosures:
-		case morphRussian: return CheckRussianUtf8(s);
-		case morphGerman: return CheckGermanUtf8(s);
-		case morphEnglish: return CheckEnglishUtf8(s);
+		case morphRussian: return IsRussianWord(s);
+		case morphGerman: return IsGermanWord(s);
+		case morphEnglish: return IsEnglishWord(s);
 		default: 
 			assert(false);
 					return true;

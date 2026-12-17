@@ -84,7 +84,7 @@ bool check_word_form(const CFormInfo& paradigm, uint16_t formNo, std::string wor
     if ((grammems & gra) != gra) {
         return false;;
     }
-    if (paradigm.GetWordFormUtf8(formNo) != wordForm) {
+    if (paradigm.GetWordForm(formNo) != wordForm) {
         return false;
     }
     return true;
@@ -136,7 +136,7 @@ static void loadDat(std::istream& ifs, MorphLanguageEnum langua) {
             lines.clear();
         }
         std::vector<CFormInfo> ParadigmCollection;
-        if (!MorphHolder.m_pLemmatizer->CreateParadigmCollectionUtf8(true, lemma, true, false, ParadigmCollection))
+        if (!MorphHolder.m_pLemmatizer->CreateParadigmCollection(true, lemma, true, false, ParadigmCollection))
             throw CExpc(Format("Cannot lemmatize \"%s\"", lemma.c_str()));
         size_t foundCount = 0;
         for (auto p : ParadigmCollection) {

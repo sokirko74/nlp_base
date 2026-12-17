@@ -27,7 +27,7 @@ void CheckSpeed(std::istream& inputStream, std::ostream& output) {
         while(getline(inputStream, line)) {
             Trim(line);
             if (line.empty()) continue;
-            MakeLowerUtf8(line);
+            MakeLower(line);
             Forms.push_back(line);
         };
     };
@@ -37,7 +37,7 @@ void CheckSpeed(std::istream& inputStream, std::ostream& output) {
     Results.resize(Count, std::string(255, ' '));
     clock_t start = clock();
     for (size_t i = 0; i < Count; i++) {
-        if (!Holder.m_pLemmatizer->GetAllAncodesAndLemmasQuickUtf8(Forms[i], true, Results[i], true)) {
+        if (!Holder.m_pLemmatizer->GetAllAncodesAndLemmasQuick(Forms[i], true, Results[i], true)) {
             std::cerr << "Too many variants or a character outside the code page for " <<  Forms[i] << "\n";
         };
     };
@@ -105,11 +105,11 @@ int main(int argc, const char **argv) {
 		    }
 		    std::string result;
             if (args.Exists("misspell")) {
-                if (Holder.IsInDictionaryUtf8(word)) {
+                if (Holder.IsInDictionary(word)) {
                     result = "in dictionary\n";
                 }
                 else {
-                    for (auto a: Holder.CorrectMisspelledWordUtf8(word)) {
+                    for (auto a: Holder.CorrectMisspelledWord(word)) {
                         result += Format(" corrected = %s distance= %i;", a.CorrectedString.c_str(), a.StringDistance);
                     }
                 }
@@ -118,7 +118,7 @@ int main(int argc, const char **argv) {
                 result = Holder.LemmatizeJson(word.c_str(), printForms, true, true);
             }
             else {
-                result = Holder.PrintMorphInfoUtf8(word, printIds, printForms, sortParadigms);
+                result = Holder.PrintMorphInfo(word, printIds, printForms, sortParadigms);
                 
             }
             args.GetOutputStream() << result << "\n";

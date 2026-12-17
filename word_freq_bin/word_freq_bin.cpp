@@ -91,7 +91,7 @@ void DealWithUniqueLemmas(std::set<CStatInfo> &Infos) {
         std::vector<CFormInfo> ParadigmCollection;
 
         std::string s = I.m_Lemma;
-        if (!MorphHolderRus.m_pLemmatizer->CreateParadigmCollectionUtf8(true, s, true, false, ParadigmCollection)) {
+        if (!MorphHolderRus.m_pLemmatizer->CreateParadigmCollection(true, s, true, false, ParadigmCollection)) {
             it++;
             continue;
         }
@@ -142,7 +142,7 @@ static bool loadDat(std::istream &ifs) {
         bool bFound = false;
         std::vector<CFormInfo> ParadigmCollection;
         std::string s = I.m_Lemma;
-        if (!MorphHolderRus.m_pLemmatizer->CreateParadigmCollectionUtf8(true, s, true, false, ParadigmCollection)) {
+        if (!MorphHolderRus.m_pLemmatizer->CreateParadigmCollection(true, s, true, false, ParadigmCollection)) {
             LOGE << "Exception in Lemmatizer (probably wrong ABC: " << I.m_Lemma << " skipped" << std::endl;
             continue;
         }

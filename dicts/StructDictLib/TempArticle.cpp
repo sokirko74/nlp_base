@@ -561,7 +561,7 @@ void CTempArticle::ReadFromDictionary(uint16_t UnitNo, bool VisualOrder, bool Re
 }
 
 
-void CTempArticle::ReadFromUtf8String(const char* s)
+void CTempArticle::ReadFromString(const char* s)
 {
 	if (m_ReadOnly)
 	{
@@ -682,7 +682,7 @@ bool CTempArticle::IsModified() const
 }
 
 
-std::string CTempArticle::GetArticleStrUtf8(bool check)
+std::string CTempArticle::GetArticleStr(bool check)
 {
 	if (!ArticleToText()) {
 		if (check) {

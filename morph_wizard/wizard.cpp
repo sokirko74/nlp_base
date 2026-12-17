@@ -200,7 +200,7 @@ static size_t getCount(std::ifstream& mrdFile, const char* sectionName) {
 
 
 void MorphoWizard::ReadOnePrefixSet(std::string in, std::set<std::string>& out) const {
-    MakeUpperUtf8(in);
+    MakeUpper(in);
     out.clear();
     // prefixes are separated by commas (get_prefix_set_str), spaces are also allowed
     StringTokenizer tok(in.c_str(), ", \t\r\n");
@@ -330,7 +330,7 @@ std::vector<lemma_iterator_t> MorphoWizard::find_lemm(std::string lemm, bool bCh
         m_pMeter->SetMaxPos((uint32_t)m_LemmaToParadigm.size());
         m_pMeter->SetInfo("Finding lemmas...");
     }
-    MakeUpperUtf8(lemm);
+    MakeUpper(lemm);
     std::vector<lemma_iterator_t> res;
 
     // search a regular expression
@@ -359,7 +359,7 @@ std::vector<lemma_iterator_t> MorphoWizard::find_lemm(std::string lemm, bool bCh
         std::string Prefix;
         if (prefix_pos != std::string::npos) {
             Prefix = Lemma.substr(0, prefix_pos);
-            MakeUpperUtf8(Prefix);
+            MakeUpper(Prefix);
             Lemma.erase(0, prefix_pos + 1);
         };
         std::pair<lemma_iterator_t, lemma_iterator_t> range = m_LemmaToParadigm.equal_range(Lemma);
@@ -819,7 +819,7 @@ std::string MorphoWizard::mrd_to_slf(const std::string& lemm, const CFlexiaModel
         if (code.size() % 2 != 0) throw CExpc("Wrong gramm code");
         std::string form = prefix + base + flex;
         SetAccent(AccentModelNo, AuxAccent, (int)n, form);
-        MakeLowerUtf8(form);
+        MakeLower(form);
 
 
         for (int i = 0; i < code.size(); i += 2) {
@@ -1472,7 +1472,7 @@ bool MorphoWizard::attach_form_prefixes_to_bases() {
 
 //----------------------------------------------------------------------------
 // Ё -> Е, ё -> е (utf-8)
-static void ConvertJO2JeUtf8(std::string& s) {
+static void ConvertJoToJe(std::string& s) {
     for (auto [jo, je] : { std::make_pair("Ё", "Е"), std::make_pair("ё", "е") }) {
         for (size_t i = s.find(jo); i != std::string::npos; i = s.find(jo, i + 2)) {
             s.replace(i, 2, je);
@@ -1485,14 +1485,14 @@ void MorphoWizard::convert_je_to_jo() {
 
     for (auto& m : m_FlexiaModels) {
         for (auto& f : m.m_Flexia) {
-            ConvertJO2JeUtf8(f.m_PrefixStr);
-            ConvertJO2JeUtf8(f.m_FlexiaStr);
+            ConvertJoToJe(f.m_PrefixStr);
+            ConvertJoToJe(f.m_FlexiaStr);
         }
     }
     std::unordered_map<std::string, std::string> replacements;
     for (auto& [key, _]: m_LemmaToParadigm) {
         std::string lemma = key;
-        ConvertJO2JeUtf8(lemma);
+        ConvertJoToJe(lemma);
         if (lemma != key) {
             replacements[key] = lemma;
         }

@@ -869,7 +869,7 @@ void CDictionary::ProcessOneArticle(std::vector<CSourceLine>& L)
 	{
 		CTempArticle A1(this);
 		A1.SetUnitNo(UnitNo);
-		A1.ReadFromUtf8String(NewArticle.c_str());
+		A1.ReadFromString(NewArticle.c_str());
 		SetUnitCommentStr(UnitNo, Comments.c_str());
 		SetUnitAuthor(UnitNo, Author.c_str());
 		if (ModifTime != "")
@@ -953,7 +953,7 @@ void CDictionary::ExportToTextFile(std::string fileName)
 	{
 		A.ReadFromDictionary(i, true, true);
 		outf << "============\n" << GetUnitTextHeader(i);
-		outf << A.GetArticleStrUtf8(true);
+		outf << A.GetArticleStr(true);
 	};
 }
 

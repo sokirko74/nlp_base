@@ -144,7 +144,7 @@ bool  CFormInfo::SetParadigmId(uint32_t newVal)
 	m_bPrefixesWereCut = true;
 	m_bFlexiaWasCut = true;
 	m_bFound = true;
-	m_InputWordBase = GetSrcNorm();
+	m_InputWordBase = GetSrcNormS8();
 	m_InputWordBase.erase(m_InputWordBase.length() - GetFlexiaModel().get_first_flex().length());
 
 	return true;
@@ -158,7 +158,7 @@ uint32_t  CFormInfo::GetCount () const
 }
 
 
-std::string CFormInfo::GetSrcNorm() const 
+std::string CFormInfo::GetSrcNormS8() const 
 {
 	assert (IsValid());
 	if (!IsValid()) return "";
@@ -168,8 +168,8 @@ std::string CFormInfo::GetSrcNorm() const
 	return result;
 }
 
-std::string CFormInfo::GetSrcNormUtf8() const {
-	return convert_to_utf8(GetSrcNorm(), m_pParent->GetLanguage());
+std::string CFormInfo::GetSrcNorm() const {
+	return convert_to_utf8(GetSrcNormS8(), m_pParent->GetLanguage());
 }
 
 int CFormInfo::GetHomonymWeightWithForm(uint16_t pos) const 
@@ -218,7 +218,7 @@ std::string CFormInfo::GetAncode(uint16_t pos) const
 
 
 
-std::string CFormInfo::GetWordForm (uint16_t pos) const 
+std::string CFormInfo::GetWordFormS8 (uint16_t pos) const 
 {
 	assert (IsValid());
 	if (!IsValid()) return "";
@@ -244,8 +244,8 @@ std::string CFormInfo::GetWordForm (uint16_t pos) const
 	return Result;
 }
 
-std::string CFormInfo::GetWordFormUtf8(uint16_t pos) const {
-	return convert_to_utf8(GetWordForm(pos), m_pParent->GetLanguage());
+std::string CFormInfo::GetWordForm(uint16_t pos) const {
+	return convert_to_utf8(GetWordFormS8(pos), m_pParent->GetLanguage());
 }
 
 
@@ -273,7 +273,7 @@ BYTE	CFormInfo::GetAccentedVowel(uint16_t pos) const
 		return UnknownAccent;
 
 	BYTE BackVowelNo = m_pParent->m_AccentModels[I.m_LemmaInfo.m_AccentModelNo].m_Accents[pos];
-	std::wstring s = utf8_to_wstring(GetWordFormUtf8(pos));
+	std::wstring s = utf8_to_wstring(GetWordForm(pos));
 	return MapReverseVowelNoToCharNo(s, BackVowelNo);
 };
 
@@ -301,7 +301,7 @@ std::string CFormInfo::FormatAsInPlmLine() const
 {
     std::string Result;
     Result += GetLemSign() + GetCommonAncode() + " ";
-    Result += GetWordFormUtf8(0) +  " ";
+    Result += GetWordForm(0) +  " ";
     Result += GetSrcAncode();
 
     if (m_bFound ) 
@@ -324,6 +324,6 @@ std::string CFormInfo::GetGramInfoStr(const CAgramtab* gramtab) const
 bool CFormInfo::operator<(const CFormInfo& other) const
 {
 	// the greater weights go first
-	return std::make_tuple(-GetWordWeight(), -GetHomonymWeight(), GetSrcNorm(), GetCommonAncode(), GetSrcAncode()) <
-		std::make_tuple(-other.GetWordWeight(), -other.GetHomonymWeight(), other.GetSrcNorm(), other.GetCommonAncode(), other.GetSrcAncode());
+	return std::make_tuple(-GetWordWeight(), -GetHomonymWeight(), GetSrcNormS8(), GetCommonAncode(), GetSrcAncode()) <
+		std::make_tuple(-other.GetWordWeight(), -other.GetHomonymWeight(), other.GetSrcNormS8(), other.GetCommonAncode(), other.GetSrcAncode());
 }

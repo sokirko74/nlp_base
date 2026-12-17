@@ -338,7 +338,7 @@ struct tm  RmlGetCurrentTime ()
 
 bool GetLanguageByString (std::string s, MorphLanguageEnum& Result)
 {
-	MakeUpperUtf8(s);
+	MakeUpper(s);
 	if(s == "RUSSIAN"){
 		Result = morphRussian;
 		return true;
@@ -840,7 +840,7 @@ const char* StringTokenizer::get_rest_trim()
 
 
 
-std::string& EngMakeUpper(std::string& word)
+std::string& AsciiMakeUpper(std::string& word)
 {
 	for (auto& c : word)
 		if (c >= 'a' && c <= 'z')
@@ -848,7 +848,7 @@ std::string& EngMakeUpper(std::string& word)
 	return word;
 }
 
-std::string& EngMakeLower(std::string& word)
+std::string& AsciiMakeLower(std::string& word)
 {
 	for (auto& c : word)
 		if (c >= 'A' && c <= 'Z')

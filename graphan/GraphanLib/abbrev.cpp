@@ -50,7 +50,7 @@ static void ReadAbbrevationsFromOneFile(std::string path, std::unordered_multima
 				line.erase(index);
 		};
 		if (line.empty()) continue;
-		auto s = MakeUpperUtf8(line);
+		auto s = MakeUpper(line);
 
 		CAbbrev Abbrev;
 		for (auto& item_str : split_string(s, ' '))

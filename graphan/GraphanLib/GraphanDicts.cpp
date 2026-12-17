@@ -171,11 +171,11 @@ void CGraphanDicts::ReadExtensions(std::string path)
 	while (std::getline(inp, s))
 	{
 		Trim(s);
-		MakeUpperUtf8(s);
+		MakeUpper(s);
 		if (s.empty()) {
 			continue;
 		}
-		if (!CheckEnglishUtf8(s)) {
+		if (!IsEnglishWord(s)) {
 			throw CExpc("only English file extensions are enabled");
 		}
 		m_Extensions.insert(s);

@@ -51,7 +51,7 @@ size_t  CGraphmatFile::FindOborotto(size_t FirstGraLineNo, size_t HB, const std:
 
 static void NormalizeOborotStr(std::string& s_utf8)
 {
-	MakeUpperUtf8(s_utf8);
+	MakeUpper(s_utf8);
 	auto S = utf8_to_wstring(s_utf8);
 
 	int len = S.length();
@@ -62,7 +62,7 @@ static void NormalizeOborotStr(std::string& s_utf8)
 		std::wstring token;
 		while (
 			(i < len)
-			&& (IsUnicodeAlpha(S[i])
+			&& (IsRussianOrGermanLetter(S[i])
 				|| isdigit(S[i])
 				|| (S[i] == '-')
 				)
@@ -123,7 +123,7 @@ void  CGraphanDicts::BuildOborot(const std::string& s, int OborotNo, bool bFixed
 				// (before, the last two bytes of the utf-8 string were compared with " К", which has three bytes)
 				std::string q = " " + O.m_UnitStr;
 				Trim(q);
-				MakeUpperUtf8(q);
+				MakeUpper(q);
 				// если заканчивается на предлог "с", "в" или "к"
 				if (endswith(" " + q, " К") || endswith(" " + q, " С") || endswith(" " + q, " В"))
 				{

@@ -580,5 +580,5 @@ bool u32_starts_with(const char32_t* s, const char* prefix) {
 
 std::string gra_make_upper(const std::string& utf8) {
 	std::string r = utf8;
-	return MakeUpperUtf8(r);
+	return MakeUpper(r);
 }

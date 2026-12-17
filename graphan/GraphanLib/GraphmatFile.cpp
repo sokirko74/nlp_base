@@ -70,7 +70,7 @@ void CGraphmatFile::ReadIdents(CGraphanDicts* dicts, std::string path)
 		Trim(q);
 		if (q.empty()) continue;
 		assert(q.length() < CriticalTokenLength);
-		MakeUpperUtf8(q);
+		MakeUpper(q);
 		std::u32string s32 = utf8_to_u32(q);
 		size_t offset = 0;
 		CIdent idnt;
@@ -413,7 +413,7 @@ void CGraphmatFile::LoadStringToGraphan(const std::string& szBuffer)
 static bool IsHtmlFile(const std::string& FileName)
 {
 	std::string r = FileName;
-	MakeLowerUtf8(r);
+	MakeLower(r);
 	return endswith(r, ".htm") || endswith(r, ".html") || endswith(r, ".shtm");
 }
 

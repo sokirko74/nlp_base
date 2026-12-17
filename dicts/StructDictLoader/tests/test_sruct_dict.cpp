@@ -68,7 +68,7 @@ TEST_CASE("search_by_article") {
 	REQUIRE(unit_no != ErrUnitNo);
 
 	CTempArticle A(&D);
-	A.ReadFromUtf8String("GF      = *  НАР : УСИЛ");
+	A.ReadFromString("GF      = *  НАР : УСИЛ");
 
 	size_t count = 0;
 	for (size_t i = 0; i < D.GetUnitsSize(); ++i) {
@@ -84,19 +84,19 @@ TEST_CASE ("test_D_ENGL") {
 	CDictionary D = LoadScheme("test2");
 	try {
 		CTempArticle A(&D);
-		A.ReadFromUtf8String("TESTFIELD      = * мама");
+		A.ReadFromString("TESTFIELD      = * мама");
 		CHECK(false);  //it is prohibited to insert Russian token to D_ENGL"
 	}
 	catch (const article_parse_error& a) {
 	}
 	CTempArticle A1(&D);
 	std::string art_str = "TESTFIELD= 1  testnew";
-	A1.ReadFromUtf8String(art_str.c_str());
+	A1.ReadFromString(art_str.c_str());
 	A1.SetUnitNo(D.InsertUnit("new_entry", 1));
 	A1.WriteToDictionary();
 	
 	CTempArticle A2(&D);
-	A2.ReadFromUtf8String(art_str.c_str());
+	A2.ReadFromString(art_str.c_str());
 	CHECK(A1.IsPartOf(&A2, true));
 	CHECK(A2.IsPartOf(&A1, true));
 	size_t count = 0;
@@ -106,7 +106,7 @@ TEST_CASE ("test_D_ENGL") {
 
 			CTempArticle A3(&D);
 			A3.ReadFromDictionary(i, false, true);
-            auto a = A1.GetArticleStrUtf8();
+            auto a = A1.GetArticleStr();
 			Trim(a);
 			CHECK(a == art_str);
 		}
@@ -119,7 +119,7 @@ TEST_CASE("test_read_example") {
 	CDictionary D = LoadScheme("test2");
 	CTempArticle A1(&D);
 	std::string art_str = "EXM     =  появилась женщина , такая красивая , что они остановились";
-	A1.ReadFromUtf8String(art_str.c_str());
+	A1.ReadFromString(art_str.c_str());
 	CHECK(A1.GetCortegesSize() == 1);
 }
 
@@ -127,7 +127,7 @@ TEST_CASE("test_Russian_free_domain") {
 	CDictionary D = LoadScheme("test2");
 	CTempArticle A1(&D);
 	std::string art_str = "DERIV   =  ПРИЛ ( абсолютный )";
-	A1.ReadFromUtf8String(art_str.c_str());
+	A1.ReadFromString(art_str.c_str());
 	CHECK(A1.GetCortegesSize() == 1);
 	const TCortege& c = A1.GetCortege(0);
 	auto dom_no = get_dom_no(c.GetItem(1));
@@ -146,7 +146,7 @@ TEST_CASE("test_good_vals") {
 		"TIME, A6, C\n"
 		"AIM, A7, C\n"
 		;
-	A1.ReadFromUtf8String(art_str.c_str());
+	A1.ReadFromString(art_str.c_str());
 	CHECK(A1.GetCortegesSize() == 7);
 	A1.SetUnitNo(D.InsertUnit("test1", 1));
 	A1.WriteToDictionary();
@@ -157,7 +157,7 @@ TEST_CASE("test_long_example") {
 	CDictionary D = LoadScheme("test2");
 	CTempArticle A1(&D);
 	std::string art_str = "EXM     =  выявить потенциальных лидеров , способных не на словах , а на деле двигать перестройку вперед да";
-	A1.ReadFromUtf8String(art_str.c_str());
+	A1.ReadFromString(art_str.c_str());
 	CHECK(A1.GetCortegesSize() == 1);
 	A1.SetUnitNo(D.InsertUnit("test1", 1));
 	A1.WriteToDictionary();
@@ -169,7 +169,7 @@ TEST_CASE("test_masked_vals") {
 	CDictionary D = LoadScheme("test2");
 	CTempArticle A1(&D);
 	std::string art_str = "VAL     =  SUB , * , C";
-	A1.ReadFromUtf8String(art_str.c_str());
+	A1.ReadFromString(art_str.c_str());
 	A1.SetUnitNo(D.InsertUnit("test1", 1));
 	A1.WriteToDictionary();
 }
@@ -178,7 +178,7 @@ TEST_CASE("test_field_aux") {
 	CDictionary D = LoadScheme("test2");
 	CTempArticle A1(&D);
 	std::string art_str = "AUX     =  LOK ( A2 , A3 )";
-	A1.ReadFromUtf8String(art_str.c_str());
+	A1.ReadFromString(art_str.c_str());
 	CHECK(A1.GetCortegesSize() == 1);
 }
 
@@ -192,7 +192,7 @@ TEST_CASE("test_add_new") {
 	const CDomen& d = D.m_Domens[dom_no];
 	auto item_id1 = d.GetDomItemIdByStr(new_value);
 	CHECK(is_null(item_id1));
-	A1.ReadFromUtf8String(art_str.c_str());
+	A1.ReadFromString(art_str.c_str());
 	auto item_id2 = d.GetDomItemIdByStr(new_value);
 	CHECK(!is_null(item_id2));
 	auto saved_item_str = d.GetDomItemStrById(item_id2);
@@ -220,7 +220,7 @@ TEST_CASE("test_add_new") {
 	const CDomen& d = D.m_Domens[dom_no];
 	auto item_id1 = d.GetDomItemIdByStr(new_value);
 	CHECK(is_null(item_id1));
-	A1.ReadFromUtf8String(art_str.c_str());
+	A1.ReadFromString(art_str.c_str());
 	auto item_id2 = d.GetDomItemIdByStr(new_value);
 	CHECK(!is_null(item_id2));
 	auto saved_item_str = d.GetDomItemStrById(item_id2);
@@ -235,7 +235,7 @@ TEST_CASE("test_special_char") {
 	CDictionary D = LoadScheme("test2");
 	CTempArticle A1(&D);
 	std::string art_str = "ELEX     ==  #ФИН-ЕД-ИЗМ";
-	A1.ReadFromUtf8String(art_str.c_str());
+	A1.ReadFromString(art_str.c_str());
 
 }
 
@@ -245,8 +245,8 @@ TEST_CASE("test_val_for_or") {
 	REQUIRE(!is_null(D.GetItemIdByItemStr("FOR", "D_SEM_REL")));
 	REQUIRE(!is_null(D.GetItemIdByItemStr("OR", "D_SEM_REL")));
 	std::string art_str = "VAL     =  FOR , A1 , A2";
-	A1.ReadFromUtf8String(art_str.c_str());
-    auto test = A1.GetArticleStrUtf8();
+	A1.ReadFromString(art_str.c_str());
+    auto test = A1.GetArticleStr();
 	Trim(test);
 	CHECK(art_str == test);
 
@@ -262,7 +262,7 @@ TEST_CASE("test_empty_article") {
 	CHECK(D.IsEmptyArticle(unit_no));
 	CTempArticle A1(&D);
 	A1.SetUnitNo(unit_no);
-	A1.ReadFromUtf8String("");
+	A1.ReadFromString("");
 	A1.WriteToDictionary();
 	CHECK(D.IsEmptyArticle(unit_no));
 }

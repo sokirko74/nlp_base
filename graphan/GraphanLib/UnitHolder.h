@@ -20,8 +20,6 @@ protected:
 
 public:
 	const std::vector<CGraLine>& GetUnits() const;
-	// the token in utf8 (= GetToken(line_no))
-	const std::string& GetTokenUtf8(size_t line_no) const;
 	// page number of a page break token (PageBreakMarker "13"), UnknownPageNumber otherwise
 	uint32_t GetPageNumber(size_t line_no) const;
 

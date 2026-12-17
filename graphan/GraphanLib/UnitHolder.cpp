@@ -269,10 +269,6 @@ const std::vector<CGraLine>& CUnitHolder::GetUnits() const
 	return m_Tokens; 
 };
 
-const std::string& CUnitHolder::GetTokenUtf8(size_t line_no) const {
-	return m_Tokens[line_no].GetToken();
-}
-
 void	CUnitHolder::ClearPairDescriptors(size_t start_token_no, size_t end_token_no)
 {
 	for (size_t t=start_token_no; t<end_token_no; t++)

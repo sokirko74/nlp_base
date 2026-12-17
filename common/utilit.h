@@ -139,28 +139,30 @@ extern std::vector<std::string> split_string(const std::string& s, char delim);
 // multibyte encoding
 extern std::wstring utf8_to_wstring(const std::string& str);
 extern std::string wstring_to_utf8(const std::wstring& str);
-extern std::string& MakeUpperUtf8(std::string& s_utf8);
-extern std::string& MakeLowerUtf8(std::string& s_utf8);
+extern std::string& MakeUpper(std::string& s_utf8);
+extern std::string& MakeLower(std::string& s_utf8);
 // the case of the ASCII letters only
-extern std::string& EngMakeUpper(std::string& word);
-extern std::string& EngMakeLower(std::string& word);
+extern std::string& AsciiMakeUpper(std::string& word);
+extern std::string& AsciiMakeLower(std::string& word);
 extern std::string ConvertASCIIToHtmlSymbols(const std::string& txt);
 // morphGeneric/morphURL texts are kept as raw utf8 bytes (no single-byte conversion, every byte >= 128 is a letter)
 inline bool is_raw_utf8_language(MorphLanguageEnum langua) { return langua == morphGeneric || langua == morphURL; }
-extern std::string& MakeTitleUtf8(std::string& s_utf8);
+extern std::string& MakeTitle(std::string& s_utf8);
 extern size_t CountLettersInUtf8(const std::string& s_utf8);
-extern bool CheckRussianUtf8(const std::string& s);
-extern bool CheckRussianLowerUtf8(const std::string& s);
-extern bool ContainsRussianUtf8(const std::string& s);
-extern bool CheckEnglishUtf8(const std::string& s);
-extern bool CheckGermanUtf8(const std::string & s);
-extern bool IsUnicodeUpperGermanVowel(uint32_t u);
-extern bool IsUnicodeUpperEnglishVowel(uint32_t u);
-extern bool IsUnicodeUpperRussianVowel(uint32_t u);
-extern uint32_t GetFirstUnicodeLetterFromUtf8(const std::string& s);
+extern bool IsRussianWord(const std::string& s);
+extern bool IsRussianLowerWord(const std::string& s);
+extern bool ContainsRussianLetter(const std::string& s);
+extern bool IsEnglishWord(const std::string& s);
+extern bool IsGermanWord(const std::string & s);
+extern bool IsUpperGermanVowel(uint32_t u);
+extern bool IsUpperEnglishVowel(uint32_t u);
+extern bool IsUpperRussianVowel(uint32_t u);
+// the first code point of a utf-8 string (0 for an empty or a bad string)
+extern uint32_t GetFirstChar(const std::string& s);
 extern bool IsUpperVowel(uint32_t u);
 extern bool FirstLetterIsUpper(const std::string& s);
-extern bool IsUnicodeAlpha(uint16_t u);
+// a Russian, German or English letter
+extern bool IsRussianOrGermanLetter(uint32_t u);
 uint32_t toupper_utf32(uint32_t c);
 uint32_t tolower_utf32(uint32_t c);
 bool CheckLanguage(const std::string& s, MorphLanguageEnum langua);

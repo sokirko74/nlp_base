@@ -42,7 +42,7 @@ std::string GetPathByLanguage(MorphLanguageEnum langua)
 };;
 
 
-bool CLemmatizer::CheckABC(const std::string& WordForm) const
+bool CLemmatizer::CheckABCS8(const std::string& WordForm) const
 {
 	return m_pFormAutomat->CheckABCWithoutAnnotator(WordForm);
 };
@@ -148,7 +148,7 @@ bool CLemmatizer::LemmatizeWord(std::string& word_str, const bool cap, const boo
 	return bResult;
 }
 
-bool CLemmatizer::GetAllAncodesAndLemmasQuick(std::string& word_str, bool capital, char* OutBuffer, size_t MaxBufferSize, bool bUsePrediction) const
+bool CLemmatizer::GetAllAncodesAndLemmasQuickS8(std::string& word_str, bool capital, char* OutBuffer, size_t MaxBufferSize, bool bUsePrediction) const
 {
 	// word_str is in single-byte encoding
 	FilterSrc(word_str);
@@ -258,7 +258,7 @@ void CLemmatizer::CreateDecartProduction (const std::vector<CFormInfo>& results1
 		for (size_t k=0; k<results2.size(); k++)
 		{
             CFormInfo F = results2[k];
-            F.SetUserPrefix(results1[i].GetWordForm(0)+"-");
+            F.SetUserPrefix(results1[i].GetWordFormS8(0)+"-");
 			results.push_back(F);
 		};
 
@@ -275,7 +275,7 @@ void CLemmatizer::predict_hyphen_word(std::string& wordform, bool capital, std::
     // try to lemmatize each parts without predictions
     std::string first_part = wordform.substr(0, hyph);
     std::string second_part = wordform.substr(gennum ? hyph : hyph+1);
-    CreateParadigmCollection(false, first_part, capital, false, results1 );
+    CreateParadigmCollectionS8(false, first_part, capital, false, results1 );
 
     /*
      if the first part is equal to the second part  or the second part is an unimportant: Russian postfix
@@ -289,7 +289,7 @@ void CLemmatizer::predict_hyphen_word(std::string& wordform, bool capital, std::
     else
     if (IsHyphenPrefix(first_part))
     {
-        CreateParadigmCollection(false, second_part, capital,  false, results2 );
+        CreateParadigmCollectionS8(false, second_part, capital,  false, results2 );
         if (IsFound(results2))
         {
             Result = results2;
@@ -303,7 +303,7 @@ void CLemmatizer::predict_hyphen_word(std::string& wordform, bool capital, std::
     }
     else
     {
-        CreateParadigmCollection(false,second_part, false, false, results2 );
+        CreateParadigmCollectionS8(false,second_part, false, false, results2 );
         // the composite form of an adjective is a form with a hyphen at the end: `ракетно-` (ракетно-космический),
         // `русско-`, `сине-` (сине-бело-красный: the second part is a hyphenated word itself);
         // the first part is kept as written: the lemma is РАКЕТНО-КОСМИЧЕСКИЙ
@@ -329,27 +329,27 @@ void CLemmatizer::predict_hyphen_word(std::string& wordform, bool capital, std::
     }
 }
 
-bool CLemmatizer::CreateParadigmCollectionUtf8(bool bNorm, const std::string& word_utf8, bool bUsePrediction, std::vector<CFormInfo>& Result, bool bSort) const
+bool CLemmatizer::CreateParadigmCollection(bool bNorm, const std::string& word_utf8, bool bUsePrediction, std::vector<CFormInfo>& Result, bool bSort) const
 {
     Result.clear();
     std::string s8;
     if (!convert_from_utf8_strict(word_utf8, GetLanguage(), s8) || s8.empty()) {
         return false;
     }
-    return CreateParadigmCollection(bNorm, s8, is_upper_alpha((BYTE)s8[0], GetLanguage()), bUsePrediction, Result, bSort);
+    return CreateParadigmCollectionS8(bNorm, s8, is_upper_alpha((BYTE)s8[0], GetLanguage()), bUsePrediction, Result, bSort);
 }
 
-bool CLemmatizer::CreateParadigmCollectionUtf8(bool bNorm, const std::string& word_utf8, bool capital, bool bUsePrediction, std::vector<CFormInfo>& Result, bool bSort) const
+bool CLemmatizer::CreateParadigmCollection(bool bNorm, const std::string& word_utf8, bool capital, bool bUsePrediction, std::vector<CFormInfo>& Result, bool bSort) const
 {
     Result.clear();
     std::string s8;
     if (!convert_from_utf8_strict(word_utf8, GetLanguage(), s8) || s8.empty()) {
         return false;
     }
-    return CreateParadigmCollection(bNorm, s8, capital, bUsePrediction, Result, bSort);
+    return CreateParadigmCollectionS8(bNorm, s8, capital, bUsePrediction, Result, bSort);
 }
 
-bool CLemmatizer::GetAllAncodesAndLemmasQuickUtf8(const std::string& word_utf8, bool capital, std::string& result, bool bUsePrediction) const
+bool CLemmatizer::GetAllAncodesAndLemmasQuick(const std::string& word_utf8, bool capital, std::string& result, bool bUsePrediction) const
 {
     result.clear();
     std::string s8;
@@ -358,33 +358,33 @@ bool CLemmatizer::GetAllAncodesAndLemmasQuickUtf8(const std::string& word_utf8, 
     }
     const size_t OutBufferSize = 2000;
     char OutBuffer[OutBufferSize];
-    if (!GetAllAncodesAndLemmasQuick(s8, capital, OutBuffer, OutBufferSize, bUsePrediction)) {
+    if (!GetAllAncodesAndLemmasQuickS8(s8, capital, OutBuffer, OutBufferSize, bUsePrediction)) {
         return false;
     }
     result = convert_to_utf8(OutBuffer, GetLanguage());
     return true;
 }
 
-bool CLemmatizer::IsInDictionaryUtf8(const std::string& word_utf8, const bool cap) const
+bool CLemmatizer::IsInDictionary(const std::string& word_utf8, const bool cap) const
 {
     std::string s8;
-    return convert_from_utf8_strict(word_utf8, GetLanguage(), s8) && IsInDictionary(s8, cap);
+    return convert_from_utf8_strict(word_utf8, GetLanguage(), s8) && IsInDictionaryS8(s8, cap);
 }
 
-bool CLemmatizer::CheckABCUtf8(const std::string& word_utf8) const
+bool CLemmatizer::CheckABC(const std::string& word_utf8) const
 {
     std::string s8;
-    return convert_from_utf8_strict(word_utf8, GetLanguage(), s8) && CheckABC(s8);
+    return convert_from_utf8_strict(word_utf8, GetLanguage(), s8) && CheckABCS8(s8);
 }
 
-bool CLemmatizer::PredictProperNameUtf8(const CAgramtab* gramtab, const std::string& word_utf8, std::vector<CFormInfo>& result) const
+bool CLemmatizer::PredictProperName(const CAgramtab* gramtab, const std::string& word_utf8, std::vector<CFormInfo>& result) const
 {
     result.clear();
     std::string s8;
-    return convert_from_utf8_strict(word_utf8, GetLanguage(), s8) && PredictProperName(gramtab, s8, result);
+    return convert_from_utf8_strict(word_utf8, GetLanguage(), s8) && PredictProperNameS8(gramtab, s8, result);
 }
 
-bool CLemmatizer::CreateParadigmCollection(bool bNorm, std::string& word_str, bool capital, bool bUsePrediction, std::vector<CFormInfo>& Result, bool bSort) const
+bool CLemmatizer::CreateParadigmCollectionS8(bool bNorm, std::string& word_str, bool capital, bool bUsePrediction, std::vector<CFormInfo>& Result, bool bSort) const
 {
     Result.clear();
 	FilterSrc(word_str);
@@ -486,12 +486,12 @@ bool CLemmatizer::IsProperNamePrediction(const CAgramtab* gramtab, uint32_t Lemm
 
 // The most frequent prediction of the longest known suffix that is a personal name or a surname. A shorter suffix
 // is not tried: it gives the names of other declensions (`Лешка`: ЛЕШК) and the surnames of the organizations.
-bool CLemmatizer::PredictProperName(const CAgramtab* gramtab, std::string word, std::vector<CFormInfo>& result) const
+bool CLemmatizer::PredictProperNameS8(const CAgramtab* gramtab, std::string word, std::vector<CFormInfo>& result) const
 {
 	result.clear();
 	FilterSrc(word);
 	RmlMakeUpper(word, GetLanguage());
-	if (!CheckABC(word))
+	if (!CheckABCS8(word))
 		return false;
 	std::string reversed(word.rbegin(), word.rend());
 	std::vector<CPredictTuple> res;
@@ -522,7 +522,7 @@ void CLemmatizer::PredictByDataBase(std::string InputWordStr,  std::vector<CAuto
 	if (CheckAbbreviation(InputWordStr, FindResults, is_cap))
 		return;
 
-	if (CheckABC(InputWordStr)) // if the ABC is wrong this prediction yuilds to many variants
+	if (CheckABCS8(InputWordStr)) // if the ABC is wrong this prediction yuilds to many variants
 	{		
 		reverse(InputWordStr.begin(),InputWordStr.end());
 		m_Predict.Find(InputWordStr,res);
@@ -559,13 +559,13 @@ void CLemmatizer::PredictByDataBase(std::string InputWordStr,  std::vector<CAuto
 
 }
 
-bool CLemmatizer::IsInDictionary(std::string& word_s8, const bool cap) const {
+bool CLemmatizer::IsInDictionaryS8(std::string& word_s8, const bool cap) const {
     std::vector<CAutomAnnotationInner> results;
 	FilterSrc(word_s8);
     return LemmatizeWord(word_s8, cap, false, results, false);
 }
 
-std::vector<CFuzzyResult> CLemmatizer::CorrectMisspelledWord1(std::string word_s8, size_t maxStrDistance) const
+std::vector<CFuzzyResult> CLemmatizer::CorrectMisspelledWordS8(std::string word_s8, size_t maxStrDistance) const
 {
 	RmlMakeUpper(word_s8, GetLanguage());
 	auto res = m_pFormAutomat->FuzzySearch(word_s8, maxStrDistance);

@@ -42,17 +42,17 @@ TEST_CASE("lemmatize_Russian_word") {
 	Holder.LoadMorphology(morphRussian, folder);
 
 	std::string word = "дума";
-	std::string test = Holder.PrintMorphInfoUtf8(word, false, false, true);
+	std::string test = Holder.PrintMorphInfo(word, false, false, true);
 	std::string canon = "+ ДУМА С нп,нс ср,жр,мр,пр,тв,вн,дт,рд,им,ед,мн\n"
 		"\t+ ДУМА С пе,нс ср,жр,мр,пр,тв,вн,дт,рд,им,ед,мн\n";
 	CHECK(canon == test);
 	
 	std::vector<CFormInfo> result;
-	Holder.m_pLemmatizer->CreateParadigmCollectionUtf8(false, "слово", false, false, result);
+	Holder.m_pLemmatizer->CreateParadigmCollection(false, "слово", false, false, result);
 	CHECK(result.size() == 1);
 	auto f = result[0];
 	CHECK(f.GetAncode(0) == "zz");
-	auto w1 = f.GetWordFormUtf8(1);
+	auto w1 = f.GetWordForm(1);
 	CHECK(w1 == "СЛОВОМ");
 	CHECK(f.GetAccentedVowel(0) == 4);
 	CHECK(f.GetAccentedVowel(1) == 2);
@@ -70,9 +70,9 @@ TEST_CASE("flatten_parts_of_a_word") {
 
 	for (std::string word : {"здание", "здания", "зданье", "зданья"}) {
 		std::vector<CFormInfo> result;
-		Holder.m_pLemmatizer->CreateParadigmCollectionUtf8(false, word, false, false, result);
+		Holder.m_pLemmatizer->CreateParadigmCollection(false, word, false, false, result);
 		REQUIRE(result.size() == 1);
-		CHECK(result[0].GetSrcNormUtf8() == "ЗДАНИЕ");
+		CHECK(result[0].GetSrcNorm() == "ЗДАНИЕ");
 		CHECK(result[0].GetCount() == 4);
 		for (uint16_t i = 0; i < 4; i++) {
 			CHECK(result[0].GetAccentedVowel(i) == 2);
@@ -82,7 +82,7 @@ TEST_CASE("flatten_parts_of_a_word") {
 
 void Misspell(CMorphanHolder& holder, std::string word_utf8, std::string canon) {
 
-	auto res = holder.CorrectMisspelledWordUtf8(word_utf8);
+	auto res = holder.CorrectMisspelledWord(word_utf8);
 	if (canon == "" && res.empty()) {
 		return;
 	}

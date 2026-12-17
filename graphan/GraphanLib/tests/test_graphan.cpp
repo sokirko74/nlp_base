@@ -66,14 +66,14 @@ TEST_CASE("test_spaced") {
 	rus.LoadStringToGraphan(s);
 	print_results(rus);
 	CHECK(2 == rus.GetUnits().size());
-	CHECK("закон" == rus.GetTokenUtf8(0));
+	CHECK("закон" == rus.GetToken(0));
 	CHECK("    " == rus.GetToken(1));
 
 	s = "У  К  А  З";
 	rus.LoadStringToGraphan(s);
 	print_results(rus);
 	CHECK(2 == rus.GetUnits().size());
-	CHECK("УКАЗ" == rus.GetTokenUtf8(0));
+	CHECK("УКАЗ" == rus.GetToken(0));
 	CHECK("      " == rus.GetToken(1));
 
 }
@@ -126,9 +126,9 @@ TEST_CASE("test_zero_char") {
 	rus.LoadFileToGraphan(path);
 
 	CHECK(2 == rus.GetUnits().size());
-	auto s0 = rus.GetTokenUtf8(0);
+	auto s0 = rus.GetToken(0);
 	CHECK("\x1" == s0);
-	auto s1 = rus.GetTokenUtf8(1);
+	auto s1 = rus.GetToken(1);
 	CHECK(s1 == std::string(1, '\n'));
 	fs::remove(path);
 }
@@ -136,9 +136,9 @@ TEST_CASE("test_zero_char") {
 TEST_CASE("test_basic") {
 	rus.LoadStringToGraphan("мама мыла раму");
 	CHECK(3 == rus.GetUnits().size());
-	CHECK("мама" == rus.GetTokenUtf8(0));
-	CHECK("мыла" == rus.GetTokenUtf8(1));
-	CHECK("раму" == rus.GetTokenUtf8(2));
+	CHECK("мама" == rus.GetToken(0));
+	CHECK("мыла" == rus.GetToken(1));
+	CHECK("раму" == rus.GetToken(2));
 	auto s = rus.GetUnits()[0].GetGraphematicalLine(rus.GetOborDic());
 	std::string canon = "мама\t0 4\t RLE aa";
 	CHECK(canon == s);
@@ -147,16 +147,16 @@ TEST_CASE("test_basic") {
 TEST_CASE("test_force_rus") {
 	rus.LoadStringToGraphan("cлишком"); // c is latin
 	CHECK(1 == rus.GetUnits().size());
-	CHECK("слишком" == rus.GetTokenUtf8(0)); // c is Russian
+	CHECK("слишком" == rus.GetToken(0)); // c is Russian
 
 	rus.LoadStringToGraphan("IP-адрес"); // P must stay latin
 	CHECK(1 == rus.GetUnits().size());
-	auto s = rus.GetTokenUtf8(0);
+	auto s = rus.GetToken(0);
 	CHECK("IP-адрес" == s); 
 
 	rus.LoadStringToGraphan("яAaEeKkMHOoPpCcyXxuT"); //я+english
 	CHECK(1 == rus.GetUnits().size());
-	auto t = rus.GetTokenUtf8(0);
+	auto t = rus.GetToken(0);
 	CHECK("яАаЕеКкМНОоРрСсуХхиТ" == t); //я+russian
 
 
@@ -320,7 +320,7 @@ TEST_CASE("test_german") {
 	std::string s = "Die Mütter putzten das Fenster.";
 	ger.LoadStringToGraphan(s);
 	CHECK(6 == ger.GetUnits().size());
-	CHECK("Mütter" == ger.GetTokenUtf8(1));
+	CHECK("Mütter" == ger.GetToken(1));
 }
 
 

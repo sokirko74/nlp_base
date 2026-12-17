@@ -149,10 +149,10 @@ static bool Check_D_RLE(const std::string& s) {
         return false;
     }
     if (s[0] == '#') {
-        return CheckRussianUtf8(s.substr(1));
+        return IsRussianWord(s.substr(1));
     }
     else {
-        return CheckRussianUtf8(s);
+        return IsRussianWord(s);
     }
 }
 
@@ -163,10 +163,10 @@ static bool CanBeRusAbbr(const std::string& s) {
         return false;
     }
     if (s.back() == '.') {
-        return CheckRussianLowerUtf8(s.substr(0, s.length() - 1));
+        return IsRussianLowerWord(s.substr(0, s.length() - 1));
     }
     else {
-        return CheckRussianLowerUtf8(s);
+        return IsRussianLowerWord(s);
     }
 
 }
@@ -175,7 +175,7 @@ static bool CanBeRusColloc(const std::string& s) {
     if ((s.length() < 4) || (s.find(' ') == s.npos && s.find(':') == s.npos))
         return false;
 
-    return ContainsRussianUtf8(s);
+    return ContainsRussianLetter(s);
 };
 
 

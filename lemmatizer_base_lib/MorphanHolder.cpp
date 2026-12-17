@@ -94,14 +94,14 @@ void CMorphanHolder::LoadMorphology(MorphLanguageEnum langua, std::string custom
     LoadOnlyGramtab(langua, custom_folder);
 }
 
-bool CMorphanHolder::CreateParadigmCollectionUtf8(bool bNorm, const std::string& word_utf8, bool capital,
+bool CMorphanHolder::CreateParadigmCollection(bool bNorm, const std::string& word_utf8, bool capital,
         bool bUsePrediction, std::vector<CFormInfo>& paradigms) const {
     paradigms.clear();
     std::string s8;
     if (!convert_from_utf8_strict(word_utf8, m_CurrentLanguage, s8)) {
         return false;
     }
-    return m_pLemmatizer->CreateParadigmCollection(bNorm, s8, capital, bUsePrediction, paradigms);
+    return m_pLemmatizer->CreateParadigmCollectionS8(bNorm, s8, capital, bUsePrediction, paradigms);
 }
 
 DwordVector CMorphanHolder::_GetLemmaIds(bool bNorm, std::string& word_str, bool capital, bool bUsePrediction) const {
@@ -112,7 +112,7 @@ DwordVector CMorphanHolder::_GetLemmaIds(bool bNorm, std::string& word_str, bool
     if (!convert_from_utf8_strict(word_str, m_CurrentLanguage, s8)) {
         return ids; // a character that is not in the code page of the morphology
     }
-    if (!m_pLemmatizer->CreateParadigmCollection(bNorm, s8, capital, bUsePrediction, ParadigmCollection))
+    if (!m_pLemmatizer->CreateParadigmCollectionS8(bNorm, s8, capital, bUsePrediction, ParadigmCollection))
     {
         throw CExpc("cannot lemmatize %s", word_str.c_str());
     }
@@ -149,7 +149,7 @@ std::string CMorphanHolder::id_to_string(long id) const
 	CFormInfo Res;
 	if (!m_pLemmatizer->CreateParadigmFromID(id, Res))
 		throw CExpc (Format( "cannot get lemma  by id %i", id));
-	return convert_to_utf8(Res.GetWordForm(0), m_CurrentLanguage);
+	return convert_to_utf8(Res.GetWordFormS8(0), m_CurrentLanguage);
 }
 
 
@@ -163,19 +163,19 @@ std::string CMorphanHolder::GetGrammems(const char* tab_str) const {
 	return s;
 }
 
-std::string CMorphanHolder::PrintMorphInfoUtf8(std::string Form, bool printIds, bool printForms, bool sortParadigms) const
+std::string CMorphanHolder::PrintMorphInfo(std::string Form, bool printIds, bool printForms, bool sortParadigms) const
 {
     std::string word_s8 = convert_from_utf8(Form.c_str(), m_CurrentLanguage);
 	bool bCapital = is_upper_alpha((BYTE)word_s8[0], m_CurrentLanguage);
 
 	std::vector<CFormInfo> Paradigms;
-	m_pLemmatizer->CreateParadigmCollection(false, word_s8, bCapital, true, Paradigms);
+	m_pLemmatizer->CreateParadigmCollectionS8(false, word_s8, bCapital, true, Paradigms);
 
 	std::vector<std::string> Results;
 	for (auto& f : Paradigms) {
         std::ostringstream ss;
 		ss << (f.m_bFound ? "+" : "-") << " ";
-		ss <<  f.GetWordFormUtf8(0) << " ";
+		ss <<  f.GetWordForm(0) << " ";
 
 		{
 			std::string GramCodes = f.GetSrcAncode();
@@ -207,7 +207,7 @@ std::string CMorphanHolder::PrintMorphInfoUtf8(std::string Form, bool printIds, 
 			for (int k = 0; k < f.GetCount(); k++) {
 				if (k > 0)
 					ss << ",";
-				ss << f.GetWordFormUtf8(k);
+				ss << f.GetWordForm(k);
 			};
 		};
 		Results.push_back(ss.str());
@@ -235,15 +235,15 @@ void CMorphanHolder::_GetParadigmCollection(const CLemmatizer* lemmatizer, std::
         throw CExpc("lemmatizer is null in _GetParadigmCollection");
     }
 
-	lemmatizer->CreateParadigmCollection(false,WordForm,
+	lemmatizer->CreateParadigmCollectionS8(false,WordForm,
                                 is_upper_alpha((unsigned char)WordForm[0], lemmatizer->GetLanguage()),
                              true,
         paradigms);
 };
 
-bool CMorphanHolder::IsInDictionaryUtf8(std::string w) const {
+bool CMorphanHolder::IsInDictionary(std::string w) const {
     std::string s = convert_from_utf8(w.c_str(), m_pLemmatizer->GetLanguage());
-    return m_pLemmatizer->IsInDictionary(s, true);
+    return m_pLemmatizer->IsInDictionaryS8(s, true);
 }
 
 const int ParagigmGroupsCount = 45;
@@ -422,7 +422,7 @@ std::vector<CFormAndGrammems> BuildFormAndGrammems(const CMorphanHolder *Holder,
         {
             CFormAndGrammems F;
             F.m_Langua = Holder->m_CurrentLanguage;
-            F.m_Form = piParadigm->GetWordFormUtf8(j);
+            F.m_Form = piParadigm->GetWordForm(j);
             BYTE AccentedCharNo = piParadigm->GetAccentedVowel(j);
             if (AccentedCharNo != UnknownAccent) {
                 std::wstring w = utf8_to_wstring(F.m_Form);   //-- the accent is a character index
@@ -504,10 +504,10 @@ static void GetStringByParadigmJson(const CFormInfo *piParadigm, const CMorphanH
         commonGrammems = Holder->m_pGramTab->GrammemsToStr(Holder->m_pGramTab->GetAllGrammems(typeAncode.c_str()));
     };
     out.add_string_copy("commonGrammems", TrimCommaRight(commonGrammems));
-    out.add_string_copy("wordForm", piParadigm->GetWordFormUtf8(0));
+    out.add_string_copy("wordForm", piParadigm->GetWordForm(0));
     if (!piParadigm->m_bFound)
     {
-        out.add_string_copy("srcNorm", piParadigm->GetSrcNormUtf8());
+        out.add_string_copy("srcNorm", piParadigm->GetSrcNorm());
     }
     std::string GramInfo;
     try
@@ -552,14 +552,14 @@ std::string CMorphanHolder::LemmatizeJson(std::string word_utf8, bool withParadi
     }
 }
 
-std::vector<CFuzzyResult> CMorphanHolder::CorrectMisspelledWordUtf8(std::string word_utf8) const {
+std::vector<CFuzzyResult> CMorphanHolder::CorrectMisspelledWord(std::string word_utf8) const {
     std::vector<CFuzzyResult> r;
-    if (IsInDictionaryUtf8(word_utf8)) {
+    if (IsInDictionary(word_utf8)) {
         r.push_back({ word_utf8, 0});
     }
     else {
         auto word_s8 = convert_from_utf8(word_utf8.c_str(), m_CurrentLanguage);
-        r = m_pLemmatizer->CorrectMisspelledWord1(word_s8);
+        r = m_pLemmatizer->CorrectMisspelledWordS8(word_s8);
     }
     for (auto& a: r) {
         a.CorrectedString = convert_to_utf8(a.CorrectedString, m_CurrentLanguage);

@@ -32,14 +32,6 @@ const std::string& CGraLine::GetToken() const {
     return m_Token;
 };
 
-const std::string& CGraLine::GetTokenUtf8() const {
-    return m_Token;
-};
-
-const std::string& CGraLine::GetTokenUpperUtf8() const {
-    return m_TokenUpper;
-};
-
 char32_t CGraLine::GetFirstChar() const {
     size_t len;
     return utf8_first_char(m_Token, len);

@@ -56,17 +56,17 @@ protected:
     friend class CMorphanHolder;
     static void CreateDecartProduction(const std::vector<CFormInfo>& results1, const std::vector<CFormInfo>& results2,
                                        std::vector<CFormInfo>& results);
-    bool PredictProperName(const CAgramtab* gramtab, std::string word, std::vector<CFormInfo>& result) const;
-    bool CheckABC(const std::string &WordForm) const;
+    bool PredictProperNameS8(const CAgramtab* gramtab, std::string word, std::vector<CFormInfo>& result) const;
+    bool CheckABCS8(const std::string &WordForm) const;
     bool IsHyphenPostfix(const std::string &Postfix) const;
     bool IsHyphenPrefix(const std::string &Prefix) const;
     // bSort sorts the homonyms (see CFormInfo::operator<), otherwise their order depends on the numbers of flexia models
-    bool CreateParadigmCollection(bool bNorm, std::string &WordStr, bool capital, bool bUsePrediction,
+    bool CreateParadigmCollectionS8(bool bNorm, std::string &WordStr, bool capital, bool bUsePrediction,
                                   std::vector<CFormInfo> &Result, bool bSort=true) const;
-    bool GetAllAncodesAndLemmasQuick(std::string &InputWordStr, bool capital, char *OutBuffer, size_t MaxBufferSize,
+    bool GetAllAncodesAndLemmasQuickS8(std::string &InputWordStr, bool capital, char *OutBuffer, size_t MaxBufferSize,
                                      bool bUsePrediction) const;
-    bool IsInDictionary(std::string &word, const bool cap) const;
-    std::vector<CFuzzyResult> CorrectMisspelledWord1(std::string InputWordStr,  size_t maxStrDistance=2) const;
+    bool IsInDictionaryS8(std::string &word, const bool cap) const;
+    std::vector<CFuzzyResult> CorrectMisspelledWordS8(std::string InputWordStr,  size_t maxStrDistance=2) const;
 
 
 public:
@@ -88,21 +88,21 @@ public:
     // bSort sorts the homonyms (see CFormInfo::operator<), otherwise their order depends on the numbers of flexia models;
     // capital is the case of the first letter in the alphabet of the morphology (a Latin capital letter is not capital
     // for Russian)
-    bool CreateParadigmCollectionUtf8(bool bNorm, const std::string &word_utf8, bool bUsePrediction,
+    bool CreateParadigmCollection(bool bNorm, const std::string &word_utf8, bool bUsePrediction,
                                       std::vector<CFormInfo> &Result, bool bSort=true) const;
     // the same with the given case of the word
-    bool CreateParadigmCollectionUtf8(bool bNorm, const std::string &word_utf8, bool capital, bool bUsePrediction,
+    bool CreateParadigmCollection(bool bNorm, const std::string &word_utf8, bool capital, bool bUsePrediction,
                                       std::vector<CFormInfo> &Result, bool bSort=true) const;
     // the lemmas and the ancodes of a word: "lemma ancodes#lemma ancodes#..."
-    bool GetAllAncodesAndLemmasQuickUtf8(const std::string &word_utf8, bool capital, std::string& result,
+    bool GetAllAncodesAndLemmasQuick(const std::string &word_utf8, bool capital, std::string& result,
                                          bool bUsePrediction) const;
     bool CreateParadigmFromID(uint32_t id, CFormInfo &Result) const;
-    bool IsInDictionaryUtf8(const std::string &word_utf8, const bool cap) const;
+    bool IsInDictionary(const std::string &word_utf8, const bool cap) const;
     // the word consists of the letters of the dictionary
-    bool CheckABCUtf8(const std::string &word_utf8) const;
+    bool CheckABC(const std::string &word_utf8) const;
     // the prediction of an unknown word as a personal name or a surname: the most frequent one of the prediction
     // base with the same suffix (`Дамблдор`, `Дюваль`); Mapost (Rule_PredictProperNames) calls it in the context
-    bool PredictProperNameUtf8(const CAgramtab* gramtab, const std::string& word_utf8, std::vector<CFormInfo>& result) const;
+    bool PredictProperName(const CAgramtab* gramtab, const std::string& word_utf8, std::vector<CFormInfo>& result) const;
 };
 
 

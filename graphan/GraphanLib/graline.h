@@ -87,8 +87,6 @@ public:
     // utf-8
     const std::string& GetToken() const;
     const std::string& GetTokenUpper() const;
-    const std::string& GetTokenUtf8() const;
-    const std::string& GetTokenUpperUtf8() const;
 
     // the first and the last characters of the token
     char32_t GetFirstChar() const;

@@ -48,11 +48,11 @@ public:
 	bool		IsPartOf(const CTempArticle *Article, bool UseWildCards) const;
 	int			IntersectByFields(const CTempArticle *Article) const;
 	bool		AddArticle(const CTempArticle *Article);
-	void		ReadFromUtf8String(const char * s);
+	void		ReadFromString(const char * s);
 	void		WriteToDictionary();
 	bool		IsModified() const;
 	void		ReadFromDictionary(uint16_t UnitNo, bool VisualOrder, bool ReadOnly);
-	std::string GetArticleStrUtf8(bool check=false);
+	std::string GetArticleStr(bool check=false);
 	void        SetUnitNo(uint16_t UnitNo);
 };
 

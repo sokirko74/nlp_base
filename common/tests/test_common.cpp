@@ -9,43 +9,43 @@
 
 TEST_CASE("unicode1") {
 	std::string eng = "-/QWERTYUIOPASDFGHJKLZXCVBNMMMqwertyuioopasdfghjklzxcvbnm";
-	CHECK(CheckEnglishUtf8(eng));
+	CHECK(IsEnglishWord(eng));
 
-	CHECK(CheckGermanUtf8("Ä"));
-	CHECK(!CheckRussianUtf8("Ä"));
-	CHECK(!CheckEnglishUtf8("Ä"));
+	CHECK(IsGermanWord("Ä"));
+	CHECK(!IsRussianWord("Ä"));
+	CHECK(!IsEnglishWord("Ä"));
 
 	std::string ger = "ÄÖÜßäöü" + eng;
-	CHECK(CheckGermanUtf8(ger));
+	CHECK(IsGermanWord(ger));
 
 	std::string rus = "-/йцукенгшщзхъёфывапролджэячсмитьбююЙЦУКЕНГШЩЗХЪЁФЫВАПРОЛДЖЭЯЧСМИТЬБЮЮ";
-	CHECK(CheckRussianUtf8(rus));
+	CHECK(IsRussianWord(rus));
 	std::string lower_rus = "йцукенгшщзхъёфывапролджэячсмитьбюю";
 	std::string upper_rus = "ЙЦУКЕНГШЩЗХЪЁФЫВАПРОЛДЖЭЯЧСМИТЬБЮЮ";
 	;
 	std::string a1 = lower_rus;
-	CHECK(upper_rus == MakeUpperUtf8(a1));
+	CHECK(upper_rus == MakeUpper(a1));
 	
 	a1 = upper_rus;
-	CHECK(lower_rus == MakeLowerUtf8(upper_rus));
+	CHECK(lower_rus == MakeLower(upper_rus));
 
 	std::string ger_lower = "äöüß";
 	std::string ger_upper = "ÄÖÜß";
 
 	a1 = ger_lower;
-	a1 = MakeUpperUtf8(a1);
+	a1 = MakeUpper(a1);
 	CHECK(ger_upper == a1);
 
 	a1 = ger_upper;
-	CHECK(ger_lower == MakeLowerUtf8(a1));
+	CHECK(ger_lower == MakeLower(a1));
 }
 
 TEST_CASE("unicode2") {
-	CHECK(ContainsRussianUtf8("zzzЯzzz"));
-	CHECK(U'a' == GetFirstUnicodeLetterFromUtf8("abc"));
-	CHECK(U'ю' == GetFirstUnicodeLetterFromUtf8("юля"));
-	CHECK(U'ẞ' == GetFirstUnicodeLetterFromUtf8("ẞ")); // 3 bytes
-	CHECK(IsUnicodeUpperRussianVowel(U'Ю'));
+	CHECK(ContainsRussianLetter("zzzЯzzz"));
+	CHECK(U'a' == GetFirstChar("abc"));
+	CHECK(U'ю' == GetFirstChar("юля"));
+	CHECK(U'ẞ' == GetFirstChar("ẞ")); // 3 bytes
+	CHECK(IsUpperRussianVowel(U'Ю'));
 	CHECK(CountLettersInUtf8(std::string("юẞ")) == 2);
 	CHECK(FirstLetterIsUpper(std::string("мама")) == false);
 	CHECK(FirstLetterIsUpper(std::string("Мама")) == true);
@@ -56,11 +56,11 @@ TEST_CASE("unicode2") {
 }
 TEST_CASE("unicode_title") {
 	std::string s = "john";
-	MakeTitleUtf8(s);
+	MakeTitle(s);
 	CHECK("John" == s);
 	
 	s = "МАМА";
-	MakeTitleUtf8(s);
+	MakeTitle(s);
 	CHECK("Мама" == s);
 
 }

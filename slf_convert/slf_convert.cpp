@@ -85,7 +85,7 @@ static void mrd_to_slf(MorphoWizard& wizard, const std::string& slf_path) {
     for (auto it = wizard.m_LemmaToParadigm.begin(); it != wizard.m_LemmaToParadigm.end(); ++it) {
         paradigm.SetEmpty();
         paradigm.m_SlfStr = wizard.get_slf_string(it, paradigm.m_TypeGrammemsStr, paradigm.m_PrefixesStr, 0);
-        outp << paradigm.ToStringUtf8();
+        outp << paradigm.ToString();
     }
     std::cerr << "written " << wizard.m_LemmaToParadigm.size() << " paradigms\n";
 }

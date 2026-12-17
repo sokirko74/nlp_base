@@ -64,13 +64,13 @@ TCheckResult check_word(CMorphanHolder& holder, TPredictItem& i) {
     std::vector<CFormInfo> Paradigms;
     bool is_upper = FirstLetterIsUpper(i.Input);
     TCheckResult result;
-    holder.m_pLemmatizer->CreateParadigmCollectionUtf8(false, i.Input, is_upper, true, Paradigms);
+    holder.m_pLemmatizer->CreateParadigmCollection(false, i.Input, is_upper, true, Paradigms);
 
     size_t paradigms_count = Paradigms.size();
     std::cerr << "generate " << paradigms_count << " paradigms by " << i.Input << "\n";
     //std::cout << "generate \n";
     for (auto p : Paradigms) {
-        std::string lemma = p.GetWordFormUtf8(0);
+        std::string lemma = p.GetWordForm(0);
         if (lemma != i.Lemma) {
             std::cerr << "bad lemma " << lemma << "\n";
             result.miss += 1;
