@@ -66,8 +66,6 @@ public:
     fs::path m_GramtabPath;
 
 
-    //! a table of character properties for regular expressions which depend on CConcIndexator::m_Language
-    std::vector<BYTE>			m_PcreCharacterTables;
 
     bool					m_bLoaded;
 
