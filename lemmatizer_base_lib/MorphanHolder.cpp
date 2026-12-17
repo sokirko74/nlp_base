@@ -93,11 +93,24 @@ void CMorphanHolder::LoadMorphology(MorphLanguageEnum langua, std::string custom
     LoadOnlyGramtab(langua, custom_folder);
 }
 
+bool CMorphanHolder::CreateParadigmCollectionUtf8(bool bNorm, const std::string& word_utf8, bool capital,
+        bool bUsePrediction, std::vector<CFormInfo>& paradigms) const {
+    paradigms.clear();
+    std::string s8;
+    if (!convert_from_utf8_strict(word_utf8, m_CurrentLanguage, s8)) {
+        return false;
+    }
+    return m_pLemmatizer->CreateParadigmCollection(bNorm, s8, capital, bUsePrediction, paradigms);
+}
+
 DwordVector CMorphanHolder::_GetLemmaIds(bool bNorm, std::string& word_str, bool capital, bool bUsePrediction) const {
     DwordVector ids;
 
     std::vector<CFormInfo > ParadigmCollection;
-    std::string s8 = convert_from_utf8(word_str.c_str(), m_CurrentLanguage);
+    std::string s8;
+    if (!convert_from_utf8_strict(word_str, m_CurrentLanguage, s8)) {
+        return ids; // a character that is not in the code page of the morphology
+    }
     if (!m_pLemmatizer->CreateParadigmCollection(bNorm, s8, capital, bUsePrediction, ParadigmCollection))
     {
         throw CExpc("cannot lemmatize %s", word_str.c_str());

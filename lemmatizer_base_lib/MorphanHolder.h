@@ -28,6 +28,10 @@ public:
 	DwordVector GetLemmaIds(std::string lemma, bool is_capital) const;
 	DwordVector GetLemmaIds(std::string str) const;
 	DwordVector GetWordFormIds(std::string word_form) const;
+	// the paradigms of a utf-8 word; false if the word has a character that is not in the code page of the
+	// morphology or the lemmatizer fails
+	bool CreateParadigmCollectionUtf8(bool bNorm, const std::string& word_utf8, bool capital, bool bUsePrediction,
+		std::vector<CFormInfo>& paradigms) const;
 	std::string		id_to_string(long id) const;
 	std::string PrintMorphInfoUtf8(std::string Form, bool printIds, bool printForms, bool sortParadigms) const;
 	std::string LemmatizeJson(std::string word_utf8, bool withParadigms, bool prettyJson=false, bool sortForms=false) const;
