@@ -300,14 +300,14 @@ std::string CFormInfo::FormatAsInPlmLine() const
 {
     std::string Result;
     Result += GetLemSign() + GetCommonAncode() + " ";
-    Result += GetWordForm(0) +  " ";
+    Result += GetWordFormUtf8(0) +  " ";
     Result += GetSrcAncode();
 
     if (m_bFound ) 
         Result += Format(" %lu %i", GetParadigmId(), GetHomonymWeight());
 	else
 		Result += " -1 0";
-    return convert_to_utf8(Result, m_pParent->m_Language);
+    return Result;
 };
 
 std::string CFormInfo::GetGramInfoStr(const CAgramtab* gramtab) const

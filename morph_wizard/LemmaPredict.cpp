@@ -3,7 +3,7 @@
 #include "LemmaPredict.h"
 
 std::string CPredictSuffix::getCommonGrammemsUtf8() {
-    return convert_to_utf8(m_pWizard->get_grammem_string(m_SourceCommonAncode), m_pWizard->m_Language);
+    return m_pWizard->get_grammem_string(m_SourceCommonAncode); // the grammem names are utf-8
 }
 
 bool CPredictSuffix::operator  < (const  CPredictSuffix& X) const
