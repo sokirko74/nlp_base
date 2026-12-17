@@ -1,5 +1,6 @@
 #include "wizard_base.h"
 #include "wizard.h"
+#include "nlp_base/lemmatizer_base_lib/single_byte_encoding.h"
 #include "LemmaPredict.h"
 
 std::string CPredictSuffix::getCommonGrammemsUtf8() {

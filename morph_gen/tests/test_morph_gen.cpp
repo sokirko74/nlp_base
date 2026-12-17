@@ -48,12 +48,11 @@ TEST_CASE("lemmatize_Russian_word") {
 	CHECK(canon == test);
 	
 	std::vector<CFormInfo> result;
-	word = _R("слово");
-	Holder.m_pLemmatizer->CreateParadigmCollection(false, word, false, false, result);
+	Holder.m_pLemmatizer->CreateParadigmCollectionUtf8(false, "слово", false, false, result);
 	CHECK(result.size() == 1);
 	auto f = result[0];
 	CHECK(f.GetAncode(0) == "zz");
-	auto w1 = convert_to_utf8(f.GetWordForm(1), morphRussian);
+	auto w1 = f.GetWordFormUtf8(1);
 	CHECK(w1 == "СЛОВОМ");
 	CHECK(f.GetAccentedVowel(0) == 4);
 	CHECK(f.GetAccentedVowel(1) == 2);
@@ -71,10 +70,9 @@ TEST_CASE("flatten_parts_of_a_word") {
 
 	for (std::string word : {"здание", "здания", "зданье", "зданья"}) {
 		std::vector<CFormInfo> result;
-		word = _R(word.c_str());
-		Holder.m_pLemmatizer->CreateParadigmCollection(false, word, false, false, result);
+		Holder.m_pLemmatizer->CreateParadigmCollectionUtf8(false, word, false, false, result);
 		REQUIRE(result.size() == 1);
-		CHECK(convert_to_utf8(result[0].GetSrcNorm(), morphRussian) == "ЗДАНИЕ");
+		CHECK(result[0].GetSrcNormUtf8() == "ЗДАНИЕ");
 		CHECK(result[0].GetCount() == 4);
 		for (uint16_t i = 0; i < 4; i++) {
 			CHECK(result[0].GetAccentedVowel(i) == 2);

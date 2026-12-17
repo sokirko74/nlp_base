@@ -1,4 +1,5 @@
 #include "nlp_base/common/utilit.h"
+#include "nlp_base/lemmatizer_base_lib/single_byte_encoding.h"
 #include "nlp_base/lemmatizer_base_lib/MorphanHolder.h"
 #include "nlp_base/lemmatizer_base_lib/MorphDictBuilder.h"
 #include "nlp_base/morph_wizard/flexia_model.h"

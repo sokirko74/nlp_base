@@ -3,6 +3,7 @@
 // ==========  Copyright by Alexey Sokirko
 
 #include "Predict.h"
+#include "nlp_base/lemmatizer_base_lib/single_byte_encoding.h"
 #include "MorphAutomBuilder.h"
 #include "MorphDictBuilder.h"
 #include "LemmaInfoSerialize.h"

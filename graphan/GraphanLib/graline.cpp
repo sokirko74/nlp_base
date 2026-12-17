@@ -4,7 +4,6 @@
 
 #include "StdGraph.h"
 #include  "nlp_base/common/gra_descr.h"
-#include  "nlp_base/common/single_byte_encoding.h"
 #include  "graline.h"
 #include  "GraphmatFile.h"
 #include "GraphanDicts.h"

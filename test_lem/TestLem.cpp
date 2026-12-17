@@ -28,7 +28,6 @@ void CheckSpeed(std::istream& inputStream, std::ostream& output) {
             Trim(line);
             if (line.empty()) continue;
             MakeLowerUtf8(line);
-            line = convert_from_utf8(line.c_str(), Holder.m_CurrentLanguage);
             Forms.push_back(line);
         };
     };
@@ -37,13 +36,10 @@ void CheckSpeed(std::istream& inputStream, std::ostream& output) {
     StringVector Results;
     Results.resize(Count, std::string(255, ' '));
     clock_t start = clock();
-    const size_t OutBufferSize = 2000;
-    char OutBuffer[OutBufferSize];
     for (size_t i = 0; i < Count; i++) {
-        if (!Holder.m_pLemmatizer->GetAllAncodesAndLemmasQuick(Forms[i], true, OutBuffer, OutBufferSize, true)) {
-            std::cerr << "Too many variants for " <<  Forms[i] << "\n";
+        if (!Holder.m_pLemmatizer->GetAllAncodesAndLemmasQuickUtf8(Forms[i], true, Results[i], true)) {
+            std::cerr << "Too many variants or a character outside the code page for " <<  Forms[i] << "\n";
         };
-        Results[i] = (char *) OutBuffer;
     };
     long ticks = clock() - start;
     std::cerr << "Count of words = " <<  Count << "\n";
@@ -107,7 +103,6 @@ int main(int argc, const char **argv) {
 		    if (bEchoInput) {
 			    args.GetOutputStream() << word  << "\t";
 		    }
-            auto word_s8 = convert_from_utf8(word.c_str(), language);
 		    std::string result;
             if (args.Exists("misspell")) {
                 if (Holder.IsInDictionaryUtf8(word)) {

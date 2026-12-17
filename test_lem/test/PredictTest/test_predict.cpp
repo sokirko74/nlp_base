@@ -63,15 +63,14 @@ struct TCheckResult {
 TCheckResult check_word(CMorphanHolder& holder, TPredictItem& i) {
     std::vector<CFormInfo> Paradigms;
     bool is_upper = FirstLetterIsUpper(i.Input);
-    std::string input = convert_from_utf8(i.Input.c_str(), holder.m_CurrentLanguage);
     TCheckResult result;
-    holder.m_pLemmatizer->CreateParadigmCollection(false, input, is_upper, true, Paradigms);
+    holder.m_pLemmatizer->CreateParadigmCollectionUtf8(false, i.Input, is_upper, true, Paradigms);
 
     size_t paradigms_count = Paradigms.size();
     std::cerr << "generate " << paradigms_count << " paradigms by " << i.Input << "\n";
     //std::cout << "generate \n";
     for (auto p : Paradigms) {
-        std::string lemma = convert_to_utf8(p.GetWordForm(0), holder.m_CurrentLanguage);
+        std::string lemma = p.GetWordFormUtf8(0);
         if (lemma != i.Lemma) {
             std::cerr << "bad lemma " << lemma << "\n";
             result.miss += 1;
@@ -95,8 +94,6 @@ TCheckResult check_word(CMorphanHolder& holder, TPredictItem& i) {
             continue;
         }
         result.good += 1;
-        //std::cout << convert_to_utf8(p.GetWordForm(0), morphRussian) << "\n";
-        //std::cout << p.GetWordForm(0) << "\n";
     }
     return result;
 }

@@ -686,15 +686,6 @@ std::string& RmlMakeLower(std::string& word, MorphLanguageEnum langua)
 	return word;
 };
 
-std::string& EngMakeUpper(std::string& word)
-{
-	return RegisterConverter(word, word.length(), is_english_lower, etoupper);
-}
-
-std::string& EngMakeLower(std::string& word)
-{
-	return RegisterConverter(word, word.length(), is_english_upper, etolower);
-}
 
 bool is_alpha(BYTE x, MorphLanguageEnum langua)
 {

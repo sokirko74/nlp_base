@@ -9,6 +9,8 @@
 class CMorphanHolder
 {
 	DwordVector _GetLemmaIds(bool bNorm, std::string& word_str, bool capital, bool bUsePrediction) const;
+	// word_s8 is in the single-byte encoding of the dictionary
+	static void _GetParadigmCollection(const CLemmatizer* lemmatizer, std::string word_s8, std::vector<CFormInfo>& paradigms);
 protected:
 	std::string GetGrammems(const char* tab_str) const;
 public:

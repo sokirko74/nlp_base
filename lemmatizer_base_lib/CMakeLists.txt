@@ -2,6 +2,16 @@ declare_cmake_min_version()
 
 project(lemmatizer_base_lib)
 
+# the single-byte encodings of the dictionaries (cp1251, cp1252), used only by the morphology (this library and morph_wizard)
+add_library(single_byte_encoding
+        single_byte_encoding.cpp
+        single_byte_encoding.h
+)
+target_link_libraries(single_byte_encoding
+        morphology_common
+        iconv_subset
+)
+
 add_library(lemmatizer_base_lib
         CreatePredictionBase.cpp
         Lemmatizers.cpp
@@ -37,5 +47,6 @@ add_library(lemmatizer_base_lib
 target_link_libraries(lemmatizer_base_lib
         AgramtabLib
         morph_wizard_lib
+        single_byte_encoding
         )
 

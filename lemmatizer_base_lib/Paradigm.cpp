@@ -3,6 +3,7 @@
 // ==========  Copyright by Alexey Sokirko, Andrey Putrin
 
 #include "Lemmatizers.h"
+#include "nlp_base/lemmatizer_base_lib/single_byte_encoding.h"
 #include "Paradigm.h"
 #include "nlp_base/morph_wizard/wizard.h"
 

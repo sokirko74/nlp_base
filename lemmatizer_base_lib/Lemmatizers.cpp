@@ -1,4 +1,5 @@
 #include "nlp_base/agramtab/RusGramTab.h"
+#include "nlp_base/lemmatizer_base_lib/single_byte_encoding.h"
 // ==========  This file is under  LGPL, the GNU Lesser General Public License
 // ==========  Dialing Lemmatizer (www.aot.ru)
 // ==========  Copyright by Alexey Sokirko
@@ -250,7 +251,7 @@ bool IsFound(const std::vector<CFormInfo> & results)
     return !results.empty() && results[0].m_bFound;
 };
 
-void CreateDecartProduction (const std::vector<CFormInfo>& results1, const std::vector<CFormInfo>& results2, std::vector<CFormInfo>& results)
+void CLemmatizer::CreateDecartProduction (const std::vector<CFormInfo>& results1, const std::vector<CFormInfo>& results2, std::vector<CFormInfo>& results)
 {
 	results.clear();
 	for (size_t i=0; i<results1.size(); i++)
@@ -336,6 +337,51 @@ bool CLemmatizer::CreateParadigmCollectionUtf8(bool bNorm, const std::string& wo
         return false;
     }
     return CreateParadigmCollection(bNorm, s8, is_upper_alpha((BYTE)s8[0], GetLanguage()), bUsePrediction, Result, bSort);
+}
+
+bool CLemmatizer::CreateParadigmCollectionUtf8(bool bNorm, const std::string& word_utf8, bool capital, bool bUsePrediction, std::vector<CFormInfo>& Result, bool bSort) const
+{
+    Result.clear();
+    std::string s8;
+    if (!convert_from_utf8_strict(word_utf8, GetLanguage(), s8) || s8.empty()) {
+        return false;
+    }
+    return CreateParadigmCollection(bNorm, s8, capital, bUsePrediction, Result, bSort);
+}
+
+bool CLemmatizer::GetAllAncodesAndLemmasQuickUtf8(const std::string& word_utf8, bool capital, std::string& result, bool bUsePrediction) const
+{
+    result.clear();
+    std::string s8;
+    if (!convert_from_utf8_strict(word_utf8, GetLanguage(), s8) || s8.empty()) {
+        return false;
+    }
+    const size_t OutBufferSize = 2000;
+    char OutBuffer[OutBufferSize];
+    if (!GetAllAncodesAndLemmasQuick(s8, capital, OutBuffer, OutBufferSize, bUsePrediction)) {
+        return false;
+    }
+    result = convert_to_utf8(OutBuffer, GetLanguage());
+    return true;
+}
+
+bool CLemmatizer::IsInDictionaryUtf8(const std::string& word_utf8, const bool cap) const
+{
+    std::string s8;
+    return convert_from_utf8_strict(word_utf8, GetLanguage(), s8) && IsInDictionary(s8, cap);
+}
+
+bool CLemmatizer::CheckABCUtf8(const std::string& word_utf8) const
+{
+    std::string s8;
+    return convert_from_utf8_strict(word_utf8, GetLanguage(), s8) && CheckABC(s8);
+}
+
+bool CLemmatizer::PredictProperNameUtf8(const CAgramtab* gramtab, const std::string& word_utf8, std::vector<CFormInfo>& result) const
+{
+    result.clear();
+    std::string s8;
+    return convert_from_utf8_strict(word_utf8, GetLanguage(), s8) && PredictProperName(gramtab, s8, result);
 }
 
 bool CLemmatizer::CreateParadigmCollection(bool bNorm, std::string& word_str, bool capital, bool bUsePrediction, std::vector<CFormInfo>& Result, bool bSort) const

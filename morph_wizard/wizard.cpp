@@ -1,4 +1,5 @@
 #include "wizard.h"
+#include "nlp_base/lemmatizer_base_lib/single_byte_encoding.h"
 
 
 #include "nlp_base/common/util_classes.h"

@@ -840,6 +840,22 @@ const char* StringTokenizer::get_rest_trim()
 
 
 
+std::string& EngMakeUpper(std::string& word)
+{
+	for (auto& c : word)
+		if (c >= 'a' && c <= 'z')
+			c = c - 'a' + 'A';
+	return word;
+}
+
+std::string& EngMakeLower(std::string& word)
+{
+	for (auto& c : word)
+		if (c >= 'A' && c <= 'Z')
+			c = c - 'A' + 'a';
+	return word;
+}
+
 std::string ConvertASCIIToHtmlSymbols(const std::string& txt)
 {
 	std::string out;

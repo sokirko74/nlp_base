@@ -4,7 +4,8 @@
 
 #define WIN32_LEAN_AND_MEAN		// Exclude rarely-used stuff from windows headers
 
-#include  "single_byte_encoding.h"
+#include  "base_types.h"
+#include <vector>
 
 
 #include <assert.h>
@@ -140,6 +141,12 @@ extern std::wstring utf8_to_wstring(const std::string& str);
 extern std::string wstring_to_utf8(const std::wstring& str);
 extern std::string& MakeUpperUtf8(std::string& s_utf8);
 extern std::string& MakeLowerUtf8(std::string& s_utf8);
+// the case of the ASCII letters only
+extern std::string& EngMakeUpper(std::string& word);
+extern std::string& EngMakeLower(std::string& word);
+extern std::string ConvertASCIIToHtmlSymbols(const std::string& txt);
+// morphGeneric/morphURL texts are kept as raw utf8 bytes (no single-byte conversion, every byte >= 128 is a letter)
+inline bool is_raw_utf8_language(MorphLanguageEnum langua) { return langua == morphGeneric || langua == morphURL; }
 extern std::string& MakeTitleUtf8(std::string& s_utf8);
 extern size_t CountLettersInUtf8(const std::string& s_utf8);
 extern bool CheckRussianUtf8(const std::string& s);

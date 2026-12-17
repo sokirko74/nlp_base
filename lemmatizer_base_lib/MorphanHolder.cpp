@@ -1,4 +1,5 @@
 #include "MorphanHolder.h"
+#include "nlp_base/lemmatizer_base_lib/single_byte_encoding.h"
 #include "nlp_base/morph_wizard/paradigm_consts.h"
 #include "nlp_base/agramtab/RusGramTab.h"
 #include "nlp_base/agramtab/GerGramTab.h"
@@ -224,7 +225,7 @@ std::string CMorphanHolder::PrintMorphInfoUtf8(std::string Form, bool printIds, 
 	return result;
 };
 
-void _GetParadigmCollection(const CLemmatizer* lemmatizer, std::string WordForm, std::vector<CFormInfo>& paradigms) {
+void CMorphanHolder::_GetParadigmCollection(const CLemmatizer* lemmatizer, std::string WordForm, std::vector<CFormInfo>& paradigms) {
     paradigms.clear();
 	if (WordForm.empty())	{
 		return;
@@ -421,10 +422,13 @@ std::vector<CFormAndGrammems> BuildFormAndGrammems(const CMorphanHolder *Holder,
         {
             CFormAndGrammems F;
             F.m_Langua = Holder->m_CurrentLanguage;
-            F.m_Form = piParadigm->GetWordForm(j);
+            F.m_Form = piParadigm->GetWordFormUtf8(j);
             BYTE AccentedCharNo = piParadigm->GetAccentedVowel(j);
-            if (AccentedCharNo != UnknownAccent)
-                F.m_Form.insert(AccentedCharNo + 1, "'");
+            if (AccentedCharNo != UnknownAccent) {
+                std::wstring w = utf8_to_wstring(F.m_Form);   //-- the accent is a character index
+                w.insert(AccentedCharNo + 1, L"'");
+                F.m_Form = wstring_to_utf8(w);
+            }
             F.m_Grammems = pGramtab->GetAllGrammems(GramInfo.substr(i, 2).c_str());
             F.m_PartOfSpeech = pGramtab->GetPartOfSpeech(GramInfo.substr(i, 2).c_str());
             FormAndGrammems.push_back(F);
@@ -462,7 +466,7 @@ void  GetParadigmFromDictionary(const CFormInfo *piParadigm, const CMorphanHolde
             for (auto formNo : fg.m_FormNos)
             {
                 auto &f = FormAndGrammems[formNo + saveFormNo];
-                auto form = convert_to_utf8(f.m_Form, Holder->m_CurrentLanguage);
+                auto form = f.m_Form;
                 auto grm = pGramtab->GrammemsToStr(f.m_Grammems & ~(fg.m_IntersectGrammems | commonGrammems));
                 grm = TrimCommaRight(grm);
                 forms.push_back({form, grm});

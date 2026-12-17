@@ -23,6 +23,15 @@ class CFormInfo
 	bool  IsValid() const;
 	std::string						m_InputWordBase;
 
+	// the single-byte encoding of the dictionary (cp1251/cp1252) is used only inside the lemmatizer
+	friend class CLemmatizer;
+	friend class CMorphanHolder;
+	std::string	GetSrcNorm() const;
+	std::string	GetWordForm(uint16_t pos) const;
+	void    SetUserPrefix(const std::string& UserPrefix);
+	// prepends a prefix to the current one: `сине-` + `бело-` + КРАСНЫЙ
+	void    AddUserPrefix(const std::string& UserPrefix);
+
 public:
 	const CLemmatizer*			m_pParent;
 	bool						m_bFound;
@@ -37,7 +46,6 @@ public:
 	uint32_t	GetParadigmId() const;
 	uint32_t	GetCount () const;
 	
-	std::string	GetSrcNorm() const; 
 	std::string GetSrcNormUtf8() const;
 	std::string	GetSrcAncode() const;
 	int		GetHomonymWeight() const;
@@ -48,15 +56,11 @@ public:
 	char	GetLemSign() const;
 	size_t	GetLemmaPrefixLength() const;
 
-	std::string	GetWordForm(uint16_t pos) const;
 	std::string	GetWordFormUtf8(uint16_t pos) const;
 	int		GetHomonymWeightWithForm(uint16_t pos) const; 
 	std::string	GetAncode(uint16_t pos) const;
 	BYTE	GetAccentedVowel(uint16_t pos) const;
 
-	void    SetUserPrefix(const std::string& UserPrefix);
-	// prepends a prefix to the current one: `сине-` + `бело-` + КРАСНЫЙ
-	void    AddUserPrefix(const std::string& UserPrefix);
     void    SetUserUnknown();
 	std::string  GetGramInfoStr(const CAgramtab* gramtab) const;
 	std::string  FormatAsInPlmLine() const;

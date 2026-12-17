@@ -6,8 +6,6 @@ set(my_SOURCES
         argparse.h
         base_types.h
         bserialize.h
-        single_byte_encoding.h
-        single_byte_encoding.cpp
         util_classes.h
         utilit.h
         utf8.cpp
@@ -25,7 +23,7 @@ add_subdirectory(tests)
 
 
 target_link_libraries(morphology_common
-    iconv_subset ZLIB::ZLIB
+    ZLIB::ZLIB
 )
 
 

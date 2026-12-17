@@ -84,7 +84,7 @@ bool check_word_form(const CFormInfo& paradigm, uint16_t formNo, std::string wor
     if ((grammems & gra) != gra) {
         return false;;
     }
-    if (paradigm.GetWordForm(formNo) != wordForm) {
+    if (paradigm.GetWordFormUtf8(formNo) != wordForm) {
         return false;
     }
     return true;
@@ -107,8 +107,8 @@ static void loadDat(std::istream& ifs, MorphLanguageEnum langua) {
         if (elems.size() != 4 && elems.size() != 5) {
             throw std::runtime_error(Format("Error in line: %i skipped", lin));
         }
-        std::string wordForm = convert_from_utf8(elems[0].c_str(), langua);
-        std::string lemma = convert_from_utf8(elems[1].c_str(), langua);
+        std::string wordForm = elems[0];
+        std::string lemma = elems[1];
         std::string partOfSpeechStr = elems[2];
         int freq = atoi(elems.back().c_str());
         if (freq < 0)
@@ -136,7 +136,7 @@ static void loadDat(std::istream& ifs, MorphLanguageEnum langua) {
             lines.clear();
         }
         std::vector<CFormInfo> ParadigmCollection;
-        if (!MorphHolder.m_pLemmatizer->CreateParadigmCollection(true, lemma, true, false, ParadigmCollection))
+        if (!MorphHolder.m_pLemmatizer->CreateParadigmCollectionUtf8(true, lemma, true, false, ParadigmCollection))
             throw CExpc(Format("Cannot lemmatize \"%s\"", lemma.c_str()));
         size_t foundCount = 0;
         for (auto p : ParadigmCollection) {

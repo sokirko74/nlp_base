@@ -6,6 +6,7 @@
 // The load time of morphology dictionaries is important.
 
 #include "MorphAutomat.h"
+#include "nlp_base/lemmatizer_base_lib/single_byte_encoding.h"
 
 static int  InitAlphabet(MorphLanguageEnum Language, int* pCode2Alphabet, int* pAlphabet2Code, size_t AnnotChar)
 {
