@@ -1,5 +1,4 @@
 #include "wizard.h"
-#include "nlp_base/lemmatizer_base_lib/single_byte_encoding.h"
 
 
 #include "nlp_base/common/util_classes.h"
@@ -38,7 +37,6 @@ MorphoWizard::MorphoWizard():
     m_pGramTab = 0;
     m_pMeter = 0;
     m_Language = morphUnknown;
-    m_bUseUtf8 = true;
 }
 
 MorphoWizard::~MorphoWizard() {
@@ -139,8 +137,7 @@ void MorphoWizard::StartLastSessionOfUser(std::string user_name) {
 
 
 
-void MorphoWizard::load_wizard(std::string mwz_path, std::string user_name, bool bCreatePrediction, bool useNationalConstants, bool convert_to_s8_encoding) {
-    m_bUseUtf8 = !convert_to_s8_encoding;
+void MorphoWizard::load_wizard(std::string mwz_path, std::string user_name, bool bCreatePrediction, bool useNationalConstants) {
     m_MwzFolder = fs::absolute(mwz_path).parent_path();
 
     std::ifstream mwzFile(mwz_path);
@@ -226,15 +223,8 @@ void MorphoWizard::load_mrd_json(bool guest, bool bCreatePrediction) {
     if (!mrdFile.is_open())
         throw CExpc("This file does not exist: " + m_MrdPath);
     rapidjson::Document d;
-    if (!m_bUseUtf8) {
-        auto mrd_str = LoadFileToString(path.string());
-        mrd_str = convert_from_utf8(mrd_str.c_str(), m_Language);
-        d.Parse(mrd_str);
-    }
-    else {
-        rapidjson::IStreamWrapper isw(mrdFile);
-        d.ParseStream(isw);
-    }
+    rapidjson::IStreamWrapper isw(mrdFile);
+    d.ParseStream(isw);
 
     m_FlexiaModels.clear();
     for (const auto& f : d["flexia_models"].GetArray()) {
@@ -340,12 +330,7 @@ std::vector<lemma_iterator_t> MorphoWizard::find_lemm(std::string lemm, bool bCh
         m_pMeter->SetMaxPos((uint32_t)m_LemmaToParadigm.size());
         m_pMeter->SetInfo("Finding lemmas...");
     }
-    if (m_bUseUtf8) {
-        MakeUpperUtf8(lemm);
-    }
-    else {
-        RmlMakeUpper(lemm, m_Language);
-    }
+    MakeUpperUtf8(lemm);
     std::vector<lemma_iterator_t> res;
 
     // search a regular expression
@@ -1486,20 +1471,28 @@ bool MorphoWizard::attach_form_prefixes_to_bases() {
 
 
 //----------------------------------------------------------------------------
+// Ё -> Е, ё -> е (utf-8)
+static void ConvertJO2JeUtf8(std::string& s) {
+    for (auto [jo, je] : { std::make_pair("Ё", "Е"), std::make_pair("ё", "е") }) {
+        for (size_t i = s.find(jo); i != std::string::npos; i = s.find(jo, i + 2)) {
+            s.replace(i, 2, je);
+        }
+    }
+}
+
 void MorphoWizard::convert_je_to_jo() {
     if (m_Language != morphRussian) return;
-    assert(!m_bUseUtf8);
 
     for (auto& m : m_FlexiaModels) {
         for (auto& f : m.m_Flexia) {
-            ConvertJO2Je(f.m_PrefixStr);
-            ConvertJO2Je(f.m_FlexiaStr);
+            ConvertJO2JeUtf8(f.m_PrefixStr);
+            ConvertJO2JeUtf8(f.m_FlexiaStr);
         }
     }
     std::unordered_map<std::string, std::string> replacements;
     for (auto& [key, _]: m_LemmaToParadigm) {
         std::string lemma = key;
-        ConvertJO2Je(lemma);
+        ConvertJO2JeUtf8(lemma);
         if (lemma != key) {
             replacements[key] = lemma;
         }
@@ -1626,21 +1619,9 @@ std::string MorphoWizard::create_slf_for_lemm(std::string lemm, size_t flexiaMod
 }
 
 std::wstring MorphoWizard::to_wstring(const std::string& s) const {
-    if (m_bUseUtf8) {
-        return utf8_to_wstring(s);
-    }
-    else {
-        // only during morph_gen, really is is not used
-        return utf8_to_wstring(convert_to_utf8(s, m_Language));
-    }
+    return utf8_to_wstring(s);
 }
 
 std::string MorphoWizard::from_wstring(const std::wstring& s) const {
-    if (m_bUseUtf8) {
-        return wstring_to_utf8(s);
-    }
-    else {
-        // only during morph_gen, really is is not used
-        return convert_from_utf8(wstring_to_utf8(s).c_str(), m_Language);
-    }
+    return wstring_to_utf8(s);
 }

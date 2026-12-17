@@ -108,7 +108,7 @@ int main(int argc, const char* argv[]) {
         }
         MorphoWizard wizard;
         wizard.m_bFullTrace = false;
-        wizard.load_wizard(args.Retrieve("mwz"), user, false, false, false);
+        wizard.load_wizard(args.Retrieve("mwz"), user, false, false);
         if (args.Exists("to-mrd")) {
             slf_to_mrd(wizard, args.Retrieve("slf"));
             wizard.save_mrd();

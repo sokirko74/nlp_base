@@ -1,6 +1,5 @@
 #include "wizard_base.h"
 #include "wizard.h"
-#include "nlp_base/lemmatizer_base_lib/single_byte_encoding.h"
 #include "LemmaPredict.h"
 
 std::string CPredictSuffix::getCommonGrammemsUtf8() {
@@ -31,7 +30,6 @@ bool CPredictSuffix::operator  == (const  CPredictSuffix& X) const
 
 std::string CPredictSuffix::getSLF_Utf8(std::string lemm) {
     CDumpParadigm P(m_pWizard);
-    lemm = convert_from_utf8(lemm.c_str(), m_pWizard->m_Language);
     P.m_TypeGrammemsStr = m_pWizard->get_grammem_string(m_SourceCommonAncode);
     P.m_SlfStr = m_pWizard->create_slf_for_lemm(lemm, m_FlexiaModelNo, 80, m_NextFlexiaModels);
     return P.ToStringUtf8();
@@ -46,7 +44,7 @@ size_t CPredictSuffix::getFormsCount() const {
 }
 
 std::string CPredictSuffix::getWiktionaryTemplateRef() {
-    return convert_to_utf8(m_pWizard->m_FlexiaModels[m_FlexiaModelNo].m_WiktionaryMorphTemplate, m_pWizard->m_Language);
+    return m_pWizard->m_FlexiaModels[m_FlexiaModelNo].m_WiktionaryMorphTemplate;
 }
 
 bool IsLessByLemmaLength(const CPredictSuffix& _X1, const CPredictSuffix& _X2) {

@@ -1,5 +1,4 @@
 #include "nlp_base/common/utilit.h"
-#include "nlp_base/lemmatizer_base_lib/single_byte_encoding.h"
 #include "nlp_base/lemmatizer_base_lib/MorphanHolder.h"
 #include "nlp_base/lemmatizer_base_lib/MorphDictBuilder.h"
 #include "nlp_base/morph_wizard/flexia_model.h"
@@ -14,7 +13,7 @@ namespace fs = std::filesystem;
 TEST_CASE("find_lemma") {
 	auto path = fs::path(TEST_FOLDER) / "Russian1" / "project.mwz";
 	MorphoWizard wizard;
-	wizard.load_wizard(path.string(), "guest", false, false, false);
+	wizard.load_wizard(path.string(), "guest", false, false);
 	auto w = wizard.find_lemm("/слов.*/", false);
 	CHECK(w.size() == 1);
 	w = wizard.find_lemm("слов*", false);
@@ -27,7 +26,7 @@ TEST_CASE("find_lemma") {
 TEST_CASE("slf_create") {
 	auto path = fs::path(TEST_FOLDER) / "Russian1" / "project.mwz";
 	MorphoWizard wizard;
-	wizard.load_wizard(path.string(), "guest", false, false, false);
+	wizard.load_wizard(path.string(), "guest", false, false);
 	auto w = wizard.find_lemm("слово", false);
 	std::string type_grm, prefixes;
 	auto slf = wizard.get_slf_string(w[0], type_grm, prefixes);
@@ -40,7 +39,7 @@ TEST_CASE("slf_create") {
 TEST_CASE("slf_common_left_part_utf8") {
 	auto path = fs::path(TEST_FOLDER) / "Russian1" / "project.mwz";
 	MorphoWizard wizard;
-	wizard.load_wizard(path.string(), "guest", false, false, false);
+	wizard.load_wizard(path.string(), "guest", false, false);
 	// "И" and "Ь" have the same first byte in utf-8
 	int error_line;
 	wizard.add_lemma_to_dict("ЛИСИЙ N sg\nЛИСЬЯ N pl", "", "", error_line);
@@ -55,7 +54,7 @@ TEST_CASE("slf_common_left_part_utf8") {
 TEST_CASE("paradigm_parts") {
 	auto path = fs::path(TEST_FOLDER) / "Russian1" / "project.mwz";
 	MorphoWizard wizard;
-	wizard.load_wizard(path.string(), "guest", false, false, false);
+	wizard.load_wizard(path.string(), "guest", false, false);
 	int error_line;
 	wizard.add_lemma_to_dict("ЗДАНИЕ N sg\nЗДАНИЯ N pl", "", "", error_line);
 	auto w = wizard.find_lemm("ЗДАНИЕ", false);
@@ -96,7 +95,7 @@ TEST_CASE("paradigm_parts") {
 TEST_CASE("pack_keeps_wiktionary_models") {
 	auto path = fs::path(TEST_FOLDER) / "Russian1" / "project.mwz";
 	MorphoWizard wizard;
-	wizard.load_wizard(path.string(), "guest", false, false, false);
+	wizard.load_wizard(path.string(), "guest", false, false);
 	wizard.pack();
 	size_t count = wizard.m_FlexiaModels.size();
 	// an equal copy of the first model with a template: merged into the first one
@@ -125,7 +124,7 @@ TEST_CASE("pack_keeps_wiktionary_models") {
 TEST_CASE("pack_sorts_endings") {
 	auto path = fs::path(TEST_FOLDER) / "Russian1" / "project.mwz";
 	MorphoWizard wizard;
-	wizard.load_wizard(path.string(), "guest", false, false, false);
+	wizard.load_wizard(path.string(), "guest", false, false);
 	int error_line;
 	// parse_slf sorts: the lemma first, then by the gramtab line, the ending
 	wizard.add_lemma_to_dict("ко'т N sg\nкоты' N pl\nкота' N sg", "", "", error_line);
@@ -167,7 +166,7 @@ TEST_CASE("dictionaries_are_sorted") {
 	for (std::string language : { "Russian", "German", "English" }) {
 		auto path = fs::path(TEST_FOLDER) / ".." / ".." / "data" / language / "project.mwz";
 		MorphoWizard wizard;
-		wizard.load_wizard(path.string(), "guest", false, false, false);
+		wizard.load_wizard(path.string(), "guest", false, false);
 		size_t unsorted = 0;
 		for (size_t i = 0; i < wizard.m_FlexiaModels.size(); i++) {
 			CFlexiaModel copy = wizard.m_FlexiaModels[i];
@@ -187,7 +186,7 @@ TEST_CASE("dictionaries_are_sorted") {
 TEST_CASE("slf_parts") {
 	auto path = fs::path(TEST_FOLDER) / "Russian1" / "project.mwz";
 	MorphoWizard wizard;
-	wizard.load_wizard(path.string(), "guest", false, false, false);
+	wizard.load_wizard(path.string(), "guest", false, false);
 	int error_line;
 	wizard.add_lemma_to_dict("здание N sg\r\nздания N pl\r\n\r\nзданье N sg\r\nзданья N pl\r\n", "", "", error_line);
 	auto w = wizard.find_lemm("ЗДАНИЕ", false);
@@ -234,7 +233,7 @@ TEST_CASE("slf_parts") {
 TEST_CASE("slf_parts_in_file") {
 	auto path = fs::path(TEST_FOLDER) / "Russian1" / "project.mwz";
 	MorphoWizard wizard;
-	wizard.load_wizard(path.string(), "guest", false, false, false);
+	wizard.load_wizard(path.string(), "guest", false, false);
 	FILE* fp = std::tmpfile();
 	REQUIRE(fp != nullptr);
 	std::string text = "=====\n// a comment before\nЛОСЬ N sg\n// a comment inside is not a separator\nЛОСЯ N sg\n\nЛОСЬЕ N sg\n\n=====\nЗВЕРЬ N sg\n";
@@ -258,7 +257,7 @@ TEST_CASE("slf_parts_in_file") {
 TEST_CASE("slf_accented") {
 	auto path = fs::path(TEST_FOLDER) / "Russian1" / "project.mwz";
 	MorphoWizard wizard;
-	wizard.load_wizard(path.string(), "guest", false, false, false);
+	wizard.load_wizard(path.string(), "guest", false, false);
 	std::string slf = "ударе'ние N sg";
 	int error_line;
 	wizard.add_lemma_to_dict(slf, "", "", error_line);
@@ -280,14 +279,14 @@ TEST_CASE("mrd_serialization") {
 	fs::copy(in_path, tmp_folder, fs::copy_options::overwrite_existing | fs::copy_options::recursive);
 
 	auto path = tmp_folder / "project.mwz";
-	wizard.load_wizard(path.string(), "guest", false, false, false);
+	wizard.load_wizard(path.string(), "guest", false, false);
 	auto w = wizard.find_lemm("ДУМА", false);
 	CHECK(w.size() == 2);
 	std::string slf = "ДУМА N sg";
 	int error_line;
 	wizard.add_lemma_to_dict(slf, "", "", error_line);
 	wizard.save_mrd();
-	wizard.load_wizard(path.string(), "guest", false, false, false);
+	wizard.load_wizard(path.string(), "guest", false, false);
 	w = wizard.find_lemm("ДУМА", false);
 	CHECK(w.size() == 3);
 
@@ -297,7 +296,7 @@ TEST_CASE("mrd_serialization") {
 TEST_CASE("change_prd_info") {
 	auto path = fs::path(TEST_FOLDER) / "Russian1" / "project.mwz";
 	MorphoWizard wizard;
-	wizard.load_wizard(path.string(), "guest", false, false, false);
+	wizard.load_wizard(path.string(), "guest", false, false);
 	auto w = wizard.find_lemm("слово", false);
 	REQUIRE(w.size() == 1);
 	REQUIRE(wizard.m_FlexiaModels.size() == 3);
@@ -313,7 +312,7 @@ TEST_CASE("change_prd_info") {
 TEST_CASE("prefixes") {
 	auto path = fs::path(TEST_FOLDER) / "Russian1" / "project.mwz";
 	MorphoWizard wizard;
-	wizard.load_wizard(path.string(), "guest", false, false, false);
+	wizard.load_wizard(path.string(), "guest", false, false);
 	std::string slf = "ВОРД N sg\nПО|ВОРД N sg";
 	int error_line;
 	std::string in_prefix = "ПСЕВДО";
@@ -332,7 +331,7 @@ TEST_CASE("prefixes") {
 TEST_CASE("prefix_set_with_commas") {
 	auto path = fs::path(TEST_FOLDER) / "Russian1" / "project.mwz";
 	MorphoWizard wizard;
-	wizard.load_wizard(path.string(), "guest", false, false, false);
+	wizard.load_wizard(path.string(), "guest", false, false);
 	// get_prefix_set_str (slf export) joins prefixes with commas
 	std::string in_prefix = "ГИГА,ТЕРА";
 	REQUIRE(wizard.check_prefixes(in_prefix));
@@ -346,7 +345,7 @@ TEST_CASE("prefix_set_with_commas") {
 TEST_CASE("slf_export_import") {
 	auto path = fs::path(TEST_FOLDER) / "Russian1" / "project.mwz";
 	MorphoWizard wizard;
-	wizard.load_wizard(path.string(), "guest", false, false, false);
+	wizard.load_wizard(path.string(), "guest", false, false);
 	auto w = wizard.find_lemm("слово", false);
 	REQUIRE(w.size() == 1);
 
@@ -391,9 +390,9 @@ TEST_CASE("slf_export_import") {
 TEST_CASE("convert_jo_to_je") {
 	auto path = fs::path(TEST_FOLDER) / "Russian1" / "project.mwz";
 	MorphoWizard wizard;
-	wizard.load_wizard(path.string(), "guest", false, false, true);
+	wizard.load_wizard(path.string(), "guest", false, false);
 	wizard.convert_je_to_jo();
-	auto w = wizard.find_lemm(convert_from_utf8("елка", morphRussian), false);
+	auto w = wizard.find_lemm("елка", false);
 	CHECK(1 == w.size());
 }
 

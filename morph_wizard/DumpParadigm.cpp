@@ -1,6 +1,5 @@
 #include "DumpParadigm.h"
 #include "wizard.h"
-#include "nlp_base/lemmatizer_base_lib/single_byte_encoding.h"
 #include "../common/util_classes.h"
 #include <sstream>
 
@@ -66,7 +65,7 @@ bool CDumpParadigm::ReadFromFile(FILE* fp, int& line_no, bool& bError, std::stri
     while (fgets(buf, 1000, fp)) {
         line_no++;
         // the file is always in utf-8
-        std::string s = m_pWizard->is_utf8() ? std::string(buf) : convert_from_utf8(buf, m_pWizard->m_Language);
+        std::string s(buf);
         {
             const char* auth_patt = "//edited by ";
             size_t qq = s.find(auth_patt);
@@ -160,7 +159,7 @@ std::string CDumpParadigm::ToStringUtf8() const {
     if (!m_Session.IsEmpty())
         outp << SessionField << " = " << m_Session.GetJsonStr() << "\n";
     outp << m_SlfStr;
-    return m_pWizard->is_utf8() ? outp.str() : convert_to_utf8(outp.str(), m_pWizard->m_Language);
+    return outp.str();
 };
 
 bool CDumpParadigm::ReadNextParadigmFromFile(FILE* fp, int& line_no, bool& bError, std::string& Errors) {

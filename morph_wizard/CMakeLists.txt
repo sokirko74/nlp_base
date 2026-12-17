@@ -26,7 +26,6 @@ add_library(morph_wizard_lib
 
 target_link_libraries(morph_wizard_lib
     AgramtabLib
-    single_byte_encoding
 )
 
 add_subdirectory (tests)

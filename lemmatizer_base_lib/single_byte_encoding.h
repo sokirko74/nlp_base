@@ -3,7 +3,7 @@
 #include "../contrib/iconv_subset/iconv.h"
 
 // The single-byte encodings of the morphology dictionaries: cp1251 for Russian, cp1252 for German and English.
-// Only the morphology (lemmatizer_base_lib, morph_wizard) uses them, its interface is in utf-8
+// Only the binary lemmatizer (lemmatizer_base_lib) uses them, its interface is in utf-8, morph_wizard is in utf-8
 // (CLemmatizer::CreateParadigmCollectionUtf8, CFormInfo::GetWordFormUtf8...).
 
 extern  bool is_english_upper(BYTE x);

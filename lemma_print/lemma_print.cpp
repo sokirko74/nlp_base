@@ -15,7 +15,7 @@ int main(int argc, const char* argv[])
     ArgumentParser args;
     initArgParser(argc, argv, args);
     MorphoWizard wizard;
-	wizard.load_wizard(args.Retrieve("input"), "guest", false, true, false);   //-- utf-8
+	wizard.load_wizard(args.Retrieve("input"), "guest", false, true);
     //for (lemma_iterator_t it = wizard.m_LemmaToParadigm.begin(); it != wizard.m_LemmaToParadigm.end(); it++) {
     for (const auto& [lemma, lemm_info] : wizard.m_LemmaToParadigm) {
         const auto& s = lemma;

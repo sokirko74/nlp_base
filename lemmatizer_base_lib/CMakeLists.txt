@@ -2,7 +2,7 @@ declare_cmake_min_version()
 
 project(lemmatizer_base_lib)
 
-# the single-byte encodings of the dictionaries (cp1251, cp1252), used only by the morphology (this library and morph_wizard)
+# the single-byte encodings of the binary dictionaries (cp1251, cp1252), used only by this library
 add_library(single_byte_encoding
         single_byte_encoding.cpp
         single_byte_encoding.h

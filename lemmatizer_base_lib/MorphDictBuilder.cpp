@@ -4,6 +4,7 @@
 
 #include "MorphDictBuilder.h"
 #include "Lemmatizers.h"
+#include "single_byte_encoding.h"
 #include "fstream"
 
 const size_t MaxLemmaPrefixCount = 0x200;
@@ -260,6 +261,39 @@ void create_options(CJsonObject& opts, bool allow_russian_jo, int postfix_len, i
 	opts.add_bool("SkipPredictBase", skip_predict);
 }
 
+// The wizard is in utf-8, the binary dictionary is in the single-byte encoding of the language (cp1251, cp1252).
+// The keys are converted as the whole mrd-file was before (convert_from_utf8), the order of the equal keys is kept.
+static void ConvertWizardToSingleByte(MorphoWizard& wizard) {
+	const MorphLanguageEnum l = wizard.m_Language;
+	auto conv = [l](std::string& s) { s = convert_from_utf8(s.c_str(), l); };
+	for (auto& m : wizard.m_FlexiaModels) {
+		for (auto& f : m.m_Flexia) {
+			conv(f.m_FlexiaStr);
+			conv(f.m_PrefixStr);
+			conv(f.m_Gramcode);
+		}
+		conv(m.m_WiktionaryMorphTemplate);
+		conv(m.m_Comments);
+	}
+	for (auto& prefix_set : wizard.m_PrefixSets) {
+		std::set<std::string> s8;
+		for (auto p : prefix_set) {
+			conv(p);
+			s8.insert(p);
+		}
+		prefix_set.swap(s8);
+	}
+	LemmaMap lemmas;
+	for (const auto& [key, src_info] : wizard.m_LemmaToParadigm) {
+		std::string lemma = key;
+		CParadigmInfo info = src_info;
+		conv(lemma);
+		conv(info.m_Lemma);
+		lemmas.insert(lemmas.end(), { lemma, info });
+	}
+	wizard.m_LemmaToParadigm.swap(lemmas);
+}
+
 void  CMorphDictBuilder::BuildLemmatizer(std::string mwz_path, bool allow_russian_jo, int postfix_len, int min_freq, std::string output_folder) {
 	rapidjson::Document d_opts(rapidjson::kObjectType);
 	CJsonObject opts(d_opts);
@@ -267,7 +301,7 @@ void  CMorphDictBuilder::BuildLemmatizer(std::string mwz_path, bool allow_russia
 	create_options(opts, allow_russian_jo, postfix_len, min_freq);
 
 	MorphoWizard wizard;
-	wizard.load_wizard(mwz_path.c_str(), "guest", false, true, true);
+	wizard.load_wizard(mwz_path.c_str(), "guest", false, true);
 	m_Language = wizard.m_Language;
 	InitAutomat(new CMorphAutomatBuilder(m_Language, MorphAnnotChar));
 	// the binary dictionary knows nothing about parts of a word
@@ -276,6 +310,7 @@ void  CMorphDictBuilder::BuildLemmatizer(std::string mwz_path, bool allow_russia
 	{
 		wizard.convert_je_to_jo();
 	};
+	ConvertWizardToSingleByte(wizard);
 	{
 		GenerateLemmas(wizard);
 		GenerateUnitedFlexModels(wizard);
