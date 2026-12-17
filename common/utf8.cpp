@@ -8319,7 +8319,7 @@ bool IsGermanWord(const std::string& s) {
 	return CheckLetters<IsGermanLetter>(s);
 }
 
-bool IsUpperGermanVowel(uint32_t u) {
+static bool IsUpperGermanVowel(uint32_t u) {
 	switch (u) {
 	case U'Ä': 
 	case U'Ö': 
@@ -8333,7 +8333,7 @@ bool IsUpperGermanVowel(uint32_t u) {
 	}
 }
 
-bool IsUpperEnglishVowel(uint32_t u) {
+static bool IsUpperEnglishVowel(uint32_t u) {
 	switch (u) {
 	case U'A': 
 	case U'E': 

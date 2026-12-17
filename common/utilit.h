@@ -54,7 +54,6 @@ typedef std::vector<uint32_t> DwordVector;
 typedef  uint8_t part_of_speech_t;
 const BYTE	UnknownPartOfSpeech = 0xff;
 typedef  uint8_t grammem_t;
-typedef  uint8_t graph_descr_t;
 typedef  uint32_t part_of_speech_mask_t;
 typedef  uint64_t grammems_mask_t;
 
@@ -123,8 +122,6 @@ extern std::string	GetRmlVariable();
 
 // working with std::strings (ASCII)
 extern char*	rtrim (char* s);
-extern char*	IntToStr (int Value, char* Buffer);
-extern std::string&	IntToStr (int Value, std::string& oBuffer);
 extern std::string	Format( const char* format, ... );
 extern std::string&  TrimLeft (std::string& str);
 extern std::string&  TrimRight (std::string& str);
@@ -154,8 +151,6 @@ extern bool IsRussianLowerWord(const std::string& s);
 extern bool ContainsRussianLetter(const std::string& s);
 extern bool IsEnglishWord(const std::string& s);
 extern bool IsGermanWord(const std::string & s);
-extern bool IsUpperGermanVowel(uint32_t u);
-extern bool IsUpperEnglishVowel(uint32_t u);
 extern bool IsUpperRussianVowel(uint32_t u);
 // the first code point of a utf-8 string (0 for an empty or a bad string)
 extern uint32_t GetFirstChar(const std::string& s);

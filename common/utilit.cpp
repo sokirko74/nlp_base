@@ -156,21 +156,6 @@ char* rtrim (char* s)
 }
 
 
-char* IntToStr (int Value, char* Buffer)
-{
-	sprintf (Buffer, "%i", Value);
-	return Buffer;
-};
-
-std::string& IntToStr (int Value, std::string& oBuffer)
-{
-	char Buffer[256];
-	sprintf (Buffer, "%i", Value);
-	oBuffer = Buffer;
-	return oBuffer;
-};
-
-
 // The environment variable with the root directory (the one with Bin/rml.ini).
 // RML_INI_SUBDIR is the subdirectory of the root with rml.ini ("Bin" by default, ddc3: "config").
 // A project that builds nlp_base can choose its own name, e.g. ddc3 defines RML_ENV_VAR="DDC3",
