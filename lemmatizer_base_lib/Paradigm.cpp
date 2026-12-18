@@ -136,7 +136,6 @@ bool  CFormInfo::SetParadigmId(uint32_t newVal)
 		if (A.m_PrefixNo > m_pParent->m_Prefixes.size()) 
 			return false;
 		A.m_ItemNo = 0;
-		A.m_nWeight = m_pParent->GetStatistic().get_HomoWeight(A.GetParadigmId(), 0);
 		A.m_ModelNo = m_pParent->m_LemmaInfos[A.m_LemmaInfoNo].m_LemmaInfo.m_FlexiaModelNo;
 		m_InnerAnnot = A;
 	};
@@ -170,13 +169,6 @@ std::string CFormInfo::GetSrcNormS8() const
 
 std::string CFormInfo::GetSrcNorm() const {
 	return convert_to_utf8(GetSrcNormS8(), m_pParent->GetLanguage());
-}
-
-int CFormInfo::GetHomonymWeightWithForm(uint16_t pos) const 
-{
-	assert (IsValid());
-	if (!IsValid()) return 0;
-	return  m_pParent->GetStatistic().get_HomoWeight(GetParadigmId(), pos);
 }
 
 int  CFormInfo::GetWordWeight() const
@@ -249,16 +241,6 @@ std::string CFormInfo::GetWordForm(uint16_t pos) const {
 }
 
 
-int  CFormInfo::GetHomonymWeight() const
-{	
-	assert (IsValid());
-	if (!IsValid()) return 0;
-    if (!m_bFound) return 0;
-	
-
-	return m_InnerAnnot.m_nWeight;
-}
-
 // method GetAccentedVowel is slow, but it is not used frequently in workflow
 BYTE	CFormInfo::GetAccentedVowel(uint16_t pos) const
 {
@@ -297,20 +279,6 @@ void CFormInfo::SetUserUnknown()
     m_bFound = false;
 }
 
-std::string CFormInfo::FormatAsInPlmLine() const
-{
-    std::string Result;
-    Result += GetLemSign() + GetCommonAncode() + " ";
-    Result += GetWordForm(0) +  " ";
-    Result += GetSrcAncode();
-
-    if (m_bFound ) 
-        Result += Format(" %lu %i", GetParadigmId(), GetHomonymWeight());
-	else
-		Result += " -1 0";
-    return Result;
-};
-
 std::string CFormInfo::GetGramInfoStr(const CAgramtab* gramtab) const
 {
 	std::string s;
@@ -324,6 +292,6 @@ std::string CFormInfo::GetGramInfoStr(const CAgramtab* gramtab) const
 bool CFormInfo::operator<(const CFormInfo& other) const
 {
 	// the greater weights go first
-	return std::make_tuple(-GetWordWeight(), -GetHomonymWeight(), GetSrcNormS8(), GetCommonAncode(), GetSrcAncode()) <
-		std::make_tuple(-other.GetWordWeight(), -other.GetHomonymWeight(), other.GetSrcNormS8(), other.GetCommonAncode(), other.GetSrcAncode());
+	return std::make_tuple(-GetWordWeight(), GetSrcNormS8(), GetCommonAncode(), GetSrcAncode()) <
+		std::make_tuple(-other.GetWordWeight(), other.GetSrcNormS8(), other.GetCommonAncode(), other.GetSrcAncode());
 }

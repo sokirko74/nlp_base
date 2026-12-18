@@ -77,7 +77,6 @@ struct CAutomAnnotationInner
 
 	// these members are calculated later
 	int		m_LemmaInfoNo;
-	int		m_nWeight;
 
 	uint32_t GetParadigmId() const
 	{

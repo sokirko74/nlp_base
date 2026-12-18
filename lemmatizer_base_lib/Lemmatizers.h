@@ -72,7 +72,6 @@ protected:
 public:
     bool m_bLoaded;
     bool m_bMaximalPrediction;
-    bool m_bUseStatistic;
     bool m_bAllowRussianJo;
 
     CLemmatizer(MorphLanguageEnum Language);

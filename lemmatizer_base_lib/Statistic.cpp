@@ -9,34 +9,10 @@
 
 void	CStatistic::Load(const std::string& path)
 {
-	ReadVector(path + HOMOWEIGHT_BIN_PATH, m_HomoWeights);
 	ReadVector(path + WORDWEIGHT_BIN_PATH, m_WordWeights);
 }
 
 
-
-
-static bool less4homonode(const _homonode_t& x, const _homonode_t& y) 
-{	
-		return (	x.first == y.first
-				?		x.second < y.second	
-					:	x.first < y.first);	
-};
-
-
-int		CStatistic::get_HomoWeight(uint32_t paradigmid, int form) const
-{
-	_homonode_t findnode;
-	findnode.first = paradigmid;
-	findnode.second = form;
-	std::vector<_homonode_t>::const_iterator	presult = lower_bound(m_HomoWeights.begin(), m_HomoWeights.end(), findnode, less4homonode);
-	if (	(presult != m_HomoWeights.end())
-		&&	(presult->first == findnode.first)
-		&&	(presult->second == findnode.second)
-		)
-		return presult->third;
-	return 0;
-}
 
 
 static bool less4statnode(const _statnode_t& x, const _statnode_t& y) 

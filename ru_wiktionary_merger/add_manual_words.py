@@ -6,7 +6,7 @@ Words and forms added to aot by hand, after a look at the Flibusta corpus.
   `бывший`/`бывшая` are substantives, about two thousand uses), as `знакомый`/`знакомая`, declined as `ведущий`/`ведущая`.
   Wiktionary gives it as a meaning `{{субст.}}` of the participle `бывший`. The note ДО (N neu,0 inanim, as РЕ):
   aot had all the notes but `до`, the homonym of the preposition; the Mapost rule `Rule_DO` removes it before a
-  genitive or a number (`до 5 часов`, `до вечера`), it stays in `ноту до`, `до мажор`; `StatData.txt` gives the
+  genitive or a number (`до 5 часов`, `до вечера`), it stays in `ноту до`, `до мажор`; `HomonymFixList.txt` gives the
   preposition the weight 10000 and the note 1.
   The childish noun КАКА (`ка́ка`, as БЯКА inanim; aot had only the indeclinable name Кака): its genitive plural `как`
   is a homonym of the most frequent `как`, the Mapost rule `Rule_KAK` removes it unless a number or a word of quantity
@@ -16,7 +16,7 @@ Words and forms added to aot by hand, after a look at the Flibusta corpus.
   человек`, `всяк сверчок знай свой шесток`: 13%). `всяка`, `всяки` of Wiktionary are not added: in the corpus they are
   folk full forms (`всяка тварь`, `всяки травки`).
   The obsolete short forms `о́на`, `о́но`, `о́ны` of the pronoun-adjective ОНЫЙ (Wiktionary `мест ru п 1a`, `srt`); they
-  are homonyms of the most frequent pronouns, `StatData.txt` gives ОНА and ОНО МС the weight 100000, so Mapost removes
+  are homonyms of the most frequent pronouns, `HomonymFixList.txt` gives ОНА and ОНО МС the weight 100000, so Mapost removes
   them (`Rule_DeleteRareHomonyms`).
   The vocative `челове́че` of ЧЕЛОВЕК (`N mas,sg,voc`: `Что ты, человече?`), from the table of the Wiktionary article.
 

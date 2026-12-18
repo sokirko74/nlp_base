@@ -37,19 +37,6 @@ macro (Runmorph_gen langua)
 endmacro()
 
 
-macro (StatDatBinRun langua Topic)
-    set (src ${PROJECT_SOURCE_DIR}/${langua}/StatData.txt)
-    set (morph_folder ${output_morph_folder}/${langua})
-    set (trg ${morph_folder}/${Topic}homoweight.bin)
-    add_custom_command(
-        OUTPUT ${trg}
-        COMMAND StatDatBin --morph-folder ${morph_folder} --input ${src} --language ${langua} --output ${trg}
-        DEPENDS StatDatBin ${src} "${morph_folder}/morph.bases" "${morph_folder}/gramtab.json"
-        COMMENT "StatDatBin"
-        VERBATIM
-    )
-endmacro()
-
 macro (word_freq_binRun langua Topic)
     set (src ${PROJECT_SOURCE_DIR}/${langua}/WordData.txt)
     set (morph_folder ${output_morph_folder}/${langua})
@@ -68,14 +55,13 @@ macro (CreateAllMorphBinFiles langua)
     Runmorph_gen (${langua})
     
     foreach (Topic l c f)
-        StatDatBinRun ( ${langua} ${Topic} ) 
         word_freq_binRun ( ${langua} ${Topic} )
     endforeach ()
 
     set( folder  ${output_morph_folder}/${langua} )
     add_custom_target(
         "${langua}_Morph"
-        SOURCES ${folder}/morph.bases ${folder}/chomoweight.bin ${folder}/lhomoweight.bin ${folder}/fhomoweight.bin ${folder}/cwordweight.bin ${folder}/lwordweight.bin ${folder}/fwordweight.bin
+        SOURCES ${folder}/morph.bases ${folder}/cwordweight.bin ${folder}/lwordweight.bin ${folder}/fwordweight.bin
         WORKING_DIRECTORY ${folder}
     )
 endmacro()

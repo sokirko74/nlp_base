@@ -528,7 +528,6 @@ static void GetStringByParadigmJson(const CFormInfo *piParadigm, const CMorphanH
         out.move_to_member("paradigm", v.get_value());
     }
     out.add_int("wordWeight", (uint32_t)piParadigm->GetWordWeight());
-    out.add_int("homonymWeight", (uint32_t)piParadigm->GetHomonymWeight());
 }
 
 std::string CMorphanHolder::LemmatizeJson(std::string word_utf8, bool withParadigm, bool prettyJson, bool sortForms) const

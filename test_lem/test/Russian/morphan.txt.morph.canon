@@ -77,8 +77,7 @@
     ]
    }
   ],
-  "wordWeight": 1480,
-  "homonymWeight": 0
+  "wordWeight": 1480
  }
 ]
 мыла	[
@@ -752,8 +751,7 @@
     ]
    }
   ],
-  "wordWeight": 173,
-  "homonymWeight": 0
+  "wordWeight": 173
  },
  {
   "found": true,
@@ -825,7 +823,6 @@
     ]
    }
   ],
-  "wordWeight": 78,
-  "homonymWeight": 0
+  "wordWeight": 78
  }
 ]

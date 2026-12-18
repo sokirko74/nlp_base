@@ -48,7 +48,6 @@ public:
 	
 	std::string GetSrcNorm() const;
 	std::string	GetSrcAncode() const;
-	int		GetHomonymWeight() const;
 	BYTE	GetSrcAccentedVowel() const;
 	std::string	GetCommonAncode() const;
 	// returns the weight of this word 
@@ -57,16 +56,14 @@ public:
 	size_t	GetLemmaPrefixLength() const;
 
 	std::string	GetWordForm(uint16_t pos) const;
-	int		GetHomonymWeightWithForm(uint16_t pos) const; 
 	std::string	GetAncode(uint16_t pos) const;
 	BYTE	GetAccentedVowel(uint16_t pos) const;
 
     void    SetUserUnknown();
 	std::string  GetGramInfoStr(const CAgramtab* gramtab) const;
-	std::string  FormatAsInPlmLine() const;
 	// The automaton returns homonyms in the order of the numbers of flexia models, which change after the dictionary
 	// packing (MorphoWizard::pack). The order of homonyms influences the results of the next stages (mapost, synan, seman),
-	// so we sort them by the corpus weights (GetWordWeight, GetHomonymWeight, the greater go first),
+	// so we sort them by the corpus weight (GetWordWeight, the greater go first),
 	// then by the content: lemma, common gramcode, gramcode of the word form.
 	bool operator<(const CFormInfo& other) const;
 };

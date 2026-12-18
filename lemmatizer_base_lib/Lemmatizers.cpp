@@ -17,7 +17,6 @@ CLemmatizer::CLemmatizer(MorphLanguageEnum Language) :
 	m_Predict(Language)
 {	
 	m_bLoaded = false;
-	m_bUseStatistic = false;
 	m_bMaximalPrediction = false;
 	m_bAllowRussianJo = false;
 	InitAutomat( new CMorphAutomat(Language, MorphAnnotChar) );
@@ -222,8 +221,6 @@ void CLemmatizer::LoadDictionariesFromPath(std::string load_path)
 	LOGV << "load literature statistics " << MakePath(load_path, "l");
 	m_Statistic.Load(MakePath(load_path, "l"));
 
-	m_bUseStatistic = true;
-
 	ReadOptions(MakePath(load_path, OPTIONS_FILE));
 
 	if (m_bEnablePrediction) {
@@ -396,11 +393,6 @@ bool CLemmatizer::CreateParadigmCollectionS8(bool bNorm, std::string& word_str, 
 		// if bNorm, then  ignore words which are not lemma
 		if (bNorm && (a.m_ItemNo!=0)) continue;
 
-		if (m_bUseStatistic)
-			a.m_nWeight = m_Statistic.get_HomoWeight(a.GetParadigmId(), a.m_ItemNo);
-		else
-			a.m_nWeight = 0;
-
 		CFormInfo P;
 		P.Create(this, a, word_str, bFound);
 		Result.push_back(P);
@@ -454,7 +446,6 @@ CAutomAnnotationInner  CLemmatizer::ConvertPredictTupleToAnnot(const CPredictTup
 	CAutomAnnotationInner node;
 	node.m_LemmaInfoNo = input.m_LemmaInfoNo;
 	node.m_ModelNo = m_LemmaInfos[node.m_LemmaInfoNo].m_LemmaInfo.m_FlexiaModelNo;
-	node.m_nWeight = 0;
 	node.m_PrefixNo = 0;
 	node.m_ItemNo = input.m_ItemNo;
 	return node;
@@ -508,7 +499,6 @@ bool CLemmatizer::PredictProperNameS8(const CAgramtab* gramtab, std::string word
 	CAutomAnnotationInner a = ConvertPredictTupleToAnnot(res[best]);
 	if (m_FlexiaModels[a.m_ModelNo].m_Flexia[a.m_ItemNo].m_FlexiaStr.length() >= word.length())
 		return false;
-	a.m_nWeight = 0;
 	CFormInfo P;
 	P.Create(this, a, word, false);
 	result.push_back(P);

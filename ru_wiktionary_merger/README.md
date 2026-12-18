@@ -391,7 +391,7 @@ and >= 10 and their contexts (5 per form) show short forms: `похож`, `сх�
 adjectives above the threshold are noise (`кари` = карри, `сидячи` is a gerund, `будня` of `будень`), 14 below the
 threshold were checked and kept (`рыж`, `общи`, `подходяща`, `погож`). The decisions are in
 `own_homonym_short_forms.tsv`, 114 adjectives keep the short forms, 484 lose them, 4284 forms are removed in all
-(`result/own_homonym_comparatives.tsv`). The lines of `../data/Russian/StatData.txt` with the removed readings
+(`result/own_homonym_comparatives.tsv`). The lines of `Dicts/Morph/Russian/HomonymFixList.txt` of RML with the removed readings
 (`вещей`, `вещи` of `вещий`, `будни` of `будний`) are deleted, otherwise `StatDatBin` fails. The comparison: equal
 adjective pairs 8146 -> 8404, `A compar: only aot` 9295 -> 8885.
 
@@ -476,7 +476,7 @@ Wiktionary and occur in Flibusta (`небывало` 1552, `образцово`,
 4 have only the article (the long tail), 53 occur >= 5 times and their contexts show the adverb (`упреждающе
 зарычал`, `пробно крутанула`, `широченно улыбнулся`, `тысячеголосо разнеслось`, `средневеково выглядит`). Not added:
 the first parts of compounds split by the tokenizer (`ремонтно – восстановительные`, `торгово – промышленной`), folk
-forms (`чрево китово`), nouns (`палево`), misprints. The lines of `StatData.txt` with the removed readings (`дюймов`,
+forms (`чрево китово`), nouns (`палево`), misprints. The lines of `HomonymFixList.txt` with the removed readings (`дюймов`,
 `прессов`, `споров` as short forms) are deleted. The comparison: equal adjective pairs 14450 -> 15777,
 `ADJ_SHORT: only aot` 1765 -> 383.
 
@@ -532,7 +532,7 @@ The substantives БЫВШИЙ, БЫВШАЯ (N anim, declined as ВЕДУЩИЙ,
 the substantive pronoun and of the pronoun-adjective ВСЯКИЙ (`всяк норовит` 87%, `всяк человек` 13% of 200 contexts).
 The note ДО (N neu,0, as РЕ: aot had `ре`, `ми`, `фа`, `соль`, `ля`, `си`, but not the homonym of the preposition); the
 Mapost rule `Rule_DO` (`Source/synan/MAPostLib`, the test `TestMapost/test/Russian/do.txt`) removes the note before a
-genitive or a number (`до 5 часов`, `до вечера`), it stays in `ноту до`, `до мажор`, `в до миноре`; `StatData.txt`
+genitive or a number (`до 5 часов`, `до вечера`), it stays in `ноту до`, `до мажор`, `в до миноре`; `HomonymFixList.txt`
 gives the preposition the weight 10000 and the note 1.
 The childish noun КАКА (`ка́ка`, as БЯКА inanim; aot had only the indeclinable name `Кака`): its forms `как` and `какой`
 are homonyms of the most frequent words, the Mapost rule `Rule_KAK` (the test `TestMapost/test/Russian/kak.txt`)
@@ -900,21 +900,21 @@ slf_convert --to-mrd --slf empty.slf --mwz ../data/Russian/project.mwz --user gu
 ```
 The words of Wiktionary that are homonyms of very frequent words and are found in the corpus (`Эдгар По`, `река По`
 and the preposition `по`) are added to the dictionary, but they should not reach the syntax: the frequent homonym gets
-the weight 100000 in `../data/Russian/StatData.txt` (the homonyms not listed there have the weight 1), and the Mapost
+the weight 100000 in `Dicts/Morph/Russian/HomonymFixList.txt` of RML (the homonyms not listed there have the weight 1), and the Mapost
 rule `Rule_DeleteRareHomonyms` (`Source/synan/MAPostLib`, the test `TestMapost/test/Russian/rare_homonyms.txt`)
 removes a homonym whose weight is 100000 times less than the weight of another homonym of the word, before all other
 rules. The weights up to 10000 keep their old meaning (synan removes 1:1000 in `DeleteHomOneToThousand` and prefers
 the 1:50 variants). This is a crutch until a contextual disambiguation. The decisions are in `rare_homonyms.tsv`: the
-new lemma takes the flexia and type models of a model lemma, the stress of all forms, the StatData line (the script
+new lemma takes the flexia and type models of a model lemma, the stress of all forms, the HomonymFixList line (the script
 checks it is there) and the corpus evidence:
 - По: the surname (as ДЮМА, `Эдгар По`, `Эдгара По` 13142) and the river (as МИССИСИПИ, `реки По` 2172).
 - Но: the Japanese theatre (as КАБУКИ, `театр Но`, `маски театра но` 1067) and the Korean surname (as ДЮМА,
-  `президент Но Му Хён`, `Но Му` 307); StatData gives 100000 to both the conjunction and the interjection НО.
-- Или: the river (as МИССИСИПИ, `в долине реки Или` 1406; also the town Ely, `собор в Или`); StatData gives 100000 to
+  `президент Но Му Хён`, `Но Му` 307); HomonymFixList gives 100000 to both the conjunction and the interjection НО.
+- Или: the river (as МИССИСИПИ, `в долине реки Или` 1406; also the town Ely, `собор в Или`); HomonymFixList gives 100000 to
   both the conjunction and the particle ИЛИ.
   Then the surname Или (as ДЮМА) and the settlement Или (as АБА) of Wiktionary, by the rule for indeclinable homonyms
   (`или`, 419 tokens of Chekhov).
-- Ли: the surname (as ДЮМА, `Брюс Ли` 2010, `генерал Ли` 3180, `Ли Куан Ю` 1154); StatData gives 100000 to the
+- Ли: the surname (as ДЮМА, `Брюс Ли` 2010, `генерал Ли` 3180, `Ли Куан Ю` 1154); HomonymFixList gives 100000 to the
   particle and the conjunction ЛИ, so the first name ЛИ of aot is removed by Mapost too.
 - Не: the Chinese and Burmese surname (as ДЮМА, `маршал Не Жунчжэнь` 116, `генерал Не Вин`, `генерала Не` 257);
   and the communes Не of Italy and France (as АБА, the model of aot for indeclinable toponyms: `N mas,sg,0`,
@@ -925,13 +925,13 @@ corpus counts are only a comment; the letter names are not added (2026-12-01).
 - The indeclinable nouns of Wiktionary in the differing forms of Chekhov (2026-12-03): `они` (the Japanese demons, as
   АГУТИ and АГЛИ), `ли` (the Chinese measure, the Confucian ritual, as АВИЗО), the names `Руки` (as АЙРИС), `Буду`,
   `Боли` (as ВИЗАВИ), `Купи` (as МОНСЕРРАТ, the only indeclinable masculine name of aot without patronymics), `дама`
-  (the silk fabric, the people дамара, as АВЕНЮ; the StatData line `ДАМА ДАМА С од,` gives 100000 to the animate
+  (the silk fabric, the people дамара, as АВЕНЮ; the HomonymFixList line `ДАМА ДАМА С од,` gives 100000 to the animate
   `дама` only, both have the lemma ДАМА), `изо` (`кружок изо`), `обо` (a heap of stones, as АВИЗО), the river `Зале`
   (as ААРЕ). Chekhov: 28.93% -> 28.52%.
 - The abbreviations of Wiktionary that are homonyms of frequent words (the user decided 2026-12-03): НА, ПО, ТО, СО, ДО,
   ВО, БОГ, ПРИ, ПРО, ОБ, НАД, АХ, КО, СТО, ТА, СПИ, ЗИМ (as КБ: `N mas,abbr,0`, inanim), КТО (feminine, as БД), with
   the surnames На, Во (as ДЮМА) and the noun ко (as АВИЗО). `export_slf.py` gives the abbreviation nouns of Wiktionary
-  `inanim`, as aot does. Where `StatData.txt` already had a group of weights (`до`, `то`, `при`), all its weights were
+  `inanim`, as aot does. Where `HomonymFixList.txt` already had a group of weights (`до`, `то`, `при`), all its weights were
   multiplied by 100000, so the old ratios hold (synan removes 1:1000, the note ДО stays 1:10000) and the new
   abbreviation is 1:100000; a homonym with the same lemma and part of speech is told by its grammems (`БОГ БОГ С ед,`).
   `add_rare_homonyms.py` accepts the weights >= 100000. Chekhov: 28.52% -> 27.87%.
@@ -1298,7 +1298,7 @@ not change.
 
 ## НА ЧАСТ (2026-12-09)
 The particle `на` (Wiktionary `на 2 {{part ru}}`: `На, держи!`, `Вот тебе на!`; the Russian National Corpus 37), a pair
-of НАТЕ ЧАСТ of aot. `result/na_particle_rnc.slf`; StatData.txt: `* НА ЧАСТ 1` against НА ПРЕДЛ 100000 (the user's
+of НАТЕ ЧАСТ of aot. `result/na_particle_rnc.slf`; HomonymFixList.txt: `* НА ЧАСТ 1` against НА ПРЕДЛ 100000 (the user's
 1:100000), Mapost `Rule_DeleteRareHomonyms` removes it, the Russian tests do not change.
 
 ## The adverb ДАЛЬШЕ (2026-12-13)
@@ -1310,12 +1310,12 @@ by sense.
 ## The surname ТЫСЯЧНЫЙ (2026-12-13)
 `майор Тысячный` (И. Грекова, «Под Новый год»; 38 words of the Russian National Corpus, С фам there): aot had the ordinal
 ТЫСЯЧНЫЙ ЧИСЛ-П only, Wiktionary has no surname. `result/surname_tysyachny_rnc.slf` adds ТЫСЯЧНЫЙ С фам,од with the
-adjectival paradigm of БОСОЙ (stress on the first syllable); no new flexia model, no weight in StatData (as БОСОЙ).
+adjectival paradigm of БОСОЙ (stress on the first syllable); no new flexia model, no weight in HomonymFixList (as БОСОЙ).
 
 ## ВО ЧАСТ, ВО МЕЖД (2026-12-13)
 The colloquial particle `во` (= `вот`: `Во как надо делать!`, `Я тебя во как люблю`) and the interjection `во`
 (`Во, какого сома поймали!`, `самомнение -- во!`), Wiktionary `{{part ru}}`, `{{interj ru}}`; the Russian National
-Corpus 30 (ЧАСТ there). `result/vo_particle_interj_rnc.slf`; StatData.txt: `* ВО ЧАСТ 1`, `* ВО МЕЖД 1` against ВО
+Corpus 30 (ЧАСТ there). `result/vo_particle_interj_rnc.slf`; HomonymFixList.txt: `* ВО ЧАСТ 1`, `* ВО МЕЖД 1` against ВО
 ПРЕДЛ 100000 (the rule of the rare homonyms of frequent words); the Russian tests do not change.
 
 ## ТИХО ПРЕДК (2026-12-13)
@@ -1326,8 +1326,8 @@ were `none`. The Russian tests do not change.
 
 ## The groups of `none` of the Russian National Corpus with 10 words or more (2026-12-13)
 From Wiktionary, `result/rnc_none_wiktionary2.slf`: the names ТОЛИК (`сущ ru m a 3a`) and НИЛА (`сущ ru f a`, no
-index: the paradigm of МИЛА 1a); КОРОЧЕ ВВОДН (`{{intro ru}}`) and КОРОЧЕ МЕЖД (`{{interj ru}}`), no line in StatData (the
-parenthetical `короче, ...` is frequent in speech, cf. ВЕРНЕЕ ВВОДН 10000; the user decided); ЗДОРОВО МЕЖД (`здоро́во` = здравствуй), StatData: ЗДОРОВЫЙ
+index: the paradigm of МИЛА 1a); КОРОЧЕ ВВОДН (`{{intro ru}}`) and КОРОЧЕ МЕЖД (`{{interj ru}}`), no line in HomonymFixList (the
+parenthetical `короче, ...` is frequent in speech, cf. ВЕРНЕЕ ВВОДН 10000; the user decided); ЗДОРОВО МЕЖД (`здоро́во` = здравствуй), HomonymFixList: ЗДОРОВЫЙ
 КР_ПРИЛ, ЗДОРОВО Н, ПРЕДК, ЧАСТ 100000 : МЕЖД 1 (the homonyms not listed have the weight 1). `rnc_paradigm_fixes.py`:
 the second locative of ВЕС and ШАГ (`на весу́`, `на каждом шагу́`, Wiktionary `М=`); then `slf_convert --pack`. The
 second genitive of КРАЙ, БОК, ПОЛ (`с краю`, `с боку на бок`, `с полу`, `женского полу`; Wiktionary gives only the
