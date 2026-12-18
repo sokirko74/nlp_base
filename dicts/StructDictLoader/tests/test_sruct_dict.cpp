@@ -11,15 +11,15 @@ std::string TestName = "";
 
 CDictionary LoadScheme(std::string local_folder)
 {
-    auto folder = MakePath(Args.Retrieve("test-folder"), local_folder);
-    if (!fs::exists(folder))
-    {
-        folder = (fs::path(__FILE__).parent_path() / folder).string();
-    }
+    auto folder = (fs::path(__FILE__).parent_path() / local_folder).string();
     REQUIRE(FileExists(folder.c_str()));
+    // the test saves the binary dictionary: a copy in the current (build) folder, not the sources
+    auto copy = fs::current_path() / local_folder;
+    fs::remove_all(copy);
+    fs::copy(folder, copy, fs::copy_options::recursive);
     CDictionary D;
 
-    D.LoadDictScheme(folder);
+    D.LoadDictScheme(copy.string());
     return D;
 }
 

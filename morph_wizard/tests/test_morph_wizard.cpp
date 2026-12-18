@@ -6,7 +6,8 @@
 #define DOCTEST_CONFIG_IMPLEMENT
 #include "nlp_base/contrib/doctest/doctest.h"
 
-std::string TEST_FOLDER;
+// the test data (--directory overrides it); the files of the tests are written in the current (build) folder
+std::string TEST_FOLDER = fs::path(__FILE__).parent_path().string();
 
 namespace fs = std::filesystem;
 
@@ -287,7 +288,7 @@ TEST_CASE("mrd_serialization")
 {
     MorphoWizard wizard;
     auto in_path = fs::path(TEST_FOLDER) / "Russian1";
-    auto tmp_folder = fs::path(TEST_FOLDER) / "tmp";
+    auto tmp_folder = fs::current_path() / "tmp";
     if (fs::exists(tmp_folder))
     {
         fs::remove_all(tmp_folder);
@@ -375,7 +376,7 @@ TEST_CASE("slf_export_import")
     std::string dump = out.ToString();
     CHECK(dump.find("слово'") != std::string::npos);
 
-    auto tmp_path = fs::path(TEST_FOLDER) / "export.slf";
+    auto tmp_path = fs::current_path() / "export.slf";
     {
         std::ofstream f(tmp_path, std::ios::binary);
         f << dump;

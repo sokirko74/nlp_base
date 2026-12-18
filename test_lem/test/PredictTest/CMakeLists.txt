@@ -10,7 +10,7 @@ target_link_libraries(${PROJECT_NAME}
 
 add_test(
     NAME PredictTestRussian 
-    COMMAND ${PROJECT_NAME} russian.txt 0.65
-    WORKING_DIRECTORY  ${PROJECT_SOURCE_DIR}
+    COMMAND ${PROJECT_NAME} ${PROJECT_SOURCE_DIR}/russian.txt 0.65
+    WORKING_DIRECTORY ${CMAKE_CURRENT_BINARY_DIR}
 )
 

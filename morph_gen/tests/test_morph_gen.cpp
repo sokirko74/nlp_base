@@ -33,14 +33,23 @@ std::string get_mwz_path(std::string folder)
     return (fs::path(__FILE__).parent_path() / folder).string();
 }
 
+// the binary dictionary of a test is built in the current folder (the build folder of ctest), not in the sources
+std::string get_out_folder(std::string folder)
+{
+    auto out = fs::current_path() / folder;
+    fs::create_directories(out);
+    return out.string();
+}
+
 TEST_CASE("lemmatize_Russian_word")
 {
     std::string folder = get_mwz_path("Russian1");
+    std::string out = get_out_folder("Russian1");
     CMorphDictBuilder R;
-    R.BuildLemmatizer(MakePath(folder, "project.mwz"), true, 5, 3, folder);
+    R.BuildLemmatizer(MakePath(folder, "project.mwz"), true, 5, 3, out);
 
     CMorphanHolder Holder;
-    Holder.LoadMorphology(morphRussian, folder);
+    Holder.LoadMorphology(morphRussian, out);
 
     std::string word = "дума";
     std::string test = Holder.PrintMorphInfo(word, false, false, true);
@@ -62,11 +71,12 @@ TEST_CASE("lemmatize_Russian_word")
 TEST_CASE("flatten_parts_of_a_word")
 {
     std::string folder = get_mwz_path("Russian3");
+    std::string out = get_out_folder("Russian3");
     CMorphDictBuilder R;
-    R.BuildLemmatizer(MakePath(folder, "project.mwz"), true, -1, -1, folder);
+    R.BuildLemmatizer(MakePath(folder, "project.mwz"), true, -1, -1, out);
 
     CMorphanHolder Holder;
-    Holder.LoadMorphology(morphRussian, folder);
+    Holder.LoadMorphology(morphRussian, out);
 
     for (std::string word : {"здание", "здания", "зданье", "зданья"})
     {
@@ -97,11 +107,12 @@ void Misspell(CMorphanHolder& holder, std::string word_utf8, std::string canon)
 TEST_CASE("misspell_Russian_word")
 {
     std::string folder = get_mwz_path("Russian2");
+    std::string out = get_out_folder("Russian2");
     CMorphDictBuilder R;
-    R.BuildLemmatizer(MakePath(folder, "project.mwz"), true, -1, -1, folder);
+    R.BuildLemmatizer(MakePath(folder, "project.mwz"), true, -1, -1, out);
 
     CMorphanHolder holder;
-    holder.LoadMorphology(morphFioDisclosures, folder);
+    holder.LoadMorphology(morphFioDisclosures, out);
 
     Misspell(holder, "сакирко_а_в", "СОКИРКО_А_В");
     Misspell(holder, "сакурко_а_в", "СОКИРКО_А_В");
