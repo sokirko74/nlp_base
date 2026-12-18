@@ -3,54 +3,34 @@
 // ==========  Copyright by Alexey Sokirko
 #include "EngGramTab.h"
 
-const static std::string EnglishPartOfSpeech[] =
+const static std::string EnglishPartOfSpeech[] = {"NOUN", "ADJECTIVE", "VERB", "VBE",  "MOD",     "NUMERAL",
+                                                  "CONJ", "INT",       "PREP", "PART", "ARTICLE", "ADVERB",
+                                                  "PN",   "ORDNUM",    "PRON", "POSS", "PN_ADJ"};
+
+const static std::string EnglishGrammems[] = {"sg",   "pl",   "m",    "f",    "anim",  "perf",    "nom", "obj",  "narr",
+                                              "geo",  "prop", "pers", "poss", "pred",  "uncount", "ref", "dem",  "mass",
+                                              "comp", "sup",  "1",    "2",    "3",     "prsa",    "inf", "pasa", "pp",
+                                              "ing",  "fut",  "if",   "plsq", "plsgs", "name",    "org"};
+
+CEngGramTab::CEngGramTab()
 {
-	"NOUN",
-	"ADJECTIVE",
-	"VERB",
-	"VBE",
-	"MOD",
-	"NUMERAL",
-	"CONJ",
-	"INT",
-	"PREP",
-	"PART",
-	"ARTICLE",
-	"ADVERB",
-	"PN",
-	"ORDNUM",
-	"PRON",
-	"POSS",
-	"PN_ADJ"
-};
+    assert(sizeof(EnglishGrammems) / sizeof(std::string) == EnglishGrammemsCount);
+    assert(sizeof(EnglishPartOfSpeech) / sizeof(std::string) == ENGLISH_PART_OF_SPEECH_COUNT);
 
-const static std::string EnglishGrammems[] =
-{
-	"sg", "pl", "m", "f", "anim", "perf", "nom", "obj", "narr","geo",
-	"prop" ,"pers", "poss", "pred", "uncount", "ref", "dem", "mass", "comp", "sup",
-	"1", "2", "3", "prsa", "inf", "pasa", "pp", "ing", "fut", "if", "plsq", "plsgs", "name","org" 
-};
-
-
-CEngGramTab :: CEngGramTab()
-{
-	assert(sizeof(EnglishGrammems) / sizeof(std::string) == EnglishGrammemsCount);
-	assert(sizeof(EnglishPartOfSpeech) / sizeof(std::string) == ENGLISH_PART_OF_SPEECH_COUNT);
-
-	for (size_t i = 0; i<GetMaxGrmCount(); i++) 
-	    GetLine(i) = NULL;
-	m_Language = morphEnglish;
+    for (size_t i = 0; i < GetMaxGrmCount(); i++)
+        GetLine(i) = NULL;
+    m_Language = morphEnglish;
 }
 
-CEngGramTab :: ~CEngGramTab()
+CEngGramTab::~CEngGramTab()
 {
-	int Num = 0;
-	for (size_t i=0; i<GetMaxGrmCount(); i++) 
-		if (GetLine(i) != NULL) 
-		{
-			delete GetLine(i);
-			Num++;
-		};
+    int Num = 0;
+    for (size_t i = 0; i < GetMaxGrmCount(); i++)
+        if (GetLine(i) != NULL)
+        {
+            delete GetLine(i);
+            Num++;
+        };
 };
 
 void CEngGramTab::LoadFromRegistry()
@@ -58,147 +38,142 @@ void CEngGramTab::LoadFromRegistry()
     ReadFromFolder(GetDefaultPath());
 };
 
-part_of_speech_t CEngGramTab::GetPartOfSpeechesCount() const { 
-	return ENGLISH_PART_OF_SPEECH_COUNT;
+part_of_speech_t CEngGramTab::GetPartOfSpeechesCount() const
+{
+    return ENGLISH_PART_OF_SPEECH_COUNT;
 };
 
-const char* CEngGramTab::GetPartOfSpeechStr(part_of_speech_t i, NamingAlphabet na ) const {
-	return EnglishPartOfSpeech[i].c_str();
+const char* CEngGramTab::GetPartOfSpeechStr(part_of_speech_t i, NamingAlphabet na) const
+{
+    return EnglishPartOfSpeech[i].c_str();
 };
 
-const char* CEngGramTab::GetPartOfSpeechStrLong(part_of_speech_t i) const {
-	return GetPartOfSpeechStr(i);
+const char* CEngGramTab::GetPartOfSpeechStrLong(part_of_speech_t i) const
+{
+    return GetPartOfSpeechStr(i);
 }
 
-grammem_t CEngGramTab::GetGrammemsCount()  const {
-	return EnglishGrammemsCount;
+grammem_t CEngGramTab::GetGrammemsCount() const
+{
+    return EnglishGrammemsCount;
 };
 
-const char* CEngGramTab::GetGrammemStr(size_t i, NamingAlphabet na) const {
-	return EnglishGrammems[i].c_str();
+const char* CEngGramTab::GetGrammemStr(size_t i, NamingAlphabet na) const
+{
+    return EnglishGrammems[i].c_str();
 };
 
-size_t CEngGramTab::GetMaxGrmCount() const { 
-	return eMaxGrmCount; 
+size_t CEngGramTab::GetMaxGrmCount() const
+{
+    return eMaxGrmCount;
 };
-
 
 bool CEngGramTab::GleicheGenderNumber(const char* gram_code1, const char* gram_code2) const
 {
-	return  false;
+    return false;
 }
 
 bool CEngGramTab::GleicheSubjectPredicate(const char* gram_code1, const char* gram_code2) const
 {
-	return  false;
+    return false;
 }
 
-
-bool CEngGramTab::IsStrongClauseRoot(const part_of_speech_mask_t poses)  const
+bool CEngGramTab::IsStrongClauseRoot(const part_of_speech_mask_t poses) const
 {
-	return	false;
+    return false;
 };
 
-
-bool CEngGramTab::IsMorphNoun (part_of_speech_mask_t poses)  const
+bool CEngGramTab::IsMorphNoun(part_of_speech_mask_t poses) const
 {
-	return  false;
+    return false;
 };
 
-bool CEngGramTab::is_morph_adj (part_of_speech_mask_t poses) const
+bool CEngGramTab::is_morph_adj(part_of_speech_mask_t poses) const
 {
-	return  false;
+    return false;
 };
 
-bool CEngGramTab::is_morph_participle (part_of_speech_mask_t poses) const
+bool CEngGramTab::is_morph_participle(part_of_speech_mask_t poses) const
 {
-	return  false;
+    return false;
 };
- 
-bool CEngGramTab::is_morph_pronoun (part_of_speech_mask_t poses) const
+
+bool CEngGramTab::is_morph_pronoun(part_of_speech_mask_t poses) const
 {
-	return  false;
+    return false;
 };
 
 bool CEngGramTab::is_morph_pronoun_adjective(part_of_speech_mask_t poses) const
 {
-	return  false;
+    return false;
 };
 
-bool CEngGramTab::is_left_noun_modifier (part_of_speech_mask_t poses, grammems_mask_t grammems) const
+bool CEngGramTab::is_left_noun_modifier(part_of_speech_mask_t poses, grammems_mask_t grammems) const
 {
-	return     false;
+    return false;
 }
 
-
-bool CEngGramTab::is_numeral (part_of_speech_mask_t poses) const
-{ 
-	return  false;
-};
-
-bool CEngGramTab::is_verb_form (part_of_speech_mask_t poses) const
+bool CEngGramTab::is_numeral(part_of_speech_mask_t poses) const
 {
-	return     false;
+    return false;
 };
 
-
+bool CEngGramTab::is_verb_form(part_of_speech_mask_t poses) const
+{
+    return false;
+};
 
 bool CEngGramTab::is_infinitive(part_of_speech_mask_t poses) const
 {
-	return false; 
+    return false;
 }
 
 bool CEngGramTab::is_morph_predk(part_of_speech_mask_t poses) const
 {
-	return false;
+    return false;
 }
 
 bool CEngGramTab::is_morph_adv(part_of_speech_mask_t poses) const
 {
-	return false; 
+    return false;
 }
 
-bool CEngGramTab::is_morph_personal_pronoun (part_of_speech_mask_t poses, grammems_mask_t grammems) const
+bool CEngGramTab::is_morph_personal_pronoun(part_of_speech_mask_t poses, grammems_mask_t grammems) const
 {
-	return		false;
+    return false;
 };
 
 bool CEngGramTab::IsSimpleParticle(const std::string& lemma, part_of_speech_mask_t poses) const
 {
-	return false;
+    return false;
 }
-
-
-
-
-
-
 
 bool CEngGramTab::IsSynNoun(part_of_speech_mask_t poses, const std::string& lemma) const
 {
-	return false;
+    return false;
 };
 
-bool CEngGramTab::IsStandardParamAbbr (const char* WordStrUpper) const
+bool CEngGramTab::IsStandardParamAbbr(const char* WordStrUpper) const
 {
-	return false;
+    return false;
 };
-
-
 
 bool CEngGramTab::GleicheCase(const char* gram_code_noun, const char* gram_code_adj) const
 {
-	return false;
+    return false;
 };
 bool CEngGramTab::GleicheCaseNumber(const char* gram_code1, const char* gram_code2) const
 {
-	return false;
+    return false;
 };
-grammems_mask_t CEngGramTab::GleicheGenderNumberCase(const char* common_gram_code_noun, const char* gram_code_noun, const char* gram_code_adj) const 
+grammems_mask_t CEngGramTab::GleicheGenderNumberCase(const char* common_gram_code_noun, const char* gram_code_noun,
+                                                     const char* gram_code_adj) const
 {
-	return 0;
-};;
+    return 0;
+};
+;
 
-bool CEngGramTab::PartOfSpeechIsProductive(part_of_speech_t p) const {
-	return p == eNOUN || p == eADJ || p == eVERB || p == eADV;
+bool CEngGramTab::PartOfSpeechIsProductive(part_of_speech_t p) const
+{
+    return p == eNOUN || p == eADJ || p == eVERB || p == eADV;
 }

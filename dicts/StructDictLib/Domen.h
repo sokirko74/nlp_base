@@ -11,17 +11,18 @@
 #include "StructDictConsts.h"
 #include <unordered_map>
 
-
-struct TDomenItem {
+struct TDomenItem
+{
     dom_item_id_t InnerDomItemId;
     std::string DomItemStr;
-    bool operator < (const TDomenItem& _X) const { return DomItemStr < _X.DomItemStr; }
-    bool operator == (const TDomenItem& _X) const { return DomItemStr == _X.DomItemStr; }
+    bool operator<(const TDomenItem& _X) const { return DomItemStr < _X.DomItemStr; }
+    bool operator==(const TDomenItem& _X) const { return DomItemStr == _X.DomItemStr; }
 };
 
 class TItemContainer;
 
-class CDomen {
+class CDomen
+{
 
     //serialized
     std::string DomStr;
@@ -31,12 +32,12 @@ class CDomen {
 
     // runtime
     BYTE DomNo;
-    TItemContainer *m_pParent;
+    TItemContainer* m_pParent;
     bool m_bFreed;
     std::vector<BYTE> DomainPartPtrs;
     dom_item_id_t m_UnusedDomItemId;
-    std::vector< TDomenItem> m_DomItems;
-    std::vector< size_t>  m_ItemId2ItemIndex;
+    std::vector<TDomenItem> m_DomItems;
+    std::vector<size_t> m_ItemId2ItemIndex;
 
     void UpdateIndex(uint32_t inner_item_id, size_t offset);
 
@@ -57,7 +58,7 @@ public:
 
     char GetDomainSource() const;
 
-    bool DomainIsDelim() const {return IsDelim; };
+    bool DomainIsDelim() const { return IsDelim; };
 
     void MakeFree();
 
@@ -77,5 +78,5 @@ public:
 
     void WriteItemsToStream(std::ofstream& outp) const;
 
-    std::vector<std::string>  GetAllStrings() const;
+    std::vector<std::string> GetAllStrings() const;
 };

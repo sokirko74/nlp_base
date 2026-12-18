@@ -3,25 +3,25 @@
 struct CPredictSuffix
 {
     const MorphoWizard* m_pWizard;
-    uint16_t	m_FlexiaModelNo;
+    uint16_t m_FlexiaModelNo;
     // the flexia models of the other parts of the word, all parts are predicted together
-    std::vector<uint16_t>	m_NextFlexiaModels;
-    std::string	m_Suffix;
+    std::vector<uint16_t> m_NextFlexiaModels;
+    std::string m_Suffix;
 
     //  grammatical code of the lemma
-    std::string	m_SourceLemmaAncode;
+    std::string m_SourceLemmaAncode;
 
     //  common gramcode of the lemma
-    std::string	m_SourceCommonAncode;
+    std::string m_SourceCommonAncode;
 
-    std::string	m_SourceLemma;
-    mutable size_t	m_Frequence;
-    std::string  m_PrefixSetStr;
+    std::string m_SourceLemma;
+    mutable size_t m_Frequence;
+    std::string m_PrefixSetStr;
 
-    bool operator  < (const  CPredictSuffix& X) const;
-    bool operator  == (const  CPredictSuffix& X) const;
+    bool operator<(const CPredictSuffix& X) const;
+    bool operator==(const CPredictSuffix& X) const;
     std::string getCommonGrammems();
-    size_t getFreq() { return m_Frequence;}
+    size_t getFreq() { return m_Frequence; }
     size_t getFlexiaModelNo() { return m_FlexiaModelNo; }
     size_t getFormsCount() const;
     std::string getSLF(std::string lemm);
@@ -35,7 +35,8 @@ typedef std::set<CPredictSuffix> predict_container_t;
 
 class MorphWizard;
 
-enum class TLemmPredictSortEnum {
+enum class TLemmPredictSortEnum
+{
     Grammems = 0,
     TypeDict = 1,
     Lemma = 2,
@@ -50,18 +51,21 @@ class IsLessForPredict
 {
     const MorphoWizard* m_pWizard;
     TLemmPredictSortEnum m_SortBy;
+
 public:
     IsLessForPredict(const MorphoWizard* pWizard, TLemmPredictSortEnum sortBy);
-    bool  operator()(const CPredictSuffix& s1, const CPredictSuffix& s2) const;
+    bool operator()(const CPredictSuffix& s1, const CPredictSuffix& s2) const;
 };
 
-class TLemmaPredictor {
+class TLemmaPredictor
+{
 public:
     const MorphoWizard* m_pWizard;
-    predict_container_t	m_PredictIndex[MaxPredictSuffixLength - MinPredictSuffixLength + 1];
+    predict_container_t m_PredictIndex[MaxPredictSuffixLength - MinPredictSuffixLength + 1];
     std::string m_CurrentNewLemma;
-    
+
     TLemmaPredictor(const MorphoWizard* wizard);
     void CreateIndex();
-    std::vector<CPredictSuffix> predict_lemm(const std::string& lemm, const int preffer_suf_len, int minimal_frequence, bool bOnlyMainPartOfSpeeches, TLemmPredictSortEnum sortBy);
+    std::vector<CPredictSuffix> predict_lemm(const std::string& lemm, const int preffer_suf_len, int minimal_frequence,
+                                             bool bOnlyMainPartOfSpeeches, TLemmPredictSortEnum sortBy);
 };

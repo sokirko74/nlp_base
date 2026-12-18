@@ -6,23 +6,28 @@
 #include "paradigm_info.h"
 #include "nlp_base/common/util_classes.h"
 
-static BYTE get_accented_vowels_index(std::string& form, BYTE& aux_accent_offset) {
+static BYTE get_accented_vowels_index(std::string& form, BYTE& aux_accent_offset)
+{
     BYTE result_offset = UnknownAccent;
     size_t accents_count = 0;
     size_t vowels_count = 0;
     auto wform = utf8_to_wstring(form);
-    for (int k = (int)wform.length() - 1; k >= 0; k--) {
+    for (int k = (int)wform.length() - 1; k >= 0; k--)
+    {
         if (IsUpperVowel(wform[k]))
             vowels_count++;
 
-        if (wform[k] == '\'') {
+        if (wform[k] == '\'')
+        {
             accents_count++;
             if (accents_count > 2)
                 throw CExpc("Error! Too many stresses in %s!", form.c_str());
-            if (k == 0) {
+            if (k == 0)
+            {
                 throw CExpc("Error! Bad stress format in %s", form.c_str());
             }
-            if (!IsUpperVowel(wform[k - 1])) {
+            if (!IsUpperVowel(wform[k - 1]))
+            {
                 throw CExpc("A stress should be put on a vowel in %s", form.c_str());
             }
             //  we should determine the auxiliary accent, which is permanent for all word forms that's  why
@@ -31,8 +36,10 @@ static BYTE get_accented_vowels_index(std::string& form, BYTE& aux_accent_offset
             //  stress, and M  is the main stress.
             if (result_offset == UnknownAccent)
                 result_offset = (BYTE)vowels_count;
-            else {
-                if (aux_accent_offset != UnknownAccent) {
+            else
+            {
+                if (aux_accent_offset != UnknownAccent)
+                {
                     if (aux_accent_offset != k - 1)
                         throw CExpc("Auxiliary stress should be on the same position: %s ", form.c_str());
                 }
@@ -42,24 +49,29 @@ static BYTE get_accented_vowels_index(std::string& form, BYTE& aux_accent_offset
             wform.erase(k, 1);
         };
     };
-    if (wform.length() != form.length()) {
+    if (wform.length() != form.length())
+    {
         form = wstring_to_utf8(wform);
     }
     return result_offset;
 }
 
-
-struct CSlfLine {
+struct CSlfLine
+{
     std::string m_Gramcode;
     std::string m_Form;
     BYTE m_AccentByte;
     std::string m_Prefix;
-    bool operator<(const CSlfLine& x) const {
-        return std::tie(m_Gramcode, m_Form, m_Prefix, m_AccentByte) < std::tie(x.m_Gramcode, x.m_Form, x.m_Prefix, x.m_AccentByte);
+    bool operator<(const CSlfLine& x) const
+    {
+        return std::tie(m_Gramcode, m_Form, m_Prefix, m_AccentByte) <
+               std::tie(x.m_Gramcode, x.m_Form, x.m_Prefix, x.m_AccentByte);
     }
 };
 
-void parse_slf(const CAgramtab* gramtab, const std::string& s, std::string& lemm, CFlexiaModel& FlexiaModel, CAccentModel& AccentModel, BYTE& aux_accent_offset, int& line_no_err)  {
+void parse_slf(const CAgramtab* gramtab, const std::string& s, std::string& lemm, CFlexiaModel& FlexiaModel,
+               CAccentModel& AccentModel, BYTE& aux_accent_offset, int& line_no_err)
+{
     StringTokenizer lines(s.c_str(), "\r\n");
 
     std::string lemm_gramcode;
@@ -75,25 +87,29 @@ void parse_slf(const CAgramtab* gramtab, const std::string& s, std::string& lemm
     // building all pairs <wordform, gramcode>
     line_no_err = 0;
     int start = 0;
-    do {
+    do
+    {
         line_no_err++;
 
         std::string line;
         {
             size_t end = s.find("\n", start);
-            if (end == std::string::npos) {
+            if (end == std::string::npos)
+            {
                 // no last eoln
                 line = s.substr(start);
                 start = (int)s.length();
             }
-            else {
+            else
+            {
                 line = s.substr(start, end - start);
                 start = (int)end + 1;
             }
         }
 
         Trim(line);
-        if (line.empty()) continue;
+        if (line.empty())
+            continue;
 
         if (dubllcates.find(line) == dubllcates.end())
             dubllcates.insert(line);
@@ -102,14 +118,18 @@ void parse_slf(const CAgramtab* gramtab, const std::string& s, std::string& lemm
 
         std::string form;
         StringTokenizer tok(line.c_str(), "\t \r");
-        if (!tok()) throw CExpc("Error! Cannot find a word form");
+        if (!tok())
+            throw CExpc("Error! Cannot find a word form");
         form = tok.val();
-        if (form.empty()) throw CExpc("Error! Empty word form");
+        if (form.empty())
+            throw CExpc("Error! Empty word form");
 
         std::string pos_and_grammems;
-        if (!tok()) throw CExpc("Error! Cannot find part of speech");
+        if (!tok())
+            throw CExpc("Error! Cannot find part of speech");
         pos_and_grammems = tok.val();
-        if (tok()) pos_and_grammems += std::string(" ") + tok.val();
+        if (tok())
+            pos_and_grammems += std::string(" ") + tok.val();
 
         if (pos_and_grammems.empty())
             throw CExpc("Error! No morphological annotation");
@@ -126,21 +146,24 @@ void parse_slf(const CAgramtab* gramtab, const std::string& s, std::string& lemm
 
         std::string Prefix;
         size_t PrefixInd = form.find("|");
-        if (PrefixInd != std::string::npos) {
+        if (PrefixInd != std::string::npos)
+        {
             Prefix = form.substr(0, PrefixInd);
             form.erase(0, PrefixInd + 1);
         };
 
-
-        if (line_no_err == 1) {
+        if (line_no_err == 1)
+        {
             lemm = form;
             lemm_gramcode = gramcode;
             LemmaAccentByte = accent;
             CommonLeftPartSize = form.length();
         }
-        else {
-            CSlfLine Line{ gramcode, form, accent, Prefix };
-            if (uniq.insert(Line).second) {
+        else
+        {
+            CSlfLine Line{gramcode, form, accent, Prefix};
+            if (uniq.insert(Line).second)
+            {
                 Paradigm.push_back(Line);
             }
 
@@ -154,13 +177,13 @@ void parse_slf(const CAgramtab* gramtab, const std::string& s, std::string& lemm
         };
     } while (start < s.length());
 
-
     if (lemm.empty())
         throw CExpc("Error! Empty paradigm");
 
     // the common left part is calculated in bytes, it must not end in the middle of a utf-8 char
-    while (CommonLeftPartSize > 0 && CommonLeftPartSize < lemm.size()
-        && ((BYTE)lemm[CommonLeftPartSize] & 0xC0) == 0x80) {
+    while (CommonLeftPartSize > 0 && CommonLeftPartSize < lemm.size() &&
+           ((BYTE)lemm[CommonLeftPartSize] & 0xC0) == 0x80)
+    {
         CommonLeftPartSize--;
     }
 
@@ -171,7 +194,8 @@ void parse_slf(const CAgramtab* gramtab, const std::string& s, std::string& lemm
     FlexiaModel.m_Flexia.push_back(CMorphForm(lemm_gramcode, lemm.substr(CommonLeftPartSize), ""));
     AccentModel.m_Accents.push_back(LemmaAccentByte);
 
-    for (auto& l : Paradigm) {
+    for (auto& l : Paradigm)
+    {
         FlexiaModel.m_Flexia.push_back(CMorphForm(l.m_Gramcode, l.m_Form.substr(CommonLeftPartSize), l.m_Prefix));
         AccentModel.m_Accents.push_back(l.m_AccentByte);
     }
@@ -182,73 +206,93 @@ void parse_slf(const CAgramtab* gramtab, const std::string& s, std::string& lemm
 
 // Parses a word that can consist of several parts separated by empty lines, the flexias of all parts are relative
 // to one base: the common left part of the bases of the parts. A word with one part is parsed as by parse_slf.
-void parse_slf_parts(const CAgramtab* gramtab, const std::string& s, std::string& lemm, std::vector<CSlfPart>& parts, BYTE& aux_accent_offset, int& line_no_err) {
+void parse_slf_parts(const CAgramtab* gramtab, const std::string& s, std::string& lemm, std::vector<CSlfPart>& parts,
+                     BYTE& aux_accent_offset, int& line_no_err)
+{
     std::vector<std::pair<std::string, int>> texts; // the text of a part and the number of the line before it
     {
         std::string text;
         int line_no = 0;
         int first_line_no = 0;
         size_t start = 0;
-        while (start < s.length()) {
+        while (start < s.length())
+        {
             size_t end = s.find("\n", start);
-            if (end == std::string::npos) end = s.length();
+            if (end == std::string::npos)
+                end = s.length();
             std::string line = s.substr(start, end - start);
             start = end + 1;
             line_no++;
             Trim(line);
-            if (!line.empty()) {
-                if (text.empty()) first_line_no = line_no - 1;
+            if (!line.empty())
+            {
+                if (text.empty())
+                    first_line_no = line_no - 1;
                 text += line + "\n";
             }
-            else if (!text.empty()) {
-                texts.push_back({ text, first_line_no });
+            else if (!text.empty())
+            {
+                texts.push_back({text, first_line_no});
                 text.clear();
             }
         }
-        if (!text.empty()) texts.push_back({ text, first_line_no });
+        if (!text.empty())
+            texts.push_back({text, first_line_no});
     }
-    if (texts.empty()) texts.push_back({ s, 0 });
+    if (texts.empty())
+        texts.push_back({s, 0});
 
     parts.clear();
     aux_accent_offset = UnknownAccent;
     std::vector<std::string> bases;
-    for (auto& [text, first_line_no] : texts) {
+    for (auto& [text, first_line_no] : texts)
+    {
         CSlfPart part;
         std::string part_lemma;
         BYTE part_aux_accent;
         int part_line_no = 0;
-        try {
+        try
+        {
             parse_slf(gramtab, text, part_lemma, part.m_FlexiaModel, part.m_AccentModel, part_aux_accent, part_line_no);
         }
-        catch (...) {
+        catch (...)
+        {
             line_no_err = first_line_no + part_line_no;
             throw;
         }
         line_no_err = first_line_no + part_line_no;
-        if (part_aux_accent != UnknownAccent) {
-            if (aux_accent_offset != UnknownAccent && aux_accent_offset != part_aux_accent) {
+        if (part_aux_accent != UnknownAccent)
+        {
+            if (aux_accent_offset != UnknownAccent && aux_accent_offset != part_aux_accent)
+            {
                 throw CExpc("Auxiliary stress should be on the same position in all parts: %s ", part_lemma.c_str());
             }
             aux_accent_offset = part_aux_accent;
         }
-        if (parts.empty()) lemm = part_lemma;
+        if (parts.empty())
+            lemm = part_lemma;
         bases.push_back(part_lemma.substr(0, part_lemma.size() - part.m_FlexiaModel.get_first_flex().size()));
         parts.push_back(part);
     }
 
     size_t base_size = bases[0].size();
-    for (const auto& base : bases) {
+    for (const auto& base : bases)
+    {
         size_t i = 0;
-        while (i < std::min(base_size, base.size()) && base[i] == bases[0][i]) i++;
+        while (i < std::min(base_size, base.size()) && base[i] == bases[0][i])
+            i++;
         base_size = i;
     }
     // the size is calculated in bytes, it must not end in the middle of a utf-8 char
-    while (base_size > 0 && base_size < bases[0].size() && ((BYTE)bases[0][base_size] & 0xC0) == 0x80) {
+    while (base_size > 0 && base_size < bases[0].size() && ((BYTE)bases[0][base_size] & 0xC0) == 0x80)
+    {
         base_size--;
     }
-    for (size_t i = 0; i < parts.size(); i++) {
+    for (size_t i = 0; i < parts.size(); i++)
+    {
         std::string tail = bases[i].substr(base_size);
-        for (auto& form : parts[i].m_FlexiaModel.m_Flexia) {
+        for (auto& form : parts[i].m_FlexiaModel.m_Flexia)
+        {
             form.m_FlexiaStr = tail + form.m_FlexiaStr;
         }
     }

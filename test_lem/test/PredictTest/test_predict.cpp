@@ -16,51 +16,52 @@
 #include <locale.h>
 #include <cstdlib>
 
-struct TPredictItem {
+struct TPredictItem
+{
     std::string Input;
     std::string Lemma;
     part_of_speech_t POS;
     grammems_mask_t Grammems;
 };
 
-
-std::vector<TPredictItem> read_base(CMorphanHolder& holder, std::string filename) {
+std::vector<TPredictItem> read_base(CMorphanHolder& holder, std::string filename)
+{
     std::ifstream inp(filename);
     std::vector<TPredictItem> predict_base;
     std::string line;
     holder.m_pGramTab->SetUseNationalConstants(false);
-    while(std::getline(inp, line))
+    while (std::getline(inp, line))
     {
         auto parts = split_string(line, '\t');
-        if (parts.size() == 0) {
+        if (parts.size() == 0)
+        {
             continue;
         }
-        if (parts.size() != 3) {
-            auto m = Format("Cannot process line %s,  must be 3 items separated by tabulation",
-                line.c_str());
+        if (parts.size() != 3)
+        {
+            auto m = Format("Cannot process line %s,  must be 3 items separated by tabulation", line.c_str());
             throw CExpc(m);
         }
         TPredictItem l;
         l.Input = parts[0];
         l.Lemma = parts[1];
-        if (!holder.m_pGramTab->ProcessPOSAndGrammems(parts[2].c_str(), l.POS, l.Grammems)) {
+        if (!holder.m_pGramTab->ProcessPOSAndGrammems(parts[2].c_str(), l.POS, l.Grammems))
+        {
             throw CExpc(Format("Cannot process line %s, bad part of speech or grammem", parts[2].c_str()));
         }
         predict_base.push_back(l);
-
     }
     return predict_base;
-
 }
 
-
-struct TCheckResult {
+struct TCheckResult
+{
     int good = 0;
     int miss = 0;
 };
 
-
-TCheckResult check_word(CMorphanHolder& holder, TPredictItem& i) {
+TCheckResult check_word(CMorphanHolder& holder, TPredictItem& i)
+{
     std::vector<CFormInfo> Paradigms;
     bool is_upper = FirstLetterIsUpper(i.Input);
     TCheckResult result;
@@ -69,27 +70,33 @@ TCheckResult check_word(CMorphanHolder& holder, TPredictItem& i) {
     size_t paradigms_count = Paradigms.size();
     std::cerr << "generate " << paradigms_count << " paradigms by " << i.Input << "\n";
     //std::cout << "generate \n";
-    for (auto p : Paradigms) {
+    for (auto p : Paradigms)
+    {
         std::string lemma = p.GetWordForm(0);
-        if (lemma != i.Lemma) {
+        if (lemma != i.Lemma)
+        {
             std::cerr << "bad lemma " << lemma << "\n";
             result.miss += 1;
             continue;
         };
         auto ancode = p.GetAncode(0);
         auto pos = holder.m_pGramTab->GetPartOfSpeech(ancode.c_str());
-        if (pos != i.POS) {
+        if (pos != i.POS)
+        {
             std::cerr << "bad part of speench " << holder.m_pGramTab->GetPartOfSpeechStr(pos) << "\n";
             result.miss += 1;
             continue;
         }
         grammems_mask_t g = holder.m_pGramTab->GetAllGrammems(ancode.c_str());
         auto common_ancode = p.GetCommonAncode();
-        if (common_ancode.length() > 0) {
+        if (common_ancode.length() > 0)
+        {
             g |= holder.m_pGramTab->GetAllGrammems(common_ancode.c_str());
         }
-        if ((i.Grammems & g) != i.Grammems) {
-            std::cerr << "grammems " << holder.m_pGramTab->GrammemsToStr(g) << " <> " << holder.m_pGramTab->GrammemsToStr(i.Grammems) << "\n";
+        if ((i.Grammems & g) != i.Grammems)
+        {
+            std::cerr << "grammems " << holder.m_pGramTab->GrammemsToStr(g) << " <> "
+                      << holder.m_pGramTab->GrammemsToStr(i.Grammems) << "\n";
             result.miss += 1;
             continue;
         }
@@ -98,17 +105,19 @@ TCheckResult check_word(CMorphanHolder& holder, TPredictItem& i) {
     return result;
 }
 
-
-
-float calc_precision(CMorphanHolder& holder, std::vector<TPredictItem>& base) {
+float calc_precision(CMorphanHolder& holder, std::vector<TPredictItem>& base)
+{
     int all_good = 0;
     int all_miss = 0;
-    for (TPredictItem& i : base) {
+    for (TPredictItem& i : base)
+    {
         TCheckResult res = check_word(holder, i);
-        if (res.good > 0) {
+        if (res.good > 0)
+        {
             all_good += 1;
         }
-        else {
+        else
+        {
             std::cout << "word " << i.Input << " failed\n";
         }
         all_miss += res.miss;
@@ -117,20 +126,24 @@ float calc_precision(CMorphanHolder& holder, std::vector<TPredictItem>& base) {
     return (float)all_good / float(all_good + all_miss);
 }
 
-int main(int argc, const char **argv) {
+int main(int argc, const char** argv)
+{
     CMorphanHolder Holder;
     Holder.LoadMorphology(morphRussian);
-    try {
+    try
+    {
         auto base = read_base(Holder, argv[1]);
         float prec = calc_precision(Holder, base);
         float min_prec = atof(argv[2]);
-        if (prec < min_prec) {
+        if (prec < min_prec)
+        {
             std::cerr << "test failed prec=" << prec << ", must be greater than " << min_prec << "\n";
             return 1;
         }
         return 0;
     }
-    catch (CExpc c) {
+    catch (CExpc c)
+    {
         std::cerr << c.what() << "\n";
         return 1;
     }

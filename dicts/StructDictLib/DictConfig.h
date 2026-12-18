@@ -1,18 +1,18 @@
-#pragma once 
+#pragma once
 
 #include <string>
 #include <vector>
 
-struct TDictConfig {
-	
-	std::string DictName;
-	
-	int MaxMeanNum;
+struct TDictConfig
+{
 
-	std::string DictFolder;
+    std::string DictName;
 
-	std::vector<std::string> DictUsers;
-	
-	void ReadConfig(std::string path);
+    int MaxMeanNum;
+
+    std::string DictFolder;
+
+    std::vector<std::string> DictUsers;
+
+    void ReadConfig(std::string path);
 };
-

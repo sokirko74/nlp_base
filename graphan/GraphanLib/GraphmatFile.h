@@ -10,14 +10,14 @@ class CGraphanDicts;
 
 class CDictionary;
 
-class CGraphmatFile : public CUnitHolder {
+class CGraphmatFile : public CUnitHolder
+{
     std::string m_LastError;
 
-
     // Analyzing
-    bool IsKey(size_t LB, size_t HB, size_t &GraLast) const;
+    bool IsKey(size_t LB, size_t HB, size_t& GraLast) const;
 
-    bool FindKeySequence(const char *title, size_t i, size_t HB, size_t &GraLast) const;
+    bool FindKeySequence(const char* title, size_t i, size_t HB, size_t& GraLast) const;
 
     bool DealBullet(size_t i, size_t HB);
 
@@ -29,7 +29,7 @@ class CGraphmatFile : public CUnitHolder {
 
     bool DealAbbrev(size_t StartPos, size_t EndPos);
 
-    size_t FindOborotto(size_t i, size_t HB, const std::vector<uint16_t> &OborortIds);
+    size_t FindOborotto(size_t i, size_t HB, const std::vector<uint16_t>& OborortIds);
 
     void DealOborotto();
 
@@ -83,7 +83,7 @@ class CGraphmatFile : public CUnitHolder {
     bool DealSimpleEnglishNames(size_t StartPos);
 
 public:
-    const CGraphanDicts *m_pDicts;
+    const CGraphanDicts* m_pDicts;
 
     size_t m_MinParOfs;
     size_t m_MaxParOfs;
@@ -118,7 +118,6 @@ public:
     // max length of sentence
     size_t m_MaxSentenceLength;
 
-
     CGraphmatFile();
 
     ~CGraphmatFile();
@@ -126,17 +125,15 @@ public:
     // processing
     void LoadDicts(MorphLanguageEnum langua);
 
-    void LoadStringToGraphan(const std::string &szBuffer);
+    void LoadStringToGraphan(const std::string& szBuffer);
 
     void LoadFileToGraphan(const std::string& path);
 
     void FreeDicts();
 
-    const std::string &GetLastError() const;
+    const std::string& GetLastError() const;
 
-    const CDictionary *GetOborDic() const;
+    const CDictionary* GetOborDic() const;
 
     void WriteGraphMat(std::string FName) const;
-
 };
-

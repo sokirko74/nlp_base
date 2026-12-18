@@ -20,8 +20,8 @@ void PrintUsage()
     exit(1);
 };
 
-
-void initArgParser(int argc, const char** argv, ArgumentParser& parser) {
+void initArgParser(int argc, const char** argv, ArgumentParser& parser)
+{
     parser.AddOption("--help");
     parser.AddArgument("--input", "input file");
     parser.AddArgument("--output-folder", "output folder");
@@ -32,23 +32,20 @@ void initArgParser(int argc, const char** argv, ArgumentParser& parser) {
     parser.Parse(argc, argv);
 }
 
-
 int main(int argc, const char* argv[])
 {
     ArgumentParser args;
     initArgParser(argc, argv, args);
     init_plog(args.GetLogLevel(), "morph_gen.log");
-    try {
+    try
+    {
         CMorphDictBuilder R;
         auto mwz_path = args.Retrieve("input");
-        R.BuildLemmatizer(mwz_path,
-            args.Exists("allow-russian-jo"),
-            args.Retrieve("postfix-len", -1),
-            args.Retrieve("min-freq", -1),
-            args.Retrieve("output-folder")
-        );
+        R.BuildLemmatizer(mwz_path, args.Exists("allow-russian-jo"), args.Retrieve("postfix-len", -1),
+                          args.Retrieve("min-freq", -1), args.Retrieve("output-folder"));
     }
-    catch (const std::exception& ex) {
+    catch (const std::exception& ex)
+    {
         LOGE << "exception=" << ex.what();
         return 1;
     }
@@ -60,5 +57,3 @@ int main(int argc, const char* argv[])
     LOGI << "exit with success";
     return 0;
 }
-
-

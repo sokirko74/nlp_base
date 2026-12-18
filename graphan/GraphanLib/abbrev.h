@@ -5,16 +5,22 @@
 
 #include "nlp_base/common/utilit.h"
 
-enum AbbrevItemTypeEnum  {abString, abNumber, abUpperCase, abAny};
-struct  CAbbrevItem 
+enum AbbrevItemTypeEnum
 {
-	AbbrevItemTypeEnum m_Type;
-	std::string	m_ItemStr;
-	bool operator == (const CAbbrevItem X) const;
-	bool operator < (const CAbbrevItem X) const;
+    abString,
+    abNumber,
+    abUpperCase,
+    abAny
+};
+struct CAbbrevItem
+{
+    AbbrevItemTypeEnum m_Type;
+    std::string m_ItemStr;
+    bool operator==(const CAbbrevItem X) const;
+    bool operator<(const CAbbrevItem X) const;
 };
 
-struct CAbbrev {
-	std::vector<CAbbrevItem> m_AbbrevItems;
+struct CAbbrev
+{
+    std::vector<CAbbrevItem> m_AbbrevItems;
 };
-

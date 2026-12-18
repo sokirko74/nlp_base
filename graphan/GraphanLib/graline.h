@@ -3,8 +3,8 @@
 // ==========  Copyright by Alexey Sokirko (1996-2001)
 #pragma once
 
-#include  "nlp_base/common/utilit.h"
-#include  "nlp_base/common/gra_descr.h"
+#include "nlp_base/common/utilit.h"
+#include "nlp_base/common/gra_descr.h"
 
 class CDictionary;
 
@@ -31,29 +31,26 @@ const uint16_t stPageBreak = 8192 * 4;
 
 // markup inserted by DDC into the text for the graphematics: control characters, since they must
 // not occur in a text (XML 1.0 forbids them, DDC replaces them by spaces in the texts)
-const char TextAreaEndMarker = '\x02';   // the end of a text area
-const char PageBreakMarker = '\x03';     // a page break, followed by the page number: "\x03" "13"
-
+const char TextAreaEndMarker = '\x02'; // the end of a text area
+const char PageBreakMarker = '\x03';   // a page break, followed by the page number: "\x03" "13"
 
 const uint32_t UnknownPageNumber = 0xffffffff;
 
 class CGraphmatFile;
 
-
-struct CGraphemOborot {
+struct CGraphemOborot
+{
     std::string m_UnitStr;
     uint16_t m_UnitNo;
     // статья имеет RESTR = fixed !
     bool m_bFixedFet;
     std::vector<uint16_t> m_TokenIds;
 
-    bool operator==(const std::string &s) {
-        return s == m_UnitStr;
-    };
+    bool operator==(const std::string& s) { return s == m_UnitStr; };
 };
 
-
-class CGraLine {
+class CGraLine
+{
 
     // the token and its upper case (gra_make_upper) in utf-8
     std::string m_Token;
@@ -76,8 +73,8 @@ class CGraLine {
     bool is_latin_alpha(char32_t c) const;
 
     void InitWordsAndNumbers(bool b_force_to_rus);
-public:
 
+public:
     CGraLine();
 
     // the number of characters (code points) of the token
@@ -98,7 +95,6 @@ public:
 
     uint64_t GetDescriptors() const;
 
-    
     // we leave these function in the header, since VC doesn't want to make them inline
     bool IsSpace() const;
 
@@ -137,7 +133,7 @@ public:
 
     bool IsNotPrint() const;
 
-    bool IsString(const std::string &) const;
+    bool IsString(const std::string&) const;
 
     bool IsUpperString(const std::string&) const;
 
@@ -173,7 +169,7 @@ public:
 
     void AddStatus(uint16_t add_state);
 
-    void AppendToken(const CGraLine &L);
+    void AppendToken(const CGraLine& L);
 
     bool IsSingleSpaceToDelete() const;
 
@@ -192,9 +188,9 @@ public:
     bool is_uppercase_char(char32_t c) const;
     bool ReadEolns(const char32_t* in_str);
     bool ReadSpaces(const char32_t* in_str, int tab_size);
-    void SetToken(short status, const char32_t* s, size_t len, BYTE screen_len=0);
+    void SetToken(short status, const char32_t* s, size_t len, BYTE screen_len = 0);
     void SetStatus(short status);
     MorphLanguageEnum GetTokenLanguage() const;
-    short  GetOborotNo() const;
+    short GetOborotNo() const;
     static std::string GetStringByDescriptors(uint64_t descriptors);
 };

@@ -7,14 +7,15 @@
 
 #include "../common/utilit.h"
 
-typedef std::pair<int, int>		_statnode_t; 
+typedef std::pair<int, int> _statnode_t;
 
-class CStatistic  
+class CStatistic
 {
-	std::vector<_statnode_t>			m_WordWeights;
+    std::vector<_statnode_t> m_WordWeights;
+
 public:
-	void	Load(const std::string& path);
-	int		get_WordWeight(uint32_t paradigmid) const;
+    void Load(const std::string& path);
+    int get_WordWeight(uint32_t paradigmid) const;
 };
 
-#endif 
+#endif

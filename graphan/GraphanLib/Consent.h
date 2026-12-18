@@ -3,15 +3,13 @@
 // ==========  Dialing Graphematical Module (www.aot.ru)
 // ==========  Copyright by Alexey Sokirko (1996-2001)
 
-
 // ============          Consent.H       ==========================
 // ==================================================================
-//  Этот файл заголовков - часть  макросинтаксического анализа. 
-//  Здесь определен тип (ConSent); переменные этого типа будут 
-//  содержать макросинтаксические  единицы. Макросинтаксические 
+//  Этот файл заголовков - часть  макросинтаксического анализа.
+//  Здесь определен тип (ConSent); переменные этого типа будут
+//  содержать макросинтаксические  единицы. Макросинтаксические
 //  единицы  входят в макросинтаксическую структуру (CSList.H).
 //==================================================================
-
 
 #ifndef consent_h
 #define consent_h
@@ -21,159 +19,163 @@
 
 class CGraphmatFile;
 
-
-enum RubiconEnum {	rUndef, 	rELine, 	rPar, 	rPoint,	rBeg, 	rEnd,	rMaxLimit};
-
-inline const char* GetStrByRubiconType (RubiconEnum t )
+enum RubiconEnum
 {
-	switch (t) {
-		case rUndef : return "????";
-		case rELine : return "Empty line";
-		case rPar : return "Indention";
-		case rPoint	: return "Bullet start";
-		case rBeg : return "Text start";
-		case rEnd : return "Text end";
-		default  : return "Length limit";
-	};
-
+    rUndef,
+    rELine,
+    rPar,
+    rPoint,
+    rBeg,
+    rEnd,
+    rMaxLimit
 };
 
+inline const char* GetStrByRubiconType(RubiconEnum t)
+{
+    switch (t)
+    {
+    case rUndef:
+        return "????";
+    case rELine:
+        return "Empty line";
+    case rPar:
+        return "Indention";
+    case rPoint:
+        return "Bullet start";
+    case rBeg:
+        return "Text start";
+    case rEnd:
+        return "Text end";
+    default:
+        return "Length limit";
+    };
+};
 
-// Слота StartNo и EndNo  (номера строк в граф. таблице) принимают  
-// значение UnGroundNo, если УП 
-// в целом является  "неземным" (нетекстовые).  Нетекстовые УП 
-// не имеют ссылки на текст (читай граф. таблица), и они вводятся  
-// самим алгоритмом для общности макросинтаксического анализа. 
+// Слота StartNo и EndNo  (номера строк в граф. таблице) принимают
+// значение UnGroundNo, если УП
+// в целом является  "неземным" (нетекстовые).  Нетекстовые УП
+// не имеют ссылки на текст (читай граф. таблица), и они вводятся
+// самим алгоритмом для общности макросинтаксического анализа.
 // Полагаем, что первая строка граф. таблицы не относится к тексту,
-// соответственно, UnGroundNo  ссылается на строку, которая  
+// соответственно, UnGroundNo  ссылается на строку, которая
 // была введена алгоритмом как бы виртуально.
 const long UnGroundNo = 0;
 
-struct CConSent {
+struct CConSent
+{
 
-	// На что может заканчиваться пункт перечисления	
-	enum  BulletLastDelimEnum {
-		Bracket,
-		FullStop,
-		Other
-	};
+    // На что может заканчиваться пункт перечисления
+    enum BulletLastDelimEnum
+    {
+        Bracket,
+        FullStop,
+        Other
+    };
 
-	// стандартные части документа
-	enum  CUsualLawDocumentDivision {
-		None = 0,	
-		Chapter = 1,
-		Article = 2,
-		Section = 3,
-		SubSection = 4,
-		Part  = 5,
-	};
+    // стандартные части документа
+    enum CUsualLawDocumentDivision
+    {
+        None = 0,
+        Chapter = 1,
+        Article = 2,
+        Section = 3,
+        SubSection = 4,
+        Part = 5,
+    };
 
-	// ссылка на графематическую таблицу
-	const CGraphmatFile* m_GraFile;
+    // ссылка на графематическую таблицу
+    const CGraphmatFile* m_GraFile;
 
-	const CGraLine& GetUnit(size_t i) const;
+    const CGraLine& GetUnit(size_t i) const;
 
+    size_t m_StartNo; /* number of the first line of the CS  in Graphematical Table*/
+    size_t m_EndNo;   /* number of the last line of the CS in Graphematical Table */
 
-	size_t m_StartNo;     /* number of the first line of the CS  in Graphematical Table*/
-	size_t m_EndNo;     /* number of the last line of the CS in Graphematical Table */
+    size_t m_HardGraphStartNo; // Номер строки таблицы, в которой содержится первая непробельная графема
+    size_t m_HardGraphEndNo;   // Номер строки таблицы, в которой содержится последняя непробельная графема
 
-	size_t m_HardGraphStartNo; // Номер строки таблицы, в которой содержится первая непробельная графема     
-	size_t m_HardGraphEndNo;   // Номер строки таблицы, в которой содержится последняя непробельная графема       
+    // Номер строки графематической таблицы, на которую будет поставлен дескриптор
+    size_t m_GraLineNoToMark;
 
-	// Номер строки графематической таблицы, на которую будет поставлен дескриптор
-	size_t m_GraLineNoToMark; 
+    // Номер хозяина данного УП
+    int m_HostNo;
+    // Номер УП, которое примыкает к данному УП
+    int m_ParatNo;
 
-	// Номер хозяина данного УП
-	int    m_HostNo;
-	// Номер УП, которое примыкает к данному УП
-	int     m_ParatNo;
+    /* number of lines in the input text */
+    // that should be recalculated after changing of borders
+    size_t m_NumberOfLines;
 
-	/* number of lines in the input text */
-	// that should be recalculated after changing of borders
-	size_t	m_NumberOfLines;     
+    // УП,  ЗГЛ, УПВвод ...
+    Descriptors m_Type;
 
-	// УП,  ЗГЛ, УПВвод ... 
-	Descriptors m_Type;
+    /* Type of the upper Rubicon,  see Rubicon Type below */
+    RubiconEnum m_UpperRubiconType;
+    /* Type of the lower Rubicon,  ------ || ----------- */
+    RubiconEnum m_LowerRubiconType;
 
+    /* True, if the first letter of the CS is an uppercase letter */
+    bool m_bFirstUpper;
 
-	/* Type of the upper Rubicon,  see Rubicon Type below */
-	RubiconEnum		m_UpperRubiconType;
-	/* Type of the lower Rubicon,  ------ || ----------- */
-	RubiconEnum		m_LowerRubiconType;  
+    /* Number of  "," */
+    short m_CountFullStops;
 
+    // истина, если УП подчинена какому-то УП и примыкает к УП
+    // должна быть связь к чему-то
+    bool m_bConnected;
 
-	/* True, if the first letter of the CS is an uppercase letter */
-	bool   m_bFirstUpper;   
+    // contains  the number of the field of similarity
+    // For example all sentences that are finished  with comma...
+    // By default all CS are in Similar Field with Number 0.
+    int m_SimilarFieldNo;
 
-	/* Number of  "," */
-	short  m_CountFullStops;   
+    // the depth of Bullet for cases like "1.2.3 Some text. 1.2.4"
+    short m_BulletDepth;
 
-	// истина, если УП подчинена какому-то УП и примыкает к УП
-	// должна быть связь к чему-то
-	bool   m_bConnected;
+    // подсоединено ли данное УП по макросинтаксическим правилам или насильно, если уже ничего не осталось
+    bool m_bForceConnected;
 
-	// contains  the number of the field of similarity
-	// For example all sentences that are finished  with comma...
-	// By default all CS are in Similar Field with Number 0.
-	int    m_SimilarFieldNo;    
+    // The last delimiter that follow the bullet id. For example in  "1)" it is ")",
+    BulletLastDelimEnum m_BulletLastDelim;
 
-	// the depth of Bullet for cases like "1.2.3 Some text. 1.2.4"
-	short  m_BulletDepth;
+    CUsualLawDocumentDivision m_UsualLawDocumentDivision;
 
+    void SetEmpty()
+    {
+        m_GraFile = 0;
+        m_bFirstUpper = false;
+        m_HostNo = m_ParatNo = -1;
+        m_bConnected = false;
+        m_UpperRubiconType = m_LowerRubiconType = rUndef;
+        m_SimilarFieldNo = 0;
+        m_Type = CS_Undef;
+        m_bForceConnected = false;
+        m_BulletLastDelim = Other;
+    };
 
-	// подсоединено ли данное УП по макросинтаксическим правилам или насильно, если уже ничего не осталось
-	bool   m_bForceConnected;  
+    CConSent() { SetEmpty(); };
+    CConSent(const CGraphmatFile* _GraFile)
+    {
+        SetEmpty();
+        m_GraFile = _GraFile;
+    };
 
-	// The last delimiter that follow the bullet id. For example in  "1)" it is ")",
-	BulletLastDelimEnum  m_BulletLastDelim;
+    // the last and the first characters
+    char32_t LastChar() const { return GetUnit(m_HardGraphEndNo).GetLastChar(); };
+    char32_t FirstChar() const { return GetUnit(m_HardGraphStartNo).GetFirstChar(); };
+    const CGraLine& FirstUnit() const { return GetUnit(m_HardGraphStartNo); };
+    const CGraLine& LastUnit() const { return GetUnit(m_HardGraphEndNo); };
 
-	CUsualLawDocumentDivision m_UsualLawDocumentDivision;
+    bool IsGround() const { return m_StartNo != UnGroundNo; };
 
-	void SetEmpty ()
-	{
-		m_GraFile = 0;
-		m_bFirstUpper = false;
-		m_HostNo = m_ParatNo = -1;
-		m_bConnected  = false;
-		m_UpperRubiconType = m_LowerRubiconType = rUndef;
-		m_SimilarFieldNo = 0;
-		m_Type = CS_Undef;
-		m_bForceConnected = false;
-		m_BulletLastDelim = Other;
-	};
+    bool IsBullet() const;
+    bool IsParag() const;
+    bool IsSoft() const;
 
-	CConSent ()
-	{
-		SetEmpty();
-
-	};
-	CConSent (const CGraphmatFile* _GraFile)
-	{
-		SetEmpty();
-		m_GraFile = _GraFile;
-	};
-
-	// the last and the first characters
-	char32_t LastChar () const { return GetUnit(m_HardGraphEndNo).GetLastChar(); };
-	char32_t FirstChar ()	const { return GetUnit(m_HardGraphStartNo).GetFirstChar(); }; 
-	const CGraLine&     FirstUnit ()	 const { return GetUnit(m_HardGraphStartNo); };
-	const CGraLine&     LastUnit ()	const { return GetUnit(m_HardGraphEndNo); };
-
-	bool  IsGround() const {return m_StartNo != UnGroundNo;};
-
-	bool  IsBullet () const;
-	bool  IsParag  () const;
-	bool  IsSoft() const;
-
-
-
-	bool	SetUsualLawDocumentDivision ();
-	bool	InitBasicInformation ();
-	std::string  GetString() const;
-
-  
+    bool SetUsualLawDocumentDivision();
+    bool InitBasicInformation();
+    std::string GetString() const;
 };
-
 
 typedef std::vector<CConSent> CSList;
 

@@ -9,18 +9,21 @@
 #include <unordered_map>
 #include <map>
 
-enum NamingAlphabet {
+enum NamingAlphabet
+{
     naDefault = 0,
     naNational = 1,
     naLatin = 2
 };
 
-struct CPlugNounInfo {
+struct CPlugNounInfo
+{
     std::string m_Lemma;
     std::string m_GramCode;
 };
 
-struct CAgramtabLine {
+struct CAgramtabLine
+{
     explicit CAgramtabLine(size_t SourceLineNo);
 
     part_of_speech_t m_PartOfSpeech;
@@ -28,10 +31,10 @@ struct CAgramtabLine {
     size_t m_SourceLineNo;
 };
 
+typedef bool (*GrammemCompare)(const CAgramtabLine* l1, const CAgramtabLine* l2);
 
-typedef bool(*GrammemCompare)(const CAgramtabLine *l1, const CAgramtabLine *l2);
-
-class CAgramtab {
+class CAgramtab
+{
     std::unordered_map<std::string, part_of_speech_t> m_PartOfSpeechesHashMap;
     std::unordered_map<std::string, grammem_t> m_GrammemHashMap;
     CPlugNounInfo m_PlugNoun;
@@ -45,20 +48,19 @@ class CAgramtab {
 protected:
     bool m_bUseNationalConstants;
 
-    bool UseNational(NamingAlphabet na) const {
+    bool UseNational(NamingAlphabet na) const
+    {
         return (na == naDefault && m_bUseNationalConstants) || na == naNational;
     }
     std::string GetDefaultPath() const;
     virtual void InitLanguageSpecific(rapidjson::Document& doc) {};
 
 public:
-    
     MorphLanguageEnum m_Language;
 
     CAgramtab();
 
     virtual ~CAgramtab();
-
 
     virtual void LoadFromRegistry() = 0;
 
@@ -66,45 +68,43 @@ public:
 
     std::string GetGramtabPath() const;
 
-    virtual CAgramtabLine *&GetLine(size_t LineNo) = 0;
+    virtual CAgramtabLine*& GetLine(size_t LineNo) = 0;
 
-    virtual const CAgramtabLine *GetLine(size_t LineNo) const = 0;
+    virtual const CAgramtabLine* GetLine(size_t LineNo) const = 0;
 
     virtual size_t GetMaxGrmCount() const = 0;
 
-    virtual part_of_speech_t GetPartOfSpeechesCount() const {
+    virtual part_of_speech_t GetPartOfSpeechesCount() const
+    {
         throw std::runtime_error("unimplemented GetPartOfSpeechesCount=");
     };
 
-    const CPlugNounInfo& GetPlugNouInfo() const {
-        return m_PlugNoun;
-    }
+    const CPlugNounInfo& GetPlugNouInfo() const { return m_PlugNoun; }
 
     virtual const char* GetPartOfSpeechStr(part_of_speech_t i, NamingAlphabet na = naDefault) const = 0;
-    
+
     virtual const char* GetPartOfSpeechStrLong(part_of_speech_t i) const = 0;
 
     virtual grammem_t GetGrammemsCount() const = 0;
 
-    virtual const char *GetGrammemStr(size_t i, NamingAlphabet na=naDefault) const = 0;
+    virtual const char* GetGrammemStr(size_t i, NamingAlphabet na = naDefault) const = 0;
 
-    virtual size_t GramcodeToLineIndex(const char *s) const = 0;
+    virtual size_t GramcodeToLineIndex(const char* s) const = 0;
 
     virtual std::string LineIndexToGramcode(uint16_t i) const = 0;
 
-    virtual long GetClauseTypeByName(const char *TypeName) const = 0;
+    virtual long GetClauseTypeByName(const char* TypeName) const = 0;
 
-    virtual const char *GetClauseNameByType(long type) const = 0;
+    virtual const char* GetClauseNameByType(long type) const = 0;
 
-    virtual bool GleicheSubjectPredicate(const char *gram_code1, const char *gram_code2) const = 0;
+    virtual bool GleicheSubjectPredicate(const char* gram_code1, const char* gram_code2) const = 0;
 
-    virtual bool GleicheGenderNumber(const char *gram_code1, const char *gram_code2) const = 0;
+    virtual bool GleicheGenderNumber(const char* gram_code1, const char* gram_code2) const = 0;
 
-    virtual bool ProcessPOSAndGrammems(const char *tab_str, part_of_speech_t &PartOfSpeech, grammems_mask_t &grammems) const;
-    
-   
+    virtual bool ProcessPOSAndGrammems(const char* tab_str, part_of_speech_t& PartOfSpeech,
+                                       grammems_mask_t& grammems) const;
+
     virtual bool PartOfSpeechIsProductive(part_of_speech_t p) const = 0;
-
 
     /*
         IsStrongClauseRoot is a function which returns true iff part of speech this can occur only
@@ -143,64 +143,65 @@ public:
 
     virtual bool IsSynNoun(part_of_speech_mask_t poses, const std::string& lemma) const = 0;
 
-    virtual bool IsStandardParamAbbr(const char *WordStrUpper) const = 0;
+    virtual bool IsStandardParamAbbr(const char* WordStrUpper) const = 0;
 
-    virtual bool GleicheCase(const char *gram_code_noun, const char *gram_code_adj) const = 0;
+    virtual bool GleicheCase(const char* gram_code_noun, const char* gram_code_adj) const = 0;
 
-    virtual bool GleicheCaseNumber(const char *gram_code1, const char *gram_code2) const = 0;
+    virtual bool GleicheCaseNumber(const char* gram_code1, const char* gram_code2) const = 0;
 
-    virtual grammems_mask_t GleicheGenderNumberCase(const char *common_gram_code_noun, const char *gram_code_noun,
-                                                    const char *gram_code_adj) const = 0;
+    virtual grammems_mask_t GleicheGenderNumberCase(const char* common_gram_code_noun, const char* gram_code_noun,
+                                                    const char* gram_code_adj) const = 0;
 
-    bool
-    ProcessPOSAndGrammemsIfCan(const char *tab_str, part_of_speech_t *PartOfSpeech, grammems_mask_t *grammems) const;
+    bool ProcessPOSAndGrammemsIfCan(const char* tab_str, part_of_speech_t* PartOfSpeech,
+                                    grammems_mask_t* grammems) const;
 
-    bool FindGrammems(const char *gram_codes, grammems_mask_t grammems) const;
+    bool FindGrammems(const char* gram_codes, grammems_mask_t grammems) const;
 
     bool GetGramCodeByGrammemsAndPartofSpeechIfCan(part_of_speech_t Pos, grammems_mask_t grammems,
-                                                   std::string &gramcodes) const;
+                                                   std::string& gramcodes) const;
 
-    bool GetPartOfSpeechAndGrammems(const BYTE *AnCodes, part_of_speech_mask_t &Poses, grammems_mask_t &Grammems) const;
+    bool GetPartOfSpeechAndGrammems(const BYTE* AnCodes, part_of_speech_mask_t& Poses, grammems_mask_t& Grammems) const;
 
-    std::string GrammemsToStr(grammems_mask_t grammems, NamingAlphabet na=naDefault) const;
+    std::string GrammemsToStr(grammems_mask_t grammems, NamingAlphabet na = naDefault) const;
 
-    std::string GetTabStringByGramCode(const char *gram_code) const;
+    std::string GetTabStringByGramCode(const char* gram_code) const;
 
-    part_of_speech_t GetPartOfSpeech(const char *gram_code) const;
+    part_of_speech_t GetPartOfSpeech(const char* gram_code) const;
 
-    grammems_mask_t GetAllGrammems(const char *gram_code) const;
+    grammems_mask_t GetAllGrammems(const char* gram_code) const;
 
-    size_t GetSourceLineNo(const char *gram_code) const;
+    size_t GetSourceLineNo(const char* gram_code) const;
 
-    bool GetGrammems(const char *gram_code, grammems_mask_t &grammems) const;
+    bool GetGrammems(const char* gram_code, grammems_mask_t& grammems) const;
 
     std::string GetAllPossibleAncodes(part_of_speech_t pos, grammems_mask_t grammems) const;
 
     std::string GetAllGramCodes(part_of_speech_t pos, grammems_mask_t grammems, GrammemCompare CompareFunc) const;
 
-    grammems_mask_t Gleiche(GrammemCompare CompareFunc, const char *gram_codes1, const char *gram_codes2) const;
+    grammems_mask_t Gleiche(GrammemCompare CompareFunc, const char* gram_codes1, const char* gram_codes2) const;
 
     std::string GleicheAncode1(GrammemCompare CompareFunc, std::string gram_codes1, std::string gram_codes2) const;
 
     std::string UniqueGramCodes(std::string gram_codes) const;
 
-        bool CheckGramCode(const char *gram_code) const;
+    bool CheckGramCode(const char* gram_code) const;
 
-    virtual bool FilterNounNumeral(std::string &gcNoun, const std::string &gcNum, grammems_mask_t &grammems) const {
+    virtual bool FilterNounNumeral(std::string& gcNoun, const std::string& gcNum, grammems_mask_t& grammems) const
+    {
         assert(false);
         return false;
     };
 
-    virtual grammems_mask_t
-    ChangeGleicheAncode1(GrammemCompare, const std::string &, std::string &, const grammems_mask_t) const {
+    virtual grammems_mask_t ChangeGleicheAncode1(GrammemCompare, const std::string&, std::string&,
+                                                 const grammems_mask_t) const
+    {
         assert(false);
         return 0;
     };
 
-    part_of_speech_t GetPartOfSpeechByStr(const std::string &part_of_speech) const;
+    part_of_speech_t GetPartOfSpeechByStr(const std::string& part_of_speech) const;
 
     void SetUseNationalConstants(bool value);
 
     std::string GetFirstAncodeByPattern(const std::string& slf) const;
-
 };

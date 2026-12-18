@@ -8,7 +8,3 @@
 #include "GraphanDicts.h"
 #include "nlp_base/common/gra_descr.h"
 #include "algorithm"
-
-
-
-

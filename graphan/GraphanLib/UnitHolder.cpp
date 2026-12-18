@@ -3,380 +3,354 @@
 // ==========  Copyright by Alexey Sokirko (1996-2001)
 
 #include "StdGraph.h"
-#include  "UnitHolder.h"
-#include  "nlp_base/common/gra_descr.h"
-
-
+#include "UnitHolder.h"
+#include "nlp_base/common/gra_descr.h"
 
 //=======================================================
 //==========            CUnitHolder         =============
 //=======================================================
 CUnitHolder::CUnitHolder()
 {
-	m_Language  = morphRussian;
+    m_Language = morphRussian;
 };
 
-void CUnitHolder::SetState (size_t LB, size_t HB, uint16_t state) 
+void CUnitHolder::SetState(size_t LB, size_t HB, uint16_t state)
 {
-	for (size_t i=LB; i<HB; i++)
-		m_Tokens[i].AddStatus(state);
+    for (size_t i = LB; i < HB; i++)
+        m_Tokens[i].AddStatus(state);
 }
 
-bool  CUnitHolder::AreGrouped (size_t LB, size_t HB) const
+bool CUnitHolder::AreGrouped(size_t LB, size_t HB) const
 {
-	bool fl_res = true;
+    bool fl_res = true;
 
-	for (size_t i=LB; i<HB; i++)
-		fl_res = fl_res && m_Tokens[i].IsGrouped();
+    for (size_t i = LB; i < HB; i++)
+        fl_res = fl_res && m_Tokens[i].IsGrouped();
 
-	return fl_res;
+    return fl_res;
 }
 
-bool  CUnitHolder::HasGrouped (size_t LB, size_t HB) const
+bool CUnitHolder::HasGrouped(size_t LB, size_t HB) const
 {
-	for (size_t i=LB; i<HB; i++)
-		if (m_Tokens[i].IsGrouped())
-			return true;
+    for (size_t i = LB; i < HB; i++)
+        if (m_Tokens[i].IsGrouped())
+            return true;
 
-	return false;
+    return false;
 }
 
-bool  CUnitHolder::HasAbbreviation (size_t LB, size_t HB) const
+bool CUnitHolder::HasAbbreviation(size_t LB, size_t HB) const
 {
-	for (size_t i=LB; i<HB; i++)
-		if (m_Tokens[i].IsAbbreviation())
-			return true;
+    for (size_t i = LB; i < HB; i++)
+        if (m_Tokens[i].IsAbbreviation())
+            return true;
 
-	return false;
+    return false;
 }
 
-size_t CUnitHolder::PassSpace (size_t i, size_t HB) const
+size_t CUnitHolder::PassSpace(size_t i, size_t HB) const
 {
-	if (i >= HB) return HB;
-	for ( ; (i<HB)  && m_Tokens[i].IsSpace() ; i++);
-	return  i;
+    if (i >= HB)
+        return HB;
+    for (; (i < HB) && m_Tokens[i].IsSpace(); i++)
+        ;
+    return i;
 }
 
 size_t CUnitHolder::PPunctOrSoft(size_t i, size_t HB) const
 {
-	if (i >= HB) return HB;
-	for ( ; (i<HB)  && (HasDescr (i,OPun) || m_Tokens[i].IsSoft()) ; i++);
-	return  i;
+    if (i >= HB)
+        return HB;
+    for (; (i < HB) && (HasDescr(i, OPun) || m_Tokens[i].IsSoft()); i++)
+        ;
+    return i;
 };
 
 size_t CUnitHolder::PPunct(size_t i, size_t HB) const
 {
-	if (i >= HB) return HB;
-	for ( ; (i<HB)  && HasDescr (i,OPun) ; i++);
-	return  i;
+    if (i >= HB)
+        return HB;
+    for (; (i < HB) && HasDescr(i, OPun); i++)
+        ;
+    return i;
 };
 
-
-size_t CUnitHolder::FindSpace (size_t i, size_t HB) const
+size_t CUnitHolder::FindSpace(size_t i, size_t HB) const
 {
-	if (i >= HB) return HB;
-	for ( ; (i<HB)  && !m_Tokens[i].IsSpace() ; i++);
-	return  i;
+    if (i >= HB)
+        return HB;
+    for (; (i < HB) && !m_Tokens[i].IsSpace(); i++)
+        ;
+    return i;
 }
 
-
-size_t CUnitHolder::BSpace (size_t i, size_t LB) const
+size_t CUnitHolder::BSpace(size_t i, size_t LB) const
 {
-	if (i == 0) {
-		return 0;
-	}
-	i--;
-	for ( ; (i>LB) && m_Tokens[i].IsSpace(); i--);
+    if (i == 0)
+    {
+        return 0;
+    }
+    i--;
+    for (; (i > LB) && m_Tokens[i].IsSpace(); i--)
+        ;
 
-	return i;
+    return i;
 }
 
-size_t CUnitHolder::PSoft (size_t i, size_t HB) const
+size_t CUnitHolder::PSoft(size_t i, size_t HB) const
 {
-	if (i >= HB) return HB;
+    if (i >= HB)
+        return HB;
 
-	for ( ;(i<HB) && m_Tokens[i].IsSoft(); i++);
+    for (; (i < HB) && m_Tokens[i].IsSoft(); i++)
+        ;
 
-	return i;
+    return i;
 }
 
-size_t CUnitHolder::BSoft (size_t i) const
+size_t CUnitHolder::BSoft(size_t i) const
 {
-	if (i == 0) {
-		return 0;
-	}
+    if (i == 0)
+    {
+        return 0;
+    }
 
-	i--;
+    i--;
 
-	for ( ; (i>0) && m_Tokens[i].IsSoft(); i--);
+    for (; (i > 0) && m_Tokens[i].IsSoft(); i--)
+        ;
 
-	return i;
+    return i;
 }
 
-
-bool CUnitHolder::IsQuestionOrExclamationMarks (size_t i) const 
+bool CUnitHolder::IsQuestionOrExclamationMarks(size_t i) const
 {
-	return   (    (m_Tokens[i].GetTokenLength() > 0)
-				&& (      (m_Tokens[i].GetToken()[0] == '?')
-					||  (m_Tokens[i].GetToken()[0] == '!')
-					)
-			);
+    return ((m_Tokens[i].GetTokenLength() > 0) &&
+            ((m_Tokens[i].GetToken()[0] == '?') || (m_Tokens[i].GetToken()[0] == '!')));
 };
 
-		                    
-bool CUnitHolder::IsSentenceEndMark (size_t  i) const
+bool CUnitHolder::IsSentenceEndMark(size_t i) const
 {
-	return			IsOneFullStop(i) 
-				|| IsQuestionOrExclamationMarks(i)
-				|| ((m_Tokens[i].GetTokenLength() == 1)  &&  (m_Tokens[i].GetFirstChar() == U'…'))
-				|| (
-						(m_Tokens[i].GetTokenLength() >1)
-					&&  (m_Tokens[i].GetTokenLength() <6)
-					&&  (m_Tokens[i].GetToken()[0] ==  '.')
-				)
-				|| m_Tokens[i].IsTextAreaEnd();
+    return IsOneFullStop(i) || IsQuestionOrExclamationMarks(i) ||
+           ((m_Tokens[i].GetTokenLength() == 1) && (m_Tokens[i].GetFirstChar() == U'…')) ||
+           ((m_Tokens[i].GetTokenLength() > 1) && (m_Tokens[i].GetTokenLength() < 6) &&
+            (m_Tokens[i].GetToken()[0] == '.')) ||
+           m_Tokens[i].IsTextAreaEnd();
 };
 
-bool CUnitHolder::IsOneCloseQuotationMark (size_t i) const
+bool CUnitHolder::IsOneCloseQuotationMark(size_t i) const
 {
-	if (i == 0) return false;
-	char32_t z = m_Tokens[i].GetFirstChar();
-	return	(m_Tokens[i].GetTokenLength() == 1)
-		&&	(	( z == '"')
-			||	( z == U'»')
-			||	( z == U'”')
-			||	( z == U'“')  // the close quotation mark of „...“ (and the open one of “...”)
-		); 
+    if (i == 0)
+        return false;
+    char32_t z = m_Tokens[i].GetFirstChar();
+    return (m_Tokens[i].GetTokenLength() == 1) &&
+           ((z == '"') || (z == U'»') || (z == U'”') ||
+            (z == U'“') // the close quotation mark of „...“ (and the open one of “...”)
+           );
 };
 
-bool CUnitHolder::IsOneOpenQuotationMark (size_t i) const
+bool CUnitHolder::IsOneOpenQuotationMark(size_t i) const
 {
-	char32_t z = m_Tokens[i].GetFirstChar();
-	return     (m_Tokens[i].GetTokenLength() == 1)
-		&& (     (z == '"')
-			|| (z == U'«')
-			|| (z == U'„')
-			|| (z == U'“')  // the open quotation mark of “...” (and the close one of „...“)
-			); 
+    char32_t z = m_Tokens[i].GetFirstChar();
+    return (m_Tokens[i].GetTokenLength() == 1) &&
+           ((z == '"') || (z == U'«') || (z == U'„') ||
+            (z == U'“') // the open quotation mark of “...” (and the close one of „...“)
+           );
 };
 
-
-
-void CUnitHolder::SetDes(size_t x, Descriptors des)  
+void CUnitHolder::SetDes(size_t x, Descriptors des)
 {
-	m_Tokens[x].SetDes(des);
+    m_Tokens[x].SetDes(des);
 };
 
-bool CUnitHolder::HasDescr(size_t i, Descriptors descr)  const {
-	return m_Tokens[i].HasDes(descr); 
+bool CUnitHolder::HasDescr(size_t i, Descriptors descr) const
+{
+    return m_Tokens[i].HasDes(descr);
 }
-
-
-
-
-
 
 //  i - пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ  пїЅпїЅпїЅпїЅпїЅпїЅ.
 // пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ  пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ, пїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ
-// пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ. 
+// пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ.
 
-bool  CUnitHolder::EmptyLineBeforeGraph (size_t i, size_t HB) const
+bool CUnitHolder::EmptyLineBeforeGraph(size_t i, size_t HB) const
 {
-	if ((i == 0) || m_Tokens[i].IsSoft()) return false;
-	size_t k = BSpace (i, 0);
-	if (!m_Tokens[k].IsEOLN())  return false;
-    if (   (m_Tokens[k].GetTokenLength()>2)
-		|| (    (m_Tokens[k].GetTokenLength() == 2)
-		        && (m_Tokens[k].GetToken()[0] == '\n')
-		  	)
-	    ) return true; 
-	k--;
-	if ( k ==  0 ) return false;
-	k = BSpace (k + 1, 0); 
-	return m_Tokens[k].IsEOLN();
+    if ((i == 0) || m_Tokens[i].IsSoft())
+        return false;
+    size_t k = BSpace(i, 0);
+    if (!m_Tokens[k].IsEOLN())
+        return false;
+    if ((m_Tokens[k].GetTokenLength() > 2) ||
+        ((m_Tokens[k].GetTokenLength() == 2) && (m_Tokens[k].GetToken()[0] == '\n')))
+        return true;
+    k--;
+    if (k == 0)
+        return false;
+    k = BSpace(k + 1, 0);
+    return m_Tokens[k].IsEOLN();
 };
-
 
 void CUnitHolder::FreeTable()
 {
-	m_Tokens.clear();
+    m_Tokens.clear();
 }
 
-
-const std::string&  CUnitHolder::GetToken(uint32_t LineNo) const 
+const std::string& CUnitHolder::GetToken(uint32_t LineNo) const
 {
-	return m_Tokens[LineNo].GetToken();
+    return m_Tokens[LineNo].GetToken();
 };
 
-const std::string&  CUnitHolder::GetUpperString(uint32_t LineNo) const
+const std::string& CUnitHolder::GetUpperString(uint32_t LineNo) const
 {
-	return m_Tokens[LineNo].GetTokenUpper();
+    return m_Tokens[LineNo].GetTokenUpper();
 };
 
-	
-size_t	CUnitHolder::GetTokensCount() const 
+size_t CUnitHolder::GetTokensCount() const
 {
-	return m_Tokens.size();
+    return m_Tokens.size();
 }
 
-uint32_t	CUnitHolder::GetTokenInputOffset(uint32_t LineNo) const 
+uint32_t CUnitHolder::GetTokenInputOffset(uint32_t LineNo) const
 {
-	return GetUnits()[LineNo].GetInputOffset(); 
+    return GetUnits()[LineNo].GetInputOffset();
 }
 
-BYTE	CUnitHolder::GetTokenLength(uint32_t LineNo) const 
-{	
-	return GetUnits()[LineNo].GetTokenLength(); 
+BYTE CUnitHolder::GetTokenLength(uint32_t LineNo) const
+{
+    return GetUnits()[LineNo].GetTokenLength();
 };
 
-
-void	CUnitHolder::InitInputText(const std::string& utfString)
+void CUnitHolder::InitInputText(const std::string& utfString)
 {
-	m_InputText = utf8_to_u32(utfString);
+    m_InputText = utf8_to_u32(utfString);
 
-	// the offsets of the graphematical lines are uint32_t; the limit only protects the memory
-	// (several dozens of bytes per token)
-	if (m_InputText.length() > 0x10000000)
-	{
-		throw CExpc("Graphan cannot process files larger than 256 MB");
-	};
+    // the offsets of the graphematical lines are uint32_t; the limit only protects the memory
+    // (several dozens of bytes per token)
+    if (m_InputText.length() > 0x10000000)
+    {
+        throw CExpc("Graphan cannot process files larger than 256 MB");
+    };
 
-	// to process it as a null-terminated string
-	std::replace(m_InputText.begin(), m_InputText.end(), U'\x0', U'\x1');
+    // to process it as a null-terminated string
+    std::replace(m_InputText.begin(), m_InputText.end(), U'\x0', U'\x1');
 };
 
-
-void	CUnitHolder::ClearInputBuffer()
+void CUnitHolder::ClearInputBuffer()
 {
-	m_InputText.clear();
+    m_InputText.clear();
 }
 
-void	CUnitHolder::DeleteDescr(size_t LineNo, Descriptors d)
+void CUnitHolder::DeleteDescr(size_t LineNo, Descriptors d)
 {
-	m_Tokens[LineNo].DelDes(d);
+    m_Tokens[LineNo].DelDes(d);
 };
 
-
-CGraLine& CUnitHolder::GetUnit(size_t UnitNo) 
-{ 
-	return m_Tokens[UnitNo]; 
+CGraLine& CUnitHolder::GetUnit(size_t UnitNo)
+{
+    return m_Tokens[UnitNo];
 };
-
 
 const std::vector<CGraLine>& CUnitHolder::GetUnits() const
-{ 
-	
-	return m_Tokens; 
-};
-
-void	CUnitHolder::ClearPairDescriptors(size_t start_token_no, size_t end_token_no)
 {
-	for (size_t t=start_token_no; t<end_token_no; t++)
-		for (uint8_t des=0; des<64; des++)
-			if (des != OSentEnd && HasDescr(t, (Descriptors)des)) {
-			if (IsFirstMemberOfPairDesciptor((Descriptors)des))
-			{
-				Descriptors dual_descr = GetSecondMemberByTheFirst((Descriptors)des);
-				size_t i=t;
-				for (; i<t+20; i++)
-					if (HasDescr(i, dual_descr))
-					{
-						DeleteDescr(i,dual_descr);
-						break;
-					};
-				//  we should find the dual descriptor in this range
-				assert (i < t+20);
-					DeleteDescr(t,(Descriptors)des);
-			}
-			else
-				if (IsSecondMemberOfPairDesciptor((Descriptors)des))
-				{
-					Descriptors dual_descr = GetFirstMemberByTheSecond((Descriptors)des);
-					int i=t;
-					for (; i>t-20; i--)
-						if (HasDescr(i, dual_descr))
-						{
-							DeleteDescr(i,dual_descr);
-							break;
-						};
-					//  we should find the dual descriptor in this range
-					assert (i > t-20);
-					DeleteDescr(t,(Descriptors)des);
-				};
-			}
 
-		
-
+    return m_Tokens;
 };
 
+void CUnitHolder::ClearPairDescriptors(size_t start_token_no, size_t end_token_no)
+{
+    for (size_t t = start_token_no; t < end_token_no; t++)
+        for (uint8_t des = 0; des < 64; des++)
+            if (des != OSentEnd && HasDescr(t, (Descriptors)des))
+            {
+                if (IsFirstMemberOfPairDesciptor((Descriptors)des))
+                {
+                    Descriptors dual_descr = GetSecondMemberByTheFirst((Descriptors)des);
+                    size_t i = t;
+                    for (; i < t + 20; i++)
+                        if (HasDescr(i, dual_descr))
+                        {
+                            DeleteDescr(i, dual_descr);
+                            break;
+                        };
+                    //  we should find the dual descriptor in this range
+                    assert(i < t + 20);
+                    DeleteDescr(t, (Descriptors)des);
+                }
+                else if (IsSecondMemberOfPairDesciptor((Descriptors)des))
+                {
+                    Descriptors dual_descr = GetFirstMemberByTheSecond((Descriptors)des);
+                    int i = t;
+                    for (; i > t - 20; i--)
+                        if (HasDescr(i, dual_descr))
+                        {
+                            DeleteDescr(i, dual_descr);
+                            break;
+                        };
+                    //  we should find the dual descriptor in this range
+                    assert(i > t - 20);
+                    DeleteDescr(t, (Descriptors)des);
+                };
+            }
+};
 
 /*
  all descriptors which end a text period like a sentence or a paragraph
 */
 static bool IsEndTextPeriodDescriptor(Descriptors d)
 {
-	return     (d == CS_Undef)
-		|| (d == CS_Simple)
-		|| (d == CS_Parent)
-		|| (d == CS_Quasi)
-		|| (d == CS_Heading)
-		|| (d == CS_Explan)
-		|| (d == OSentEnd);
+    return (d == CS_Undef) || (d == CS_Simple) || (d == CS_Parent) || (d == CS_Quasi) || (d == CS_Heading) ||
+           (d == CS_Explan) || (d == OSentEnd);
 };
 
-
-void	CUnitHolder::MakeOneWord(size_t start_token_no, size_t end_token_no)
+void CUnitHolder::MakeOneWord(size_t start_token_no, size_t end_token_no)
 {
-	if (start_token_no+1 == end_token_no) return;
+    if (start_token_no + 1 == end_token_no)
+        return;
 
-	//  delete all pair descriptors which intersects with [start_token_no,end_token_no)
-	ClearPairDescriptors(start_token_no, end_token_no);
+    //  delete all pair descriptors which intersects with [start_token_no,end_token_no)
+    ClearPairDescriptors(start_token_no, end_token_no);
 
-	//  move "end of sentence" descriptors from all lines of [start_token_no,end_token_no) to start_token_no
-	for (size_t t=start_token_no + 1; t<end_token_no; t++)
-		for (size_t i=0; i<64; i++)
-			if	(		IsEndTextPeriodDescriptor((Descriptors)i) 
-					&&	HasDescr(t, (Descriptors)i)
-				)
-			SetDes(start_token_no, (Descriptors)i);
+    //  move "end of sentence" descriptors from all lines of [start_token_no,end_token_no) to start_token_no
+    for (size_t t = start_token_no + 1; t < end_token_no; t++)
+        for (size_t i = 0; i < 64; i++)
+            if (IsEndTextPeriodDescriptor((Descriptors)i) && HasDescr(t, (Descriptors)i))
+                SetDes(start_token_no, (Descriptors)i);
 
-	//  add all hard lines to the first line, counting all spaces  in order to maintain the file offsets
-	size_t spaces_len = 0;
-	for (size_t t=start_token_no + 1; t<end_token_no; t++)
-	{
-		if (!m_Tokens[t].IsSoft())
-		{
-			GetUnit(start_token_no).AppendToken(m_Tokens[t]);
-		}
-		else {
-			spaces_len += m_Tokens[t].GetTokenLength();
-		}
-	};
+    //  add all hard lines to the first line, counting all spaces  in order to maintain the file offsets
+    size_t spaces_len = 0;
+    for (size_t t = start_token_no + 1; t < end_token_no; t++)
+    {
+        if (!m_Tokens[t].IsSoft())
+        {
+            GetUnit(start_token_no).AppendToken(m_Tokens[t]);
+        }
+        else
+        {
+            spaces_len += m_Tokens[t].GetTokenLength();
+        }
+    };
 
-
-	//  if some spaces were found in (start_token_no, end_token_no)
-	// then fill line start_token_no+1 with the spaces
-	if (spaces_len > 0)
-	{
-		m_Tokens[start_token_no + 1].MakeSpaces(spaces_len);
-		GetUnit(start_token_no + 1).SetOborot(-1, false);
-		m_Tokens.erase(m_Tokens.begin() + start_token_no + 2, m_Tokens.begin() + end_token_no);
-	}
-	else
-	{
-		m_Tokens.erase(m_Tokens.begin() + start_token_no + 1, m_Tokens.begin() + end_token_no);
-	}
-	GetUnit(start_token_no).DelDes(ORoman); // c++
+    //  if some spaces were found in (start_token_no, end_token_no)
+    // then fill line start_token_no+1 with the spaces
+    if (spaces_len > 0)
+    {
+        m_Tokens[start_token_no + 1].MakeSpaces(spaces_len);
+        GetUnit(start_token_no + 1).SetOborot(-1, false);
+        m_Tokens.erase(m_Tokens.begin() + start_token_no + 2, m_Tokens.begin() + end_token_no);
+    }
+    else
+    {
+        m_Tokens.erase(m_Tokens.begin() + start_token_no + 1, m_Tokens.begin() + end_token_no);
+    }
+    GetUnit(start_token_no).DelDes(ORoman); // c++
 };
-
 
 bool CUnitHolder::IsOneFullStop(size_t i) const
 {
-	return (GetUnits()[i].GetTokenLength() == 1) && (GetUnits()[i].GetToken()[0] == '.');
+    return (GetUnits()[i].GetTokenLength() == 1) && (GetUnits()[i].GetToken()[0] == '.');
 };
 
 uint32_t CUnitHolder::GetPageNumber(size_t line_no) const
 {
-	auto it = m_PageNumbers.find(m_Tokens[line_no].GetInputOffset());
-	return it == m_PageNumbers.end() ? UnknownPageNumber : it->second;
+    auto it = m_PageNumbers.find(m_Tokens[line_no].GetInputOffset());
+    return it == m_PageNumbers.end() ? UnknownPageNumber : it->second;
 }

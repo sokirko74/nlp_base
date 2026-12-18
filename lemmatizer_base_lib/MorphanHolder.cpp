@@ -10,38 +10,39 @@
 
 CMorphanHolder::CMorphanHolder()
 {
-	m_pLemmatizer = 0;
-	m_pGramTab = 0;
+    m_pLemmatizer = 0;
+    m_pGramTab = 0;
     m_bLoaded = true;
 };
 
 CMorphanHolder::~CMorphanHolder()
 {
-	DeleteProcessors();
+    DeleteProcessors();
 };
 
 void CMorphanHolder::DeleteProcessors()
 {
-	if (m_pLemmatizer) 
-	{
-		delete m_pLemmatizer;
-		m_pLemmatizer = 0;
-	}
-	if (m_pGramTab)
-	{
-		delete m_pGramTab;
-		m_pGramTab = 0;
-	}
-
+    if (m_pLemmatizer)
+    {
+        delete m_pLemmatizer;
+        m_pLemmatizer = 0;
+    }
+    if (m_pGramTab)
+    {
+        delete m_pGramTab;
+        m_pGramTab = 0;
+    }
 };
 
 void CMorphanHolder::LoadOnlyGramtab(MorphLanguageEnum langua, std::string custom_folder)
 {
     m_bLoaded = true;
-    switch (langua) {
+    switch (langua)
+    {
     case morphRussian:
     case morphFioDisclosures:
-        m_pGramTab = new CRusGramTab;;
+        m_pGramTab = new CRusGramTab;
+        ;
         break;
     case morphGerman:
         m_pGramTab = new CGerGramTab;
@@ -53,17 +54,20 @@ void CMorphanHolder::LoadOnlyGramtab(MorphLanguageEnum langua, std::string custo
         throw CExpc("unsupported language");
     }
 
-    if (custom_folder.empty()) {
+    if (custom_folder.empty())
+    {
         m_pGramTab->LoadFromRegistry();
     }
-    else {
+    else
+    {
         m_pGramTab->ReadFromFolder(custom_folder);
     }
 }
 
 void CMorphanHolder::LoadOnlyLemmatizer(MorphLanguageEnum langua, std::string custom_folder)
 {
-    switch (langua) {
+    switch (langua)
+    {
     case morphRussian:
         m_pLemmatizer = new CLemmatizerRussian;
         break;
@@ -79,10 +83,12 @@ void CMorphanHolder::LoadOnlyLemmatizer(MorphLanguageEnum langua, std::string cu
     default:
         throw CExpc("unsupported language");
     }
-    if (custom_folder.empty()) {
+    if (custom_folder.empty())
+    {
         m_pLemmatizer->LoadDictionariesRegistry();
     }
-    else {
+    else
+    {
         m_pLemmatizer->LoadDictionariesFromPath(custom_folder);
     }
 }
@@ -95,21 +101,25 @@ void CMorphanHolder::LoadMorphology(MorphLanguageEnum langua, std::string custom
 }
 
 bool CMorphanHolder::CreateParadigmCollection(bool bNorm, const std::string& word_utf8, bool capital,
-        bool bUsePrediction, std::vector<CFormInfo>& paradigms) const {
+                                              bool bUsePrediction, std::vector<CFormInfo>& paradigms) const
+{
     paradigms.clear();
     std::string s8;
-    if (!convert_from_utf8_strict(word_utf8, m_CurrentLanguage, s8)) {
+    if (!convert_from_utf8_strict(word_utf8, m_CurrentLanguage, s8))
+    {
         return false;
     }
     return m_pLemmatizer->CreateParadigmCollectionS8(bNorm, s8, capital, bUsePrediction, paradigms);
 }
 
-DwordVector CMorphanHolder::_GetLemmaIds(bool bNorm, std::string& word_str, bool capital, bool bUsePrediction) const {
+DwordVector CMorphanHolder::_GetLemmaIds(bool bNorm, std::string& word_str, bool capital, bool bUsePrediction) const
+{
     DwordVector ids;
 
-    std::vector<CFormInfo > ParadigmCollection;
+    std::vector<CFormInfo> ParadigmCollection;
     std::string s8;
-    if (!convert_from_utf8_strict(word_str, m_CurrentLanguage, s8)) {
+    if (!convert_from_utf8_strict(word_str, m_CurrentLanguage, s8))
+    {
         return ids; // a character that is not in the code page of the morphology
     }
     if (!m_pLemmatizer->CreateParadigmCollectionS8(bNorm, s8, capital, bUsePrediction, ParadigmCollection))
@@ -118,13 +128,13 @@ DwordVector CMorphanHolder::_GetLemmaIds(bool bNorm, std::string& word_str, bool
     }
     for (auto& p : ParadigmCollection)
     {
-        if (p.m_bFound || bUsePrediction) {
+        if (p.m_bFound || bUsePrediction)
+        {
             ids.push_back(p.GetParadigmId());
         }
     }
     return ids;
 }
-
 
 DwordVector CMorphanHolder::GetLemmaIds(std::string lemma, bool is_capital) const
 {
@@ -137,7 +147,6 @@ DwordVector CMorphanHolder::GetLemmaIds(std::string lemma) const
     return _GetLemmaIds(true, lemma, is_capital, false);
 }
 
-
 DwordVector CMorphanHolder::GetWordFormIds(std::string word_form) const
 {
     return _GetLemmaIds(false, word_form, false, false);
@@ -145,155 +154,161 @@ DwordVector CMorphanHolder::GetWordFormIds(std::string word_form) const
 
 std::string CMorphanHolder::id_to_string(long id) const
 {
-	
-	CFormInfo Res;
-	if (!m_pLemmatizer->CreateParadigmFromID(id, Res))
-		throw CExpc (Format( "cannot get lemma  by id %i", id));
-	return convert_to_utf8(Res.GetWordFormS8(0), m_CurrentLanguage);
+
+    CFormInfo Res;
+    if (!m_pLemmatizer->CreateParadigmFromID(id, Res))
+        throw CExpc(Format("cannot get lemma  by id %i", id));
+    return convert_to_utf8(Res.GetWordFormS8(0), m_CurrentLanguage);
 }
 
-
-
-std::string CMorphanHolder::GetGrammems(const char* tab_str) const {
-	uint64_t G;
-	m_pGramTab->GetGrammems(tab_str, G);
-	std::string s = m_pGramTab->GrammemsToStr(G);
-	if (!s.empty() && (s[s.length() - 1] == ','))
-		s.erase(s.length() - 1);
-	return s;
+std::string CMorphanHolder::GetGrammems(const char* tab_str) const
+{
+    uint64_t G;
+    m_pGramTab->GetGrammems(tab_str, G);
+    std::string s = m_pGramTab->GrammemsToStr(G);
+    if (!s.empty() && (s[s.length() - 1] == ','))
+        s.erase(s.length() - 1);
+    return s;
 }
 
 std::string CMorphanHolder::PrintMorphInfo(std::string Form, bool printIds, bool printForms, bool sortParadigms) const
 {
     std::string word_s8 = convert_from_utf8(Form.c_str(), m_CurrentLanguage);
-	bool bCapital = is_upper_alpha((BYTE)word_s8[0], m_CurrentLanguage);
+    bool bCapital = is_upper_alpha((BYTE)word_s8[0], m_CurrentLanguage);
 
-	std::vector<CFormInfo> Paradigms;
-	m_pLemmatizer->CreateParadigmCollectionS8(false, word_s8, bCapital, true, Paradigms);
+    std::vector<CFormInfo> Paradigms;
+    m_pLemmatizer->CreateParadigmCollectionS8(false, word_s8, bCapital, true, Paradigms);
 
-	std::vector<std::string> Results;
-	for (auto& f : Paradigms) {
+    std::vector<std::string> Results;
+    for (auto& f : Paradigms)
+    {
         std::ostringstream ss;
-		ss << (f.m_bFound ? "+" : "-") << " ";
-		ss <<  f.GetWordForm(0) << " ";
+        ss << (f.m_bFound ? "+" : "-") << " ";
+        ss << f.GetWordForm(0) << " ";
 
-		{
-			std::string GramCodes = f.GetSrcAncode();
-			BYTE PartOfSpeech = m_pGramTab->GetPartOfSpeech(GramCodes.c_str());
-			ss << m_pGramTab->GetPartOfSpeechStr(PartOfSpeech) << " ";
+        {
+            std::string GramCodes = f.GetSrcAncode();
+            BYTE PartOfSpeech = m_pGramTab->GetPartOfSpeech(GramCodes.c_str());
+            ss << m_pGramTab->GetPartOfSpeechStr(PartOfSpeech) << " ";
 
-			auto type = f.GetCommonAncode();
-			ss << (type.empty() ? "" : GetGrammems(type.c_str())) << " ";
+            auto type = f.GetCommonAncode();
+            ss << (type.empty() ? "" : GetGrammems(type.c_str())) << " ";
 
-			for (long i = 0; i < GramCodes.length(); i += 2) {
-				if (i > 0)
-					ss << ";";
-				ss << GetGrammems(GramCodes.c_str() + i);
-			}
+            for (long i = 0; i < GramCodes.length(); i += 2)
+            {
+                if (i > 0)
+                    ss << ";";
+                ss << GetGrammems(GramCodes.c_str() + i);
+            }
+        }
 
-		}
+        if (printIds)
+            ss << " " << f.GetParadigmId();
 
-		if (printIds)
-			ss << " " << f.GetParadigmId();
-
-		BYTE Accent = f.GetSrcAccentedVowel();
-        if (Accent != UnknownAccent) {
+        BYTE Accent = f.GetSrcAccentedVowel();
+        if (Accent != UnknownAccent)
+        {
             auto af = word_s8.substr(0, Accent + 1) + "'" + word_s8.substr(Accent + 1);
             ss << " " << convert_to_utf8(af, m_CurrentLanguage);
         }
 
-		if (printForms) {
-			ss << " ";
-			for (int k = 0; k < f.GetCount(); k++) {
-				if (k > 0)
-					ss << ",";
-				ss << f.GetWordForm(k);
-			};
-		};
-		Results.push_back(ss.str());
-	};
+        if (printForms)
+        {
+            ss << " ";
+            for (int k = 0; k < f.GetCount(); k++)
+            {
+                if (k > 0)
+                    ss << ",";
+                ss << f.GetWordForm(k);
+            };
+        };
+        Results.push_back(ss.str());
+    };
 
-	if (sortParadigms) {
-		std::sort(Results.begin(), Results.end());
-	};
-	std::string result;
-	for (int i = 0; i < Results.size(); i++) {
-		if (i > 0)
-			result += "\t";
-		result += Results[i] + "\n";
-	}
-	return result;
+    if (sortParadigms)
+    {
+        std::sort(Results.begin(), Results.end());
+    };
+    std::string result;
+    for (int i = 0; i < Results.size(); i++)
+    {
+        if (i > 0)
+            result += "\t";
+        result += Results[i] + "\n";
+    }
+    return result;
 };
 
-void CMorphanHolder::_GetParadigmCollection(const CLemmatizer* lemmatizer, std::string WordForm, std::vector<CFormInfo>& paradigms) {
+void CMorphanHolder::_GetParadigmCollection(const CLemmatizer* lemmatizer, std::string WordForm,
+                                            std::vector<CFormInfo>& paradigms)
+{
     paradigms.clear();
-	if (WordForm.empty())	{
-		return;
-	};
+    if (WordForm.empty())
+    {
+        return;
+    };
 
-    if (lemmatizer == nullptr) {
+    if (lemmatizer == nullptr)
+    {
         throw CExpc("lemmatizer is null in _GetParadigmCollection");
     }
 
-	lemmatizer->CreateParadigmCollectionS8(false,WordForm,
-                                is_upper_alpha((unsigned char)WordForm[0], lemmatizer->GetLanguage()),
-                             true,
-        paradigms);
+    lemmatizer->CreateParadigmCollectionS8(
+        false, WordForm, is_upper_alpha((unsigned char)WordForm[0], lemmatizer->GetLanguage()), true, paradigms);
 };
 
-bool CMorphanHolder::IsInDictionary(std::string w) const {
+bool CMorphanHolder::IsInDictionary(std::string w) const
+{
     std::string s = convert_from_utf8(w.c_str(), m_pLemmatizer->GetLanguage());
     return m_pLemmatizer->IsInDictionaryS8(s, true);
 }
 
 const int ParagigmGroupsCount = 45;
-const std::string ParagigmGroups[ParagigmGroupsCount] = {
-        "П ед,мр",
-        "П ед,жр",
-        "П ед,ср",
-        "П мн",
-        "П сравн",
-        "С ед",
-        "С мн",
-        "Г нст",
-        "Г прш",
-        "Г буд",
-        "Г пвл",
-        "ПРИЧАСТИЕ нст,мр,стр",
-        "ПРИЧАСТИЕ нст,жр,стр",
-        "ПРИЧАСТИЕ нст,ср,стр",
-        "ПРИЧАСТИЕ нст,мн,стр",
-        "ПРИЧАСТИЕ прш,мр,стр",
-        "ПРИЧАСТИЕ прш,жр,стр",
-        "ПРИЧАСТИЕ прш,ср,стр",
-        "ПРИЧАСТИЕ прш,мн,стр",
-        "ПРИЧАСТИЕ нст,мр,дст",
-        "ПРИЧАСТИЕ нст,жр,дст",
-        "ПРИЧАСТИЕ нст,ср,дст",
-        "ПРИЧАСТИЕ нст,мн,дст",
-        "ПРИЧАСТИЕ прш,мр,дст",
-        "ПРИЧАСТИЕ прш,жр,дст",
-        "ПРИЧАСТИЕ прш,ср,дст",
-        "ПРИЧАСТИЕ прш,мн,дст",
-        "ЧИСЛ мр",
-        "ЧИСЛ жр",
-        "ЧИСЛ ср",
-        "ЧИСЛ-П ед,мр",
-        "ЧИСЛ-П ед,жр",
-        "ЧИСЛ-П ед,ср",
-        "ЧИСЛ-П мн",
-        "МС-П ед,мр",
-        "МС-П ед,жр",
-        "МС-П ед,ср",
-        "МС-П мн",
-        "МС ед",
-        "МС мн",
-        "МС ед,мр",
-        "МС ед,жр",
-        "МС ед,ср",
-        "VBE sg",
-        "VBE pl"
-};
+const std::string ParagigmGroups[ParagigmGroupsCount] = {"П ед,мр",
+                                                         "П ед,жр",
+                                                         "П ед,ср",
+                                                         "П мн",
+                                                         "П сравн",
+                                                         "С ед",
+                                                         "С мн",
+                                                         "Г нст",
+                                                         "Г прш",
+                                                         "Г буд",
+                                                         "Г пвл",
+                                                         "ПРИЧАСТИЕ нст,мр,стр",
+                                                         "ПРИЧАСТИЕ нст,жр,стр",
+                                                         "ПРИЧАСТИЕ нст,ср,стр",
+                                                         "ПРИЧАСТИЕ нст,мн,стр",
+                                                         "ПРИЧАСТИЕ прш,мр,стр",
+                                                         "ПРИЧАСТИЕ прш,жр,стр",
+                                                         "ПРИЧАСТИЕ прш,ср,стр",
+                                                         "ПРИЧАСТИЕ прш,мн,стр",
+                                                         "ПРИЧАСТИЕ нст,мр,дст",
+                                                         "ПРИЧАСТИЕ нст,жр,дст",
+                                                         "ПРИЧАСТИЕ нст,ср,дст",
+                                                         "ПРИЧАСТИЕ нст,мн,дст",
+                                                         "ПРИЧАСТИЕ прш,мр,дст",
+                                                         "ПРИЧАСТИЕ прш,жр,дст",
+                                                         "ПРИЧАСТИЕ прш,ср,дст",
+                                                         "ПРИЧАСТИЕ прш,мн,дст",
+                                                         "ЧИСЛ мр",
+                                                         "ЧИСЛ жр",
+                                                         "ЧИСЛ ср",
+                                                         "ЧИСЛ-П ед,мр",
+                                                         "ЧИСЛ-П ед,жр",
+                                                         "ЧИСЛ-П ед,ср",
+                                                         "ЧИСЛ-П мн",
+                                                         "МС-П ед,мр",
+                                                         "МС-П ед,жр",
+                                                         "МС-П ед,ср",
+                                                         "МС-П мн",
+                                                         "МС ед",
+                                                         "МС мн",
+                                                         "МС ед,мр",
+                                                         "МС ед,жр",
+                                                         "МС ед,ср",
+                                                         "VBE sg",
+                                                         "VBE pl"};
 
 struct CFormAndGrammems
 {
@@ -302,16 +317,15 @@ struct CFormAndGrammems
     part_of_speech_t m_PartOfSpeech;
     grammems_mask_t m_Grammems;
 
-    int get_sort_key() const {
-        if (m_Langua == morphRussian && m_PartOfSpeech == INFINITIVE) {
+    int get_sort_key() const
+    {
+        if (m_Langua == morphRussian && m_PartOfSpeech == INFINITIVE)
+        {
             return -1;
         }
         return m_PartOfSpeech;
     }
-    bool operator<(const CFormAndGrammems &X) const
-    {
-        return get_sort_key() < X.get_sort_key();
-    };
+    bool operator<(const CFormAndGrammems& X) const { return get_sort_key() < X.get_sort_key(); };
 };
 
 struct CFormGroup
@@ -320,8 +334,7 @@ struct CFormGroup
     std::vector<int> m_FormNos;
 };
 
-
-std::string& TrimCommaRight(std::string &str)
+std::string& TrimCommaRight(std::string& str)
 {
     if (str.empty())
         return str;
@@ -330,9 +343,9 @@ std::string& TrimCommaRight(std::string &str)
     return str;
 };
 
-std::string GetGramInfoStr(std::string GramInfo, const CMorphanHolder *Holder)
+std::string GetGramInfoStr(std::string GramInfo, const CMorphanHolder* Holder)
 {
-    const CAgramtab *pGramtab = Holder->m_pGramTab;
+    const CAgramtab* pGramtab = Holder->m_pGramTab;
     assert(!GramInfo.empty());
     int POS = pGramtab->GetPartOfSpeech(GramInfo.c_str());
     std::string Result;
@@ -344,12 +357,13 @@ std::string GetGramInfoStr(std::string GramInfo, const CMorphanHolder *Holder)
     return Result;
 };
 
-std::vector<CFormGroup> GetParadigmGroupedLikeInTextbook(const std::vector<CFormAndGrammems> &Forms, const CMorphanHolder *Holder, grammems_mask_t &CommonGrammems)
+std::vector<CFormGroup> GetParadigmGroupedLikeInTextbook(const std::vector<CFormAndGrammems>& Forms,
+                                                         const CMorphanHolder* Holder, grammems_mask_t& CommonGrammems)
 {
     std::vector<CFormGroup> Results;
     std::vector<bool> IncludedVector;
     int i = 0;
-    const CAgramtab *pGramtab = Holder->m_pGramTab;
+    const CAgramtab* pGramtab = Holder->m_pGramTab;
 
     for (; i < Forms.size(); i++)
         IncludedVector.push_back(false);
@@ -391,28 +405,32 @@ std::vector<CFormGroup> GetParadigmGroupedLikeInTextbook(const std::vector<CForm
         Results.push_back(LastGroup);
 
     CommonGrammems = GetMaxQWORD();
-    for (const auto& f : Forms) {
+    for (const auto& f : Forms)
+    {
         CommonGrammems &= f.m_Grammems;
     }
 
     return Results;
 };
 
-std::vector<CFormGroup> BuildInterfaceParadigmPart(const CMorphanHolder *Holder, const std::vector<CFormAndGrammems> FormAndGrammems, int &FormNo, grammems_mask_t &commonGrammems)
+std::vector<CFormGroup> BuildInterfaceParadigmPart(const CMorphanHolder* Holder,
+                                                   const std::vector<CFormAndGrammems> FormAndGrammems, int& FormNo,
+                                                   grammems_mask_t& commonGrammems)
 {
     int EndFormNo = FormNo + 1;
     for (; EndFormNo < FormAndGrammems.size(); EndFormNo++)
         if (FormAndGrammems[FormNo].m_PartOfSpeech != FormAndGrammems[EndFormNo].m_PartOfSpeech)
             break;
     std::vector<CFormAndGrammems> FormAndGrammemsPart;
-    FormAndGrammemsPart.insert(FormAndGrammemsPart.begin(), FormAndGrammems.begin() + FormNo, FormAndGrammems.begin() + EndFormNo);
+    FormAndGrammemsPart.insert(FormAndGrammemsPart.begin(), FormAndGrammems.begin() + FormNo,
+                               FormAndGrammems.begin() + EndFormNo);
     FormNo = EndFormNo;
     return GetParadigmGroupedLikeInTextbook(FormAndGrammemsPart, Holder, commonGrammems);
 };
 
-std::vector<CFormAndGrammems> BuildFormAndGrammems(const CMorphanHolder *Holder, const CFormInfo *piParadigm)
+std::vector<CFormAndGrammems> BuildFormAndGrammems(const CMorphanHolder* Holder, const CFormInfo* piParadigm)
 {
-    const CAgramtab *pGramtab = Holder->m_pGramTab;
+    const CAgramtab* pGramtab = Holder->m_pGramTab;
     // получаем все формы и граммемы в массив FormAndGrammems
     std::vector<CFormAndGrammems> FormAndGrammems;
     for (int j = 0; j < piParadigm->GetCount(); j++)
@@ -424,8 +442,9 @@ std::vector<CFormAndGrammems> BuildFormAndGrammems(const CMorphanHolder *Holder,
             F.m_Langua = Holder->m_CurrentLanguage;
             F.m_Form = piParadigm->GetWordForm(j);
             BYTE AccentedCharNo = piParadigm->GetAccentedVowel(j);
-            if (AccentedCharNo != UnknownAccent) {
-                std::wstring w = utf8_to_wstring(F.m_Form);   //-- the accent is a character index
+            if (AccentedCharNo != UnknownAccent)
+            {
+                std::wstring w = utf8_to_wstring(F.m_Form); //-- the accent is a character index
                 w.insert(AccentedCharNo + 1, L"'");
                 F.m_Form = wstring_to_utf8(w);
             }
@@ -438,17 +457,18 @@ std::vector<CFormAndGrammems> BuildFormAndGrammems(const CMorphanHolder *Holder,
     return FormAndGrammems;
 }
 
-
-void  GetParadigmFromDictionary(const CFormInfo *piParadigm, const CMorphanHolder *Holder, bool sortForms, CJsonObject& out)
+void GetParadigmFromDictionary(const CFormInfo* piParadigm, const CMorphanHolder* Holder, bool sortForms,
+                               CJsonObject& out)
 {
-    const CAgramtab *pGramtab = Holder->m_pGramTab;
+    const CAgramtab* pGramtab = Holder->m_pGramTab;
     const std::vector<CFormAndGrammems> FormAndGrammems = BuildFormAndGrammems(Holder, piParadigm);
     int FormNo = 0;
     while (FormNo < FormAndGrammems.size())
     {
         int saveFormNo = FormNo;
         grammems_mask_t commonGrammems;
-        const std::vector<CFormGroup> FormGroups = BuildInterfaceParadigmPart(Holder, FormAndGrammems, FormNo, commonGrammems);
+        const std::vector<CFormGroup> FormGroups =
+            BuildInterfaceParadigmPart(Holder, FormAndGrammems, FormNo, commonGrammems);
         assert(FormNo > saveFormNo);
         CJsonObject prdPart(out.get_doc());
         std::string pos = pGramtab->GetPartOfSpeechStrLong(FormAndGrammems[saveFormNo].m_PartOfSpeech);
@@ -458,14 +478,14 @@ void  GetParadigmFromDictionary(const CFormInfo *piParadigm, const CMorphanHolde
         rapidjson::Value formsGroups(rapidjson::kArrayType);
         for (auto fg : FormGroups)
         {
-            CJsonObject subg (out.get_doc());
+            CJsonObject subg(out.get_doc());
             std::string grm = pGramtab->GrammemsToStr(fg.m_IntersectGrammems & ~commonGrammems);
             subg.add_string_copy("grm", TrimCommaRight(grm));
-            
+
             std::vector<std::pair<std::string, std::string>> forms;
             for (auto formNo : fg.m_FormNos)
             {
-                auto &f = FormAndGrammems[formNo + saveFormNo];
+                auto& f = FormAndGrammems[formNo + saveFormNo];
                 auto form = f.m_Form;
                 auto grm = pGramtab->GrammemsToStr(f.m_Grammems & ~(fg.m_IntersectGrammems | commonGrammems));
                 grm = TrimCommaRight(grm);
@@ -477,7 +497,8 @@ void  GetParadigmFromDictionary(const CFormInfo *piParadigm, const CMorphanHolde
                 sort(forms.begin(), forms.end());
             }
             rapidjson::Value forms_json(rapidjson::kArrayType);
-            for (auto& p : forms) {
+            for (auto& p : forms)
+            {
                 CJsonObject v(out.get_doc());
                 v.add_string_copy("f", p.first);
                 v.add_string_copy("grm", p.second);
@@ -492,8 +513,8 @@ void  GetParadigmFromDictionary(const CFormInfo *piParadigm, const CMorphanHolde
     };
 };
 
-
-static void GetStringByParadigmJson(const CFormInfo *piParadigm, const CMorphanHolder *Holder, bool withParadigm, bool sortForms, CJsonObject& out)
+static void GetStringByParadigmJson(const CFormInfo* piParadigm, const CMorphanHolder* Holder, bool withParadigm,
+                                    bool sortForms, CJsonObject& out)
 {
     out.add_bool("found", piParadigm->m_bFound);
 
@@ -530,7 +551,8 @@ static void GetStringByParadigmJson(const CFormInfo *piParadigm, const CMorphanH
     out.add_int("wordWeight", (uint32_t)piParadigm->GetWordWeight());
 }
 
-std::string CMorphanHolder::LemmatizeJson(std::string word_utf8, bool withParadigm, bool prettyJson, bool sortForms) const
+std::string CMorphanHolder::LemmatizeJson(std::string word_utf8, bool withParadigm, bool prettyJson,
+                                          bool sortForms) const
 {
     auto word = convert_from_utf8(word_utf8.c_str(), m_pLemmatizer->GetLanguage());
     std::vector<CFormInfo> Paradigms;
@@ -543,56 +565,70 @@ std::string CMorphanHolder::LemmatizeJson(std::string word_utf8, bool withParadi
         GetStringByParadigmJson(&(p), this, withParadigm, sortForms, v);
         result.push_back(v.get_value());
     };
-    if (prettyJson) {
+    if (prettyJson)
+    {
         return result.dump_rapidjson_pretty();
     }
-    else {
+    else
+    {
         return result.dump_rapidjson();
     }
 }
 
-std::vector<CFuzzyResult> CMorphanHolder::CorrectMisspelledWord(std::string word_utf8) const {
+std::vector<CFuzzyResult> CMorphanHolder::CorrectMisspelledWord(std::string word_utf8) const
+{
     std::vector<CFuzzyResult> r;
-    if (IsInDictionary(word_utf8)) {
-        r.push_back({ word_utf8, 0});
+    if (IsInDictionary(word_utf8))
+    {
+        r.push_back({word_utf8, 0});
     }
-    else {
+    else
+    {
         auto word_s8 = convert_from_utf8(word_utf8.c_str(), m_CurrentLanguage);
         r = m_pLemmatizer->CorrectMisspelledWordS8(word_s8);
     }
-    for (auto& a: r) {
+    for (auto& a : r)
+    {
         a.CorrectedString = convert_to_utf8(a.CorrectedString, m_CurrentLanguage);
     }
     return r;
 }
 
-CMorphanHolder  RusHolder;
-CMorphanHolder  EngHolder;
-CMorphanHolder  GerHolder;
+CMorphanHolder RusHolder;
+CMorphanHolder EngHolder;
+CMorphanHolder GerHolder;
 
-static CMorphanHolder& GetHolder(MorphLanguageEnum l) {
-    switch (l) {
-        case morphRussian: return RusHolder;
-        case morphGerman: return GerHolder;
-        case morphEnglish: return EngHolder;
-        default: throw CExpc("unknown morph holder language");
+static CMorphanHolder& GetHolder(MorphLanguageEnum l)
+{
+    switch (l)
+    {
+    case morphRussian:
+        return RusHolder;
+    case morphGerman:
+        return GerHolder;
+    case morphEnglish:
+        return EngHolder;
+    default:
+        throw CExpc("unknown morph holder language");
     }
 }
 
-const CMorphanHolder& GetMHolder(MorphLanguageEnum l) {
+const CMorphanHolder& GetMHolder(MorphLanguageEnum l)
+{
     auto& h = GetHolder(l);
     assert(h.m_bLoaded);
     return h;
 };
 
-
-const CMorphanHolder& GlobalLoadMorphHolder(MorphLanguageEnum l, bool only_gramtab, std::string custom_directory) {
+const CMorphanHolder& GlobalLoadMorphHolder(MorphLanguageEnum l, bool only_gramtab, std::string custom_directory)
+{
     auto& h = GetHolder(l);
     h.m_CurrentLanguage = l;
     h.LoadOnlyGramtab(l, custom_directory);
-    if (only_gramtab) {
+    if (only_gramtab)
+    {
         return h;
     }
     h.LoadOnlyLemmatizer(l, custom_directory);
-    return  h;
+    return h;
 }

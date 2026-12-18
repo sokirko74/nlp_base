@@ -8,72 +8,63 @@
 #include "graline.h"
 #include <unordered_map>
 
-
 class CUnitHolder
 {
-protected: 
-	std::vector<CGraLine> m_Tokens;
-	// the input text as code points (an offset of a token is the number of code points before it)
-	std::u32string	m_InputText;
-	std::map<uint32_t, uint32_t> m_PageNumbers;  // input offset of a page break token -> page number
-	CGraLine& GetUnit(size_t UnitNo);
+protected:
+    std::vector<CGraLine> m_Tokens;
+    // the input text as code points (an offset of a token is the number of code points before it)
+    std::u32string m_InputText;
+    std::map<uint32_t, uint32_t> m_PageNumbers; // input offset of a page break token -> page number
+    CGraLine& GetUnit(size_t UnitNo);
 
 public:
-	const std::vector<CGraLine>& GetUnits() const;
-	// page number of a page break token (PageBreakMarker "13"), UnknownPageNumber otherwise
-	uint32_t GetPageNumber(size_t line_no) const;
+    const std::vector<CGraLine>& GetUnits() const;
+    // page number of a page break token (PageBreakMarker "13"), UnknownPageNumber otherwise
+    uint32_t GetPageNumber(size_t line_no) const;
 
-	MorphLanguageEnum		m_Language;
+    MorphLanguageEnum m_Language;
 
-	CUnitHolder();
-	// graphematical descriptors
-	void	SetState (size_t LB, size_t HB, uint16_t state);
-	void	SetDes(size_t x, Descriptors des);
-	bool	HasDescr(size_t i, Descriptors descr) const;
+    CUnitHolder();
+    // graphematical descriptors
+    void SetState(size_t LB, size_t HB, uint16_t state);
+    void SetDes(size_t x, Descriptors des);
+    bool HasDescr(size_t i, Descriptors descr) const;
 
+    // group graphematical descriptors
+    bool AreGrouped(size_t LB, size_t HB) const;
+    bool HasGrouped(size_t LB, size_t HB) const;
+    bool HasAbbreviation(size_t LB, size_t HB) const;
 
-	// group graphematical descriptors
-	bool	AreGrouped (size_t LB, size_t HB) const;
-	bool	HasGrouped (size_t LB, size_t HB) const;
-	bool	HasAbbreviation (size_t LB, size_t HB) const;
-	
+    // moving inside the graphematical table
+    size_t PassSpace(size_t i, size_t HB) const;
+    size_t PPunctOrSoft(size_t i, size_t HB) const;
+    size_t PPunct(size_t i, size_t HB) const;
+    size_t FindSpace(size_t i, size_t HB) const;
+    size_t BSpace(size_t i, size_t LB = 0) const;
+    size_t PSoft(size_t i, size_t HB) const;
+    size_t BSoft(size_t i) const;
 
-	// moving inside the graphematical table
-	size_t	PassSpace (size_t i, size_t HB) const;
-	size_t	PPunctOrSoft(size_t i, size_t HB) const;
-	size_t	PPunct(size_t i, size_t HB) const;
-	size_t	FindSpace (size_t i, size_t HB) const;
-	size_t	BSpace (size_t i, size_t LB = 0) const;
-	size_t	PSoft (size_t i, size_t HB) const;
-	size_t	BSoft (size_t i) const;
+    // simple predicates
+    bool EmptyLineBeforeGraph(size_t i, size_t HB) const;
+    bool IsQuestionOrExclamationMarks(size_t i) const;
+    bool IsSentenceEndMark(size_t i) const;
+    bool IsOneCloseQuotationMark(size_t i) const;
+    bool IsOneOpenQuotationMark(size_t i) const;
 
-	// simple predicates	
-	bool	EmptyLineBeforeGraph (size_t i, size_t HB) const;
-	bool	IsQuestionOrExclamationMarks (size_t i) const; 
-	bool	IsSentenceEndMark (size_t  i) const;
-	bool	IsOneCloseQuotationMark (size_t i) const;
-	bool	IsOneOpenQuotationMark (size_t i) const;
+    void FreeTable();
+    void InitInputText(const std::string& S);
+    void ClearInputBuffer();
+    const std::string& GetToken(uint32_t LineNo) const;
+    const std::string& GetUpperString(uint32_t LineNo) const;
+    size_t GetTokensCount() const;
+    uint32_t GetTokenInputOffset(uint32_t LineNo) const;
+    BYTE GetTokenLength(uint32_t LineNo) const;
 
+    void DeleteDescr(size_t LineNo, Descriptors d);
 
-	void	FreeTable();
-	void	InitInputText(const std::string& S);	
-	void	ClearInputBuffer();
-	const std::string& GetToken(uint32_t LineNo) const;
-	const std::string& GetUpperString(uint32_t LineNo) const;
-	size_t	GetTokensCount() const;
-	uint32_t GetTokenInputOffset(uint32_t LineNo) const;
-	BYTE	GetTokenLength(uint32_t LineNo) const;
-
-
-	void	DeleteDescr(size_t LineNo, Descriptors d);
-
-	void		MakeOneWord(size_t StartLineNo, size_t EndLineNo);
-	void		ClearPairDescriptors(size_t StartLineNo, size_t EndLineNo);
-	bool IsOneFullStop(size_t i) const;
-
-
+    void MakeOneWord(size_t StartLineNo, size_t EndLineNo);
+    void ClearPairDescriptors(size_t StartLineNo, size_t EndLineNo);
+    bool IsOneFullStop(size_t i) const;
 };
-
-
 
 #endif
