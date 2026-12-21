@@ -165,6 +165,20 @@ bool CGraphmatFile::CheckSentenceStart(size_t StartSent, size_t EndPos) const
     {
         return false;
     }
+    // the next sentence starts with an open bracket and the first word after the close bracket is lowercase: the
+    // bracket is inside the sentence ("Company Ltd. (ARMINCO) начала предоставлять ...")
+    if (StartSent > 0 && HasDescr(StartSent - 1, OOpn))
+    {
+        char32_t Close = gra_dual_bracket(GetUnits()[StartSent - 1].GetFirstChar());
+        for (size_t i = StartSent; i < EndPos && i < StartSent + 20; i++)
+            if (GetUnits()[i].IsChar(Close))
+            {
+                for (size_t k = i + 1; k < EndPos; k++)
+                    if (GetUnits()[k].IsWordOrNumberOrAbbr())
+                        return !HasDescr(k, OLw);
+                break;
+            }
+    }
     if (HasDescr(StartSent, ODigits))
         if (StartSent > 1 && GetUnits()[StartSent - 2].IsWordOrNumberOrAbbr()) //Number after Abbr: "ст. 129 УК РФ"
             return false;

@@ -193,6 +193,9 @@ TEST_CASE("test_sent_breaker")
     check_sent_breaks(rus, "Мама мыла раму.", 1);
     check_sent_breaks(rus, "Мама (!) мыла раму.", 1);
     check_sent_breaks(rus, "ст. 129 УК РФ", 1);
+    // a bracket after the end mark, the word after the close bracket is lowercase: one sentence
+    check_sent_breaks(rus, "Компания Company Ltd. (ARMINCO) начала работать.", 1);
+    check_sent_breaks(rus, "Он ушел. (Это было давно.) Потом вернулся.", 3);
 }
 
 void check_file_name(std::string s)
