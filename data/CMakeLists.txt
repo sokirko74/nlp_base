@@ -87,14 +87,15 @@ endif()
 macro (BuildStructDict name)
     set (src ${PROJECT_SOURCE_DIR}/${name})
     set (dst ${output_dicts_folder}/${name})
-    set (scheme ${src}/ross.txt ${src}/fields.json ${src}/domains.json ${src}/domitems.tsv ${src}/config.rcf)
+    # the scheme is copied (it is read at run time), ross.txt is read from the source folder: one copy in git
+    set (scheme ${src}/fields.json ${src}/domains.json ${src}/domitems.tsv ${src}/config.rcf)
     file(MAKE_DIRECTORY ${dst})
     add_custom_command(
         OUTPUT ${dst}/units.bin ${dst}/cortege.bin ${dst}/comments.bin
         COMMAND ${CMAKE_COMMAND} -E make_directory ${dst}
         COMMAND ${CMAKE_COMMAND} -E copy_if_different ${scheme} ${dst}
-        COMMAND StructDictLoader --action from_txt --input-file ross.txt --output-ross-folder .
-        DEPENDS StructDictLoader ${scheme}
+        COMMAND StructDictLoader --action from_txt --input-file ${src}/ross.txt --output-ross-folder .
+        DEPENDS StructDictLoader ${scheme} ${src}/ross.txt
         COMMENT "Convert StructDict ${name} to the binary format"
         WORKING_DIRECTORY ${dst}
         VERBATIM
