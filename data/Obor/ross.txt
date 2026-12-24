@@ -2620,6 +2620,7 @@ ENG     =  since 1
 TITLE        = вдоль+Р
 SENSE       = 1
 CONTENT =  вдоль
+           повдоль
 GF      = 1  ПРОСТ_ПРЕДЛ
 SF      = 1  LOK
 VAL     =  LOK , A2 , A1
@@ -2752,6 +2753,10 @@ TITLE        = вместо+Р
 SENSE       = 1
 TIME_CREATE       = 14/2/1 20:49:22
 CONTENT =  вместо
+           взамен
+           замест
+           заместо
+           наместо
 GF      = 1  ПРОСТ_ПРЕДЛ
 GF1     = 1  X! : ГГ
           2  < X! : ИГ
@@ -2842,6 +2847,28 @@ ENG     =  down 1
            adown 1
            downwards
 ESF1(3) = 1  IN-DIRECT
+============
+TITLE        = внизу+Р
+SENSE       = 1
+CONTENT =  внизу
+GF      = 1  ПРОСТ_ПРЕДЛ
+SF      = 1  LOK
+VAL     =  LOK , A2 , A1
+GF1     = 1  X! : ГГ
+          2  < X! : ИГ
+GF2     = 1  >> Р
+ENG     =  at_the_bottom_of 1
+============
+TITLE        = внутри+Р
+SENSE       = 1
+CONTENT =  внутри
+GF      = 1  ПРОСТ_ПРЕДЛ
+SF      = 1  LOK
+VAL     =  LOK , A2 , A1
+GF1     = 1  X! : ГГ
+          2  < X! : ИГ
+GF2     = 1  >> Р
+ENG     =  inside 1
 ============
 TITLE        = внутрь+Р
 SENSE       = 1
@@ -3062,6 +3089,17 @@ ENG     =  at_any_price 1
            at all costs
 SYN     =  обязательно
 ============
+TITLE        = вовнутрь+Р
+SENSE       = 1
+CONTENT =  вовнутрь
+GF      = 1  ПРОСТ_ПРЕДЛ
+SF      = 1  TRG-PNT
+VAL     =  TRG-PNT , A2 , A1
+GF1     = 1  X! : ГГ
+          2  < X! : ИГ
+GF2     = 1  >> Р
+ENG     =  into 1
+============
 TITLE        = возле+Р
 SENSE       = 1
 AUTHOR       = graf
@@ -3083,6 +3121,9 @@ TITLE        = вокруг+Р
 SENSE       = 1
 TIME_CREATE       = 14/2/1 20:49:25
 CONTENT =  вокруг
+           вкруг
+           кругом
+           окрест
 GF      = 1  ПРОСТ_ПРЕДЛ
 SF      = 1  LOK
 VAL     =  LOK , A2 , A1
@@ -3134,6 +3175,18 @@ SF1     = 1  PREDIC
 GF2     = 1  >> ПРОП
 ENG     =  that_is_why 1
 SYN     =  поэтому
+============
+TITLE        = впереди+Р
+SENSE       = 1
+CONTENT =  впереди
+           вперед
+GF      = 1  ПРОСТ_ПРЕДЛ
+SF      = 1  LOK
+VAL     =  LOK , A2 , A1
+GF1     = 1  X! : ГГ
+          2  < X! : ИГ
+GF2     = 1  >> Р
+ENG     =  ahead_of 1
 ============
 TITLE        = вплотную_к+Д
 SENSE       = 1
@@ -3229,6 +3282,9 @@ SENSE       = 1
 AUTHOR       = user
 TIME_CREATE       = 14/2/1 20:49:26
 CONTENT =  вроде
+           навроде
+           наподобие
+           наподобье
 EXM     =  Нынче первый класс вроде института.
 CAT     = 1  OPER
 GF      = 1  ПРОСТ_ПРЕДЛ
@@ -3339,6 +3395,15 @@ GF1     = 1  X! : ГГ
 SF1     = 1  PREDIC
 ENG     =  still 1
 ============
+TITLE        = вслед+Д
+SENSE       = 1
+CONTENT =  вслед
+GF      = 1  ПРОСТ_ПРЕДЛ
+GF1     = 1  X! : ГГ
+          2  < X! : ИГ
+GF2     = 1  >> Д
+ENG     =  after 1
+============
 TITLE        = вслед_за+Т
 SENSE       = 1
 TIME_CREATE       = 14/2/1 20:49:27
@@ -3356,6 +3421,17 @@ SF1     = 1  SITUAT
 GF2     = 1  >> Т
 ENG     =  following 1
            after 1
+============
+TITLE        = вследствие+Р
+SENSE       = 1
+CONTENT =  вследствие
+GF      = 1  ПРОСТ_ПРЕДЛ
+SF      = 1  CAUSE
+VAL     =  CAUSE , A2 , A1
+GF1     = 1  X! : ГГ
+          2  < X! : ИГ
+GF2     = 1  >> Р
+ENG     =  owing_to 1
 ============
 TITLE        = вследствие_того_что
 SENSE       = 1
@@ -4070,6 +4146,7 @@ TITLE        = из-под+Р
 SENSE       = 1
 TIME_CREATE       = 14/2/1 20:49:32
 CONTENT =  из-под
+           из-подо
 GF      = 1  ПРОСТ_ПРЕДЛ
 SF      = 1  SRC-PNT
 VAL     =  SRC-PNT , A2 , A1
@@ -4095,6 +4172,17 @@ SF1     = 1  PREDIC
 GF2     = 1  >> Р
 SF2     = 1  ANIM
 ENG     =  from 1
+============
+TITLE        = изнутри+Р
+SENSE       = 1
+CONTENT =  изнутри
+GF      = 1  ПРОСТ_ПРЕДЛ
+SF      = 1  SRC-PNT
+VAL     =  SRC-PNT , A2 , A1
+GF1     = 1  X! : ГГ
+          2  < X! : ИГ
+GF2     = 1  >> Р
+ENG     =  from_inside 1
 ============
 TITLE        = или
 SENSE       = 1
@@ -4134,6 +4222,7 @@ TITLE        = исключая+В
 SENSE       = 1
 TIME_CREATE       = 14/2/1 20:49:32
 CONTENT =  исключая
+           выключая
 GF      = 1  ПРОСТ_ПРЕДЛ
 GF1     = 1  X! : ГГ
           2  < X! : ИГ
@@ -4505,6 +4594,7 @@ TITLE        = касательно+Р
 SENSE       = 1
 TIME_CREATE       = 14/2/1 20:49:34
 CONTENT =  касательно
+           касаемо
 GF      = 1  ПРОСТ_ПРЕДЛ
 GF1     = 1  X! : ГГ
           2  < X! : ИГ
@@ -4609,6 +4699,9 @@ TITLE        = кроме+Р
 SENSE       = 1
 TIME_CREATE       = 14/2/1 20:49:35
 CONTENT =  кроме
+           окроме
+           окромя
+           опричь
 GF      = 1  ПРОСТ_ПРЕДЛ
 VAL     =  ACT , A1 , A2
 GF1     = 1  X! : ГГ
@@ -4701,6 +4794,9 @@ TITLE        = между+Т
 SENSE       = 1
 TIME_CREATE       = 14/2/1 20:49:35
 CONTENT =  между
+           меж
+           промеж
+           промежду
 GF      = 1  ПРОСТ_ПРЕДЛ
 SF      = 1  LOK
 VAL     =  LOK , A2 , A1
@@ -5295,6 +5391,18 @@ GF1     = 1  X! : ПРОП
 ENG     =  for_example 1
            for instance
 ============
+TITLE        = напротив+Р
+SENSE       = 1
+CONTENT =  напротив
+           насупротив
+GF      = 1  ПРОСТ_ПРЕДЛ
+SF      = 1  LOK
+VAL     =  LOK , A2 , A1
+GF1     = 1  X! : ГГ
+          2  < X! : ИГ
+GF2     = 1  >> Р
+ENG     =  opposite 1
+============
 TITLE        = наравне_с+Т
 SENSE       = 1
 TIME_CREATE       = 14/2/1 20:49:38
@@ -5347,6 +5455,15 @@ GF2     = 1  >> ПРОП
           2  >> инф
 SF2     = 1  PREDIC
 ENG     =  as_far_as 2
+============
+TITLE        = насчет+Р
+SENSE       = 1
+CONTENT =  насчет
+GF      = 1  ПРОСТ_ПРЕДЛ
+GF1     = 1  X! : ГГ
+          2  < X! : ИГ
+GF2     = 1  >> Р
+ENG     =  about 1
 ============
 TITLE        = начиная_с+Р
 SENSE       = 1
@@ -5825,6 +5942,8 @@ TITLE        = около+Р
 SENSE       = 1
 TIME_CREATE       = 14/2/1 20:49:41
 CONTENT =  около
+           обок
+           обочь
 GF      = 1  ПРОСТ_ПРЕДЛ
 VAL     =  ACT , A1 , A2
 GF1     = 1  X! : ГГ
@@ -5917,6 +6036,7 @@ SENSE       = 1
 REDACT       = graf
 TIME_CREATE       = 14/2/1 20:49:41
 CONTENT =  (перед|передо|пред|предо)
+           поперед
 GF      = 1  ПРОСТ_ПРЕДЛ
 SF      = 1  LOK
           2  TIME
@@ -5994,6 +6114,17 @@ GF2     = 1  >> П
 ENG     =  upon 1
            for 2
 ============
+TITLE        = по-за+Т
+SENSE       = 1
+CONTENT =  по-за
+GF      = 1  ПРОСТ_ПРЕДЛ
+SF      = 1  LOK
+VAL     =  LOK , A2 , A1
+GF1     = 1  X! : ГГ
+          2  < X! : ИГ
+GF2     = 1  >> Т
+ENG     =  behind 1
+============
 TITLE        = по-моему
 SENSE       = 1
 TIME_CREATE       = 14/2/1 20:49:41
@@ -6007,6 +6138,28 @@ VAL     =  RESTR , C , A1
 GF1     = 1  X! : ПРОП
 SF1     = 1  PREDIC
 ENG     =  to_my_mind 1
+============
+TITLE        = по-над+Т
+SENSE       = 1
+CONTENT =  по-над
+GF      = 1  ПРОСТ_ПРЕДЛ
+SF      = 1  LOK
+VAL     =  LOK , A2 , A1
+GF1     = 1  X! : ГГ
+          2  < X! : ИГ
+GF2     = 1  >> Т
+ENG     =  over 1
+============
+TITLE        = по-под+Т
+SENSE       = 1
+CONTENT =  по-под
+GF      = 1  ПРОСТ_ПРЕДЛ
+SF      = 1  LOK
+VAL     =  LOK , A2 , A1
+GF1     = 1  X! : ГГ
+          2  < X! : ИГ
+GF2     = 1  >> Т
+ENG     =  under 1
 ============
 TITLE        = по_адресу+Р
 SENSE       = 1
@@ -6687,6 +6840,17 @@ GF2     = 1  >> Р
 ENG     =  about 1
 COMM    =  ESF2(2) =  лицо
 ============
+TITLE        = поверх+Р
+SENSE       = 1
+CONTENT =  поверх
+GF      = 1  ПРОСТ_ПРЕДЛ
+SF      = 1  LOK
+VAL     =  LOK , A2 , A1
+GF1     = 1  X! : ГГ
+          2  < X! : ИГ
+GF2     = 1  >> Р
+ENG     =  over 1
+============
 TITLE        = под+В
 SENSE       = 1
 TIME_CREATE       = 14/2/1 20:49:44
@@ -6821,6 +6985,15 @@ GF2     = 1  >> ПРОП
           2  >> ГГ
 ENG     =  as 2
 ============
+TITLE        = подстать+Д
+SENSE       = 1
+CONTENT =  подстать
+GF      = 1  ПРОСТ_ПРЕДЛ
+GF1     = 1  X! : ГГ
+          2  < X! : ИГ
+GF2     = 1  >> Д
+ENG     =  like 1
+============
 TITLE        = пожалуйста
 SENSE       = 1
 AUTHOR       = graf
@@ -6897,6 +7070,7 @@ TITLE        = поперек+Р
 SENSE       = 1
 TIME_CREATE       = 14/2/1 20:49:45
 CONTENT =  поперек
+           поперег
 GF      = 1  ПРОСТ_ПРЕДЛ
 GF1     = 1  X! : ГГ
           2  < X! : ИГ
@@ -6923,6 +7097,7 @@ TITLE        = после+Р
 SENSE       = 1
 TIME_CREATE       = 14/2/1 20:49:45
 CONTENT =  после
+           опосля
 GF      = 1  ПРОСТ_ПРЕДЛ
 VAL     =  ACT , A1 , A2
 GF1     = 1  X! : ГГ
@@ -6970,6 +7145,11 @@ AUTHOR       = user
 TIME_CREATE       = 14/2/1 20:49:45
 CONTENT =  посреди
            посредине
+           посередине
+           посереди
+           посередь
+           середи
+           середь
 GF      = 1  ПРОСТ_ПРЕДЛ
 SF      = 1  LOK
 VAL     =  LOK , A1 , A2
@@ -7013,6 +7193,7 @@ TITLE        = прежде+Р
 SENSE       = 1
 TIME_CREATE       = 14/2/1 20:49:45
 CONTENT =  прежде
+           преж
 GF      = 1  ПРОСТ_ПРЕДЛ
 VAL     =  ACT , A1 , A2
 GF1     = 1  X! : ГГ
@@ -7416,6 +7597,9 @@ TITLE        = против+Р
 SENSE       = 1
 TIME_CREATE       = 14/2/1 20:49:47
 CONTENT =  против
+           противу
+           супротив
+           сопротив
 GF      = 1  ПРОСТ_ПРЕДЛ
 VAL     =  ACT , A1 , A2
 GF1     = 1  X! : ГГ
@@ -7454,6 +7638,8 @@ TITLE        = ради+Р
 SENSE       = 1
 TIME_CREATE       = 14/2/1 20:49:47
 CONTENT =  ради
+           для-ради
+           за-ради
 GF      = 1  ПРОСТ_ПРЕДЛ
 VAL     =  ACT , A1 , A2
 GF1     = 1  X! : ГГ
@@ -7861,6 +8047,29 @@ ENG     =  for_the_purpose_of 1
            in_order_to 1
            to 2
 ============
+TITLE        = сверх+Р
+SENSE       = 1
+CONTENT =  сверх
+           превыше
+GF      = 1  ПРОСТ_ПРЕДЛ
+VAL     =  ACT , A1 , A2
+GF1     = 1  X! : ГГ
+          2  < X! : ИГ
+GF2     = 1  >> Р
+ENG     =  beyond 1
+============
+TITLE        = сверху+Р
+SENSE       = 1
+CONTENT =  сверху
+           посверху
+GF      = 1  ПРОСТ_ПРЕДЛ
+SF      = 1  LOK
+VAL     =  LOK , A2 , A1
+GF1     = 1  X! : ГГ
+          2  < X! : ИГ
+GF2     = 1  >> Р
+ENG     =  on_top_of 1
+============
 TITLE        = сверху_от+Р
 SENSE       = 1
 TIME_CREATE       = 14/2/1 20:49:48
@@ -7903,6 +8112,17 @@ GF      = 1  ЧАСТ
 GF1     = 1  X! : ГГ
 COMM    =  Перевода нет.
 ============
+TITLE        = сзади+Р
+SENSE       = 1
+CONTENT =  сзади
+GF      = 1  ПРОСТ_ПРЕДЛ
+SF      = 1  LOK
+VAL     =  LOK , A2 , A1
+GF1     = 1  X! : ГГ
+          2  < X! : ИГ
+GF2     = 1  >> Р
+ENG     =  behind 1
+============
 TITLE        = сзади_от+Р
 SENSE       = 1
 TIME_CREATE       = 14/2/1 20:49:48
@@ -7941,6 +8161,7 @@ TITLE        = сквозь+В
 SENSE       = 1
 TIME_CREATE       = 14/2/1 20:49:48
 CONTENT =  сквозь
+           скрозь
 GF      = 1  ПРОСТ_ПРЕДЛ
 SF      = 1  LOK
 VAL     =  LOK , A1 , A2
@@ -8063,6 +8284,17 @@ GF1     = 1  X! : ГГ
           2  < X! : ИГ
 GF2     = 1  >> Р
 ENG     =  outside 1
+============
+TITLE        = снизу+Р
+SENSE       = 1
+CONTENT =  снизу
+GF      = 1  ПРОСТ_ПРЕДЛ
+SF      = 1  LOK
+VAL     =  LOK , A2 , A1
+GF1     = 1  X! : ГГ
+          2  < X! : ИГ
+GF2     = 1  >> Р
+ENG     =  under 1
 ============
 TITLE        = снизу_от+Р
 SENSE       = 1
@@ -8197,7 +8429,9 @@ TITLE        = соответственно+Д
 SENSE       = 1
 AUTHOR       = user
 TIME_CREATE       = 14/2/1 20:49:49
-CONTENT =  соответственно+Д
+CONTENT =  соответственно
+           сообразно
+           соразмерно
 EXM     =  Иван Игнатьевич привычно выстроил выпускников в очередь соответственно их прежним успехам в школе.
 CAT     = 1  RELAT
 GF      = 1  ПРЕДЛ
@@ -8232,6 +8466,17 @@ ENG     =  appropriately 1
            fitty
 SYN     =  как нужно
 ============
+TITLE        = спереди+Р
+SENSE       = 1
+CONTENT =  спереди
+GF      = 1  ПРОСТ_ПРЕДЛ
+SF      = 1  LOK
+VAL     =  LOK , A2 , A1
+GF1     = 1  X! : ГГ
+          2  < X! : ИГ
+GF2     = 1  >> Р
+ENG     =  in_front_of 1
+============
 TITLE        = спереди_от+Р
 SENSE       = 1
 TIME_CREATE       = 14/2/1 20:49:49
@@ -8251,6 +8496,17 @@ SF2     = 1  SPAC
 ENG     =  in_front_of 1
            before 1
 SYN     =  впереди
+============
+TITLE        = спустя+В
+SENSE       = 1
+CONTENT =  спустя
+GF      = 1  ПРОСТ_ПРЕДЛ
+SF      = 1  TIME
+VAL     =  TIME , A2 , A1
+GF1     = 1  X! : ГГ
+          2  < X! : ИГ
+GF2     = 1  >> В
+ENG     =  after 1
 ============
 TITLE        = среди+Р
 SENSE       = 1
@@ -8836,6 +9092,9 @@ TITLE        = через+В
 SENSE       = 1
 TIME_CREATE       = 14/2/1 20:49:50
 CONTENT =  через
+           черезо
+           чрез
+           чрезо
 GF      = 1  ПРОСТ_ПРЕДЛ
 SF      = 1  LOK
 VAL     =  LOK , A1 , A2
