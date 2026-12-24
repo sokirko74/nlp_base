@@ -24954,7 +24954,7 @@
         "differences": "N acc,mas,pl: -ОВ / -Ы | N acc,mas,sg: -А / -",
         "comment": "the animacy of the template; corpus: на/про/через/за + the genitive plural 2, the nominative plural 50 (заявления на вычеты); aot agrees with the corpus (noun_animacy.tsv)",
         "wiktionary_fix": "вычет: заменить шаблон на\n{{сущ ru m ina 1a\n|основа=вы́чет\n|слоги={{по-слогам|вы́|чет}}\n}}\n({{сущ ru m a 1a}} → {{сущ ru m ina 1a}} (неодушевлённое))",
-        "wiktionary_status": ""
+        "wiktionary_status": "1"
     },
     {
         "lemma": "ГРАВИРОВКА",
@@ -24963,7 +24963,7 @@
         "differences": "N acc,fem,pl: -ВИРОВОК / -АВИРОВКИ | N fem,gen,pl: -ВИРОВОК / -АВИРОВОК",
         "comment": "the animacy of the template; corpus: на/про/через/за + the genitive plural 0, the nominative plural 12 (на гравировки рун); aot agrees with the corpus (noun_animacy.tsv)",
         "wiktionary_fix": "гравировка: заменить шаблон на\n{{сущ ru f ina 3*a\n|основа=гравиро́вк\n|основа1=гравиро́вок\n|слоги={{по слогам|гра|ви|ро́в|ка}}\n}}\n({{сущ ru f a 3*a}} → {{сущ ru f ina 3*a}} (неодушевлённое); и опечатка: |основа1=грвиро́вок → |основа1=гравиро́вок)",
-        "wiktionary_status": ""
+        "wiktionary_status": "1"
     },
     {
         "lemma": "ГУЛЯНКА",
@@ -24972,7 +24972,7 @@
         "differences": "N acc,fem,pl: -ОК / -КИ",
         "comment": "the animacy of the template; corpus: на/про/через/за + the genitive plural 0, the nominative plural 741 (девки и парни на гулянки); aot agrees with the corpus (noun_animacy.tsv)",
         "wiktionary_fix": "гулянка: в таблице склонения вин. мн. = гулянки (неодушевлённое)",
-        "wiktionary_status": ""
+        "wiktionary_status": "1"
     },
     {
         "lemma": "ДВОЙКА",
@@ -24981,7 +24981,7 @@
         "differences": "N acc,fem,pl: -ЕК / -ЙКИ",
         "comment": "the animacy of the template; corpus: на/про/через/за + the genitive plural 4, the nominative plural 1801 (за двойки, поделить взвод на двойки); aot agrees with the corpus (noun_animacy.tsv)",
         "wiktionary_fix": "двойка: заменить шаблон на\n{{сущ ru f ina 3*a\n|основа=дво́йк\n|основа1=дво́ек\n|слоги={{по-слогам|дво́й|ка}}\n}}\n({{сущ ru f a 3*a}} → {{сущ ru f ina 3*a}} (неодушевлённое))",
-        "wiktionary_status": ""
+        "wiktionary_status": "1"
     },
     {
         "lemma": "ЖЕСТОКОСТЬ",
@@ -24990,7 +24990,7 @@
         "differences": "N acc,fem,pl: -ЕЙ / -И | N fem,ins,sg: -ИЮ / 0",
         "comment": "the animacy of the template; corpus: на/про/через/за + the genitive plural 1, the nominative plural 661 (в отместку за жестокости); aot agrees with the corpus (noun_animacy.tsv)",
         "wiktionary_fix": "жестокость: заменить шаблон на\n{{сущ ru f ina 8a\n|основа=жесто́кост\n|слоги={{по-слогам|жес|то́|кость}}\n}}\n({{сущ ru f a 8a}} → {{сущ ru f ina 8a}} (неодушевлённое))",
-        "wiktionary_status": ""
+        "wiktionary_status": "1"
     },
     {
         "lemma": "ЗАПЛЕЧИК",
@@ -24999,7 +24999,7 @@
         "differences": "N acc,mas,pl: -ОВ / -И | N acc,mas,sg: -А / -",
         "comment": "the animacy of the template; corpus: на/про/через/за + the genitive plural 0, the nominative plural 6 (на заплечики рубашек); aot agrees with the corpus (noun_animacy.tsv)",
         "wiktionary_fix": "заплечик: заменить шаблон на\n{{сущ ru m ina 3a\n|основа=запле́чик\n|основа1=\n|слоги={{по-слогам|за|пле́|чик}}\n}}\n({{сущ ru m a 3a}} → {{сущ ru m ina 3a}} (неодушевлённое))",
-        "wiktionary_status": ""
+        "wiktionary_status": "1"
     },
     {
         "lemma": "КОЧЕГАРКА",
@@ -25008,7 +25008,7 @@
         "differences": "N acc,fem,pl: -ОК / -КИ",
         "comment": "the animacy of the template; corpus: на/про/через/за + the genitive plural 0, the nominative plural 15 (через кочегарки); aot agrees with the corpus (noun_animacy.tsv)",
         "wiktionary_fix": "кочегарка: заменить шаблон на\n{{сущ ru f ina 3*a\n|основа=кочега́рк\n|основа1=кочега́рок\n|слоги={{по-слогам|ко|че|га́р|ка}}\n}}\n({{сущ ru f a 3*a}} → {{сущ ru f ina 3*a}} (неодушевлённое))",
-        "wiktionary_status": ""
+        "wiktionary_status": "1"
     },
     {
         "lemma": "ПРОСТРЕЛ",
@@ -25017,7 +25017,7 @@
         "differences": "N acc,mas,pl: -ОВ / -Ы | N acc,mas,sg: -А / -",
         "comment": "the animacy of the template; corpus: на/про/через/за + the genitive plural 0, the nominative plural 13 (не реагировать на прострелы); aot agrees with the corpus (noun_animacy.tsv)",
         "wiktionary_fix": "прострел: заменить шаблон на\n{{сущ ru m ina 1a\n|слоги={{по-слогам|про|стре́л}}\n|основа=простре́л\n}}\n({{сущ ru m a 1a}} → {{сущ ru m ina 1a}} (неодушевлённое))",
-        "wiktionary_status": ""
+        "wiktionary_status": "1"
     },
     {
         "lemma": "РАСПРЕДЕЛИТЕЛЬ",
@@ -25026,7 +25026,7 @@
         "differences": "N acc,mas,pl: -ЕЙ / -И | N acc,mas,sg: -Я / -Ь | N mas,nom,pl: -Я / -И",
         "comment": "the animacy of the template; corpus: на/про/через/за + the genitive plural 1, the nominative plural 45 (через распределители МГБ); aot agrees with the corpus (noun_animacy.tsv); check_wiktionary_fixes.py: the nominative plural распределителя́ (①) of the template is another difference, the animacy fix is right",
         "wiktionary_fix": "распределитель: заменить шаблон на\n{{сущ ru m ina 2c(1)\n|основа=распредели́тел\n|основа1=распределител\n|слоги={{по-слогам|рас|пре|де|ли́|тель}}\n}}\n({{сущ ru m a 2c(1)}} → {{сущ ru m ina 2c(1)}} (неодушевлённое))",
-        "wiktionary_status": ""
+        "wiktionary_status": "1"
     },
     {
         "lemma": "РЕВТРИБУНАЛ",
