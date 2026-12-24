@@ -5053,6 +5053,17 @@ SF1     = 1  PREDIC
 ENG     =  ???
 COMM    =  Как быть?
 ============
+TITLE        = на_душу_населения
+SENSE       = 1
+CONTENT =  на душу населения
+CAT     = 1  OPER
+GF      = 1  НАР
+SF      = 1  RESTR
+VAL     =  RESTR , C , A1
+GF1     = 1  X! : ГГ
+          2  X! : ИГ
+ENG     =  per_capita 1
+============
 TITLE        = на_краю+Р
 SENSE       = 1
 TIME_CREATE       = 14/2/1 20:49:36
