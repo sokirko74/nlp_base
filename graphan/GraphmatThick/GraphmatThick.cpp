@@ -4,7 +4,6 @@
 
 void initArgParser(int argc, const char** argv, ArgumentParser& parser)
 {
-    parser.AddOption("--help");
     parser.AddArgument("--language", "language");
     parser.AddArgument("--input-file", "specify file for input text in utf-8");
     parser.AddArgument("--output-file", "specify file for tokens table");

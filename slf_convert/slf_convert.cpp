@@ -17,7 +17,6 @@ namespace fs = std::filesystem;
 
 void initArgParser(int argc, const char** argv, ArgumentParser& parser)
 {
-    parser.AddOption("--help");
     parser.AddOption("--to-mrd", "add paradigms from the slf file to the dictionary");
     parser.AddOption("--to-slf", "write all paradigms of the dictionary to the slf file");
     parser.AddOption("--pack", "pack the dictionary: remove unused flexia and accent models (a flexia model with a "

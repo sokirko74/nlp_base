@@ -6,7 +6,6 @@
 
 void initArgParser(int argc, const char** argv, ArgumentParser& parser)
 {
-    parser.AddOption("--help");
     parser.AddArgument("--action", "action", true);
     parser.AddArgument("--input-file", "input file", true);
     parser.AddArgument("--output-file", "input file", true);

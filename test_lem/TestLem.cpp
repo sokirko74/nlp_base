@@ -59,7 +59,6 @@ void CheckSpeed(std::istream& inputStream, std::ostream& output)
 
 void initArgParser(int argc, const char** argv, ArgumentParser& parser)
 {
-    parser.AddOption("--help");
     parser.AddArgument("--input", "input file in utf8");
     parser.AddArgument("--output", "output file");
     parser.AddArgument("--language", "language");

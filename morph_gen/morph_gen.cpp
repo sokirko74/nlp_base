@@ -22,7 +22,6 @@ void PrintUsage()
 
 void initArgParser(int argc, const char** argv, ArgumentParser& parser)
 {
-    parser.AddOption("--help");
     parser.AddArgument("--input", "input file");
     parser.AddArgument("--output-folder", "output folder");
     parser.AddArgument("--postfix-len", "postfix len", true);
