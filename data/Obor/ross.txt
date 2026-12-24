@@ -2617,6 +2617,17 @@ GF2     = 1  >> ПРОП
 ENG     =  since 1
            as 4
 ============
+TITLE        = вдоль+Р
+SENSE       = 1
+CONTENT =  вдоль
+GF      = 1  ПРОСТ_ПРЕДЛ
+SF      = 1  LOK
+VAL     =  LOK , A2 , A1
+GF1     = 1  X! : ГГ
+          2  < X! : ИГ
+GF2     = 1  >> Р
+ENG     =  along 1
+============
 TITLE        = вдобавок_к+Д
 SENSE       = 1
 TIME_CREATE       = 14/2/1 20:49:21
