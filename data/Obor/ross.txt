@@ -179,6 +179,7 @@ GF      = 1  ПРОСТ_ПРЕДЛ
 VAL     =  ACT , A1 , A2
 GF1     = 1  X! : ГГ
           2  < X! : ИГ
+RESTR   =  глаг !
 GF2     = 1  >> Р
 ENG     =  without 1
            less 1
@@ -2597,6 +2598,7 @@ GF      = 1  ПРОСТ_ПРЕДЛ
 VAL     =  ACT , A1 , A2
 GF1     = 1  X! : ГГ
           2  < X! : ИГ
+RESTR   =  глаг !
 GF2     = 1  >> Р
 ENG     =  in_view_of 1
 ============
@@ -2626,6 +2628,7 @@ SF      = 1  LOK
 VAL     =  LOK , A2 , A1
 GF1     = 1  X! : ГГ
           2  < X! : ИГ
+RESTR   =  глаг !
 GF2     = 1  >> Р
 ENG     =  along 1
 ============
@@ -2760,6 +2763,7 @@ CONTENT =  вместо
 GF      = 1  ПРОСТ_ПРЕДЛ
 GF1     = 1  X! : ГГ
           2  < X! : ИГ
+RESTR   =  глаг !
 GF2     = 1  >> Р
 ENG     =  instead_of 1
            vice 1
@@ -2879,6 +2883,7 @@ SF      = 1  TRG-PNT
 VAL     =  TRG-PNT , A2 , A1
 GF1     = 1  X! : ГГ
           2  < X! : ИГ
+RESTR   =  глаг !
 GF2     = 1  >> Р
 ENG     =  inside 1
 ============
@@ -3112,6 +3117,7 @@ SF      = 1  LOK
 VAL     =  LOK , A2 , A1
 GF1     = 1  X! : ГГ
           2  < X! : ИГ
+RESTR   =  глаг !
 GF2     = 1  >> Р
 ENG     =  beside 1
            by 1
@@ -3156,6 +3162,7 @@ GF      = 1  ПРОСТ_ПРЕДЛ
 VAL     =  ACT , A1 , A2
 GF1     = 1  X! : ГГ
           2  < X! : ИГ
+RESTR   =  глаг !
 GF2     = 1  >> Д
 ENG     =  contrary_to 1
            despite 1
@@ -3430,6 +3437,7 @@ SF      = 1  CAUSE
 VAL     =  CAUSE , A2 , A1
 GF1     = 1  X! : ГГ
           2  < X! : ИГ
+RESTR   =  глаг !
 GF2     = 1  >> Р
 ENG     =  owing_to 1
 ============
@@ -3569,6 +3577,7 @@ SF      = 1  TRG-PNT
 VAL     =  TRG-PNT , A2 , A1
 GF1     = 1  X! : ГГ
           2  < X! : ИГ
+RESTR   =  глаг !
 ESF2(3) = 1  TIME
 GF2     = 1  >> Р
 ENG     =  before 2
@@ -4088,6 +4097,7 @@ VAL     =  SRC-PNT , A2 , A1
 EDOMAIN(2)=  худ
 GF1     = 1  X! : ГГ
           2  < X! : ИГ
+RESTR   =  глаг !
 ESF2(3) = 1  SRC-PNT
 GF2     = 1  >> Р
 ENG     =  as_a_result_of 1
@@ -4861,6 +4871,7 @@ GF      = 1  ПРОСТ_ПРЕДЛ
 VAL     =  ACT , A1 , A2
 GF1     = 1  X! : ГГ
           2  < X! : ИГ
+RESTR   =  глаг !
 GF2     = 1  >> Р
 ENG     =  past 1
 ============
@@ -5063,6 +5074,27 @@ VAL     =  RESTR , C , A1
 GF1     = 1  X! : ГГ
           2  X! : ИГ
 ENG     =  per_capita 1
+============
+TITLE        = до_нашей_эры
+SENSE       = 1
+CONTENT =  до нашей эры
+CAT     = 1  OPER
+GF      = 1  НАР
+SF      = 1  RESTR
+VAL     =  RESTR , C , A1
+GF1     = 1  X! : ГГ
+          2  X! : ИГ
+ENG     =  BC 1
+============
+TITLE        = нашей_эры
+SENSE       = 1
+CONTENT =  нашей эры
+CAT     = 1  OPER
+GF      = 1  НАР
+SF      = 1  RESTR
+VAL     =  RESTR , C , A1
+GF1     = 1  X! : ИГ
+ENG     =  AD 1
 ============
 TITLE        = на_краю+Р
 SENSE       = 1
@@ -5358,6 +5390,7 @@ GF      = 1  ПРОСТ_ПРЕДЛ
 VAL     =  ACT , A1 , A2
 GF1     = 1  X! : ГГ
           2  < X! : ИГ
+RESTR   =  глаг !
 GF2     = 1  >> Р
 ENG     =  on_the_eve_of 1
 ============
@@ -7085,6 +7118,7 @@ CONTENT =  поперек
 GF      = 1  ПРОСТ_ПРЕДЛ
 GF1     = 1  X! : ГГ
           2  < X! : ИГ
+RESTR   =  глаг !
 GF2     = 1  >> Р
 ENG     =  thwart 1
            athwart 1
@@ -7113,6 +7147,7 @@ GF      = 1  ПРОСТ_ПРЕДЛ
 VAL     =  ACT , A1 , A2
 GF1     = 1  X! : ГГ
           2  < X! : ИГ
+RESTR   =  глаг !
 GF2     = 1  >> Р
 ENG     =  after 1
            past 1
@@ -7166,6 +7201,7 @@ SF      = 1  LOK
 VAL     =  LOK , A1 , A2
 GF1     = 1  X! : ГГ
           2  < X! : ИГ
+RESTR   =  глаг !
 GF2     = 1  >> Р
 ENG     =  in_the_middle_of 1
 ============
@@ -7177,6 +7213,7 @@ GF      = 1  ПРОСТ_ПРЕДЛ
 VAL     =  ACT , A1 , A2
 GF1     = 1  X! : ГГ
           2  < X! : ИГ
+RESTR   =  глаг !
 GF2     = 1  >> Р
 ENG     =  by_means_of 1
 ============
@@ -7271,6 +7308,7 @@ GF      = 1  ПРОСТ_ПРЕДЛ
 VAL     =  ACT , A1 , A2
 GF1     = 1  X! : ГГ
           2  < X! : ИГ
+RESTR   =  глаг !
 ESF2(2) = 1  ANIM
 ESF2(3) = 1  S0
 ESF2(4) = 1  ANIM
@@ -7642,6 +7680,7 @@ CONTENT =  путем
 GF      = 1  ПРОСТ_ПРЕДЛ
 GF1     = 1  X! : ГГ
           2  < X! : ИГ
+RESTR   =  глаг !
 GF2     = 1  >> Р
 ENG     =  via 1
 ============
@@ -7655,6 +7694,7 @@ GF      = 1  ПРОСТ_ПРЕДЛ
 VAL     =  ACT , A1 , A2
 GF1     = 1  X! : ГГ
           2  < X! : ИГ
+RESTR   =  глаг !
 GF2     = 1  >> Р
           2  << Р
 ENG     =  for_the_sake_of 1
@@ -8178,6 +8218,7 @@ SF      = 1  LOK
 VAL     =  LOK , A1 , A2
 GF1     = 1  X! : ГГ
           2  < X! : ИГ
+RESTR   =  глаг !
 GF2     = 1  >> В
 ENG     =  through 1
 ============
@@ -8413,6 +8454,7 @@ GF      = 1  ПРОСТ_ПРЕДЛ
 VAL     =  ACT , A1 , A2
 GF1     = 1  X! : ГГ
           2  < X! : ИГ
+RESTR   =  глаг !
 GF2     = 1  >> Д
 ENG     =  according_to 1
 ============
@@ -8516,6 +8558,7 @@ SF      = 1  TIME
 VAL     =  TIME , A2 , A1
 GF1     = 1  X! : ГГ
           2  < X! : ИГ
+RESTR   =  глаг !
 GF2     = 1  >> В
 ENG     =  after 1
 ============
@@ -8992,6 +9035,7 @@ SF      = 1  SRC-PNT
 VAL     =  LOK , A1 , A2
 GF1     = 1  X! : ГГ
           2  < X! : ИГ
+RESTR   =  глаг !
 GF2     = 1  >> Р
 ENG     =  at 1
            by 1
@@ -9111,6 +9155,7 @@ SF      = 1  LOK
 VAL     =  LOK , A1 , A2
 GF1     = 1  X! : ГГ
           2  < X! : ИГ
+RESTR   =  глаг !
 ESF2(2) = 1  TIME
 GF2     = 1  >> В
 ENG     =  through 1
