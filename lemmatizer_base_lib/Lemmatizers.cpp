@@ -243,6 +243,17 @@ void CLemmatizer::CreateDecartProduction(const std::vector<CFormInfo>& results1,
     for (size_t i = 0; i < results1.size(); i++)
         for (size_t k = 0; k < results2.size(); k++)
         {
+            // both parts inflect ("республикой-членом", "женщиной-врачом"): the compound agrees with the first part
+            // ("седьмой республикой-членом", "опытной женщиной-врачом"), the paradigm and the gramcodes are of
+            // the first part; a first part in its lemma form ("блок-схемой", "кафе-столовой", "диван-кровать")
+            // keeps the paradigm of the second part
+            if (results1[i].GetSrcItemNo() != 0 && results2[k].GetSrcItemNo() != 0)
+            {
+                CFormInfo F = results1[i];
+                F.SetUserPostfix("-" + results2[k].GetWordFormS8(0));
+                results.push_back(F);
+                continue;
+            }
             CFormInfo F = results2[k];
             F.SetUserPrefix(results1[i].GetWordFormS8(0) + "-");
             results.push_back(F);

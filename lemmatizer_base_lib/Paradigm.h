@@ -16,6 +16,8 @@ class CFormInfo
     bool m_bPrefixesWereCut;
     bool m_bFlexiaWasCut;
     std::string m_UserPrefix;
+    // the second part of a compound noun with the paradigm of the first part: `республика` + `-член`
+    std::string m_UserPostfix;
     CAutomAnnotationInner m_InnerAnnot;
     const CLemmaInfoAndLemma& GetLemmaInfo() const;
     const CFlexiaModel& GetFlexiaModel() const;
@@ -30,6 +32,9 @@ class CFormInfo
     void SetUserPrefix(const std::string& UserPrefix);
     // prepends a prefix to the current one: `сине-` + `бело-` + КРАСНЫЙ
     void AddUserPrefix(const std::string& UserPrefix);
+    void SetUserPostfix(const std::string& UserPostfix);
+    // the index of the input word form in the paradigm (0 is the lemma)
+    uint16_t GetSrcItemNo() const { return m_InnerAnnot.m_ItemNo; }
 
 public:
     const CLemmatizer* m_pParent;

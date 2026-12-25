@@ -25,6 +25,7 @@ void CFormInfo::Copy(const CFormInfo& from)
     m_bFlexiaWasCut = from.m_bFlexiaWasCut;
     m_bPrefixesWereCut = from.m_bPrefixesWereCut;
     m_UserPrefix = from.m_UserPrefix;
+    m_UserPostfix = from.m_UserPostfix;
 };
 
 size_t CFormInfo::GetLemmaPrefixLength() const
@@ -220,6 +221,8 @@ std::string CFormInfo::GetWordFormS8(uint16_t pos) const
     if (m_bFlexiaWasCut)
         Result += F.m_FlexiaStr;
 
+    Result += m_UserPostfix;
+
     // "m_pParent->m_Prefixes[m_InnerAnnot.m_PrefixNo]" is a prefix thta was ascribed to the whole paradigm
     // "F.m_PrefixStr" is a prefix that is ascribed to the current word form
 
@@ -263,6 +266,11 @@ void CFormInfo::SetUserPrefix(const std::string& UserPrefix)
 void CFormInfo::AddUserPrefix(const std::string& UserPrefix)
 {
     m_UserPrefix = UserPrefix + m_UserPrefix;
+}
+
+void CFormInfo::SetUserPostfix(const std::string& UserPostfix)
+{
+    m_UserPostfix = UserPostfix;
 }
 
 void CFormInfo::SetUserUnknown()
