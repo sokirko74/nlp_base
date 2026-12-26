@@ -4,6 +4,8 @@
 
 #pragma once
 
+#include <functional>
+
 #include "StructEntry.h"
 #include "ItemsContainer.h"
 #include "CortegeContainer.h"
@@ -72,6 +74,8 @@ public:
     void ClearUnit(uint16_t UnitNo);
     void WriteUnitCorteges(uint16_t unit_no, const TCortegeContainer& c);
     void DelUnit(uint16_t unit_no);
+    // keeps only the units for which keep(unit_no) is true (one pass, the order of units and corteges is kept)
+    void KeepUnits(const std::function<bool(uint16_t)>& keep);
     uint16_t LocateUnit(const char* EntryStr, int MeanNum) const;
     uint16_t GetSelectedUnitNo(uint16_t i) const;
     uint16_t GetSelectedUnitsSize() const;

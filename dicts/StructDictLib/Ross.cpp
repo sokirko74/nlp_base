@@ -146,6 +146,38 @@ void TRoss::DelUnit(uint16_t unit_no)
     m_Units.erase(m_Units.begin() + unit_no);
 };
 
+void TRoss::KeepUnits(const std::function<bool(uint16_t)>& keep)
+{
+    std::vector<CStructEntry> units;
+    std::vector<TCortege> corteges;
+    std::vector<TUnitComment> comments;
+    std::set<int> entry_ids;
+    for (uint16_t i = 0; i < m_Units.size(); i++)
+    {
+        if (!keep(i))
+            continue;
+        CStructEntry u = m_Units[i];
+        if (!u.HasEmptyArticle())
+        {
+            int start = (int)corteges.size();
+            for (int k = u.m_StartCortegeNo; k <= u.m_LastCortegeNo; k++)
+                corteges.push_back(GetCortege(k));
+            u.m_LastCortegeNo = start + (u.m_LastCortegeNo - u.m_StartCortegeNo);
+            u.m_StartCortegeNo = start;
+        }
+        units.push_back(u);
+        entry_ids.insert(u.m_EntryId);
+    }
+    m_Units = units;
+    ClearCorteges();
+    for (const auto& c : corteges)
+        _AddCortege(c);
+    for (const auto& c : m_UnitComments) // sorted by m_EntryId
+        if (entry_ids.count(c.m_EntryId))
+            comments.push_back(c);
+    m_UnitComments = comments;
+};
+
 uint16_t TRoss::LocateUnit(const char* EntryStr, int MeanNum) const
 {
     CStructEntry T(EntryStr, MeanNum);
