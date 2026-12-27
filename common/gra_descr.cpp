@@ -90,14 +90,15 @@ uint64_t parse_graphem_descriptors(const std::string& s)
     return r;
 }
 
+// the pairs are (OEXPR1, OEXPR2), (OFAM1, OFAM2) ... from OEXPR1 (odd: 35), the parity is counted from OEXPR1
 bool IsFirstMemberOfPairDesciptor(Descriptors d)
 {
-    return (d % 2 == 0) && (d >= (int)OEXPR1) && (d < NumberOfGraphematicalDescriptors);
+    return (d >= (int)OEXPR1) && ((d - OEXPR1) % 2 == 0) && (d < NumberOfGraphematicalDescriptors);
 };
 
 bool IsSecondMemberOfPairDesciptor(Descriptors d)
 {
-    return (d % 2 != 0) && (d >= (int)OEXPR2) && (d < NumberOfGraphematicalDescriptors);
+    return (d >= (int)OEXPR2) && ((d - OEXPR1) % 2 != 0) && (d < NumberOfGraphematicalDescriptors);
 };
 
 Descriptors GetSecondMemberByTheFirst(Descriptors d)

@@ -265,7 +265,7 @@ void CUnitHolder::ClearPairDescriptors(size_t start_token_no, size_t end_token_n
                 {
                     Descriptors dual_descr = GetSecondMemberByTheFirst((Descriptors)des);
                     size_t i = t;
-                    for (; i < t + 20; i++)
+                    for (; i < t + 20 && i < m_Tokens.size(); i++)
                         if (HasDescr(i, dual_descr))
                         {
                             DeleteDescr(i, dual_descr);
@@ -278,15 +278,17 @@ void CUnitHolder::ClearPairDescriptors(size_t start_token_no, size_t end_token_n
                 else if (IsSecondMemberOfPairDesciptor((Descriptors)des))
                 {
                     Descriptors dual_descr = GetFirstMemberByTheSecond((Descriptors)des);
-                    int i = t;
-                    for (; i > t - 20; i--)
+                    // signed: "t - 20" of size_t overflows for the first 20 tokens, and the first member was not deleted
+                    // ("из- под": the hyphen word "из-под" kept EXPR1 of "из" without EXPR2, synan crashed)
+                    long i = (long)t;
+                    for (; i >= 0 && i > (long)t - 20; i--)
                         if (HasDescr(i, dual_descr))
                         {
                             DeleteDescr(i, dual_descr);
                             break;
                         };
                     //  we should find the dual descriptor in this range
-                    assert(i > t - 20);
+                    assert(i >= 0 && i > (long)t - 20);
                     DeleteDescr(t, (Descriptors)des);
                 };
             }
