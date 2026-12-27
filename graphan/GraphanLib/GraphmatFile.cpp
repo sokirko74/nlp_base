@@ -253,6 +253,20 @@ size_t CGraphmatFile::ReadWord(const char32_t* s, CGraLine& token) const
     for (; i > 0 && (s[i - 1] == '.' || s[i - 1] == '/' || s[i - 1] == ':' || s[i - 1] == '\''); i--)
         ;
 
+    //  Russian keeps the last hyphen only before a conjunction ("двух- и трехкомнатная", "радио- или телепрограмма"),
+    //  otherwise it is a dash without a space before it: "традиция такая- они ходят в баню"
+    if (m_Language == morphRussian && i > 1 && s[i - 1] == '-' && (s[i] == ' ' || s[i] == '\t'))
+    {
+        size_t j = i;
+        while (j < CriticalTokenLength && (s[j] == ' ' || s[j] == '\t'))
+            j++;
+        std::u32string next;
+        for (; j < CriticalTokenLength && IsWordChar(s[j]); j++)
+            next += (char32_t)tolower_utf32(s[j]);
+        if (next != U"и" && next != U"или" && next != U"либо")
+            i--;
+    }
+
     if (i == 0)
     {
         return 1; // return 1, if this is not a word and not a number
