@@ -579272,249 +579272,6 @@
      "prefix": "ПО"
     },
     {
-     "flexia": "ХУДШИЙ",
-     "gramcode": "Ea"
-    },
-    {
-     "flexia": "ХУДШИЙ",
-     "gramcode": "Ea",
-     "prefix": "НАИ"
-    },
-    {
-     "flexia": "ХУДШЕГО",
-     "gramcode": "Eb"
-    },
-    {
-     "flexia": "ХУДШЕГО",
-     "gramcode": "Eb",
-     "prefix": "НАИ"
-    },
-    {
-     "flexia": "ХУДШЕМУ",
-     "gramcode": "Ec"
-    },
-    {
-     "flexia": "ХУДШЕМУ",
-     "gramcode": "Ec",
-     "prefix": "НАИ"
-    },
-    {
-     "flexia": "ХУДШЕГО",
-     "gramcode": "Ed"
-    },
-    {
-     "flexia": "ХУДШЕГО",
-     "gramcode": "Ed",
-     "prefix": "НАИ"
-    },
-    {
-     "flexia": "ХУДШИЙ",
-     "gramcode": "Ee"
-    },
-    {
-     "flexia": "ХУДШИЙ",
-     "gramcode": "Ee",
-     "prefix": "НАИ"
-    },
-    {
-     "flexia": "ХУДШИМ",
-     "gramcode": "Ef"
-    },
-    {
-     "flexia": "ХУДШИМ",
-     "gramcode": "Ef",
-     "prefix": "НАИ"
-    },
-    {
-     "flexia": "ХУДШЕМ",
-     "gramcode": "Eg"
-    },
-    {
-     "flexia": "ХУДШЕМ",
-     "gramcode": "Eg",
-     "prefix": "НАИ"
-    },
-    {
-     "flexia": "ХУДШАЯ",
-     "gramcode": "Eh"
-    },
-    {
-     "flexia": "ХУДШАЯ",
-     "gramcode": "Eh",
-     "prefix": "НАИ"
-    },
-    {
-     "flexia": "ХУДШЕЙ",
-     "gramcode": "Ei"
-    },
-    {
-     "flexia": "ХУДШЕЙ",
-     "gramcode": "Ei",
-     "prefix": "НАИ"
-    },
-    {
-     "flexia": "ХУДШЕЙ",
-     "gramcode": "Ej"
-    },
-    {
-     "flexia": "ХУДШЕЙ",
-     "gramcode": "Ej",
-     "prefix": "НАИ"
-    },
-    {
-     "flexia": "ХУДШУЮ",
-     "gramcode": "Ek"
-    },
-    {
-     "flexia": "ХУДШУЮ",
-     "gramcode": "Ek",
-     "prefix": "НАИ"
-    },
-    {
-     "flexia": "ХУДШЕЙ",
-     "gramcode": "El"
-    },
-    {
-     "flexia": "ХУДШЕЙ",
-     "gramcode": "El",
-     "prefix": "НАИ"
-    },
-    {
-     "flexia": "ХУДШЕЮ",
-     "gramcode": "El"
-    },
-    {
-     "flexia": "ХУДШЕЮ",
-     "gramcode": "El",
-     "prefix": "НАИ"
-    },
-    {
-     "flexia": "ХУДШЕЙ",
-     "gramcode": "Em"
-    },
-    {
-     "flexia": "ХУДШЕЙ",
-     "gramcode": "Em",
-     "prefix": "НАИ"
-    },
-    {
-     "flexia": "ХУДШЕЕ",
-     "gramcode": "En"
-    },
-    {
-     "flexia": "ХУДШЕЕ",
-     "gramcode": "En",
-     "prefix": "НАИ"
-    },
-    {
-     "flexia": "ХУДШЕГО",
-     "gramcode": "Eo"
-    },
-    {
-     "flexia": "ХУДШЕГО",
-     "gramcode": "Eo",
-     "prefix": "НАИ"
-    },
-    {
-     "flexia": "ХУДШЕМУ",
-     "gramcode": "Ep"
-    },
-    {
-     "flexia": "ХУДШЕМУ",
-     "gramcode": "Ep",
-     "prefix": "НАИ"
-    },
-    {
-     "flexia": "ХУДШЕЕ",
-     "gramcode": "Eq"
-    },
-    {
-     "flexia": "ХУДШЕЕ",
-     "gramcode": "Eq",
-     "prefix": "НАИ"
-    },
-    {
-     "flexia": "ХУДШИМ",
-     "gramcode": "Er"
-    },
-    {
-     "flexia": "ХУДШИМ",
-     "gramcode": "Er",
-     "prefix": "НАИ"
-    },
-    {
-     "flexia": "ХУДШЕМ",
-     "gramcode": "Es"
-    },
-    {
-     "flexia": "ХУДШЕМ",
-     "gramcode": "Es",
-     "prefix": "НАИ"
-    },
-    {
-     "flexia": "ХУДШИЕ",
-     "gramcode": "Et"
-    },
-    {
-     "flexia": "ХУДШИЕ",
-     "gramcode": "Et",
-     "prefix": "НАИ"
-    },
-    {
-     "flexia": "ХУДШИХ",
-     "gramcode": "Eu"
-    },
-    {
-     "flexia": "ХУДШИХ",
-     "gramcode": "Eu",
-     "prefix": "НАИ"
-    },
-    {
-     "flexia": "ХУДШИМ",
-     "gramcode": "Ev"
-    },
-    {
-     "flexia": "ХУДШИМ",
-     "gramcode": "Ev",
-     "prefix": "НАИ"
-    },
-    {
-     "flexia": "ХУДШИХ",
-     "gramcode": "Ew"
-    },
-    {
-     "flexia": "ХУДШИХ",
-     "gramcode": "Ew",
-     "prefix": "НАИ"
-    },
-    {
-     "flexia": "ХУДШИЕ",
-     "gramcode": "Ex"
-    },
-    {
-     "flexia": "ХУДШИЕ",
-     "gramcode": "Ex",
-     "prefix": "НАИ"
-    },
-    {
-     "flexia": "ХУДШИМИ",
-     "gramcode": "Ey"
-    },
-    {
-     "flexia": "ХУДШИМИ",
-     "gramcode": "Ey",
-     "prefix": "НАИ"
-    },
-    {
-     "flexia": "ХУДШИХ",
-     "gramcode": "Ez"
-    },
-    {
-     "flexia": "ХУДШИХ",
-     "gramcode": "Ez",
-     "prefix": "НАИ"
-    },
-    {
      "flexia": "ПЛОХО-",
      "gramcode": "NF"
     }
@@ -598326,40 +598083,13 @@
      "prefix": "ПО"
     },
     {
-     "flexia": "ЛУЧШИЙ",
-     "gramcode": "Ea"
-    },
-    {
-     "flexia": "ЛУЧШИЙ",
-     "gramcode": "Ea",
-     "prefix": "НАИ"
-    },
-    {
      "flexia": "ХОРОШИЙ",
      "gramcode": "Ea",
      "prefix": "НАИ"
     },
     {
-     "flexia": "ЛУЧШЕГО",
-     "gramcode": "Eb"
-    },
-    {
-     "flexia": "ЛУЧШЕГО",
-     "gramcode": "Eb",
-     "prefix": "НАИ"
-    },
-    {
      "flexia": "ХОРОШЕГО",
      "gramcode": "Eb",
-     "prefix": "НАИ"
-    },
-    {
-     "flexia": "ЛУЧШЕМУ",
-     "gramcode": "Ec"
-    },
-    {
-     "flexia": "ЛУЧШЕМУ",
-     "gramcode": "Ec",
      "prefix": "НАИ"
     },
     {
@@ -598368,26 +598098,8 @@
      "prefix": "НАИ"
     },
     {
-     "flexia": "ЛУЧШЕГО",
-     "gramcode": "Ed"
-    },
-    {
-     "flexia": "ЛУЧШЕГО",
-     "gramcode": "Ed",
-     "prefix": "НАИ"
-    },
-    {
      "flexia": "ХОРОШЕГО",
      "gramcode": "Ed",
-     "prefix": "НАИ"
-    },
-    {
-     "flexia": "ЛУЧШИЙ",
-     "gramcode": "Ee"
-    },
-    {
-     "flexia": "ЛУЧШИЙ",
-     "gramcode": "Ee",
      "prefix": "НАИ"
     },
     {
@@ -598396,26 +598108,8 @@
      "prefix": "НАИ"
     },
     {
-     "flexia": "ЛУЧШИМ",
-     "gramcode": "Ef"
-    },
-    {
-     "flexia": "ЛУЧШИМ",
-     "gramcode": "Ef",
-     "prefix": "НАИ"
-    },
-    {
      "flexia": "ХОРОШИМ",
      "gramcode": "Ef",
-     "prefix": "НАИ"
-    },
-    {
-     "flexia": "ЛУЧШЕМ",
-     "gramcode": "Eg"
-    },
-    {
-     "flexia": "ЛУЧШЕМ",
-     "gramcode": "Eg",
      "prefix": "НАИ"
     },
     {
@@ -598424,77 +598118,23 @@
      "prefix": "НАИ"
     },
     {
-     "flexia": "ЛУЧШАЯ",
-     "gramcode": "Eh"
-    },
-    {
-     "flexia": "ЛУЧШАЯ",
-     "gramcode": "Eh",
-     "prefix": "НАИ"
-    },
-    {
      "flexia": "ХОРОШАЯ",
      "gramcode": "Eh",
      "prefix": "НАИ"
     },
     {
-     "flexia": "ЛУЧШЕЙ",
-     "gramcode": "Ei"
-    },
-    {
-     "flexia": "ЛУЧШЕЙ",
-     "gramcode": "Ei",
-     "prefix": "НАИ"
-    },
-    {
      "flexia": "ХОРОШЕЙ",
      "gramcode": "Ei",
      "prefix": "НАИ"
     },
     {
-     "flexia": "ЛУЧШЕЙ",
-     "gramcode": "Ej"
-    },
-    {
-     "flexia": "ЛУЧШЕЙ",
-     "gramcode": "Ej",
-     "prefix": "НАИ"
-    },
-    {
      "flexia": "ХОРОШЕЙ",
      "gramcode": "Ej",
-     "prefix": "НАИ"
-    },
-    {
-     "flexia": "ЛУЧШУЮ",
-     "gramcode": "Ek"
-    },
-    {
-     "flexia": "ЛУЧШУЮ",
-     "gramcode": "Ek",
      "prefix": "НАИ"
     },
     {
      "flexia": "ХОРОШУЮ",
      "gramcode": "Ek",
-     "prefix": "НАИ"
-    },
-    {
-     "flexia": "ЛУЧШЕЙ",
-     "gramcode": "El"
-    },
-    {
-     "flexia": "ЛУЧШЕЙ",
-     "gramcode": "El",
-     "prefix": "НАИ"
-    },
-    {
-     "flexia": "ЛУЧШЕЮ",
-     "gramcode": "El"
-    },
-    {
-     "flexia": "ЛУЧШЕЮ",
-     "gramcode": "El",
      "prefix": "НАИ"
     },
     {
@@ -598508,40 +598148,13 @@
      "prefix": "НАИ"
     },
     {
-     "flexia": "ЛУЧШЕЙ",
-     "gramcode": "Em"
-    },
-    {
-     "flexia": "ЛУЧШЕЙ",
-     "gramcode": "Em",
-     "prefix": "НАИ"
-    },
-    {
      "flexia": "ХОРОШЕЙ",
      "gramcode": "Em",
      "prefix": "НАИ"
     },
     {
-     "flexia": "ЛУЧШЕЕ",
-     "gramcode": "En"
-    },
-    {
-     "flexia": "ЛУЧШЕЕ",
-     "gramcode": "En",
-     "prefix": "НАИ"
-    },
-    {
      "flexia": "ХОРОШЕЕ",
      "gramcode": "En",
-     "prefix": "НАИ"
-    },
-    {
-     "flexia": "ЛУЧШЕГО",
-     "gramcode": "Eo"
-    },
-    {
-     "flexia": "ЛУЧШЕГО",
-     "gramcode": "Eo",
      "prefix": "НАИ"
     },
     {
@@ -598550,26 +598163,8 @@
      "prefix": "НАИ"
     },
     {
-     "flexia": "ЛУЧШЕМУ",
-     "gramcode": "Ep"
-    },
-    {
-     "flexia": "ЛУЧШЕМУ",
-     "gramcode": "Ep",
-     "prefix": "НАИ"
-    },
-    {
      "flexia": "ХОРОШЕМУ",
      "gramcode": "Ep",
-     "prefix": "НАИ"
-    },
-    {
-     "flexia": "ЛУЧШЕЕ",
-     "gramcode": "Eq"
-    },
-    {
-     "flexia": "ЛУЧШЕЕ",
-     "gramcode": "Eq",
      "prefix": "НАИ"
     },
     {
@@ -598578,26 +598173,8 @@
      "prefix": "НАИ"
     },
     {
-     "flexia": "ЛУЧШИМ",
-     "gramcode": "Er"
-    },
-    {
-     "flexia": "ЛУЧШИМ",
-     "gramcode": "Er",
-     "prefix": "НАИ"
-    },
-    {
      "flexia": "ХОРОШИМ",
      "gramcode": "Er",
-     "prefix": "НАИ"
-    },
-    {
-     "flexia": "ЛУЧШЕМ",
-     "gramcode": "Es"
-    },
-    {
-     "flexia": "ЛУЧШЕМ",
-     "gramcode": "Es",
      "prefix": "НАИ"
     },
     {
@@ -598606,40 +598183,13 @@
      "prefix": "НАИ"
     },
     {
-     "flexia": "ЛУЧШИЕ",
-     "gramcode": "Et"
-    },
-    {
-     "flexia": "ЛУЧШИЕ",
-     "gramcode": "Et",
-     "prefix": "НАИ"
-    },
-    {
      "flexia": "ХОРОШИЕ",
      "gramcode": "Et",
      "prefix": "НАИ"
     },
     {
-     "flexia": "ЛУЧШИХ",
-     "gramcode": "Eu"
-    },
-    {
-     "flexia": "ЛУЧШИХ",
-     "gramcode": "Eu",
-     "prefix": "НАИ"
-    },
-    {
      "flexia": "ХОРОШИХ",
      "gramcode": "Eu",
-     "prefix": "НАИ"
-    },
-    {
-     "flexia": "ЛУЧШИМ",
-     "gramcode": "Ev"
-    },
-    {
-     "flexia": "ЛУЧШИМ",
-     "gramcode": "Ev",
      "prefix": "НАИ"
     },
     {
@@ -598648,26 +598198,8 @@
      "prefix": "НАИ"
     },
     {
-     "flexia": "ЛУЧШИХ",
-     "gramcode": "Ew"
-    },
-    {
-     "flexia": "ЛУЧШИХ",
-     "gramcode": "Ew",
-     "prefix": "НАИ"
-    },
-    {
      "flexia": "ХОРОШИХ",
      "gramcode": "Ew",
-     "prefix": "НАИ"
-    },
-    {
-     "flexia": "ЛУЧШИЕ",
-     "gramcode": "Ex"
-    },
-    {
-     "flexia": "ЛУЧШИЕ",
-     "gramcode": "Ex",
      "prefix": "НАИ"
     },
     {
@@ -598676,26 +598208,8 @@
      "prefix": "НАИ"
     },
     {
-     "flexia": "ЛУЧШИМИ",
-     "gramcode": "Ey"
-    },
-    {
-     "flexia": "ЛУЧШИМИ",
-     "gramcode": "Ey",
-     "prefix": "НАИ"
-    },
-    {
      "flexia": "ХОРОШИМИ",
      "gramcode": "Ey",
-     "prefix": "НАИ"
-    },
-    {
-     "flexia": "ЛУЧШИХ",
-     "gramcode": "Ez"
-    },
-    {
-     "flexia": "ЛУЧШИХ",
-     "gramcode": "Ez",
      "prefix": "НАИ"
     },
     {
@@ -648664,6 +648178,253 @@
     {
      "flexia": "АХ",
      "gramcode": "AO"
+    }
+   ]
+  },
+  {
+   "endings": [
+    {
+     "flexia": "ИЙ",
+     "gramcode": "Ea"
+    },
+    {
+     "flexia": "ИЙ",
+     "gramcode": "Ea",
+     "prefix": "НАИ"
+    },
+    {
+     "flexia": "ЕГО",
+     "gramcode": "Eb"
+    },
+    {
+     "flexia": "ЕГО",
+     "gramcode": "Eb",
+     "prefix": "НАИ"
+    },
+    {
+     "flexia": "ЕМУ",
+     "gramcode": "Ec"
+    },
+    {
+     "flexia": "ЕМУ",
+     "gramcode": "Ec",
+     "prefix": "НАИ"
+    },
+    {
+     "flexia": "ЕГО",
+     "gramcode": "Ed"
+    },
+    {
+     "flexia": "ЕГО",
+     "gramcode": "Ed",
+     "prefix": "НАИ"
+    },
+    {
+     "flexia": "ИЙ",
+     "gramcode": "Ee"
+    },
+    {
+     "flexia": "ИЙ",
+     "gramcode": "Ee",
+     "prefix": "НАИ"
+    },
+    {
+     "flexia": "ИМ",
+     "gramcode": "Ef"
+    },
+    {
+     "flexia": "ИМ",
+     "gramcode": "Ef",
+     "prefix": "НАИ"
+    },
+    {
+     "flexia": "ЕМ",
+     "gramcode": "Eg"
+    },
+    {
+     "flexia": "ЕМ",
+     "gramcode": "Eg",
+     "prefix": "НАИ"
+    },
+    {
+     "flexia": "АЯ",
+     "gramcode": "Eh"
+    },
+    {
+     "flexia": "АЯ",
+     "gramcode": "Eh",
+     "prefix": "НАИ"
+    },
+    {
+     "flexia": "ЕЙ",
+     "gramcode": "Ei"
+    },
+    {
+     "flexia": "ЕЙ",
+     "gramcode": "Ei",
+     "prefix": "НАИ"
+    },
+    {
+     "flexia": "ЕЙ",
+     "gramcode": "Ej"
+    },
+    {
+     "flexia": "ЕЙ",
+     "gramcode": "Ej",
+     "prefix": "НАИ"
+    },
+    {
+     "flexia": "УЮ",
+     "gramcode": "Ek"
+    },
+    {
+     "flexia": "УЮ",
+     "gramcode": "Ek",
+     "prefix": "НАИ"
+    },
+    {
+     "flexia": "ЕЙ",
+     "gramcode": "El"
+    },
+    {
+     "flexia": "ЕЙ",
+     "gramcode": "El",
+     "prefix": "НАИ"
+    },
+    {
+     "flexia": "ЕЮ",
+     "gramcode": "El"
+    },
+    {
+     "flexia": "ЕЮ",
+     "gramcode": "El",
+     "prefix": "НАИ"
+    },
+    {
+     "flexia": "ЕЙ",
+     "gramcode": "Em"
+    },
+    {
+     "flexia": "ЕЙ",
+     "gramcode": "Em",
+     "prefix": "НАИ"
+    },
+    {
+     "flexia": "ЕЕ",
+     "gramcode": "En"
+    },
+    {
+     "flexia": "ЕЕ",
+     "gramcode": "En",
+     "prefix": "НАИ"
+    },
+    {
+     "flexia": "ЕГО",
+     "gramcode": "Eo"
+    },
+    {
+     "flexia": "ЕГО",
+     "gramcode": "Eo",
+     "prefix": "НАИ"
+    },
+    {
+     "flexia": "ЕМУ",
+     "gramcode": "Ep"
+    },
+    {
+     "flexia": "ЕМУ",
+     "gramcode": "Ep",
+     "prefix": "НАИ"
+    },
+    {
+     "flexia": "ЕЕ",
+     "gramcode": "Eq"
+    },
+    {
+     "flexia": "ЕЕ",
+     "gramcode": "Eq",
+     "prefix": "НАИ"
+    },
+    {
+     "flexia": "ИМ",
+     "gramcode": "Er"
+    },
+    {
+     "flexia": "ИМ",
+     "gramcode": "Er",
+     "prefix": "НАИ"
+    },
+    {
+     "flexia": "ЕМ",
+     "gramcode": "Es"
+    },
+    {
+     "flexia": "ЕМ",
+     "gramcode": "Es",
+     "prefix": "НАИ"
+    },
+    {
+     "flexia": "ИЕ",
+     "gramcode": "Et"
+    },
+    {
+     "flexia": "ИЕ",
+     "gramcode": "Et",
+     "prefix": "НАИ"
+    },
+    {
+     "flexia": "ИХ",
+     "gramcode": "Eu"
+    },
+    {
+     "flexia": "ИХ",
+     "gramcode": "Eu",
+     "prefix": "НАИ"
+    },
+    {
+     "flexia": "ИМ",
+     "gramcode": "Ev"
+    },
+    {
+     "flexia": "ИМ",
+     "gramcode": "Ev",
+     "prefix": "НАИ"
+    },
+    {
+     "flexia": "ИХ",
+     "gramcode": "Ew"
+    },
+    {
+     "flexia": "ИХ",
+     "gramcode": "Ew",
+     "prefix": "НАИ"
+    },
+    {
+     "flexia": "ИЕ",
+     "gramcode": "Ex"
+    },
+    {
+     "flexia": "ИЕ",
+     "gramcode": "Ex",
+     "prefix": "НАИ"
+    },
+    {
+     "flexia": "ИМИ",
+     "gramcode": "Ey"
+    },
+    {
+     "flexia": "ИМИ",
+     "gramcode": "Ey",
+     "prefix": "НАИ"
+    },
+    {
+     "flexia": "ИХ",
+     "gramcode": "Ez"
+    },
+    {
+     "flexia": "ИХ",
+     "gramcode": "Ez",
+     "prefix": "НАИ"
     }
    ]
   }
@@ -749717,60 +749478,6 @@
    1,
    1,
    1,
-   1,
-   1,
-   2,
-   2,
-   2,
-   2,
-   2,
-   2,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   2,
-   2,
-   1,
-   1,
-   1,
-   1,
-   2,
-   2,
-   1,
-   1,
-   2,
-   2,
-   1,
-   1,
-   2,
-   2,
-   2,
-   2,
-   2,
-   2,
-   2,
-   2,
-   1,
-   1,
-   1,
-   1,
-   2,
-   2,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   2,
-   2,
-   2,
-   2,
-   1,
-   1,
    255
   ],
   [
@@ -752408,86 +752115,32 @@
    0,
    1,
    1,
-   1,
-   1,
-   255,
-   2,
-   2,
-   255,
-   2,
-   2,
-   255,
-   2,
-   2,
-   255,
-   1,
-   1,
-   255,
-   1,
-   1,
-   255,
-   1,
-   1,
-   255,
-   2,
-   2,
-   255,
-   1,
-   1,
-   255,
-   1,
-   1,
-   255,
-   2,
-   2,
-   255,
-   1,
-   1,
-   2,
-   2,
    255,
    255,
-   1,
-   1,
    255,
-   2,
-   2,
    255,
-   2,
-   2,
    255,
-   2,
-   2,
    255,
-   2,
-   2,
    255,
-   1,
-   1,
    255,
-   1,
-   1,
    255,
-   2,
-   2,
    255,
-   1,
-   1,
    255,
-   1,
-   1,
    255,
-   1,
-   1,
    255,
-   2,
-   2,
    255,
-   2,
-   2,
    255,
-   1,
-   1,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
    255,
    255
   ],
@@ -784758,6 +784411,62 @@
    1,
    1,
    0
+  ],
+  [
+   1,
+   1,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   2,
+   1,
+   1,
+   1,
+   1,
+   2,
+   2,
+   1,
+   1,
+   2,
+   2,
+   1,
+   1,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   1,
+   1,
+   1,
+   1,
+   2,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   2,
+   2,
+   2,
+   1,
+   1
   ]
  ],
  "sessions": [
@@ -787315,6 +787024,11 @@
    "user": "guest",
    "start": "07:02, 21 December 2026",
    "last_save": "07:02, 21 December 2026"
+  },
+  {
+   "user": "claude",
+   "start": "12:00, 28 December 2026",
+   "last_save": "12:00, 28 December 2026"
   }
  ],
  "prefix_sets": [
@@ -1994463,6 +1994177,12 @@
    "a": 25,
    "s": 349,
    "t": "MH"
+  },
+  {
+   "l": "ЛУЧШИЙ",
+   "f": 3428,
+   "a": 2516,
+   "s": 511
   },
   {
    "l": "ЛУШАГИН",
@@ -3383705,6 +3383425,12 @@
    "a": 19,
    "s": 349,
    "t": "MH"
+  },
+  {
+   "l": "ХУДШИЙ",
+   "f": 3428,
+   "a": 2516,
+   "s": 511
   },
   {
    "l": "ХУДЫНИН",
