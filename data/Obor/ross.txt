@@ -8849,7 +8849,8 @@ SF      = 1  MODL
 VAL     =  MODL , C , A1
 SYNR    =  уточн ( с , а1 )
 GF1     = 1  >> X! : ИГ
-SF1     = 1  ANYTH
+          2  X! : ГГ
+          3  X! : ПГ
 ENG     =  let_alone 1
            much less
            leave alone
