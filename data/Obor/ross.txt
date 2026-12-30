@@ -311,6 +311,7 @@ COMM    =  "всего" is the measure of the comparative ("в наибольш�
 CAT     = 1  ASP
 GF      = 1  НАР
 SF      = 1  DEGREE
+             QUANTOR
 VAL     =  DEGREE , C , A1
 GF1     = 1  X! : ГГ
 ENG     =  most 1
@@ -323,6 +324,7 @@ COMM    =  see "больше всего"
 CAT     = 1  ASP
 GF      = 1  НАР
 SF      = 1  DEGREE
+             QUANTOR
 VAL     =  DEGREE , C , A1
 GF1     = 1  X! : ГГ
 ENG     =  least 1
