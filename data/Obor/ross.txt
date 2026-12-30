@@ -299,6 +299,34 @@ SF1     = 1  PROPERT
           4  ATTR
 ENG     =  more_than 1
 ============
+TITLE        = больше_всего
+SENSE       = 1
+CONTENT =  больше всего
+EXM     =  1 Больше всего он переживал из-за того, что потерял все свои награды.
+           2 Но больше всего - здравого смысла.
+           3 По данным полпредства, больше всего вопросов связано с уровнем жизни.
+COMM    =  "всего" is the measure of the comparative ("в наибольшей степени"), not the counted
+           noun: SynTagRus train, "всего" depends on "больше/меньше" in 46 of 49, the counted
+           noun ("вопросов", "смысла") depends on "больше"; "больше всего ВВП России" (весь) is 1 of 49
+CAT     = 1  ASP
+GF      = 1  НАР
+SF      = 1  DEGREE
+VAL     =  DEGREE , C , A1
+GF1     = 1  X! : ГГ
+ENG     =  most 1
+============
+TITLE        = меньше_всего
+SENSE       = 1
+CONTENT =  меньше всего
+EXM     =  1 Меньше всего они ожидали такой реакции на их деятельность в России.
+COMM    =  see "больше всего"
+CAT     = 1  ASP
+GF      = 1  НАР
+SF      = 1  DEGREE
+VAL     =  DEGREE , C , A1
+GF1     = 1  X! : ГГ
+ENG     =  least 1
+============
 TITLE        = бывало
 SENSE       = 1
 AUTHOR       = graf
